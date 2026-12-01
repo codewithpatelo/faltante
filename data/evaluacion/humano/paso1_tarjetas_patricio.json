@@ -1,0 +1,20 @@
+{
+  "que": "Control de calidad del paso A (leer_personas): ¿la tarjeta de DeepSeek es fiel al texto? Respuestas de Patricio, 19/11/2026.",
+  "fuente": "data/serendipia/personas_escala_dev_api.json: sus 9.205 tarjetas tienen el mismo SHA-256 que las del archivo original de la corrida de Actions 43886476622",
+  "muestra": "12 tarjetas de dev, semilla 19, 4 por estrato de posible falla: A = el texto expresa insatisfacción y la tarjeta no anota dolor (posible omisión); B = la tarjeta anota dolor y el texto no expresa insatisfacción (posible invención); C = texto de menos de 15 palabras con situación o qué quiere lograr anotados (posible inferencia de más).",
+  "casos": [
+    {"id": "F077.o104", "estrato": "A", "producto": "Shampoo Aveno", "respuesta": "omite", "nota": "omite el dolor 'un poco caro'"},
+    {"id": "F120.o86", "estrato": "B", "producto": "Taladro Bosch GSR 1000", "respuesta": "fiel"},
+    {"id": "F085.o157", "estrato": "C", "producto": "Kit de supervivencia SPICA", "respuesta": "fiel"},
+    {"id": "F108.o12", "estrato": "A", "producto": "Hidrolavadora Trent", "respuesta": "fiel"},
+    {"id": "E013.p18", "estrato": "A", "producto": "Organizador de tela LEVYS", "respuesta": "fiel"},
+    {"id": "E059.o145", "estrato": "B", "producto": "Gavetero PVC para tornillos", "respuesta": "fiel"},
+    {"id": "F169.o144", "estrato": "C", "producto": "Cartuchera escolar Gadnic", "respuesta": "omite", "nota": "omite un dolor"},
+    {"id": "F139.o165", "estrato": "A", "producto": "Toallas Franco Valente", "respuesta": "fiel"},
+    {"id": "F116.o15", "estrato": "B", "producto": "Duplicadora de llaves Mapa 368a", "respuesta": "fiel"},
+    {"id": "F109.o108", "estrato": "C", "producto": "Hidrolavadora Trent HLT203", "respuesta": "fiel"},
+    {"id": "F068.o188", "estrato": "C", "producto": "Serum Lidherma", "respuesta": "fiel"},
+    {"id": "E080.o86", "estrato": "B", "producto": "Soporte de notebook de aluminio", "respuesta": "fiel"}
+  ],
+  "resultado": "10 de 12 fieles, 0 inventa, 2 omiten un dolor (intervalo de Wilson al 95% de la omisión: 5% a 45%)."
+}

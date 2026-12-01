@@ -1,11 +1,13 @@
 """La divergencia: perfilar a la gente y buscar desfasajes de mercado.
 
     A · personas   (skills/leer_personas)          de cada voz, un mapa de empatía chico citando su texto
-    J · trabajos   (skills/formular_trabajos)       el trabajo que cada persona intenta hacer, sin el producto
-    S · grupos     (código: Ward)                   gente que intenta el mismo trabajo con productos
-                                                    distintos; de cada grupo, su mapa de empatía
-                                                    (harness/personas.py)
-    B · propuestas (skills/proponer_a_un_segmento) por grupo, qué traer que ese grupo necesita y
+    S · grupos     (código: Ward)                   gente con un dolor o un temor, agrupada por lo que es,
+                                                    quiere y le pasa, sin el producto
+    N · segmento   (skills/nombrar_segmento)        "quiénes quieren resolver X, hacen Y, pero sufren Z",
+                                                    o se descarta el grupo
+    T · traba      (skills/juzgar_traba)            otro llamado descarta los segmentos cuya traba es de la
+                                                    compra online (harness/personas.py)
+    B · propuestas (skills/proponer_a_un_segmento) por segmento, qué traer que lo resuelva y
                                                     no ve en su góndola, como propuesta de valor; dos
                                                     tandas, la segunda distinta de la primera
 
@@ -115,9 +117,10 @@ def divergir(cliente, particion: str, capturas: dict, juez=None) -> dict:
     mapas, miembros_de = [], {}
     for s in gente["segmentos"]:
         miembros_de[s["id"]] = {i: tarjetas[i] for i, g in gente["asignaciones"].items() if g == s["id"]}
-        mapas.append(P.mapa_de_empatia(s, list(miembros_de[s["id"]].values()), todos, capturas, gente["trabajos"]))
-    # Primero los trabajos que a más gente le salen mal (lo desatendido, como en Ulwick), y tantas
-    # llamadas al paso B como productos tiene la partición: el mismo esfuerzo que B3.
+        if P.es_segmento_valido(s):
+            mapas.append(P.mapa_de_empatia(s, list(miembros_de[s["id"]].values()), todos, capturas))
+    # Primero los segmentos más grandes, y como máximo tantas llamadas al paso B como productos
+    # tiene la partición: el mismo esfuerzo que B3.
     llamadas_por_grupo = 2 if REPREGUNTAR else 1
     suficientes = sorted((m for m in mapas if P.es_segmento_suficiente(m)), key=lambda m: -m["les_sale_mal"])
     suficientes = suficientes[:max(1, len(productos(particion)) // llamadas_por_grupo)]
@@ -131,6 +134,7 @@ def divergir(cliente, particion: str, capturas: dict, juez=None) -> dict:
     return {"quien": cliente.modelo, "juez": juez.modelo, "costo": costos(trazas), "traza": traza + (traza_juez if juez is not cliente else []),
             "dolor": dolor,
             "personas": len(tarjetas), "asignadas": len(gente["asignaciones"]),
+            "grupos": [{k: v for k, v in s.items() if k != "tipicos"} | {"personas": len(s["tipicos"])} for s in gente["segmentos"]],
             "segmentos": [{**m, "pasa_al_paso_b": m["segmento"] in {x["segmento"] for x in suficientes}} for m in mapas],
             **al_formato_del_embudo(oportunidades, tarjetas, particion)}
 

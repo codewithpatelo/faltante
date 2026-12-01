@@ -13,7 +13,8 @@ from harness import umbrales as U
 from harness.costo_puesto import EMBALAJE, LOGISTICA_M3, TIPO_CAMBIO, costo_puesto_usd, ingreso_neto_ars
 from harness.divergente import al_formato_del_embudo, errores_de_propuesta, proponer
 from harness.modelo import costo
-from harness.personas import cruza_busquedas, errores_de_tarjeta, es_segmento_suficiente, mapa_de_empatia, tarjetas_de_una_tanda
+from harness.personas import (cruza_busquedas, errores_de_nombre, errores_de_tarjeta, es_segmento_suficiente, es_segmento_valido,
+                              mapa_de_empatia, tarjetas_de_una_tanda, texto_del_segmento)
 from harness.embudo import Propuesta, recorrer
 from harness.voces import RAIZ, textos_con_id
 
@@ -180,13 +181,39 @@ def test_cada_propuesta_deja_una_señal_por_producto_con_las_citas_de_su_gente()
     assert c.errores_de_citas(señal_px, TEXTOS) == []   # 2 personas de PX: pasa el guardrail del embudo
 
 
-def test_el_mapa_de_empatia_cuenta_y_lee_primero_a_quien_algo_le_sale_mal():
+def test_el_mapa_de_empatia_lleva_la_frase_y_lee_primero_a_quien_le_duele_o_teme_algo():
     todos = {"PX": AFILADOR, "PY": {**AFILADOR, "id": "PY", "busqueda": "afilador"}}
-    trabajos_ = {"PX.o1": {"trabajo": "afilar cuchillos en casa", "le_sale_mal": "pierde el ángulo"}}
-    m = mapa_de_empatia({"id": "G1", "nombre": "afilar cuchillos en casa", "quien": "q"}, list(MIEMBROS.values()), todos, {}, trabajos_)
+    seg = {"id": "S1", "quienes": "q", "quieren_resolver": "x", "hacen": "y", "sufren": "z", "tipicos": []}
+    m = mapa_de_empatia(seg, list(MIEMBROS.values()), todos, {})
+    ids = [v["id"] for v in m["voces"]]
     assert m["personas"] == 4 and m["compraron"] == 2 and m["dudan"] == 2 and set(m["productos"]) == {"PX", "PY"}
-    assert m["les_sale_mal"] >= 1 and m["voces"][0]["id"] == "PX.o1" and m["voces"][0]["trabajo"] == "afilar cuchillos en casa"
+    assert m["sufren"] == "z" and m["les_sale_mal"] == 2 and ids[0] == "PX.o1" and ids.index("PX.p1") < ids.index("PY.p2")
     assert es_segmento_suficiente(m) == (len(m["personas_por_busqueda"]) >= 2)   # cruza búsquedas, no solo productos
+
+
+def test_se_agrupa_por_quien_es_que_quiere_y_que_le_pasa_sin_el_producto_ni_la_ganancia():
+    t = {"situacion": "taller chico", "quiere_lograr": "afilar rápido", "dolor": "pierde el ángulo", "teme": "",
+         "ganancia": "quedó conforme", "compara_con": "la piedra", "producto": "PX"}
+    assert texto_del_segmento(t) == "quién es: taller chico. qué quiere lograr: afilar rápido. qué le duele: pierde el ángulo"
+
+
+def test_paso_n_la_frase_completa_con_voces_del_grupo_de_dos_busquedas_o_se_descarta():
+    todos = {"PX": AFILADOR, "PY": {**AFILADOR, "id": "PY", "busqueda": "piedra de afilar"}}
+    ok = {"comparten": True, "quienes": "q", "quieren_resolver": "x", "hacen": "y", "sufren": "z",
+          "personas": ["PX.o1", "PX.p1", "PY.o1", "PY.p2"]}
+    grupo = set(MIEMBROS)
+    assert errores_de_nombre(ok, grupo, MIEMBROS, todos) == []
+    assert errores_de_nombre({"comparten": False, "razon": "r"}, grupo, MIEMBROS, todos) == []
+    assert "falta sufren" in errores_de_nombre({**ok, "sufren": " "}, grupo, MIEMBROS, todos)
+    assert any("2 búsquedas" in e for e in errores_de_nombre({**ok, "personas": ["PX.o1", "PX.p1", "PY.o1"]}, grupo, MIEMBROS, todos))
+    assert any("no es del grupo" in e for e in errores_de_nombre({**ok, "personas": ok["personas"] + ["PZ.o9"]}, grupo, MIEMBROS, todos))
+
+
+def test_solo_pasan_al_paso_b_los_segmentos_nombrados_cuya_traba_es_del_problema():
+    assert es_segmento_valido({"comparten": True, "traba": "problema"})
+    assert not es_segmento_valido({"comparten": True, "traba": "compra"})
+    assert not es_segmento_valido({"comparten": False})
+    assert not es_segmento_valido({"comparten": True})          # sin juzgar la traba no pasa
 
 
 def test_los_grupos_cruzan_busquedas_solo_con_dos_personas_en_cada_una():

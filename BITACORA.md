@@ -599,3 +599,19 @@ B4 16 de 20, p = 0,75 (con las personas: 12 de 29 contra 7 de 20, p = 0,44). **Q
 sirve para `concreta` y `la_cotizaria`, no para `obvia`, que es la pregunta que decide la medida de
 calidad: no sustituye a las personas. De todos modos, ni con el juez más generoso el programa le
 gana a B4.
+
+## 2026-11-19 y 2026-12-01 — Revisión de la arquitectura pieza por pieza: pasos A, J y S
+
+**Qué probamos.** Patricio revisó cada pieza con ejemplos reales. Paso A (tarjetas): 12 casos de dev
+elegidos donde puede fallar; 10 fieles, 0 invenciones, 2 omiten un dolor
+(`data/evaluacion/humano/paso1_tarjetas_patricio.json`). Paso J (trabajos): redundante con la
+tarjeta y ruidoso (deduce contexto, convierte un temor en dolor); se saca. Paso S: sin LLM, agrupar
+por "qué quiere lograr" junta frases ("que cumpla su función" une 24 búsquedas), no problemas; las
+trabas comunes dentro de un problema existen (16 pares contra 4,4 al barajar dentro de cada
+búsqueda, p = 0,005) pero son pocas. Con LLM (rama `explorar-segmentos`): que el LLM arme la lista
+(TnT-LLM) contra agrupar por parecido y que el LLM nombre o descarte; a ciegas, 2 de 6 contra 3 de
+4. Con cortes más finos aparecen segmentos que cruzan categorías ("hacen arreglos en casa y las
+herramientas compactas no tienen torque", 19 búsquedas), pero se cuelan trabas de la compra online
+(la foto, la medida informada) aunque el prompt las prohíbe. **Qué decidimos.** S agrupa las
+tarjetas; N nombra o descarta; T, un llamado aparte, descarta las trabas de compra. Prerregistro y
+juicio en `data/evaluacion/segmentos/`.
