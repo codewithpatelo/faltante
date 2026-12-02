@@ -25,6 +25,9 @@ COSTO_CORRIDA_1 = {"escala_test": {"claude": 0.5499 + 5.863, "apify": 2.7796},
 def corrida(nombre: str) -> dict | None:
     s = RAIZ / "data/serendipia"
     archivos = [s / f"emprender_{nombre}.json", s / f"hipotesis_{nombre}.json", s / f"emparejados_{nombre}.json"]
+    if archivos[0].exists() and not any(sg.get("productos") for sg in json.loads(archivos[0].read_text(encoding="utf-8"))["segmentos"]):
+        usd = json.loads(archivos[0].read_text(encoding="utf-8"))["costo"]["usd"]       # no entregó nada medible: valor 0
+        return {"corrida": nombre, "hipotesis": 0, "valor_ars": 0, "costo_usd": usd, "valor_por_peso": 0.0}
     if not all(a.exists() for a in archivos):
         return None
     emp, hip, par = (json.loads(a.read_text(encoding="utf-8")) for a in archivos)
