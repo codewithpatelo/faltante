@@ -24,8 +24,10 @@ PARTICION ?= escala_dev
 # Con MODELO_JUEZ (otro proveedor, p. ej. claude-sonnet-5-5): los jueces son de ese modelo para todos los
 # métodos (B3 y B4 se vuelven a juzgar sin volver a proponer) y los archivos llevan el sufijo __juez-<modelo>.
 SUFIJO = $$($(PY) -c 'import os; from harness.modelo import MODELO, sufijo; print(sufijo(os.environ.get("MODELO_LLM") or MODELO, os.environ.get("MODELO_JUEZ") or None))')
+# --reusar: de los segmentos que ya pasaron por el paso B en la corrida guardada (mismos segmentos y juez), reusa sus
+# propuestas y su C1, así sus búsquedas ya capturadas siguen valiendo para C4.
 serendipia-api:
-	$(PY) -m harness.divergente $(PARTICION)
+	$(PY) -m harness.divergente $(PARTICION) --reusar
 	if [ -n "$$MODELO_JUEZ" ]; then $(PY) -m harness.directo $(PARTICION) B3 --rejuzgar && $(PY) -m harness.directo $(PARTICION) B4 --rejuzgar; fi
 	$(PY) -m harness.correr $(PARTICION)_api$(SUFIJO)
 

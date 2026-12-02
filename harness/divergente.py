@@ -105,8 +105,10 @@ def dolores_de_los_baselines(particion: str, tarjetas: dict) -> dict[str, list]:
     return salida
 
 
-def divergir(cliente, particion: str, capturas: dict, juez=None) -> dict:
-    """`cliente` abre y propone; `juez` mide el dolor (C1), también el de los baselines. Sin `juez`, el mismo."""
+def divergir(cliente, particion: str, capturas: dict, juez=None, previo: dict | None = None) -> dict:
+    """`cliente` abre y propone; `juez` mide el dolor (C1), también el de los baselines. Sin `juez`, el mismo.
+    `previo`: una corrida anterior con los mismos segmentos y el mismo juez; de los segmentos que ya pasaron por
+    el paso B se reusan sus propuestas y su C1 (así sus búsquedas ya capturadas siguen sirviendo para C4)."""
     juez = juez or cliente
     todos, traza = productos(), []
     traza_juez = traza if juez is cliente else []
@@ -122,16 +124,24 @@ def divergir(cliente, particion: str, capturas: dict, juez=None) -> dict:
     llamadas_por_grupo = 2 if REPREGUNTAR else 1
     suficientes = sorted((m for m in mapas if P.es_segmento_suficiente(m)), key=lambda m: -m["les_sale_mal"])
     suficientes = suficientes[:max(1, len(productos(particion)) // llamadas_por_grupo)]
-    oportunidades = [o for ops in en_paralelo(lambda m: proponer(cliente, m, miembros_de[m["segmento"]], traza), suficientes)
-                     for o in ops]
-    dolor = {"llm": D.medir_y_decidir(juez, [(D.enunciado(o), {tarjetas[i]["producto"] for i in o["personas"]})
-                                             for o in oportunidades], tarjetas, todos, traza_juez)}
+    mismos_segmentos = lambda g: {(x["id"], x.get("quienes")) for x in g}
+    previo = previo if (previo and previo.get("juez") == juez.modelo
+                        and mismos_segmentos(previo.get("grupos", [])) == mismos_segmentos(gente["segmentos"])) else None
+    hechos = {m["segmento"] for m in previo["segmentos"] if m.get("pasa_al_paso_b")} if previo else set()
+    reusadas = [{k: v for k, v in o.items() if k != "señales"} for o in (previo or {}).get("oportunidades", []) if o["segmento"] in hechos]
+    nuevas = [o for ops in en_paralelo(lambda m: proponer(cliente, m, miembros_de[m["segmento"]], traza),
+                                       [m for m in suficientes if m["segmento"] not in hechos]) for o in ops]
+    oportunidades = reusadas + nuevas
+    dolor = {"llm": {**{o["id"]: previo["dolor"]["llm"][o["id"]] for o in reusadas},
+                     **D.medir_y_decidir(juez, [(D.enunciado(o), {tarjetas[i]["producto"] for i in o["personas"]})
+                                                for o in nuevas], tarjetas, todos, traza_juez)}}
     for metodo, dolores in dolores_de_los_baselines(particion, tarjetas).items():
-        dolor[metodo] = D.medir_y_decidir(juez, dolores, tarjetas, todos, traza_juez)
+        dolor[metodo] = previo["dolor"][metodo] if previo else D.medir_y_decidir(juez, dolores, tarjetas, todos, traza_juez)
     trazas = {cliente.modelo: traza, **({juez.modelo: traza_juez} if juez is not cliente else {})}
     return {"quien": cliente.modelo, "juez": juez.modelo, "costo": costos(trazas), "traza": traza + (traza_juez if juez is not cliente else []),
             "dolor": dolor,
             "personas": len(tarjetas), "asignadas": len(gente["asignaciones"]),
+            "reusadas_de_una_corrida_anterior": len(reusadas),
             "grupos": [{k: v for k, v in s.items() if k != "tipicos"} | {"personas": len(s["tipicos"])} for s in gente["segmentos"]],
             "segmentos": [{**m, "pasa_al_paso_b": m["segmento"] in {x["segmento"] for x in suficientes}} for m in mapas],
             **al_formato_del_embudo(oportunidades, tarjetas, particion)}
@@ -166,8 +176,9 @@ if __name__ == "__main__":
         print(f"{destino.relative_to(RAIZ)}: {salida['costo']}")
         raise SystemExit(0)
     cliente, juez = clientes()
-    salida = divergir(cliente, particion, busquedas_capturadas(), juez)
     destino = RAIZ / f"data/serendipia/divergente_{particion}_api{sufijo(cliente.modelo, juez.modelo)}.json"
+    previo = json.loads(destino.read_text(encoding="utf-8")) if "--reusar" in sys.argv and destino.exists() else None
+    salida = divergir(cliente, particion, busquedas_capturadas(), juez, previo)
     destino.write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{destino.relative_to(RAIZ)}: {salida['costo']}, {salida['personas']} personas, "
           f"{sum(m['pasa_al_paso_b'] for m in salida['segmentos'])} segmentos, {len(salida['oportunidades'])} oportunidades")
