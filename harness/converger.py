@@ -52,9 +52,10 @@ def capturas(patron: str) -> dict:
     return juntas
 
 
-def cny_por_usd() -> float | None:
-    cambios = [json.loads(f.read_text(encoding="utf-8")).get("cny_por_usd") for f in sorted((RAIZ / "data/capturas").glob("captura_1688_*.json"))]
-    return next((c for c in reversed(cambios) if c), None)
+def cambios() -> dict | None:
+    """Los tipos de cambio (yuanes y pesos por dólar) de la captura de 1688 más reciente: salen de API ese día."""
+    todos = [json.loads(f.read_text(encoding="utf-8")).get("cambios") for f in sorted((RAIZ / "data/capturas").glob("captura_1688_*.json"))]
+    return next((c for c in reversed(todos) if c), None)
 
 
 def lideres(captura: dict | None) -> list[dict]:
@@ -68,22 +69,22 @@ def hhi(ventas: list[int]) -> float | None:
     return round(sum((v / total * 100) ** 2 for v in ventas)) if total else None
 
 
-def proveedor(captura: dict | None, tipo_de_cambio: float | None) -> dict | None:
+def proveedor(captura: dict | None, cny_por_usd: float | None) -> dict | None:
     """Precio (cuartiles) y pedido mínimo de las ofertas más vendidas de 1688 para esa búsqueda."""
     ofertas = [o for o in (captura or {}).get("ofertas", []) if o.get("precio_cny")]
-    if not ofertas or not tipo_de_cambio:
+    if not ofertas or not cny_por_usd:
         return None
     top = sorted(ofertas, key=lambda o: -(o.get("vendidos") or 0))[:OFERTAS_DE_1688]
     precios = sorted(o["precio_cny"] for o in top)
     q = statistics.quantiles(precios, n=4) if len(precios) >= 2 else [precios[0]] * 3
     minimos = [o["pedido_minimo"] for o in top if o.get("pedido_minimo")]
     return {"fuente": (captura or {}).get("fuente", "palabra"), "ofertas": len(top), "cny": [round(x, 2) for x in q],
-            "fob_usd": [round(x / tipo_de_cambio, 2) for x in q],
+            "fob_usd": [round(x / cny_por_usd, 2) for x in q],
             "pedido_minimo": int(statistics.median(minimos)) if minimos else None,
             "ejemplo": {k: top[0].get(k) for k in ("id", "titulo", "precio_cny", "pedido_minimo", "vendidos")}}
 
 
-def converger_producto(p: dict, ml: dict, c1688: dict, cambio: float | None) -> dict:
+def converger_producto(p: dict, ml: dict, c1688: dict, cambio: dict | None) -> dict:
     """Chequeos 1, 3, 4 y 5 de un producto. Devuelve estado, en qué se detuvo y la evidencia."""
     ev = {}
     r = p.get("restriccion") or {}
@@ -105,12 +106,12 @@ def converger_producto(p: dict, ml: dict, c1688: dict, cambio: float | None) -> 
     if not lid:
         return {"estado": "falta dato", "en": "4 rentabilidad", "evidencia": ev,
                 "motivo": "nadie lo vende con stock local: no hay precio de referencia; el experimento es una preventa"}
-    prov = proveedor(c1688.get(p["busqueda_ml"]) or c1688.get(p["busqueda_1688"]), cambio)   # por imagen (harness/proveedores.py) o por palabra
+    prov = proveedor(c1688.get(p["busqueda_ml"]) or c1688.get(p["busqueda_1688"]), (cambio or {}).get("cny_por_usd"))   # por imagen (harness/proveedores.py) o por palabra
     if prov is None:
         return {"estado": "falta dato", "en": "4 rentabilidad", "motivo": "falta capturar su búsqueda en 1688", "evidencia": ev}
     ev["proveedor_1688"] = prov
     volumen = p["largo_cm"] * p["ancho_cm"] * p["alto_cm"] / 1e6
-    m = margen({"fob": prov["fob_usd"], "die": list(ARANCEL), "volumen_m3": max(volumen, 1e-4)}, ev["mercado_libre"]["precio_mediano"])
+    m = margen({"fob": prov["fob_usd"], "die": list(ARANCEL), "volumen_m3": max(volumen, 1e-4)}, ev["mercado_libre"]["precio_mediano"], cambio["ars_por_usd"])
     ev["margen"] = m
     base, piso = m["escenarios"]["base"]["margen_neto_pct"], round(U.MIN_MARGEN_NETO * 100, 1)
     if base < piso:
@@ -137,7 +138,7 @@ def hipotesis(s: dict, p: dict, r: dict) -> str:
             f"{enunciado(s)}. Margen neto base {ev['margen']['escenarios']['base']['margen_neto_pct']}%.{tramite}")
 
 
-def converger(emprendido: dict, ml: dict, c1688: dict, cambio: float | None) -> dict:
+def converger(emprendido: dict, ml: dict, c1688: dict, cambio: dict | None) -> dict:
     salida = []
     for s in emprendido["segmentos"]:
         if not s.get("comparten") or not s.get("productos"):
@@ -162,7 +163,7 @@ def converger(emprendido: dict, ml: dict, c1688: dict, cambio: float | None) -> 
                 fila["hipotesis"] = hipotesis(s, p, r)
             grupo["productos"].append(fila)
         salida.append(grupo)
-    return {"particion": emprendido["particion"], "cny_por_usd": cambio, "grupos": salida}
+    return {"particion": emprendido["particion"], "cambios": cambio, "grupos": salida}
 
 
 def resumen(c: dict) -> str:
@@ -177,7 +178,7 @@ def resumen(c: dict) -> str:
 if __name__ == "__main__":
     particion = sys.argv[1] if len(sys.argv) > 1 else "escala_dev"
     emprendido = json.loads((RAIZ / f"data/serendipia/emprender_{particion}.json").read_text(encoding="utf-8"))
-    c = converger(emprendido, capturas("captura_ml_*.json"), capturas("captura_1688_*.json"), cny_por_usd())
+    c = converger(emprendido, capturas("captura_ml_*.json"), capturas("captura_1688_*.json"), cambios())
     (RAIZ / f"data/serendipia/hipotesis_{particion}.json").write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8")
     print(resumen(c))
     for g in c["grupos"]:

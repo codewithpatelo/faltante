@@ -63,9 +63,15 @@ def oferta(f: dict) -> dict:
             "proveedor": f.get("supplierName"), "antiguedad": f.get("supplierYears"), "fabrica": f.get("bizType") == "生产加工"}
 
 
-def cny_por_usd() -> float:
-    with urllib.request.urlopen("https://open.er-api.com/v6/latest/USD", timeout=30) as r:
-        return json.loads(r.read())["rates"]["CNY"]
+def cambios() -> dict:
+    """Tipos de cambio del día, de API: yuanes por dólar (open.er-api.com) y pesos por dólar oficial,
+    punta vendedora, que es al que se paga una importación (dolarapi.com)."""
+    def leer(url):
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "faltante"}), timeout=30) as r:
+            return json.loads(r.read())
+    oficial = leer("https://dolarapi.com/v1/dolares/oficial")
+    return {"cny_por_usd": leer("https://open.er-api.com/v6/latest/USD")["rates"]["CNY"], "ars_por_usd": oficial["venta"],
+            "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)", "actualizado": oficial.get("fechaActualizacion")}
 
 
 def pendientes(particion: str) -> dict[str, list[str]]:
@@ -74,7 +80,7 @@ def pendientes(particion: str) -> dict[str, list[str]]:
     emprendido = json.loads((RAIZ / f"data/serendipia/emprender_{particion}.json").read_text(encoding="utf-8"))
     ml, hecho = C.capturas("captura_ml_*.json"), C.capturas("captura_1688_imagen_*.json")
     faltan = {}
-    for g in C.converger(emprendido, ml, {}, 1.0)["grupos"]:
+    for g in C.converger(emprendido, ml, {}, None)["grupos"]:
         for p in g["productos"]:
             if p["estado"] == "falta dato" and "1688" in p["motivo"] and p["busqueda_ml"] not in hecho:
                 fotos = [en_jpg(x["imagen"]) for x in C.lideres(ml[p["busqueda_ml"]]) if (x.get("imagen") or "").startswith("http")]
@@ -105,7 +111,7 @@ def capturar(particion: str, tope: int | None = None) -> dict:
     busquedas = {b: c for b, c in busquedas.items() if c["ofertas"]}        # sin ofertas no se guarda: se reintenta
     fecha = datetime.date.today().isoformat()
     salida = {"fecha": fecha, "fuente": f"búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify {ACTOR})",
-              "cny_por_usd": cny_por_usd(), "pedidos": len(faltan), "errores": errores, "busquedas": busquedas}
+              "cambios": cambios(), "pedidos": len(faltan), "errores": errores, "busquedas": busquedas}
     destino = RAIZ / f"data/capturas/captura_1688_imagen_{particion}_{fecha}.json"
     n = 1
     while destino.exists():                         # los datos crudos se agregan, no se pisan

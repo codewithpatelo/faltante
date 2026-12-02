@@ -180,18 +180,19 @@ def precio_pedido(p) -> int | None:
     return precios[len(precios) // 2] if precios else None
 
 
-def margen(fob: dict, precio_ars: float) -> dict:
+def margen(fob: dict, precio_ars: float, ars_por_usd: float | None = None) -> dict:
     """Margen neto sobre el precio en tres escenarios (optimista, base, pesimista: proveedor,
     arancel, comisión, impuestos, publicidad, devoluciones y seguro en su extremo) y el FOB máximo
     que en el escenario base deja la ganancia de referencia del sector: es lo que hay que pedirle
     al proveedor."""
+    ars_por_usd = ars_por_usd or cp.TIPO_CAMBIO
     lote = min(U.UNIDADES_MAX_PRIMER_LOTE, int(1 / (fob["volumen_m3"] * cp.EMBALAJE)))
     envio = U.ENVIO_DEBAJO_DEL_PISO if precio_ars < U.PRECIO_DESDE_EL_QUE_EL_ENVIO_ES_GRATIS else U.ENVIO_ARRIBA_DEL_PISO
     escenarios = {}
     for k, nombre in enumerate(cp.ESCENARIOS):
         die = fob["die"][0] if k < 2 else fob["die"][1]
         neto = cp.ingreso_neto_ars(precio_ars, envio, k)
-        costo = cp.costo_puesto_usd(fob["fob"][k], die, fob["volumen_m3"], lote, k)["total"] * cp.TIPO_CAMBIO
+        costo = cp.costo_puesto_usd(fob["fob"][k], die, fob["volumen_m3"], lote, k)["total"] * ars_por_usd
         escenarios[nombre] = {"ingreso_neto_ars": round(neto), "costo_puesto_ars": round(costo),
                               "margen_neto_pct": round((neto - costo) / precio_ars * 100, 1)}
     return {"precio_ars": precio_ars, "lote": lote, "envio_ars": envio, "escenarios": escenarios,

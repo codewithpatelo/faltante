@@ -49,31 +49,41 @@ def pubs(*vendidos, precio=20000):
     return {"publicaciones": [{"titulo": f"p{n}", "url": f"u{n}", "precio": precio, "vendidos": v, "internacional": 0} for n, v in enumerate(vendidos)]}
 
 
+CAMBIO = {"cny_por_usd": 7.0, "ars_por_usd": 1500.0}
 OFERTAS = {"磨刀角度": {"ofertas": [{"id": "1", "titulo": "o", "precio_cny": 5.0, "pedido_minimo": 50, "vendidos": 900},
                                 {"id": "2", "titulo": "o", "precio_cny": 7.0, "pedido_minimo": 100, "vendidos": 100}]}}
 
 
 def test_el_convergente_descarta_en_orden_prohibido_concentrado_sin_margen_y_pedido_minimo():
     repartido = {"guia angulo": pubs(500, 500, 400, 300, 300)}
-    assert C.converger_producto(producto(restriccion={"regimen": "prohibido", "por_que": "x"}), repartido, OFERTAS, 7.0)["en"] == "1 restricciones"
-    assert C.converger_producto(producto(), {"guia angulo": pubs(10000, 100, 100)}, OFERTAS, 7.0)["en"] == "3 saturación"
-    assert C.converger_producto(producto(), {"guia angulo": pubs(500, 500, 400, 300, 300, precio=1500)}, OFERTAS, 7.0)["en"] == "4 rentabilidad"
-    assert C.converger_producto(producto(), {"guia angulo": pubs(50, 50, 40, 30, 30)}, OFERTAS, 7.0)["en"] == "5 pedido mínimo"
-    bien = C.converger_producto(producto(), repartido, OFERTAS, 7.0)
+    assert C.converger_producto(producto(restriccion={"regimen": "prohibido", "por_que": "x"}), repartido, OFERTAS, CAMBIO)["en"] == "1 restricciones"
+    assert C.converger_producto(producto(), {"guia angulo": pubs(10000, 100, 100)}, OFERTAS, CAMBIO)["en"] == "3 saturación"
+    assert C.converger_producto(producto(), {"guia angulo": pubs(500, 500, 400, 300, 300, precio=1500)}, OFERTAS, CAMBIO)["en"] == "4 rentabilidad"
+    assert C.converger_producto(producto(), {"guia angulo": pubs(50, 50, 40, 30, 30)}, OFERTAS, CAMBIO)["en"] == "5 pedido mínimo"
+    bien = C.converger_producto(producto(), repartido, OFERTAS, CAMBIO)
     assert bien["estado"] == "hipótesis" and bien["evidencia"]["proveedor_1688"]["pedido_minimo"] == 75
 
 
 def test_lo_que_falta_capturar_queda_como_falta_dato_y_no_como_hipotesis():
-    assert C.converger_producto(producto(), {}, OFERTAS, 7.0)["estado"] == "falta dato"
-    assert C.converger_producto(producto(), {"guia angulo": pubs(500, 500, 400, 300, 300)}, {}, 7.0)["motivo"].startswith("falta capturar su búsqueda en 1688")
+    assert C.converger_producto(producto(), {}, OFERTAS, CAMBIO)["estado"] == "falta dato"
+    assert C.converger_producto(producto(), {"guia angulo": pubs(500, 500, 400, 300, 300)}, {}, CAMBIO)["motivo"].startswith("falta capturar su búsqueda en 1688")
 
 
 def test_la_demanda_es_del_problema_suma_los_lideres_de_todos_los_productos_del_grupo():
     seg = {"id": "S1", **{k: LIENZO[k] for k in ("comparten", "grupo", "quiere", "problema")}, "personas_del_grupo": 4,
            "productos": [producto(), producto(id="S1.P2", busqueda_ml="piedra")]}
     ml = {"guia angulo": pubs(1000, 900), "piedra": pubs(800, 700)}
-    g = C.converger({"particion": "x", "segmentos": [seg]}, ml, OFERTAS, 7.0)["grupos"][0]
+    g = C.converger({"particion": "x", "segmentos": [seg]}, ml, OFERTAS, CAMBIO)["grupos"][0]
     assert g["demanda_del_problema"] == 3400 and g["estado"].startswith("sigue")
-    poco = C.converger({"particion": "x", "segmentos": [seg]}, {"guia angulo": pubs(1000, 900), "piedra": pubs(100)}, OFERTAS, 7.0)["grupos"][0]
+    poco = C.converger({"particion": "x", "segmentos": [seg]}, {"guia angulo": pubs(1000, 900), "piedra": pubs(100)}, OFERTAS, CAMBIO)["grupos"][0]
     assert poco["estado"].startswith("descartado en 2 demanda") and all(p["estado"] == "descartado" for p in poco["productos"])
     assert not E.CHINO.search("guia") and C.hhi([10000, 100, 100]) > C.HHI_CONCENTRADO > C.hhi([500, 500, 400, 300, 300])
+
+
+def test_el_tipo_de_cambio_entra_como_dato_y_mueve_el_margen():
+    repartido = {"guia angulo": pubs(500, 500, 400, 300, 300, precio=4000)}
+    barato = C.converger_producto(producto(), repartido, OFERTAS, {"cny_por_usd": 7.0, "ars_por_usd": 800.0})
+    caro = C.converger_producto(producto(), repartido, OFERTAS, {"cny_por_usd": 7.0, "ars_por_usd": 4000.0})
+    assert barato["evidencia"]["margen"]["escenarios"]["base"]["margen_neto_pct"] > caro["evidencia"]["margen"]["escenarios"]["base"]["margen_neto_pct"]
+    assert caro["en"] == "4 rentabilidad"
+    assert C.converger_producto(producto(), repartido, OFERTAS, None)["estado"] == "falta dato"
