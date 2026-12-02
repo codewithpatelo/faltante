@@ -1,11 +1,22 @@
 # Detección automatizada de desfasajes de importación
 
-**Qué hace.** Automatiza la función empresarial (Kirzner; Huerta de Soto) para un importador
-chico: lee lo que la gente dice y hace en Mercado Libre, detecta grupos con un problema sin
-resolver, propone qué importar para resolverlo y descarta con datos lo que no cierra. Lo que
-sobrevive sale como hipótesis para probar, ordenadas por ganancia esperada y riesgo.
+TP integrador de IA Agéntica, Maestría en Explotación de Datos (UBA), 2026. Grupo 3.
 
-TP de IA Agéntica, Maestría en Explotación de Datos (UBA), 2026. Grupo 3.
+## Qué hace y para quién
+
+**Usuario.** El importador chico que vende en Mercado Libre Argentina y tiene que decidir qué
+traer de China en su próximo pedido. Hoy lo resuelve copiando lo que ya se vende.
+
+**Qué hace.** Automatiza la función empresarial (Kirzner; Huerta de Soto): lee lo que la gente
+dice y hace en Mercado Libre, detecta grupos con un problema sin resolver, propone qué importar
+para resolverlo y descarta con datos lo que no cierra. Lo que sobrevive sale como hipótesis para
+probar, en pesos, ordenadas por ganancia esperada y riesgo.
+
+**Por qué necesita un modelo de lenguaje.** La materia prima es texto libre (43.900 opiniones y
+preguntas) y lo que se extrae es abierto: qué quiere lograr cada persona y qué se lo impide. Con
+reglas no se puede enumerar de antemano. El LLM trabaja en cuatro pasos (leer personas, armar el
+lienzo, proponer productos, juzgar restricciones) y dos jueces (qué compite, qué oferta es el
+mismo producto); agrupar, contar y calcular costos lo hace el código.
 
 ## El proceso
 
@@ -86,12 +97,32 @@ tres puntos sobre los escenarios optimista, base y pesimista), probabilidad de s
 de referencia y riesgos anotados. `scripts/tablero.py` arma la página con el ranking y el lienzo
 de cada grupo.
 
-## Resultado en dev (2/12/2026)
+## ¿Sirve? Hipótesis y evaluación
 
-9.205 personas, 71 grupos, 49 con lienzo, 254 productos propuestos. El embudo: 149 descartados
-por saturación, 20 porque 1688 no tiene el mismo producto, 74 por rentabilidad, 8 sin precio de
-referencia porque nadie vende lo propuesto, y **3 hipótesis**. La más limpia: carburador PZ19
-para cuatriciclos de 50 a 125 cc.
+**Hipótesis** (prerregistrada antes de correr, `data/evaluacion/test2/PRERREGISTRO.md`):
+descomponer el trabajo en pasos con verificación deja más hipótesis de importación válidas que
+pedirle lo mismo al modelo en un solo prompt.
+
+**Baseline: un solo prompt** (`data/evaluacion/test2/de_una.md`). El mismo modelo (DeepSeek
+Flash), una sola llamada: recibe el objetivo, los mismos datos que lee el programa (las voces de
+los 136 productos y lo que se ofrece en sus búsquedas, 535 mil tokens), el proceso del programa
+descripto en el prompt y el mismo formato de salida. No tiene herramientas: lo que el programa
+busca en 1688 y en las reseñas, lo estima.
+
+**Partición fija.** Las 142 búsquedas se repartieron por hash en dev y test antes de leerlas.
+Todo se iteró en dev; test se corre una sola vez. Las hipótesis de los dos brazos pasan por el
+mismo embudo, con los mismos datos reales, jueces y umbrales, y Patricio y Darío validan a
+ciegas las que quedan, con los dos brazos mezclados.
+
+| | Proponen | Quedan tras el embudo | Costo de proponer | Tiempo |
+|---|---|---|---|---|
+| Programa, dev | 254 productos | 3 | USD 1,14 | 86 min |
+| Baseline, test | 6 hipótesis | 1 | USD 0,18 | 2 min |
+| Programa, test | RESULTADO_PENDIENTE | | | |
+
+Del baseline en test cayeron 3 por rentabilidad (el costo puesto real era de 1,5 a 2,3 veces
+el que estimó), 1 por ventas concentradas y 1 por el piso de demanda; queda un collar de gato para
+AirTag, con margen neto de 7,3 %.
 
 ## Qué tan confiable es
 
@@ -99,42 +130,78 @@ para cuatriciclos de 50 a 125 cc.
   competidores acuerda en 9 de 11 (regla tonta: 7); el de fotos, en 10 de 15 (regla tonta: 9) y
   acierta 6 de las 8 que acepta. Sirven, con margen de error declarado; 15 casos no alcanzan
   para afirmar más.
-- **Errores vistos en las hipótesis:** no reconoce marcas nacionales; confundió un bebedero con
-  un comedero doble.
-- **Chequeos que hoy no descartan nada:** la demanda del problema (los 47 grupos medibles superan
-  el piso, porque Mercado Libre muestra ventas acumuladas, no mensuales).
+- **Errores vistos en las hipótesis de dev:** no reconoce marcas nacionales; confundió un
+  bebedero con un comedero doble. De las 3, solo el carburador es limpia.
+- **Chequeos que casi no descartan:** la demanda del problema (0 de 47 grupos en dev) y el
+  pedido mínimo.
 - **Supuestos:** arancel del 20 % al 35 % sin posición arancelaria; medidas del producto estimadas
   por el LLM; el lote es lo que vendió el competidor típico, sin saber en cuánto tiempo.
-- **Sin medir:** el programa no se corrió sobre la partición de test, ni se comparó contra un
-  baseline que proponga productos sin el lienzo.
+- **Potencia.** Con 1 a 3 hipótesis por brazo, una diferencia chica no será significativa: se
+  informa la prueba exacta de Fisher y se declara.
 
 ## Datos
 
 | Qué | Volumen | Dónde |
 |---|---|---|
-| Productos ancla: los 2 más vendidos de cada búsqueda | dev: 133 de 71 búsquedas; test: 136 de 71, apartados por hash antes de leerlos | `data/escala/` |
+| Productos ancla: los 2 más vendidos de cada búsqueda | dev: 133 de 71 búsquedas; test: 136 de 71 | `data/escala/` |
 | Opiniones y preguntas | 43.900 textos (dev: 21.745 → 9.205 personas) | mismos archivos |
-| Búsquedas de los productos propuestos | 254, primera página | `data/capturas/captura_ml_emprender_*` |
-| Ofertas de 1688 por imagen | 146 productos, con escalones de precio, variantes y peso | `data/capturas/captura_1688_fotos_*` |
-| Reseñas de líderes | 52 publicaciones de los finalistas | `data/capturas/captura_resenas_*` |
+| Búsquedas de los productos propuestos | dev: 254, primera página | `data/capturas/captura_ml_*` |
+| Ofertas de 1688 por imagen | dev: 146 productos, con escalones de precio, variantes y peso | `data/capturas/captura_1688_fotos_*` |
+| Reseñas de líderes | dev: 52 publicaciones de los finalistas | `data/capturas/captura_resenas_*` |
+| Tipo de cambio | yuan y dólar oficial del día de la captura, de API | dentro de cada captura de 1688 |
 
-Mercado Libre se lee desde un navegador con sesión iniciada (la API devuelve 403); 1688, con un
-actor de Apify que no necesita cuenta. Solo datos públicos, sin nombres de usuarios; uso académico.
+Capturados entre el 5/11 y el 2/12/2026. Mercado Libre se lee desde un navegador con sesión
+iniciada (la API devuelve 403); 1688, con un actor de Apify que no necesita cuenta. Solo datos
+públicos, sin nombres de usuarios; uso académico. Los datos crudos se agregan, nunca se editan.
+
+## Costo, latencia y elección de modelo
+
+| Paso | Modelo | Por qué | Costo en dev | Tiempo |
+|---|---|---|---|---|
+| Personas, lienzo, productos, restricciones | DeepSeek Flash | 1,5 millones de tokens: el más barato que sigue el formato | USD 1,14 | 86 min |
+| Qué publicaciones compiten | Claude Haiku 5.5 | otro proveedor que quien propone; tarea de texto simple | unos USD 14 entre los dos jueces | minutos |
+| ¿Es el mismo producto? | Claude Sonnet 5.5 | necesita visión para comparar fotos | | |
+| Búsqueda por imagen en 1688 | Apify (`laptime/1688-scraper`) | no exige cuenta china | más de USD 5 (no quedó medido) | sin medir |
+
+Por hipótesis final en dev: unos USD 7. Cada llamada queda en la traza de su salida con tokens,
+dólares y segundos.
+
+## Antecedentes
+
+**Mercado.** Nubimetrics, Jungle Scout y Helium 10 miden cuánto se vende y cuánta competencia hay;
+los importadores completan el circuito a mano (ven el producto, lo buscan en 1688, cotizan con un
+agente). Ninguna dice qué necesidad queda sin atender ni para quién, ni intenta refutar la idea
+antes de recomendarla. De Jungle Scout tomamos su checklist como chequeos 2 y 3.
+**Literatura.** Timoshenko y Hauser (2019) extraen necesidades de reseñas; Terwiesch et al. (2026)
+y Si et al. (2024) miden ideas de LLM contra personas; Zheng et al. (2023) muestran que un juez
+LLM hay que calibrarlo contra humanos; Osterwalder et al. (2014) dan el lienzo.
+
+## Áreas trabajadas en profundidad
+
+1. **Diseño del sistema: workflow, no agente.** Encadenamiento con validación en cada paso
+   (guardrails en código: las citas existen, el JSON cumple; si falla, el error vuelve al modelo),
+   paralelización, y evaluador separado del que propone. `harness/modelo.py`, `skills/`.
+2. **Evaluación.** Partición fija, prerregistro, baseline de un solo prompt por el mismo embudo,
+   jueces validados contra una persona y contra la regla tonta, validación humana a ciegas.
+   `data/evaluacion/`.
+3. **Herramientas y datos reales.** Búsqueda por imagen, visión, tipo de cambio de API, costo
+   puesto con cada costo citado. `harness/proveedores.py`, `harness/costo_puesto.py`.
 
 ## Correrlo
 
 ```
+make setup        # dependencias
 make test         # 24 pruebas, sin red
 make converger    # el embudo sobre lo guardado -> data/serendipia/hipotesis_escala_dev.json
 make tablero      # la página con el ranking y los lienzos
 ```
 
-Los pasos con claves corren en GitHub Actions (workflow `llm`, tareas `emprender`, `emparejar`,
-`proveedores`): DeepSeek propone, Claude juzga, Apify busca en 1688. Costo medido en dev: USD 1,14
-de DeepSeek y unos USD 14 de Claude; el de Apify (más de los USD 5 gratuitos) no quedó medido.
+Los pasos con claves corren en GitHub Actions (workflow `llm`; tareas `emprender`, `emparejar`,
+`proveedores`, `de_una`), con las claves como secretos del repo.
 
-## Mapa
+## Mapa y relato del desarrollo
 
 `harness/` el programa · `skills/` los prompts, uno por paso con LLM · `scripts/` captura y
-tablero · `data/` capturas, salidas y evaluaciones · `BITACORA.md` qué se probó y qué se
-descartó, incluido el programa anterior (jueces C1 a C6, hasta el commit b11d196).
+tablero · `data/` capturas, salidas y evaluaciones · `AGENTS.md` reglas para agentes de código ·
+`BITACORA.md` qué se probó, qué no funcionó y qué cambió el rumbo (incluido el programa anterior,
+hasta el commit b11d196) · `CONSIGNA.md` cada requisito de la consigna y dónde se cumple.
