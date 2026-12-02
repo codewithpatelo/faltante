@@ -159,7 +159,7 @@ públicos, sin nombres de usuarios; uso académico. Los datos crudos se agregan,
 | Personas, lienzo, productos, restricciones | DeepSeek Flash | 1,5 millones de tokens: el más barato que sigue el formato | USD 1,14 | 86 min |
 | Qué publicaciones compiten | Claude Haiku 5.5 | otro proveedor que quien propone; tarea de texto simple | unos USD 14 entre los dos jueces | minutos |
 | ¿Es el mismo producto? | Claude Sonnet 5.5 | necesita visión para comparar fotos | | |
-| Búsqueda por imagen en 1688 | Apify (`laptime/1688-scraper`) | no exige cuenta china | más de USD 5 (no quedó medido) | sin medir |
+| Búsqueda por imagen en 1688 | Apify (`laptime/1688-scraper`) | no exige cuenta china | USD 6,83 (43 corridas, medido en la API de Apify; incluye pruebas y el baseline de test) | sin medir |
 
 **Alternativas descartadas.** Un solo modelo para todo: quien propone se evaluaría a sí mismo.
 Claude también para proponer: más caro por token justo en el paso de mayor volumen. Modelo local:
@@ -202,8 +202,7 @@ cada llamada con tokens, dólares, segundos e intentos).
 
 ## Limitaciones y próximos pasos
 
-Pocas hipótesis por corrida (3 de 254 en dev): la comparación tiene poca potencia. El costo de
-Apify no quedó medido. Faltan la posición arancelaria y las medidas reales de cada producto, el
+Pocas hipótesis por corrida (3 de 254 en dev): la comparación tiene poca potencia. Faltan la posición arancelaria y las medidas reales de cada producto, el
 reconocimiento de marcas nacionales y mostrarle el resultado a importadores reales.
 
 ## Correrlo

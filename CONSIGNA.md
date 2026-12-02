@@ -9,7 +9,7 @@ repo y qué falta. ✅ cumplido · 🟡 parcial · ❌ falta.
 | **IA generativa en el núcleo** | README, "Por qué necesita un modelo de lenguaje": cuatro pasos con LLM y dos jueces; `skills/` | ✅ |
 | **Hipótesis medible contra baseline, partición fija** | `data/evaluacion/test2/PRERREGISTRO.md`; README, "¿Sirve?" | 🟡 baseline de un solo prompt medido en test (1 de 6); el programa en test, en curso |
 | **Datos verificados** | README, "Datos": fuente, volumen, fecha, cómo se eligieron | ✅ |
-| **Economía**: costo por tarea, latencia, elección de modelo | README, "Costo, latencia y elección de modelo"; cada salida guarda tokens, USD y segundos | 🟡 el costo de Apify no quedó medido |
+| **Economía**: costo por tarea, latencia, elección de modelo | README, "Costo, latencia y elección de modelo"; cada salida guarda tokens, USD y segundos | ✅ |
 | **Git con trabajo distribuido** | `git log` | 🟡 Patricio: dirección, decisiones y juicios a ciegas; Darío: cliente de Claude como juez y planillas; Nilo y Victoria: planillas del programa anterior |
 | **Antecedentes** (mercado y literatura) | Abajo; resumen en el README | ✅ |
 | **≥ 2 áreas en profundidad** | README, "Áreas trabajadas en profundidad" | ✅ |
