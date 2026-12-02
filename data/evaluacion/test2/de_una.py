@@ -26,6 +26,7 @@ from harness.emprender import REGIMENES  # noqa: E402
 from harness.modelo import MAX_TOKENS_DE_SALIDA, _json, clientes, costos  # noqa: E402
 from harness.personas import voces_a_leer  # noqa: E402
 from harness.voces import RAIZ, productos  # noqa: E402
+from harness import semillas as S  # noqa: E402
 
 PUBLICACIONES_QUE_VE = 30       # de cada búsqueda, como ve el programa el mercado
 NECESARIOS = ("grupo", "quiere", "problema", "producto", "como", "busqueda_ml")
@@ -46,6 +47,8 @@ def datos(particion: str) -> str:
             voces = "\n".join(f"[{pid}.{i}] {t}" for i, t in voces_a_leer(p).items())
             partes.append(f'<producto id="{pid}" titulo="{p["titulo"]}" precio="{p["precio"]}" vendidos="+{p["vendidos"]}">\n{voces}\n</producto>')
         bloques.append("\n".join(partes) + "\n</busqueda>")
+    if S.corrida() > 1:                 # repeticiones: los mismos datos, en otro orden (harness/semillas.py)
+        bloques = S.azar("de_una").sample(bloques, len(bloques))
     return "<datos>\n" + "\n".join(bloques) + "\n</datos>"
 
 
@@ -75,11 +78,11 @@ if __name__ == "__main__":
     texto = r.content[0].text
     traza = [{"paso": "de_una", "intento": 0, "segundos": round(time.time() - inicio, 2), "errores": {},
               "tokens": {"entrada": r.usage.input_tokens, "salida": r.usage.output_tokens}}]
-    (AQUI / f"de_una_respuesta_{particion}.json").write_text(json.dumps({"caracteres_del_prompt": len(prompt), "respuesta": texto}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (AQUI / f"de_una_respuesta_{particion}{S.sufijo()}.json").write_text(json.dumps({"caracteres_del_prompt": len(prompt), "respuesta": texto}, ensure_ascii=False, indent=1), encoding="utf-8")
     hipotesis = _json(texto).get("hipotesis") or []
     segmentos = al_formato_del_programa(hipotesis, particion)
-    salida = {"version": "de_una_3", "particion": f"{particion}_de_una", "quien": cliente.modelo, "costo": costos({cliente.modelo: traza}),
+    salida = {"version": "de_una_3", "particion": f"{particion}_de_una{S.sufijo()}", "corrida": S.corrida(), "semilla": S.semilla("de_una", S.corrida()), "quien": cliente.modelo, "costo": costos({cliente.modelo: traza}),
               "hipotesis_entregadas": len(hipotesis), "segmentos": segmentos}
-    destino = RAIZ / f"data/serendipia/emprender_{particion}_de_una.json"
+    destino = RAIZ / f"data/serendipia/emprender_{particion}_de_una{S.sufijo()}.json"
     destino.write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{destino.name}: {salida['costo']}, {len(hipotesis)} hipótesis entregadas, {len(segmentos)} medibles")

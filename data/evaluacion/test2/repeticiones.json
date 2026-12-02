@@ -1,0 +1,31 @@
+{
+ "corridas": {
+  "programa": [
+   {
+    "corrida": "escala_test",
+    "hipotesis": 9,
+    "valor_ars": 15712277,
+    "costo_usd": 10.1644,
+    "valor_por_peso": 939.7
+   }
+  ],
+  "un_solo_prompt": [
+   {
+    "corrida": "escala_test_de_una",
+    "hipotesis": 1,
+    "valor_ars": 165194,
+    "costo_usd": 0.5912,
+    "valor_por_peso": 169.9
+   }
+  ]
+ },
+ "medias": [
+  939.7,
+  169.9
+ ],
+ "medianas": [
+  939.7,
+  169.9
+ ],
+ "p_permutacion_unilateral": null
+}
