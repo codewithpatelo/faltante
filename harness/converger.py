@@ -43,10 +43,13 @@ DEMANDA_MINIMA = 3000           # unidades vendidas entre los líderes (Jungle S
 HHI_CONCENTRADO = 2500          # índice de Herfindahl-Hirschman de las ventas de los líderes: arriba de 2.500 el mercado está
                                 # altamente concentrado (guías de fusiones DOJ/FTC 2010; las de 2023 bajan a 1.800). Es el
                                 # "ventas repartidas, no dominadas por uno o dos" de Jungle Scout, con un umbral establecido
+MIN_LIDERES_PARA_HHI = 4        # con 3 vendedores o menos el índice supera 2.500 aunque vendan parejo (3 iguales dan 3.333): ahí no
+                                # mide concentración sino que hay pocos, que es lo contrario de un mercado saturado
 MAX_RESENAS = 500               # Jungle Scout: los líderes tienen menos de 500 reseñas; se mira el líder típico (mediana)
 ARANCEL = (0.20, 0.35)          # derecho de importación base y alto: arancel externo común del Mercosur para bienes de consumo
                                 # final (20%) y el máximo de textiles, calzado y juguetes (35%). SUPUESTO: se confirma por
                                 # posición arancelaria al cotizar
+FOTOS_POR_PRODUCTO = 2          # las fotos de los dos líderes: una sola puede ser un combo o una foto de ambiente
 # El primer lote es lo que vendió un competidor típico (mediana de los líderes), con el tope del modelo de costos
 # (U.UNIDADES_MAX_PRIMER_LOTE). SUPUESTO: Mercado Libre no dice en cuánto tiempo se vendieron.
 
@@ -74,10 +77,33 @@ def en_jpg(imagen: str) -> str:
     return imagen.replace("/D_Q_NP_", "/D_NQ_NP_").replace("-E.webp", "-F.jpg").replace(".webp", ".jpg")
 
 
-def lideres(captura: dict | None) -> list[dict]:
-    """Las publicaciones con stock local, no patrocinadas y con precio que más vendieron."""
-    pubs = [p for p in (captura or {}).get("publicaciones", []) if p.get("precio") and p.get("url") and not p.get("internacional")]
+def locales(captura: dict | None) -> list[dict]:
+    """Las publicaciones con stock local, no patrocinadas y con precio."""
+    return [p for p in (captura or {}).get("publicaciones", []) if p.get("precio") and p.get("url") and not p.get("internacional")]
+
+
+def lideres(captura: dict | None, compiten: list[str] | None = None) -> list[dict]:
+    """Las que más vendieron. Con `compiten` (los títulos que un juez dijo que son lo propuesto o un sustituto,
+    harness/emparejar.py), solo esas: los primeros de una búsqueda suelen ser otra cosa (la funda, no el kit
+    para sujetarla)."""
+    pubs = [p for p in locales(captura) if compiten is None or p["titulo"] in compiten]
     return sorted(pubs, key=lambda p: -p["vendidos"])[:LIDERES]
+
+
+def fotos_de(lid: list[dict]) -> list[str]:
+    """Las fotos con las que se busca en 1688: las de los FOTOS_POR_PRODUCTO líderes que tienen foto."""
+    return [en_jpg(x["imagen"]) for x in lid if (x.get("imagen") or "").startswith("http")][:FOTOS_POR_PRODUCTO]
+
+
+def capturas_1688() -> dict:
+    """Las búsquedas por imagen, juntando las fotos y ofertas de una misma búsqueda capturadas en días distintos."""
+    juntas = {}
+    for f in sorted((RAIZ / "data/capturas").glob("captura_1688_fotos_*.json")):
+        for b, c in json.loads(f.read_text(encoding="utf-8"))["busquedas"].items():
+            j = juntas.setdefault(b, {"fuente": "imagen", "imagenes": [], "ofertas": []})
+            j["imagenes"] += [i for i in c["imagenes"] if i not in j["imagenes"]]
+            j["ofertas"] += c["ofertas"]
+    return juntas
 
 
 def hhi(ventas: list[int]) -> float | None:
@@ -112,20 +138,25 @@ def precio_por_cantidad(o: dict, variante: int | None, cantidad: int) -> dict | 
             "escalon": max((e["desde"] for e in escalones if e["desde"] <= cantidad), default=minimo)}
 
 
-def proveedor(captura: dict | None, juicios: dict, cambio: dict | None, lote: int) -> dict | None:
-    """Las ofertas de 1688 juzgadas el mismo producto, con su precio para un lote de `lote` unidades.
-    None si falta la captura, el tipo de cambio o el juicio; `ofertas` vacío si ninguna es el mismo producto."""
-    if not captura or not cambio or not cambio.get("cny_por_usd"):
-        return None
-    juzgadas = [f for f in captura.get("imagenes", []) if f in juicios]
+def proveedor(captura: dict | None, juicios: dict, cambio: dict | None, lote: int, fotos: list[str]) -> dict | str:
+    """Las ofertas de 1688 juzgadas el mismo producto que alguna de `fotos` (las de los líderes), con su precio
+    para un lote de `lote` unidades. Si falta un dato devuelve qué falta; `ofertas` vacío si ninguna es el mismo."""
+    if not cambio or not cambio.get("cny_por_usd"):
+        return "el tipo de cambio"
+    buscadas = [f for f in fotos if f in (captura or {}).get("imagenes", [])]
+    if not buscadas:
+        return "buscarlo por imagen en 1688"
+    juzgadas = [f for f in buscadas if f in juicios]
     if not juzgadas:
-        return None
+        return "juzgar si las ofertas de 1688 son el mismo producto"
     mismas = []
     for o in captura["ofertas"]:
-        j = (juicios.get(o.get("imagen_ml")) or {}).get("ofertas", {}).get(str(o["id"]))
+        if o.get("imagen_ml") not in juzgadas:
+            continue
+        j = juicios[o["imagen_ml"]]["ofertas"].get(str(o["id"]))
         precio = precio_por_cantidad(o, j.get("variante"), lote) if j and j["veredicto"] == "mismo" else None
         if precio:
-            mismas.append({**precio, "id": o["id"], "titulo": o["titulo"], "proveedor": o.get("proveedor"), "tipo": o.get("tipo"),
+            mismas.append({**precio, "foto": o["imagen_ml"], "id": o["id"], "titulo": o["titulo"], "proveedor": o.get("proveedor"), "tipo": o.get("tipo"),
                            "antiguedad": o.get("antiguedad"), "vendidos": o.get("vendidos"), "peso_kg": o.get("peso_kg")})
     alcanzables = [m for m in mismas if m["minimo"] <= lote]
     usd = lambda cny: round(cny / cambio["cny_por_usd"], 2)
@@ -141,7 +172,8 @@ def proveedor(captura: dict | None, juicios: dict, cambio: dict | None, lote: in
 
 # --- Los chequeos de un producto ----------------------------------------------------------------
 
-def converger_producto(p: dict, ml: dict, c1688: dict, cambio: dict | None, juicios: dict | None = None, resenas: dict | None = None) -> dict:
+def converger_producto(p: dict, ml: dict, c1688: dict, cambio: dict | None, juicios: dict | None = None, resenas: dict | None = None,
+                       compiten: list[str] | None = None) -> dict:
     """Chequeos 1 y 3 a 6 de un producto. Devuelve estado, en qué se detuvo y la evidencia."""
     ev = {"restriccion": p.get("restriccion") or {}}
     r = ev["restriccion"]
@@ -153,9 +185,9 @@ def converger_producto(p: dict, ml: dict, c1688: dict, cambio: dict | None, juic
     captura = ml.get(p["busqueda_ml"])
     if captura is None or captura.get("error"):          # no capturada, o la captura falló: no es "nadie lo vende"
         return fin("falta dato", "3 saturación", "falta capturar su búsqueda en Mercado Libre")
-    lid = lideres(captura)
+    lid = lideres(captura, compiten)
     if not lid:
-        return fin("falta dato", "3 saturación", "nadie lo vende con stock local: no hay precio de referencia; el experimento es una preventa")
+        return fin("falta dato", "3 saturación", "nadie vende lo propuesto con stock local: no hay precio de referencia; el experimento es una preventa")
     ventas = [x["vendidos"] for x in lid]
     con_resenas = [resenas[x["url"]] for x in lid if resenas and resenas.get(x["url"]) is not None]
     ev["mercado_libre"] = {"lideres": len(lid), "vendidos_de_los_lideres": sum(ventas), "hhi": hhi(ventas),
@@ -163,23 +195,26 @@ def converger_producto(p: dict, ml: dict, c1688: dict, cambio: dict | None, juic
                            "vendidos_del_lider_tipico": int(statistics.median(ventas)),
                            "resenas_del_lider_tipico": int(statistics.median(con_resenas)) if con_resenas else None}
     m = ev["mercado_libre"]
-    if m["hhi"] and m["hhi"] > HHI_CONCENTRADO and len(lid) >= 2:
+    if m["hhi"] and m["hhi"] > HHI_CONCENTRADO and len(lid) >= MIN_LIDERES_PARA_HHI:
         return fin("descartado", "3 saturación", f"ventas concentradas: HHI {m['hhi']} (> {HHI_CONCENTRADO}); "
                                                   f"los 2 primeros tienen el {round(sum(ventas[:2]) / sum(ventas) * 100)}%")
     if m["resenas_del_lider_tipico"] is not None and m["resenas_del_lider_tipico"] >= MAX_RESENAS:
         return fin("descartado", "3 saturación", f"el líder típico tiene {m['resenas_del_lider_tipico']} reseñas (≥ {MAX_RESENAS})")
     lote = max(1, min(m["vendidos_del_lider_tipico"], U.UNIDADES_MAX_PRIMER_LOTE))
-    prov = proveedor(c1688.get(p["busqueda_ml"]), juicios or {}, cambio, lote)
-    if prov is None:
-        falta = "buscarlo por imagen en 1688" if not c1688.get(p["busqueda_ml"]) else "juzgar si las ofertas de 1688 son el mismo producto"
-        return fin("falta dato", "4 proveedor", f"falta {falta}")
+    prov = proveedor(c1688.get(p["busqueda_ml"]), juicios or {}, cambio, lote, fotos_de(lid))
+    if isinstance(prov, str):
+        return fin("falta dato", "4 proveedor", f"falta {prov}")
     ev["proveedor_1688"] = prov
     if not prov["mismo_producto"]:
         return fin("descartado", "4 proveedor", f"ninguna de las {prov['ofertas_vistas']} ofertas de 1688 parecidas a la foto es el mismo producto")
     if not prov["ofertas"]:
         return fin("descartado", "5 pedido mínimo", f"el proveedor que menos pide exige {prov['minimo_mas_bajo']} unidades y el líder típico vendió {lote}")
     volumen = max(p["largo_cm"] * p["ancho_cm"] * p["alto_cm"] / 1e6, 1e-4)
-    mg = margen({"fob": prov["fob_usd"], "die": list(ARANCEL), "volumen_m3": volumen}, m["precio_mediano"], cambio["ars_por_usd"], lote)
+    # el precio de venta es el de las publicaciones cuyo producto se encontró en 1688, no el de toda la búsqueda
+    halladas = {o["foto"] for o in prov["ofertas"]}
+    m["precio_de_las_halladas"] = int(statistics.median(x["precio"] for x in lid if en_jpg(x.get("imagen") or "") in halladas))
+    m["publicaciones_halladas"] = [x["titulo"] for x in lid if en_jpg(x.get("imagen") or "") in halladas]
+    mg = margen({"fob": prov["fob_usd"], "die": list(ARANCEL), "volumen_m3": volumen}, m["precio_de_las_halladas"], cambio["ars_por_usd"], lote)
     ev["margen"] = mg
     ev["oportunidad"] = oportunidad(mg, lote, ev, cambio)
     base, piso = mg["escenarios"]["base"]["margen_neto_pct"], round(U.MIN_MARGEN_NETO * 100, 1)
@@ -229,14 +264,23 @@ def hipotesis(s: dict, p: dict, r: dict) -> str:
             f"referencia: {round(o['probabilidad_de_superar_el_piso'] * 100)}%.{riesgos}")
 
 
-def converger(emprendido: dict, ml: dict, c1688: dict, cambio: dict | None, juicios: dict | None = None, resenas: dict | None = None) -> dict:
+def converger(emprendido: dict, ml: dict, c1688: dict, cambio: dict | None, juicios: dict | None = None, resenas: dict | None = None,
+              competidores: dict | None = None) -> dict:
+    """`competidores`: por producto, los títulos de su búsqueda que compiten con él. Sin eso (None) cuentan todos."""
+    de = (lambda p: competidores.get(p["id"])) if competidores is not None else (lambda p: None)
     salida, ranking = [], []
     for s in emprendido["segmentos"]:
         if not s.get("comparten") or not s.get("productos"):
             continue
         prods = [p for p in s["productos"] if (p.get("restriccion") or {}).get("regimen") != "prohibido"]
         sin_captura = [p["busqueda_ml"] for p in prods if p["busqueda_ml"] not in ml or ml[p["busqueda_ml"]].get("error")]
-        demanda = sum(x["vendidos"] for p in prods for x in lideres(ml.get(p["busqueda_ml"])))
+        sin_juicio = [p["id"] for p in prods if competidores is not None and p["id"] not in competidores]
+        vistos, demanda = set(), 0
+        for p in prods:                              # una publicación que compite con dos productos del grupo se cuenta una vez
+            for x in lideres(ml.get(p["busqueda_ml"]), de(p) if p["id"] not in sin_juicio else None):
+                if x["url"] not in vistos:
+                    vistos.add(x["url"])
+                    demanda += x["vendidos"]
         grupo = {"id": s["id"], "enunciado": frase(s), "personas_del_grupo": s["personas_del_grupo"],
                  "demanda_del_problema": demanda, "productos": []}
         if sin_captura:
@@ -246,7 +290,10 @@ def converger(emprendido: dict, ml: dict, c1688: dict, cambio: dict | None, juic
         else:
             grupo["estado"] = f"sigue: los líderes de sus productos vendieron {demanda}"
         for p in s["productos"]:
-            r = converger_producto(p, ml, c1688, cambio, juicios, resenas)
+            if p["id"] in sin_juicio:
+                r = {"estado": "falta dato", "en": "3 saturación", "motivo": "falta juzgar qué publicaciones de su búsqueda compiten con él", "evidencia": {}}
+            else:
+                r = converger_producto(p, ml, c1688, cambio, juicios, resenas, de(p))
             if r["estado"] != "descartado" and grupo["estado"].startswith("descartado"):
                 r = {**r, "estado": "descartado", "en": "2 demanda", "motivo": grupo["estado"]}
             fila = {"id": p["id"], "producto": p["producto"], "busqueda_ml": p["busqueda_ml"], **r}
@@ -273,8 +320,9 @@ if __name__ == "__main__":
     emprendido = json.loads((RAIZ / f"data/serendipia/emprender_{particion}.json").read_text(encoding="utf-8"))
     resenas = {u: n for f in sorted((RAIZ / "data/capturas").glob("captura_resenas_*.json"))
                for u, n in json.loads(f.read_text(encoding="utf-8"))["resenas"].items()}
-    c = converger(emprendido, capturas("captura_ml_*.json"), capturas("captura_1688_fotos_*.json"), cambios(),
-                  guardado(f"data/serendipia/emparejados_{particion}.json", "fotos"), resenas or None)
+    emparejados = f"data/serendipia/emparejados_{particion}.json"
+    c = converger(emprendido, capturas("captura_ml_*.json"), capturas_1688(), cambios(), guardado(emparejados, "fotos"), resenas or None,
+                  guardado(emparejados, "competidores") or None)
     (RAIZ / f"data/serendipia/hipotesis_{particion}.json").write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8")
     print(resumen(c))
     for n, h in enumerate(c["ranking"], 1):

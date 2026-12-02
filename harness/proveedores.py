@@ -26,7 +26,6 @@ from concurrent.futures import ThreadPoolExecutor
 from harness.voces import RAIZ
 
 ACTOR = "laptime~1688-scraper"            # busca por foto y abre cada oferta: escalones por cantidad, variantes y peso, sin cuenta de 1688
-IMAGENES_POR_PRODUCTO = 2       # las fotos de los dos líderes: una sola puede ser un combo o una foto de ambiente
 OFERTAS_POR_IMAGEN = 10         # las primeras del resultado: 1688 ordena por parecido con la foto
 IMAGENES_POR_LLAMADA = 40       # fotos por corrida del actor
 EN_PARALELO = 3                 # corridas a la vez (el plan gratuito de Apify admite 5)
@@ -84,17 +83,21 @@ def cambios() -> dict:
 
 
 def pendientes(particion: str) -> dict[str, list[str]]:
-    """Búsqueda de Mercado Libre -> fotos de sus líderes, para los productos a los que solo les falta 1688."""
+    """Búsqueda de Mercado Libre -> fotos de sus líderes sin buscar, para los productos a los que solo les falta 1688."""
     from harness import converger as C
     emprendido = json.loads((RAIZ / f"data/serendipia/emprender_{particion}.json").read_text(encoding="utf-8"))
-    ml, hecho = C.capturas("captura_ml_*.json"), C.capturas("captura_1688_fotos_*.json")
+    ml, hecho = C.capturas("captura_ml_*.json"), C.capturas_1688()
+    compiten = C.guardado(f"data/serendipia/emparejados_{particion}.json", "competidores") or None
+    productos = {p["id"]: p for s in emprendido["segmentos"] for p in s.get("productos") or []}
     faltan = {}
-    for g in C.converger(emprendido, ml, {}, None)["grupos"]:
-        for p in g["productos"]:
-            if p["estado"] == "falta dato" and "1688" in p["motivo"] and p["busqueda_ml"] not in hecho:
-                fotos = [C.en_jpg(x["imagen"]) for x in C.lideres(ml[p["busqueda_ml"]]) if (x.get("imagen") or "").startswith("http")]
-                if fotos:
-                    faltan[p["busqueda_ml"]] = fotos[:IMAGENES_POR_PRODUCTO]
+    for g in C.converger(emprendido, ml, hecho, {"cny_por_usd": 1.0, "ars_por_usd": 1.0}, {}, None, compiten)["grupos"]:
+        for fila in g["productos"]:
+            if fila["estado"] == "falta dato" and fila["motivo"] == "falta buscarlo por imagen en 1688":
+                p = productos[fila["id"]]
+                fotos = C.fotos_de(C.lideres(ml[p["busqueda_ml"]], compiten.get(p["id"]) if compiten else None))
+                nuevas = [f for f in fotos if f not in (hecho.get(p["busqueda_ml"]) or {}).get("imagenes", [])]
+                if nuevas:
+                    faltan[p["busqueda_ml"]] = list(dict.fromkeys(faltan.get(p["busqueda_ml"], []) + nuevas))
     return faltan
 
 

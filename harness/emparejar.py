@@ -18,6 +18,7 @@ import sys
 import urllib.request
 
 from harness import converger as C
+from harness.equivalencias import juzgar as juzgar_equivalencia
 from harness.modelo import Claude, con_reintento, costo, en_paralelo
 from harness.voces import RAIZ
 
@@ -94,19 +95,41 @@ def juzgar(juez, caso: dict, traza: list) -> dict | None:
                         for o in d["ofertas"]}}
 
 
+MAX_PUBLICACIONES = 30              # las que más vendieron de la búsqueda: entre ellas están los líderes
+
+
+def competidores(juez, particion: str, previos: dict, traza: list) -> dict:
+    """Por producto, los títulos de su búsqueda en Mercado Libre que compiten con él (skills/juzgar_equivalencia):
+    los primeros de una búsqueda suelen ser otra cosa, y de ahí salen los líderes, la foto y el precio."""
+    emprendido = json.loads((RAIZ / f"data/serendipia/emprender_{particion}.json").read_text(encoding="utf-8"))
+    ml = C.capturas("captura_ml_*.json")
+    faltan = [p for s in emprendido["segmentos"] if s.get("comparten") for p in s.get("productos", [])
+              if p["id"] not in previos and (p.get("restriccion") or {}).get("regimen") != "prohibido" and C.locales(ml.get(p["busqueda_ml"]))]
+
+    def uno(p):
+        pubs = sorted(C.locales(ml[p["busqueda_ml"]]), key=lambda x: -x["vendidos"])[:MAX_PUBLICACIONES]
+        try:
+            return juzgar_equivalencia(juez, p["producto"], p["como"], pubs, traza)
+        except Exception:
+            return None                              # queda sin juzgar: se reintenta al volver a correr
+    return {**previos, **{p["id"]: t for p, t in zip(faltan, en_paralelo(uno, faltan)) if t is not None}}
+
+
 def emparejar(juez, particion: str) -> dict:
     destino = RAIZ / f"data/serendipia/emparejados_{particion}.json"
     previo = json.loads(destino.read_text(encoding="utf-8")) if destino.exists() else {}
-    fotos = dict(previo.get("fotos", {})) if previo.get("version") == VERSION else {}
-    casos = [c for c in pares(C.capturas("captura_ml_*.json"), C.capturas("captura_1688_fotos_*.json")) if c["foto"] not in fotos]
-    traza = []
+    previo = previo if previo.get("version") == VERSION else {}
+    fotos, traza = dict(previo.get("fotos", {})), []
+    compiten = competidores(juez, particion, previo.get("competidores", {}), traza)
+    casos = [c for c in pares(C.capturas("captura_ml_*.json"), C.capturas_1688()) if c["foto"] not in fotos]
     for caso, juicio in zip(casos, en_paralelo(lambda c: juzgar(juez, c, traza), casos)):
         if juicio:
             fotos[caso["foto"]] = {"busqueda": caso["busqueda"], **juicio}
-    salida = {"version": VERSION, "juez": juez.modelo, "costo": costo(traza, juez.modelo), "fotos": fotos}
+    salida = {"version": VERSION, "juez": juez.modelo, "costo": costo(traza, juez.modelo), "competidores": compiten, "fotos": fotos}
     destino.write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
     v = [o["veredicto"] for f in fotos.values() for o in f["ofertas"].values()]
-    print(f"{len(fotos)} fotos juzgadas ({len(casos)} nuevas): " + ", ".join(f"{k} {v.count(k)}" for k in VEREDICTOS) + f"; USD {salida['costo']['usd']}")
+    print(f"{len(compiten)} productos con sus competidores; {len(fotos)} fotos juzgadas ({len(casos)} nuevas): "
+          + ", ".join(f"{k} {v.count(k)}" for k in VEREDICTOS) + f"; USD {salida['costo']['usd']}")
     return salida
 
 
