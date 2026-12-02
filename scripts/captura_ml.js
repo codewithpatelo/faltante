@@ -44,6 +44,8 @@
                       return /mclics|click1\./.test(h) ? null : h.split("#")[0].split("?")[0]; })(),
         internacional: /internacional/i.test(txt) ? 1 : 0,
         vendidos: m ? parseInt(m[1], 10) * (m[2] ? 1000 : 1) : 0,
+        imagen: (li.querySelector("img")?.src || "").split("?")[0] || null,
+        calificacion: parseFloat((txt.match(/Calificación (\d\.\d)/) || [])[1]) || null,
         precio: precioEl ? parseInt(precioEl.textContent.replace(/\./g, ""), 10) : null,
       };
     });
