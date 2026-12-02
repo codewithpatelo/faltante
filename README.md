@@ -64,6 +64,8 @@ por la ganancia esperada del lote multiplicada por la probabilidad de superar es
 
 La comparación busca medir cuánto aporta la ingeniería sobre una base mínima y barata.
 
+![Las dos variantes comparadas: entradas, pasos, prompts, modelos, herramientas y salidas](docs/variantes.svg)
+
 **Hipótesis** (prerregistrada en `data/evaluacion/test2/`): el workflow descubre
 más valor por peso invertido que el mismo modelo con un único prompt que recibe el objetivo, las
 mismas opiniones, preguntas y búsquedas de Mercado Libre (535 mil tokens), el proceso descripto y
