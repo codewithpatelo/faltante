@@ -193,10 +193,13 @@ def personas_de_la_particion(cliente, particion: str, traza: list) -> dict:
     archivo = RAIZ / f"data/serendipia/personas_{particion}_api.json"
     guardado = json.loads(archivo.read_text(encoding="utf-8")) if archivo.exists() else {}
     guardar = lambda: archivo.write_text(json.dumps(guardado, ensure_ascii=False, indent=1), encoding="utf-8")
-    leidos = {t["producto"] for t in guardado.get("tarjetas", [])}
+    # Un producto se da por leído aunque no haya dejado tarjetas (F012 tiene una sola voz y no cuenta nada de
+    # quien la escribió): si no, cada corrida lo volvía a leer y rehacía los segmentos.
+    leidos = set(guardado.get("productos_leidos", [])) | {t["producto"] for t in guardado.get("tarjetas", [])}
     if "tarjetas" not in guardado or set(productos(particion)) - leidos:
         # Solo se leen los productos nuevos (la partición creció); los ya leídos no se repiten.
         guardado["tarjetas"] = guardado.get("tarjetas", []) + tarjetas_de_la_particion(cliente, particion, traza, saltear=leidos)
+        guardado["productos_leidos"] = sorted(set(productos(particion)) | leidos)
         guardado.pop("agrupacion", None)
         guardar()
     guardado.pop("trabajos", None)
