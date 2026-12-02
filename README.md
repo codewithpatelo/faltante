@@ -6,8 +6,8 @@ Los compradores escriben cada día en Mercado Libre qué querían lograr y por q
 Esa señal puede indicar qué conviene importar. Faltante la lee con modelos
 de lenguaje, agrupa a las personas por el problema que comparten, propone qué traer de China y
 somete cada propuesta a los seis chequeos que haría un importador experimentado, con datos reales de Mercado Libre y
-1688. En test, 224 propuestas dejaron 9 hipótesis verificadas, a USD 1,13 cada una; el mismo
-modelo con un único prompt dejó 1 de 6.
+1688. En test, 224 propuestas dejaron 9 hipótesis verificadas, a USD 1,13 cada una; de las 6
+recomendaciones del mismo modelo con un único prompt, solo 1 resistió los mismos chequeos.
 
 ## 1. Problema y usuario
 
@@ -15,11 +15,11 @@ La función empresarial detecta huecos en el mercado. La información para detec
 producimos los consumidores todo el tiempo, pero es dispersa, desestructurada y cambiante.
 
 Buscamos *desfasajes*: un grupo cuyo problema la oferta local deja sin resolver, resuelve a medias
-o resuelve mal, y un producto de origen que lo resuelve con margen. Nubimetrics o Jungle Scout
+o resuelve mal, y un producto fabricado en China que lo resuelve con margen. Nubimetrics o Jungle Scout
 miden cuánto se vende y cuánta competencia hay, no qué necesidad está mal atendida ni para quién.
 El usuario es el importador chico o mediano que vende en Mercado Libre y arma su próximo pedido a
 China. Recibe una lista corta de hipótesis, cada una con su evidencia: quiénes tienen el problema,
-qué oferta de 1688 es el mismo producto y cuánto deja.
+qué oferta de 1688 es el mismo producto y qué margen neto deja venderlo en Mercado Libre.
 
 ## 2. Por qué ahora
 
@@ -51,13 +51,13 @@ de 3 a 6 productos sustitutos. Un ejemplo de dev, 73 personas de 18 búsquedas:
 | 3 | ¿Hay lugar para competir? | HHI > 2.500 o líder típico con 500 reseñas o más |
 | 4 | ¿Está en 1688? | Ninguna oferta hallada por imagen es el mismo producto |
 | 5 | ¿La demanda cubre el pedido mínimo del proveedor? | El mínimo del proveedor supera el lote |
-| 6 | ¿Deja plata? | Margen neto, con costo puesto al dólar y yuan del día, bajo 5,19 % |
+| 6 | ¿Deja margen? | El margen neto, con el costo puesto en Argentina al dólar y yuan del día, queda bajo 5,19 % |
 
 Los umbrales vienen de Jungle Scout (2 y 3), las guías de fusiones del DOJ y la FTC (HHI) y
 Damodaran (margen). Quien propone (DeepSeek) no se evalúa a sí mismo: juzga otro proveedor
 (Claude), porque un juez LLM favorece lo que generó (Zheng et al., 2023). La salida dice
-«Conviene importar N unidades de X a $A puestas y venderlo a $B a ‹grupo›…», ordenada por
-ganancia esperada por probabilidad de superar el margen.
+«Conviene importar N unidades de X a $A puestas en Argentina y venderlo a $B a ‹grupo›…», ordenada
+por la ganancia esperada del lote multiplicada por la probabilidad de superar ese margen.
 
 ## 4. Hipótesis y evaluación
 
@@ -69,13 +69,13 @@ hipótesis de ambos brazos pasan por el mismo embudo y las validan Patricio y Da
 
 ## 5. Resultados
 
-| | Proponen | Pasan | Tasa | Costo | Tiempo |
+| | Propuestas | Pasan el embudo | Tasa | Costo | Tiempo |
 |---|---|---|---|---|---|
 | Programa, dev | 254 | 3 | 1,2 % | ≈ USD 20 | 86 min |
 | **Programa, test** | 224 | **9** | 4,0 % | USD 10,16 | 13 min |
 | **Un solo prompt, test** | 6 | **1** | 16,7 % | USD 0,53 | 2 min |
 
-El programa deja nueve veces más hipótesis verificadas, pero no una tasa mayor (Fisher, p = 0,98):
+El programa deja nueve veces más hipótesis verificadas, pero no logra una tasa mayor (Fisher, p = 0,98):
 por la regla prerregistrada, no supera al baseline en precisión. Las tasas no son comparables (224
 candidatos sin filtrar contra 6 ya elegidos; 1 de 6 es compatible con tasas de 0,4 % a 64 %). Lo
 firme: sin verificación, 5 de 6 recomendaciones del modelo eran falsas (subestimó el costo puesto
@@ -100,8 +100,8 @@ a rosca y abrigo impermeable para perros grandes; la validación humana está en
 ## 7. Limitaciones y próximos pasos
 
 Los jueces acuerdan con una persona en 9 de 11 y 10 de 15 casos (la regla tonta: 7 y 9). El
-arancel no usa posición arancelaria, las medidas las estima el modelo y el lote sale de ventas
-acumuladas. Hubo una corrida por brazo, y Patricio no validó a ciegas. El próximo paso es probar las primeras
+arancel no usa posición arancelaria, las medidas las estima el modelo y el tamaño del lote se estima
+con ventas acumuladas, sin saber en cuánto tiempo se hicieron. Hubo una corrida por brazo, y Patricio supo cuál hipótesis era del baseline antes de validar. El próximo paso es probar las primeras
 hipótesis en el mercado con una preventa.
 
 ## Datos, costos y antecedentes
@@ -111,10 +111,11 @@ ofertas de 1688 y reseñas en `data/capturas/`, capturadas del 5/11 al 2/12/2026
 públicas sin licencia abierta, sin nombres de usuarios; uso académico.
 
 Costo en test: DeepSeek Flash USD 0,97 (propone; el más barato que cumple el formato), Claude Haiku
-USD 0,55 (qué compite), Claude Sonnet USD 5,86 (visión) y Apify USD 2,78. Un modelo local no se
+USD 0,55 (decide qué publicaciones compiten), Claude Sonnet USD 5,86 (decide con fotos si una oferta
+es el mismo producto) y Apify USD 2,78. Un modelo local no se
 midió. Cada llamada queda trazada con tokens, dólares y segundos.
 
-Antecedentes en `CONSIGNA.md`. Áreas: orquestación con validación y reintento, evaluación con
+Antecedentes en `CONSIGNA.md`. Áreas de profundización: orquestación con validación y reintento, evaluación con
 jueces calibrados contra humanos, y herramientas vía HTTP.
 
 ## Correrlo
