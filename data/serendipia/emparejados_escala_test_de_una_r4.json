@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 107446,
+  "tokens_salida": 8226,
+  "usd": 0.2972,
+  "segundos": 51.2
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 10781,
-  "tokens_salida": 14738,
-  "usd": 0.0084,
-  "segundos": 58.4
  },
  "competidores": {
   "U001.P1": {
@@ -124,6 +124,283 @@
    "Comedero Lento Perro Gato Antivoracidad Plato Mascota": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0084
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg": {
+   "busqueda": "babero impermeable manga larga",
+   "producto": "Babero tipo pintorcito de manga larga, impermeable, para bebé/niño, con bolsillo (flamencos rosa); una unidad",
+   "titulo_ml": "Pintorcito Babero Manga Larga Impermeable",
+   "precio_ml": 8720,
+   "unidades_ml": 1,
+   "ofertas": {
+    "569685523999": {
+     "veredicto": "mismo",
+     "que_es": "Babero/delantal impermeable de manga larga para bebé, con flamencos",
+     "variante": 1,
+     "unidades": 1
+    },
+    "845768815960": {
+     "veredicto": "mismo",
+     "que_es": "Babero/delantal impermeable de manga larga para bebé, con flamencos",
+     "variante": 7,
+     "unidades": 1
+    },
+    "961078075853": {
+     "veredicto": "mismo",
+     "que_es": "Babero impermeable de manga larga para bebé, estampado de cerezas, tallas M/L",
+     "variante": null,
+     "unidades": 1
+    },
+    "868104146718": {
+     "veredicto": "mismo",
+     "que_es": "Babero/delantal impermeable de manga larga para bebé, con flamencos",
+     "variante": 6,
+     "unidades": 1
+    },
+    "961075583751": {
+     "veredicto": "mismo",
+     "que_es": "Babero/delantal impermeable de manga larga para bebé, con flamencos",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1070561634339": {
+     "veredicto": "variante",
+     "que_es": "Babero/delantal infantil de manga larga, estilo tela con bolsillo grande, otro diseño",
+     "variante": null,
+     "unidades": 1
+    },
+    "868893326683": {
+     "veredicto": "mismo",
+     "que_es": "Babero/delantal impermeable de manga larga para bebé, con flamencos",
+     "variante": 5,
+     "unidades": 1
+    },
+    "969933513496": {
+     "veredicto": "variante",
+     "que_es": "Babero de manga larga o sin mangas, con bolsillo, otro material (estilo danés)",
+     "variante": null,
+     "unidades": 1
+    },
+    "969982520623": {
+     "veredicto": "variante",
+     "que_es": "Babero impermeable de manga larga fino para guardería, con bolsillo",
+     "variante": null,
+     "unidades": 1
+    },
+    "584337796321": {
+     "veredicto": "variante",
+     "que_es": "Babero impermeable de manga larga de poliéster, varios diseños, tallas S/M",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_718567-MLA91344365296_092025-F.jpg": {
+   "busqueda": "pintorcito impermeable manga larga",
+   "producto": "Babero-delantal infantil de manga larga impermeable (se usa al revés, con bolsillo recolector), estampado rosa con nubes",
+   "titulo_ml": "Pintorcito Manga Largas Impermeable",
+   "precio_ml": 13515,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1052905873295": {
+     "veredicto": "mismo",
+     "que_es": "Babero-delantal de algodón para bebé, vendido en versiones de manga larga y corta",
+     "variante": 0,
+     "unidades": 1
+    },
+    "640857444146": {
+     "veredicto": "variante",
+     "que_es": "Delantal infantil de algodón impermeable de manga larga, sin bolsillo recolector visible en la foto (bolsillo plano)",
+     "variante": null,
+     "unidades": 1
+    },
+    "601565772736": {
+     "veredicto": "mismo",
+     "que_es": "Delantal infantil de manga larga impermeable con bolsillo, estampado de cisnes rosa",
+     "variante": 0,
+     "unidades": 1
+    },
+    "611533306343": {
+     "veredicto": "variante",
+     "que_es": "Delantal infantil impermeable con bolsillo recolector, varias versiones de manga corta y larga",
+     "variante": null,
+     "unidades": 1
+    },
+    "668897360748": {
+     "veredicto": "mismo",
+     "que_es": "Delantal infantil de manga larga impermeable con bolsillo recolector, estampado de cisnes rosa",
+     "variante": 1,
+     "unidades": 1
+    },
+    "661896344367": {
+     "veredicto": "variante",
+     "que_es": "Delantal infantil impermeable de manga larga, con bolsillo plano (como la oferta 1)",
+     "variante": null,
+     "unidades": 1
+    },
+    "971157389153": {
+     "veredicto": "mismo",
+     "que_es": "Delantal infantil impermeable de manga larga con bolsillo recolector, algunas variantes vienen en pack de dos",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1002754533112": {
+     "veredicto": "mismo",
+     "que_es": "Delantal infantil impermeable de manga larga con bolsillo recolector",
+     "variante": 3,
+     "unidades": 1
+    },
+    "968173087045": {
+     "veredicto": "mismo",
+     "que_es": "Delantal infantil impermeable de manga larga con bolsillo recolector, estampado de autos",
+     "variante": 0,
+     "unidades": 1
+    },
+    "678985641503": {
+     "veredicto": "mismo",
+     "que_es": "Delantal infantil de manga larga impermeable con bolsillo recolector, rosa con nubes",
+     "variante": 0,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg": {
+   "busqueda": "mandolina rallador 5 cuchillas acero",
+   "producto": "Cortador/picador de verduras manual tipo mandolina con contenedor y set de cuchillas intercambiables (kit multipiezas ~14-16 piezas)",
+   "titulo_ml": "Mandolina Picador Cortador Rallador Vegetales Papa Veoquiero",
+   "precio_ml": 19399,
+   "unidades_ml": 1,
+   "ofertas": {
+    "975598750356": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, set de 18 piezas",
+     "variante": 1,
+     "unidades": 1
+    },
+    "956276536760": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, set de 16 piezas",
+     "variante": 0,
+     "unidades": 1
+    },
+    "918613837230": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, set de 15-16 piezas",
+     "variante": 3,
+     "unidades": 1
+    },
+    "714729217479": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, sets de 14 a 25 piezas",
+     "variante": 11,
+     "unidades": 1
+    },
+    "1071498556254": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, sets de 12 a 22 piezas",
+     "variante": 9,
+     "unidades": 1
+    },
+    "770644792629": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, sets de 12 a 16 piezas (incluye guante suelto)",
+     "variante": 8,
+     "unidades": 1
+    },
+    "659554483602": {
+     "veredicto": "variante",
+     "que_es": "Cortadores de verduras variados (distintos modelos, cortador de huevo, de mesa, a manivela)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1069502290286": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, sets de 12 a 25 piezas (incluye accesorios sueltos)",
+     "variante": 5,
+     "unidades": 1
+    },
+    "1040127370689": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, sets de 12 a 25 piezas",
+     "variante": 5,
+     "unidades": 1
+    },
+    "836800124033": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, sets de 14 a 16 piezas",
+     "variante": 5,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg": {
+   "busqueda": "mandolina rallador 5 cuchillas acero",
+   "producto": "Cortador de verduras manual tipo mandolina con contenedor, 7 cuchillas intercambiables, protector de manos y peine de limpieza (kit multifunción)",
+   "titulo_ml": "Cortador Mandolina Rallador Multiples Vegetal+taper+colador",
+   "precio_ml": 34908,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1039497559054": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, kit de 14 o 16 piezas",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1003571027848": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, kit de 16 o 14 piezas",
+     "variante": 1,
+     "unidades": 1
+    },
+    "969308185820": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, kits de 11, 14 y 16 piezas",
+     "variante": 2,
+     "unidades": 1
+    },
+    "871380939403": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras multifunción con contenedor, kit de 15 o 18 piezas con pelador",
+     "variante": 0,
+     "unidades": 1
+    },
+    "972159181198": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, kits de 11, 14 y 16 piezas",
+     "variante": 0,
+     "unidades": 1
+    },
+    "700320827287": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, kits de varias piezas más accesorios sueltos",
+     "variante": 0,
+     "unidades": 1
+    },
+    "867966081795": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras multifunción con contenedor, kit de 14 a 18 piezas",
+     "variante": 2,
+     "unidades": 1
+    },
+    "918102989801": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras multifunción con contenedor, kit de 15 o 16 piezas",
+     "variante": 0,
+     "unidades": 1
+    },
+    "995920109359": {
+     "veredicto": "variante",
+     "que_es": "Cortador de verduras manual con contenedor, sin detalle de piezas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1038618697799": {
+     "veredicto": "mismo",
+     "que_es": "Cortador de verduras manual con contenedor, kits de 11, 14 y 16 piezas",
+     "variante": 0,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.3056
 }

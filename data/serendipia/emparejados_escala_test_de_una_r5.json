@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
-  "tokens_entrada": 23922,
-  "tokens_salida": 2313,
-  "usd": 0.071,
-  "segundos": 14.6
+  "tokens_entrada": 336579,
+  "tokens_salida": 16825,
+  "usd": 0.8414,
+  "segundos": 100.6
  },
  "costo_competidores": {
-  "tokens_entrada": 11448,
-  "tokens_salida": 11723,
-  "usd": 0.007,
-  "segundos": 45.2
+  "tokens_entrada": 0,
+  "tokens_salida": 0,
+  "usd": 0.0,
+  "segundos": 0
  },
  "competidores": {
   "U001.P1": {
@@ -278,7 +278,421 @@
      "unidades": 1
     }
    }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg": {
+   "busqueda": "bandas elasticas largas 5 niveles asas",
+   "producto": "Kit de 5 bandas elásticas de resistencia (loop) de distintos niveles, con bolsa de transporte",
+   "titulo_ml": "Kit x5 Bandas Elasticas Gadnic Fitness Isométricas Niveles De Resistencia Fuerza Movilidad Elongación Rehabilitación",
+   "precio_ml": 10057,
+   "unidades_ml": 1,
+   "ofertas": {
+    "870387817097": {
+     "veredicto": "otro",
+     "que_es": "bolsa de terciopelo para power bank y auriculares",
+     "variante": null,
+     "unidades": 1
+    },
+    "1034631360807": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela antipolvo para carteras con logo de marca",
+     "variante": null,
+     "unidades": 1
+    },
+    "819377533891": {
+     "veredicto": "otro",
+     "que_es": "bolsa de friselina con cordón",
+     "variante": null,
+     "unidades": 1
+    },
+    "1045422414775": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela con cordón para carteras y zapatos",
+     "variante": null,
+     "unidades": 1
+    },
+    "757463636910": {
+     "veredicto": "otro",
+     "que_es": "bolsa de almacenamiento para ancla de bote",
+     "variante": null,
+     "unidades": 1
+    },
+    "851184020254": {
+     "veredicto": "otro",
+     "que_es": "mochila de cordón de tela oxford",
+     "variante": null,
+     "unidades": 1
+    },
+    "1054505941242": {
+     "veredicto": "otro",
+     "que_es": "mochila de cordón de tela oxford",
+     "variante": null,
+     "unidades": 1
+    },
+    "773617494088": {
+     "veredicto": "otro",
+     "que_es": "bolsa de friselina con cordón",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046984594454": {
+     "veredicto": "otro",
+     "que_es": "bolsa de terciopelo para power bank y auriculares",
+     "variante": null,
+     "unidades": 1
+    },
+    "776658517127": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela con cordón para joyas y regalos",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg": {
+   "busqueda": "kit bandas elasticas con tobilleras y agarres",
+   "producto": "Kit de 5 bandas elásticas de resistencia (power bands) de distintas resistencias: amarilla, roja, negra, violeta y verde, para entrenamiento",
+   "titulo_ml": "Kit X5 Bandas Elasticas Resistencia Entrenamiento Gym Alpina",
+   "precio_ml": 32753,
+   "unidades_ml": 1,
+   "ofertas": {
+    "639674117864": {
+     "veredicto": "variante",
+     "que_es": "bandas de resistencia 2080 vendidas sueltas (1 por variante) y accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "810896356013": {
+     "veredicto": "variante",
+     "que_es": "bandas de resistencia vendidas por unidad, por color y libras",
+     "variante": null,
+     "unidades": 1
+    },
+    "651798850638": {
+     "veredicto": "variante",
+     "que_es": "banda de resistencia suelta 2080 y accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "1053796682458": {
+     "veredicto": "mismo",
+     "que_es": "bandas de resistencia 2080; sueltas o en sets, incluye set de 5 (amarilla, roja, negra, violeta, verde)",
+     "variante": 6,
+     "unidades": 1
+    },
+    "984285293756": {
+     "veredicto": "mismo",
+     "que_es": "bandas de resistencia 2080 sueltas, con set de 5 piezas",
+     "variante": 4,
+     "unidades": 1
+    },
+    "1063200600835": {
+     "veredicto": "mismo",
+     "que_es": "bandas de resistencia TPE 4.0mm, sueltas y sets; incluye set de 5 piezas amarilla, roja, negra, violeta y verde",
+     "variante": 19,
+     "unidades": 1
+    },
+    "935101167009": {
+     "veredicto": "variante",
+     "que_es": "bandas de resistencia TPE sueltas, bolsa y accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "910347485854": {
+     "veredicto": "variante",
+     "que_es": "bandas de resistencia vendidas por unidad, con o sin accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046246615168": {
+     "veredicto": "variante",
+     "que_es": "bandas de resistencia vendidas por unidad, por color y libras",
+     "variante": null,
+     "unidades": 1
+    },
+    "734850080643": {
+     "veredicto": "mismo",
+     "que_es": "bandas de resistencia sueltas y sets; incluye set de 5 amarilla, roja, negra, violeta y verde con bolsa",
+     "variante": 18,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg": {
+   "busqueda": "babero manga larga impermeable ajustable",
+   "producto": "Babero tipo guardapolvo de manga larga, impermeable, con bolsillo, para niños de 1 a 4 años (una unidad)",
+   "titulo_ml": "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años",
+   "precio_ml": 14999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "971157389153": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo impermeable de manga larga con bolsillo, tallas 90 a 110",
+     "variante": 13,
+     "unidades": 1
+    },
+    "959891163026": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo impermeable de manga larga con bolsillo plegable, varias tallas; también hay versiones sin mangas",
+     "variante": 15,
+     "unidades": 1
+    },
+    "1085390114678": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo impermeable de manga larga con bolsillo, versión de más precio",
+     "variante": 25,
+     "unidades": 1
+    },
+    "972440672652": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo impermeable de manga larga con bolsillo, tallas 90 a 110",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1002754533112": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo impermeable de manga larga con bolsillo, estampado de animales y autos",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1070561634339": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo impermeable de manga larga con bolsillo, estampados infantiles",
+     "variante": 1,
+     "unidades": 1
+    },
+    "968173087045": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo de manga larga con bolsillo que se invierte, impermeable",
+     "variante": 4,
+     "unidades": 1
+    },
+    "968670646919": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo de manga larga con bolsillo, impermeable y botón oculto",
+     "variante": 1,
+     "unidades": 1
+    },
+    "970137847207": {
+     "veredicto": "variante",
+     "que_es": "Babero cubresilla de comer con mangas, talla única, que cubre la silla",
+     "variante": null,
+     "unidades": 1
+    },
+    "1029792811096": {
+     "veredicto": "variante",
+     "que_es": "Babero guardapolvo sin mangas, de verano",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg": {
+   "busqueda": "babero impermeable manga larga ajustable bebé",
+   "producto": "Babero de manga larga impermeable para bebé (estilo BLW, cubre brazos y torso, ajustable)",
+   "titulo_ml": "Pintorcito Babero Impermeable Blw Manga Larga Ajustable",
+   "precio_ml": 18400,
+   "unidades_ml": 1,
+   "ofertas": {
+    "981117701061": {
+     "veredicto": "otro",
+     "que_es": "calzón de entrenamiento de algodón para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "771009607756": {
+     "veredicto": "mismo",
+     "que_es": "babero de manga larga impermeable para comer (bata antimanchas), también lista babero sin mangas",
+     "variante": 0,
+     "unidades": 1
+    },
+    "747231497419": {
+     "veredicto": "otro",
+     "que_es": "body de algodón de manga larga para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "1016111807996": {
+     "veredicto": "mismo",
+     "que_es": "babero de manga larga impermeable para comer, talle único 6-36 meses",
+     "variante": 0,
+     "unidades": 1
+    },
+    "670706943793": {
+     "veredicto": "otro",
+     "que_es": "saco de dormir acolchado para niños",
+     "variante": null,
+     "unidades": 1
+    },
+    "976763043195": {
+     "veredicto": "otro",
+     "que_es": "set de 2 bodies de algodón para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "989886182031": {
+     "veredicto": "otro",
+     "que_es": "campera acolchada de abrigo para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "778124610528": {
+     "veredicto": "otro",
+     "que_es": "body de algodón de manga larga para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "743973057037": {
+     "veredicto": "otro",
+     "que_es": "saco de dormir para niños con cierre y piernas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1088783462806": {
+     "veredicto": "otro",
+     "que_es": "saco de dormir acolchado para niños",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_829450-MLA99951943563_112025-F.jpg": {
+   "busqueda": "rascador gato carton corrugado",
+   "producto": "Rascador para gato en forma de 8 (infinito) de cartón corrugado con laterales de madera, 50 x 10 x 18 cm, una unidad",
+   "titulo_ml": "Rascador Para Gato Sin Fin Cartón Y Madera Premium Rascat Dimensiones 50 X 10 X 18 Cm",
+   "precio_ml": 19568,
+   "unidades_ml": 1,
+   "ofertas": {
+    "917750227808": {
+     "veredicto": "variante",
+     "que_es": "Rascador de cartón en forma de 8, versión sin armar o armada, con catnip",
+     "variante": null,
+     "unidades": 1
+    },
+    "1045457831530": {
+     "veredicto": "mismo",
+     "que_es": "Rascador de cartón en forma de 8, 56 cm, con catnip",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1036714438598": {
+     "veredicto": "variante",
+     "que_es": "Rascador de cartón en forma de 8 en tamaños 60, 76 y 86 cm",
+     "variante": null,
+     "unidades": 1
+    },
+    "992948927689": {
+     "veredicto": "variante",
+     "que_es": "Rascador de cartón en forma de 8 en tamaños 60, 76 y 86 cm",
+     "variante": null,
+     "unidades": 1
+    },
+    "918632141364": {
+     "veredicto": "variante",
+     "que_es": "Rascador de cartón en forma de 8, sin tamaño indicado, con catnip",
+     "variante": null,
+     "unidades": 1
+    },
+    "856110467629": {
+     "veredicto": "mismo",
+     "que_es": "Rascador de cartón en forma de 8 estilo Petfusion, varios tamaños (43 a 86 cm)",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1055663934003": {
+     "veredicto": "mismo",
+     "que_es": "Rascador de cartón en forma de 8, tres tamaños",
+     "variante": 0,
+     "unidades": 1
+    },
+    "864695875969": {
+     "veredicto": "mismo",
+     "que_es": "Rascador de cartón en forma de 8 estilo Petfusion, varios tamaños (43 a 86 cm)",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1002737979566": {
+     "veredicto": "mismo",
+     "que_es": "Rascador de cartón en forma de 8, 56 cm, versión armada o de una pieza, con catnip",
+     "variante": 1,
+     "unidades": 1
+    },
+    "852611393525": {
+     "veredicto": "mismo",
+     "que_es": "Rascador de cartón en forma de 8, 56 cm, en varios colores",
+     "variante": 1,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_819352-MLA116537993409_082026-F.jpg": {
+   "busqueda": "rascador gato carton corrugado",
+   "producto": "Rascador de cartón corrugado para gatos, forma de onda/curva, una pieza",
+   "titulo_ml": "Rascador Gato Carton Corrugado Duradero Ecologico Practico Protege Muebles Mientras Mascota Se Divierte Cuida Sus Garras Facil Usar Guardar",
+   "precio_ml": 10821,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1086200392003": {
+     "veredicto": "otro",
+     "que_es": "Pegatina decorativa grande '喜' para bodas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1059195657844": {
+     "veredicto": "otro",
+     "que_es": "Alfombrilla TPE insonorizante para silla/gimnasio",
+     "variante": null,
+     "unidades": 1
+    },
+    "755463755801": {
+     "veredicto": "otro",
+     "que_es": "Papel autoadhesivo mate para paredes y muebles",
+     "variante": null,
+     "unidades": 1
+    },
+    "1019479415241": {
+     "veredicto": "otro",
+     "que_es": "Lámina electrostática protectora para paredes",
+     "variante": null,
+     "unidades": 1
+    },
+    "1051563179744": {
+     "veredicto": "otro",
+     "que_es": "Foco LED empotrable de techo",
+     "variante": null,
+     "unidades": 1
+    },
+    "1065902866987": {
+     "veredicto": "otro",
+     "que_es": "Cortinas opacas blackout de lino",
+     "variante": null,
+     "unidades": 1
+    },
+    "998630728785": {
+     "veredicto": "otro",
+     "que_es": "Alfombra de cristal de terciopelo estilo marroquí",
+     "variante": null,
+     "unidades": 1
+    },
+    "1045648538951": {
+     "veredicto": "otro",
+     "que_es": "Pintura de suelo/pared efecto cáscara de huevo",
+     "variante": null,
+     "unidades": 1
+    },
+    "1036773994584": {
+     "veredicto": "otro",
+     "que_es": "Lámina electrostática protectora para paredes",
+     "variante": null,
+     "unidades": 1
+    },
+    "1029328690960": {
+     "veredicto": "otro",
+     "que_es": "Foco LED empotrable de techo",
+     "variante": null,
+     "unidades": 1
+    }
+   }
   }
  },
- "costo_acumulado_usd": 0.078
+ "costo_acumulado_usd": 0.9194
 }

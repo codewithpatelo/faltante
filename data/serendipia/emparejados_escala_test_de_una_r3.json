@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 148498,
+  "tokens_salida": 10338,
+  "usd": 0.4004,
+  "segundos": 64.8
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 12003,
-  "tokens_salida": 18949,
-  "usd": 0.0107,
-  "segundos": 75.5
  },
  "competidores": {
   "U001.P1": {
@@ -113,6 +113,283 @@
    "Kit 5 Bandas Elásticas De Resistencia Gym Manijas Tobilleras": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0107
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg": {
+   "busqueda": "bandas elasticas largas 5 niveles asas",
+   "producto": "Kit de 5 bandas elásticas de resistencia (loop) de distintos niveles, con bolsa de transporte",
+   "titulo_ml": "Kit x5 Bandas Elasticas Gadnic Fitness Isométricas Niveles De Resistencia Fuerza Movilidad Elongación Rehabilitación",
+   "precio_ml": 10057,
+   "unidades_ml": 1,
+   "ofertas": {
+    "870387817097": {
+     "veredicto": "otro",
+     "que_es": "bolsa de terciopelo para power bank y cables",
+     "variante": null,
+     "unidades": 1
+    },
+    "1034631360807": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela con logo para bolsos",
+     "variante": null,
+     "unidades": 1
+    },
+    "819377533891": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela no tejida con cordón",
+     "variante": null,
+     "unidades": 1
+    },
+    "1045422414775": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela con cordón con logo de marca",
+     "variante": null,
+     "unidades": 1
+    },
+    "757463636910": {
+     "veredicto": "otro",
+     "que_es": "bolsa de almacenamiento para ancla de barco",
+     "variante": null,
+     "unidades": 1
+    },
+    "851184020254": {
+     "veredicto": "otro",
+     "que_es": "mochila de cordón de tela Oxford",
+     "variante": null,
+     "unidades": 1
+    },
+    "1054505941242": {
+     "veredicto": "otro",
+     "que_es": "mochila de cordón de tela Oxford",
+     "variante": null,
+     "unidades": 1
+    },
+    "773617494088": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela no tejida con cordón",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046984594454": {
+     "veredicto": "otro",
+     "que_es": "bolsa de terciopelo para power bank y auriculares",
+     "variante": null,
+     "unidades": 1
+    },
+    "776658517127": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela con cordón para joyas y bolsos",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg": {
+   "busqueda": "kit bandas elasticas con tobilleras y agarres",
+   "producto": "Kit de 5 bandas elásticas de resistencia (power bands) de distintas resistencias: negra, violeta, verde, roja y amarilla; kit de piezas distintas",
+   "titulo_ml": "Kit X5 Bandas Elasticas Resistencia Entrenamiento Gym Alpina",
+   "precio_ml": 32753,
+   "unidades_ml": 1,
+   "ofertas": {
+    "639674117864": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia 2080mm, venta por unidad o con accesorios; no hay kit de 5",
+     "variante": null,
+     "unidades": 1
+    },
+    "810896356013": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia de distintas fuerzas, venta por unidad",
+     "variante": null,
+     "unidades": 1
+    },
+    "651798850638": {
+     "veredicto": "variante",
+     "que_es": "Banda de resistencia 2080mm suelta, en distintos tamaños, más accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "1053796682458": {
+     "veredicto": "mismo",
+     "que_es": "Bandas de resistencia 2080 con kits; la de 5 piezas (amarilla, roja, negra, violeta, verde) coincide",
+     "variante": 6,
+     "unidades": 1
+    },
+    "984285293756": {
+     "veredicto": "mismo",
+     "que_es": "Bandas de resistencia 2080, sueltas o en kit de 5 piezas (amarilla, roja, negra, violeta, verde)",
+     "variante": 4,
+     "unidades": 1
+    },
+    "1063200600835": {
+     "veredicto": "mismo",
+     "que_es": "Bandas de resistencia TPE 4.0mm, sueltas, kits de 4 y de 5 piezas",
+     "variante": 19,
+     "unidades": 1
+    },
+    "935101167009": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia TPE 2080 sueltas, sin kit de 5 piezas",
+     "variante": null,
+     "unidades": 1
+    },
+    "910347485854": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia, venta por unidad, con o sin accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046246615168": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia, venta por unidad en distintas fuerzas",
+     "variante": null,
+     "unidades": 1
+    },
+    "734850080643": {
+     "veredicto": "mismo",
+     "que_es": "Bandas de resistencia, sueltas o en kits; el kit de 5 (amarilla, roja, negra, violeta, verde) coincide",
+     "variante": 18,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg": {
+   "busqueda": "mate térmico acero inoxidable compacto asa",
+   "producto": "Mate térmico de acero inoxidable negro, con bombilla de acero (1 mate + 1 bombilla), vaso de doble pared de tamaño tradicional",
+   "titulo_ml": "Mate Térmico De Acero Inoxidable Con Bombilla De Color Negro",
+   "precio_ml": 13749,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1071947740806": {
+     "veredicto": "otro",
+     "que_es": "vaso de acero inoxidable para enjuague bucal / cepillos de dientes, sin bombilla",
+     "variante": null,
+     "unidades": 1
+    },
+    "911774605127": {
+     "veredicto": "variante",
+     "que_es": "mini vaso tipo huevo de 3oz con pajita de acero, doble pared (copita de vino)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1076674988185": {
+     "veredicto": "otro",
+     "que_es": "vaso de acero para cepillos de dientes, sin bombilla",
+     "variante": null,
+     "unidades": 1
+    },
+    "686801016664": {
+     "veredicto": "otro",
+     "que_es": "vaso de acero para cepillos de dientes y accesorios de baño",
+     "variante": null,
+     "unidades": 1
+    },
+    "1069968878196": {
+     "veredicto": "otro",
+     "que_es": "vaso de acero para cepillos de dientes, sin bombilla",
+     "variante": null,
+     "unidades": 1
+    },
+    "899283645895": {
+     "veredicto": "mismo",
+     "que_es": "mate tipo huevo de 12oz (360ml) de doble pared de acero, con bombilla y cepillo, estilo mate argentino",
+     "variante": 7,
+     "unidades": 1
+    },
+    "1051294950081": {
+     "veredicto": "variante",
+     "que_es": "mini vaso tipo huevo de 2oz (90ml) con pajita, tamaño muy chico",
+     "variante": null,
+     "unidades": 1
+    },
+    "1073975740320": {
+     "veredicto": "otro",
+     "que_es": "vaso de acero para cepillos de dientes, con soporte magnético opcional",
+     "variante": null,
+     "unidades": 1
+    },
+    "1083779090640": {
+     "veredicto": "otro",
+     "que_es": "vaso de acero para cepillos de dientes con asa opcional, sin bombilla",
+     "variante": null,
+     "unidades": 1
+    },
+    "1079002343111": {
+     "veredicto": "variante",
+     "que_es": "mini vaso tipo huevo de 3oz con tapa y pajita de acero",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_688922-MLA108580536813_032026-F.jpg": {
+   "busqueda": "mate termico acero 180 ml",
+   "producto": "Set de mate de acero inoxidable (vaso térmico negro con bombilla de acero), listo para tomar mate; kit de vaso + bombilla",
+   "titulo_ml": "Mate Acero Inoxidable Térmico Bombilla Acero Inox  Yerbero",
+   "precio_ml": 13522,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1082601145202": {
+     "veredicto": "otro",
+     "que_es": "porta lápices / organizador de escritorio de acero inoxidable",
+     "variante": null,
+     "unidades": 1
+    },
+    "765876373377": {
+     "veredicto": "variante",
+     "que_es": "vaso de enjuague/taza de acero inoxidable sin bombilla",
+     "variante": null,
+     "unidades": 1
+    },
+    "1033406022884": {
+     "veredicto": "otro",
+     "que_es": "premezcla en polvo para hacer bizcochuelo",
+     "variante": null,
+     "unidades": 1
+    },
+    "726916811951": {
+     "veredicto": "variante",
+     "que_es": "vasos pequeños de acero inoxidable para camping, set de 4",
+     "variante": null,
+     "unidades": 1
+    },
+    "1076331839592": {
+     "veredicto": "variante",
+     "que_es": "taza de acero inoxidable con asa para cepillos de dientes",
+     "variante": null,
+     "unidades": 1
+    },
+    "1006251022048": {
+     "veredicto": "variante",
+     "que_es": "vaso de acero inoxidable para cepillos de dientes",
+     "variante": null,
+     "unidades": 1
+    },
+    "680408112500": {
+     "veredicto": "variante",
+     "que_es": "vaso de acero inoxidable negro de 300 ml, para enjuague o café",
+     "variante": null,
+     "unidades": 1
+    },
+    "719973006783": {
+     "veredicto": "variante",
+     "que_es": "vaso de acero inoxidable para cepillos de dientes",
+     "variante": null,
+     "unidades": 1
+    },
+    "1072995153366": {
+     "veredicto": "variante",
+     "que_es": "vaso de acero inoxidable negro para enjuague, con soporte magnético opcional",
+     "variante": null,
+     "unidades": 1
+    },
+    "641193241238": {
+     "veredicto": "otro",
+     "que_es": "vasos de cerámica para licor, pack de 10",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.4111
 }

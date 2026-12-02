@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
-  "tokens_entrada": 30231,
-  "tokens_salida": 1998,
-  "usd": 0.0804,
-  "segundos": 12.9
+  "tokens_entrada": 142417,
+  "tokens_salida": 9369,
+  "usd": 0.3785,
+  "segundos": 58.8
  },
  "costo_competidores": {
-  "tokens_entrada": 11810,
-  "tokens_salida": 14236,
-  "usd": 0.0083,
-  "segundos": 54.2
+  "tokens_entrada": 0,
+  "tokens_salida": 0,
+  "usd": 0.0,
+  "segundos": 0
  },
  "competidores": {
   "U001.P1": {
@@ -271,7 +271,421 @@
      "unidades": 1
     }
    }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_851165-MLA101795359401_122025-F.jpg": {
+   "busqueda": "filtro repuesto bebedero fuente gato",
+   "producto": "Filtro de repuesto circular blanco (carbón activado + algodón) para fuente de agua de mascotas tipo 'flor' (Aurelia), pack de 4 unidades",
+   "titulo_ml": "Filtro De Repuesto Para Fuente De Agua Aurelia X4 Unidades Blanco",
+   "precio_ml": 17001,
+   "unidades_ml": 4,
+   "ofertas": {
+    "821275922141": {
+     "veredicto": "mismo",
+     "que_es": "filtros de repuesto para fuentes de mascotas, muchos modelos, de a uno",
+     "variante": 18,
+     "unidades": 1
+    },
+    "998871125066": {
+     "veredicto": "mismo",
+     "que_es": "filtros/esponjas de repuesto de varias medidas, de a uno",
+     "variante": 8,
+     "unidades": 1
+    },
+    "670403332209": {
+     "veredicto": "mismo",
+     "que_es": "filtros de repuesto para fuentes de mascotas, muchos modelos, de a uno",
+     "variante": 4,
+     "unidades": 1
+    },
+    "988880267467": {
+     "veredicto": "mismo",
+     "que_es": "filtro circular para fuente de mascotas, de a uno",
+     "variante": 0,
+     "unidades": 1
+    },
+    "813349714548": {
+     "veredicto": "variante",
+     "que_es": "pack de 4 filtros para varios modelos de fuente (con esponja azul y malla)",
+     "variante": null,
+     "unidades": 4
+    },
+    "865300536839": {
+     "veredicto": "mismo",
+     "que_es": "filtros circulares y cuadrados para fuente 'flor', en cajas",
+     "variante": 14,
+     "unidades": 4
+    },
+    "818031769898": {
+     "veredicto": "mismo",
+     "que_es": "filtros circulares y cuadrados para fuente de mascotas, en cajas",
+     "variante": 7,
+     "unidades": 4
+    },
+    "1057043247917": {
+     "veredicto": "mismo",
+     "que_es": "filtros de repuesto para muchos modelos de fuente, de a uno",
+     "variante": 26,
+     "unidades": 1
+    },
+    "981166081144": {
+     "veredicto": "mismo",
+     "que_es": "filtros de repuesto para muchos modelos de fuente, de a uno",
+     "variante": 6,
+     "unidades": 1
+    },
+    "1039378992513": {
+     "veredicto": "mismo",
+     "que_es": "filtro circular o cuadrado de fuente 'flor', de a uno",
+     "variante": 1,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_864101-MLA116329497422_092026-F.jpg": {
+   "busqueda": "soga speed rope crossfit cable acero",
+   "producto": "Soga de saltar de velocidad con mango de aluminio y cable de acero ajustable, con rodamientos (una unidad)",
+   "titulo_ml": "Soga Crossfit Gadnic Aluminio Speed Rope Ruleman Dual Cable Acero Ajustable Alta Velocidad",
+   "precio_ml": 15549,
+   "unidades_ml": 1,
+   "ofertas": {
+    "928371299978": {
+     "veredicto": "mismo",
+     "que_es": "soga de saltar de cable de acero, mango metálico, doble rodamiento",
+     "variante": 1,
+     "unidades": 1
+    },
+    "719328280265": {
+     "veredicto": "mismo",
+     "que_es": "soga de saltar de cable de acero con mango de aluminio, con opciones de cable de repuesto y bolsa",
+     "variante": 24,
+     "unidades": 1
+    },
+    "707385292160": {
+     "veredicto": "mismo",
+     "que_es": "soga de saltar de cable de acero con mango de aluminio y rodamiento",
+     "variante": 3,
+     "unidades": 1
+    },
+    "922076470468": {
+     "veredicto": "mismo",
+     "que_es": "soga de saltar de cable de acero con mango de aluminio y rodamiento",
+     "variante": 3,
+     "unidades": 1
+    },
+    "940332604033": {
+     "veredicto": "variante",
+     "que_es": "soga de saltar de cable de acero con autobloqueo, mango de colores",
+     "variante": null,
+     "unidades": 1
+    },
+    "1037288303030": {
+     "veredicto": "mismo",
+     "que_es": "soga de saltar de cable de acero con mango de aluminio, con opciones de cable de repuesto y bolsa",
+     "variante": 24,
+     "unidades": 1
+    },
+    "796032556151": {
+     "veredicto": "mismo",
+     "que_es": "soga de saltar de cable de acero con mango de aluminio, varios modelos",
+     "variante": 12,
+     "unidades": 1
+    },
+    "959195156171": {
+     "veredicto": "mismo",
+     "que_es": "soga de saltar de cable de acero con mango de aluminio y rodamiento",
+     "variante": 15,
+     "unidades": 1
+    },
+    "1024839242695": {
+     "veredicto": "variante",
+     "que_es": "soga de saltar Li-Ning de cable de acero ultrafino para niños, competición",
+     "variante": null,
+     "unidades": 1
+    },
+    "725980241031": {
+     "veredicto": "mismo",
+     "que_es": "soga de saltar de cable de acero 17mm con mango de aluminio, y opciones de repuesto y bolsa",
+     "variante": 6,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_684110-MLA99598303264_122025-F.jpg": {
+   "busqueda": "soga speed rope crossfit cable acero",
+   "producto": "Soga de saltar de velocidad (speed rope) con cable de acero recubierto y mangos plásticos negros con punta blanca, ajustable, negra",
+   "titulo_ml": "Soga De Salto Speed Rope Acero Funcional Boxeo Saltar Color Negro Gadnic",
+   "precio_ml": 6022,
+   "unidades_ml": 1,
+   "ofertas": {
+    "962662221571": {
+     "veredicto": "mismo",
+     "que_es": "soga de saltar de velocidad con cable de acero, mango negro",
+     "variante": 0,
+     "unidades": 1
+    },
+    "531802015717": {
+     "veredicto": "mismo",
+     "que_es": "soga de velocidad con cable de acero PVC, 3 m, varios colores",
+     "variante": 7,
+     "unidades": 1
+    },
+    "1057980723340": {
+     "veredicto": "mismo",
+     "que_es": "soga de velocidad con cable de acero, varios colores",
+     "variante": null,
+     "unidades": 1
+    },
+    "876375892250": {
+     "veredicto": "mismo",
+     "que_es": "soga de velocidad con cable de acero, ajustable, mango negro y blanco",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1074967380857": {
+     "veredicto": "mismo",
+     "que_es": "soga de velocidad con cable de acero, mango negro y blanco",
+     "variante": 0,
+     "unidades": 1
+    },
+    "796960554222": {
+     "veredicto": "variante",
+     "que_es": "soga de velocidad ultraliviana con cable fino de acero, mango negro con punta roja, doble salto",
+     "variante": null,
+     "unidades": 1
+    },
+    "782160550924": {
+     "veredicto": "mismo",
+     "que_es": "soga de velocidad con cable de acero; también lista un juego de tornillos suelto",
+     "variante": 0,
+     "unidades": 1
+    },
+    "650403882577": {
+     "veredicto": "mismo",
+     "que_es": "soga de velocidad con cable de acero, varios colores",
+     "variante": 7,
+     "unidades": 1
+    },
+    "671129320875": {
+     "veredicto": "variante",
+     "que_es": "soga de velocidad Li-Ning con cable de acero, modelo de marca con mango metálico largo",
+     "variante": null,
+     "unidades": 1
+    },
+    "625301223443": {
+     "veredicto": "mismo",
+     "que_es": "soga de velocidad con cable de acero, mango plástico con punta blanca",
+     "variante": 1,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg": {
+   "busqueda": "babero impermeable manga larga",
+   "producto": "Babero tipo pintorcito/delantal impermeable de manga larga para bebé, con bolsillo, 1 unidad (estampado de flamencos rosa)",
+   "titulo_ml": "Pintorcito Babero Manga Larga Impermeable",
+   "precio_ml": 8720,
+   "unidades_ml": 1,
+   "ofertas": {
+    "569685523999": {
+     "veredicto": "mismo",
+     "que_es": "Babero delantal impermeable manga larga bebé, con flamencos",
+     "variante": 1,
+     "unidades": 1
+    },
+    "845768815960": {
+     "veredicto": "mismo",
+     "que_es": "Babero delantal impermeable manga larga bebé, con flamencos",
+     "variante": 7,
+     "unidades": 1
+    },
+    "961078075853": {
+     "veredicto": "variante",
+     "que_es": "Babero delantal impermeable bebé, foto con estampado de cerezas",
+     "variante": null,
+     "unidades": 1
+    },
+    "868104146718": {
+     "veredicto": "mismo",
+     "que_es": "Babero delantal impermeable manga larga bebé, con flamencos",
+     "variante": 6,
+     "unidades": 1
+    },
+    "961075583751": {
+     "veredicto": "mismo",
+     "que_es": "Babero delantal impermeable manga larga bebé, con flamencos",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1070561634339": {
+     "veredicto": "mismo",
+     "que_es": "Babero delantal impermeable manga larga infantil, estampado de conejos",
+     "variante": 0,
+     "unidades": 1
+    },
+    "868893326683": {
+     "veredicto": "mismo",
+     "que_es": "Babero delantal impermeable manga larga bebé, con flamencos",
+     "variante": 5,
+     "unidades": 1
+    },
+    "969933513496": {
+     "veredicto": "mismo",
+     "que_es": "Babero delantal impermeable manga larga, estampado de ballenas, con variantes sin manga",
+     "variante": 0,
+     "unidades": 1
+    },
+    "969982520623": {
+     "veredicto": "mismo",
+     "que_es": "Babero delantal impermeable manga larga, estampado de conejos rosa",
+     "variante": 1,
+     "unidades": 1
+    },
+    "584337796321": {
+     "veredicto": "variante",
+     "que_es": "Pack de varios baberos delantal de manga larga en la foto, con variantes de manga corta/nube",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_717613-MLA110652662386_052026-F.jpg": {
+   "busqueda": "filtro repuesto bebedero fuente gato",
+   "producto": "Repuesto de filtros circulares (carbón activado y resina iónica) para fuentes de agua de mascotas Gadnic, pack de 4 filtros",
+   "titulo_ml": "Repuesto Filtro Bebedero Mascotas Gadnic PETBEB01 PETBEB02 Pack 4 Filtros Carbon Activado Resina Iónica Para Fuentes 1.6 a 2.5 L",
+   "precio_ml": 27957,
+   "unidades_ml": 4,
+   "ofertas": {
+    "961637658056": {
+     "veredicto": "otro",
+     "que_es": "fuente de agua completa para mascotas de 3.2L, no es un filtro",
+     "variante": null,
+     "unidades": 1
+    },
+    "992397011223": {
+     "veredicto": "variante",
+     "que_es": "filtro de espuma negra para fuente de mascotas, unidad suelta, forma de anillo",
+     "variante": null,
+     "unidades": 1
+    },
+    "867153750638": {
+     "veredicto": "otro",
+     "que_es": "fuente de agua completa para mascotas, varios tamaños",
+     "variante": null,
+     "unidades": 1
+    },
+    "906124740373": {
+     "veredicto": "otro",
+     "que_es": "fuente de agua completa para mascotas de 3.2L",
+     "variante": null,
+     "unidades": 1
+    },
+    "1075787357496": {
+     "veredicto": "mismo",
+     "que_es": "filtro redondo de carbón activado y resina para fuente de mascotas modelo flor, 1 unidad",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1088956142651": {
+     "veredicto": "otro",
+     "que_es": "fuente de agua completa de acero inoxidable para mascotas",
+     "variante": null,
+     "unidades": 1
+    },
+    "999353405483": {
+     "veredicto": "mismo",
+     "que_es": "filtro redondo de carbón activado para fuente de mascotas, 1 pieza",
+     "variante": 0,
+     "unidades": 1
+    },
+    "962558939587": {
+     "veredicto": "mismo",
+     "que_es": "fuente de agua de 2.4L, con variantes de packs de filtros redondos y fuentes completas",
+     "variante": null,
+     "unidades": 1
+    },
+    "950694192632": {
+     "veredicto": "otro",
+     "que_es": "fuente de agua completa de 2.5L con filtro, variantes de fuentes y felpudos",
+     "variante": null,
+     "unidades": 1
+    },
+    "846900929728": {
+     "veredicto": "variante",
+     "que_es": "filtros de espuma en forma de U para fuente de mascotas",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_709368-MLA78826828523_082024-F.jpg": {
+   "busqueda": "babero impermeable manga larga ajustable bebé",
+   "producto": "Pack de 2 baberos tipo pintorcito de manga larga, impermeables, para bebé/niño (con bolsillo)",
+   "titulo_ml": "Pack X 2 Pintorcito Babero Manga Larga Impermeable",
+   "precio_ml": 13425,
+   "unidades_ml": 2,
+   "ofertas": {
+    "845768815960": {
+     "veredicto": "mismo",
+     "que_es": "babero/pintorcito impermeable de manga larga, una unidad, tallas 90/100",
+     "variante": 0,
+     "unidades": 1
+    },
+    "569685523999": {
+     "veredicto": "mismo",
+     "que_es": "babero/pintorcito impermeable de manga larga, una unidad, tallas 90/100",
+     "variante": 4,
+     "unidades": 1
+    },
+    "868893326683": {
+     "veredicto": "mismo",
+     "que_es": "babero/pintorcito impermeable de manga larga, una unidad, tallas 90/100",
+     "variante": 0,
+     "unidades": 1
+    },
+    "961075583751": {
+     "veredicto": "mismo",
+     "que_es": "babero/pintorcito impermeable de manga larga, una unidad, tallas M/L",
+     "variante": 8,
+     "unidades": 1
+    },
+    "868104146718": {
+     "veredicto": "mismo",
+     "que_es": "babero/pintorcito impermeable de manga larga, una unidad, tallas 90/100",
+     "variante": 0,
+     "unidades": 1
+    },
+    "856037112640": {
+     "veredicto": "variante",
+     "que_es": "babero/pintorcito impermeable de manga larga con bolsillo grande, más grueso y de otro estilo, tallas 90-130",
+     "variante": null,
+     "unidades": 1
+    },
+    "1070561634339": {
+     "veredicto": "mismo",
+     "que_es": "babero/pintorcito impermeable de manga larga, estampados distintos, tallas 90-110",
+     "variante": 0,
+     "unidades": 1
+    },
+    "969933513496": {
+     "veredicto": "mismo",
+     "que_es": "babero impermeable, con opciones de manga larga y sin mangas",
+     "variante": 0,
+     "unidades": 1
+    },
+    "961078075853": {
+     "veredicto": "mismo",
+     "que_es": "babero/pintorcito impermeable de manga larga, una unidad, tallas M/L",
+     "variante": 20,
+     "unidades": 1
+    },
+    "959891163026": {
+     "veredicto": "mismo",
+     "que_es": "babero impermeable de manga larga, con opciones de sin mangas y packs de 2 distintos",
+     "variante": 0,
+     "unidades": 2
+    }
+   }
   }
  },
- "costo_acumulado_usd": 0.0887
+ "costo_acumulado_usd": 0.4672
 }

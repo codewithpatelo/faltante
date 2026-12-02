@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 216174,
+  "tokens_salida": 8536,
+  "usd": 0.5177,
+  "segundos": 49.2
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 8198,
-  "tokens_salida": 17359,
-  "usd": 0.0095,
-  "segundos": 70.3
  },
  "competidores": {
   "U001.P1": {
@@ -74,6 +74,283 @@
    "Pintorcito Con Mangas Babero Shurita Color Verde Green": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0095
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg": {
+   "busqueda": "babero manga larga impermeable ajustable",
+   "producto": "Babero tipo delantal/pintorcito de manga larga, impermeable, con bolsillo, para niños de 1 a 4 años",
+   "titulo_ml": "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años",
+   "precio_ml": 14999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "971157389153": {
+     "veredicto": "mismo",
+     "que_es": "babero impermeable de manga larga con bolsillo, tallas 90-110",
+     "variante": 13,
+     "unidades": 1
+    },
+    "959891163026": {
+     "veredicto": "mismo",
+     "que_es": "babero impermeable de manga larga con bolsillo plegable, tallas 90-110 (hay versiones sin manga)",
+     "variante": 15,
+     "unidades": 1
+    },
+    "1085390114678": {
+     "veredicto": "mismo",
+     "que_es": "babero impermeable de manga larga con bolsillo plegable, tallas 90-110",
+     "variante": 10,
+     "unidades": 1
+    },
+    "972440672652": {
+     "veredicto": "mismo",
+     "que_es": "babero impermeable de manga larga con bolsillo, tallas 90-110",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1002754533112": {
+     "veredicto": "mismo",
+     "que_es": "babero impermeable de manga larga con bolsillo, estampado de autos",
+     "variante": 18,
+     "unidades": 1
+    },
+    "1070561634339": {
+     "veredicto": "mismo",
+     "que_es": "babero impermeable de manga larga con bolsillo, estampado de dinosaurios",
+     "variante": 5,
+     "unidades": 1
+    },
+    "968173087045": {
+     "veredicto": "mismo",
+     "que_es": "babero impermeable de manga larga con bolsillo plegable",
+     "variante": 23,
+     "unidades": 1
+    },
+    "968670646919": {
+     "veredicto": "mismo",
+     "que_es": "babero impermeable de manga larga con bolsillo, cierre oculto",
+     "variante": 5,
+     "unidades": 1
+    },
+    "970137847207": {
+     "veredicto": "variante",
+     "que_es": "babero de manga larga que cubre la silla alta, talla única, con bolsa de almacenaje",
+     "variante": null,
+     "unidades": 1
+    },
+    "1029792811096": {
+     "veredicto": "variante",
+     "que_es": "babero impermeable sin mangas, de verano",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg": {
+   "busqueda": "babero impermeable manga larga ajustable bebé",
+   "producto": "Babero de manga larga impermeable para bebé (BLW), tipo bata/pintorcito ajustable, 1 unidad",
+   "titulo_ml": "Pintorcito Babero Impermeable Blw Manga Larga Ajustable",
+   "precio_ml": 18400,
+   "unidades_ml": 1,
+   "ofertas": {
+    "981117701061": {
+     "veredicto": "otro",
+     "que_es": "calzón de entrenamiento de algodón para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "771009607756": {
+     "veredicto": "mismo",
+     "que_es": "bata babero impermeable de manga larga para comer (también lista baberos sin mangas)",
+     "variante": 0,
+     "unidades": 1
+    },
+    "747231497419": {
+     "veredicto": "otro",
+     "que_es": "body de algodón de manga larga para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "1016111807996": {
+     "veredicto": "mismo",
+     "que_es": "bata babero impermeable de manga larga para comer, una pieza, talle único",
+     "variante": 0,
+     "unidades": 1
+    },
+    "670706943793": {
+     "veredicto": "otro",
+     "que_es": "bolsa de dormir para niños",
+     "variante": null,
+     "unidades": 1
+    },
+    "976763043195": {
+     "veredicto": "otro",
+     "que_es": "pack de 2 bodies de algodón para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "989886182031": {
+     "veredicto": "otro",
+     "que_es": "campera acolchada para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "778124610528": {
+     "veredicto": "otro",
+     "que_es": "body de algodón de manga larga para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "743973057037": {
+     "veredicto": "otro",
+     "que_es": "bolsa de dormir para niños con piernas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1088783462806": {
+     "veredicto": "otro",
+     "que_es": "bolsa de dormir acolchada para niños",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_644534-MLA95397710050_102025-F.jpg": {
+   "busqueda": "filtro bomba bebedero gato",
+   "producto": "Filtro de repuesto circular de 4 secciones con orificio central para fuente de agua de gato; pack de 4 unidades iguales",
+   "titulo_ml": "Filtro Repuesto Pet Fountain 4 Unidades Para Fuente Agua Gato",
+   "precio_ml": 14660,
+   "unidades_ml": 4,
+   "ofertas": {
+    "1075787357496": {
+     "veredicto": "mismo",
+     "que_es": "filtro redondo de flor para fuente de mascotas, venta individual",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1067910321631": {
+     "veredicto": "variante",
+     "que_es": "filtros de fuente de mascotas, modelos varios, foto de filtro redondo de 127mm",
+     "variante": null,
+     "unidades": 1
+    },
+    "1024525391508": {
+     "veredicto": "mismo",
+     "que_es": "filtro circular de 4 secciones para fuente, en packs de 2 a 16",
+     "variante": 3,
+     "unidades": 4
+    },
+    "1083330600526": {
+     "veredicto": "mismo",
+     "que_es": "filtros de fuente de mascotas de muchos modelos, foto de filtro redondo de 125mm",
+     "variante": 9,
+     "unidades": 1
+    },
+    "1084480579606": {
+     "veredicto": "mismo",
+     "que_es": "filtros de fuente universales de muchos modelos, foto de filtro redondo de 125mm",
+     "variante": 18,
+     "unidades": 1
+    },
+    "964972128640": {
+     "veredicto": "variante",
+     "que_es": "filtros de fuente de muchos modelos, foto de filtro redondo de 126mm",
+     "variante": null,
+     "unidades": 1
+    },
+    "947264877331": {
+     "veredicto": "mismo",
+     "que_es": "filtros de fuente de muchos modelos, foto de filtro redondo de 125mm",
+     "variante": 25,
+     "unidades": 1
+    },
+    "981166081144": {
+     "veredicto": "mismo",
+     "que_es": "filtros de fuente de muchos modelos, foto de filtro redondo de 125mm",
+     "variante": 6,
+     "unidades": 1
+    },
+    "1016465348859": {
+     "veredicto": "mismo",
+     "que_es": "filtros de fuente de muchos modelos, foto de filtro redondo de 125mm",
+     "variante": 25,
+     "unidades": 1
+    },
+    "1059142567592": {
+     "veredicto": "mismo",
+     "que_es": "filtros de fuente de muchos modelos, foto de filtro redondo de 125mm",
+     "variante": 15,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA98417024870_112025-F.jpg": {
+   "busqueda": "filtro bomba bebedero gato",
+   "producto": "Filtro de repuesto redondo (disco con 4 sectores, 3 etapas) para fuente de agua de mascotas, pack de 4 unidades iguales",
+   "titulo_ml": "Filtro Repuesto Redondo X4 Fuente Agua Bebedero Gato Perro",
+   "precio_ml": 14960,
+   "unidades_ml": 4,
+   "ofertas": {
+    "821275922141": {
+     "veredicto": "mismo",
+     "que_es": "filtros de repuesto para fuentes de mascotas, muchos modelos distintos, de a uno",
+     "variante": 18,
+     "unidades": 1
+    },
+    "865300536839": {
+     "veredicto": "mismo",
+     "que_es": "filtros redondos y cuadrados Flower para fuente, en cajas de varias piezas",
+     "variante": 14,
+     "unidades": 4
+    },
+    "988880267467": {
+     "veredicto": "variante",
+     "que_es": "filtro redondo para fuente de mascotas, 1 pieza, sin medida indicada",
+     "variante": null,
+     "unidades": 1
+    },
+    "670403332209": {
+     "veredicto": "mismo",
+     "que_es": "filtros de repuesto para fuentes de mascotas, muchos modelos, de a uno",
+     "variante": 4,
+     "unidades": 1
+    },
+    "966024767769": {
+     "veredicto": "mismo",
+     "que_es": "filtros para fuentes de mascotas de varios modelos, uno por bolsa",
+     "variante": 5,
+     "unidades": 1
+    },
+    "1057043247917": {
+     "veredicto": "variante",
+     "que_es": "filtros de repuesto de muchos modelos para fuentes, de a uno",
+     "variante": null,
+     "unidades": 1
+    },
+    "998871125066": {
+     "veredicto": "mismo",
+     "que_es": "filtros de distintos tamaños para fuentes de mascotas, uno por paquete",
+     "variante": 8,
+     "unidades": 1
+    },
+    "1056920933659": {
+     "veredicto": "mismo",
+     "que_es": "filtros de repuesto de varios modelos para fuentes, de a uno",
+     "variante": 9,
+     "unidades": 1
+    },
+    "924103186415": {
+     "veredicto": "mismo",
+     "que_es": "filtro redondo Flower para fuente de mascotas, cajas de varias piezas, la foto es el pack x4",
+     "variante": 1,
+     "unidades": 4
+    },
+    "1039378992513": {
+     "veredicto": "mismo",
+     "que_es": "filtros redondos y cuadrados Flower para fuente, de a uno",
+     "variante": 1,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.5272
 }

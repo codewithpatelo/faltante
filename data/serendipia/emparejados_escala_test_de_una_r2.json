@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 312831,
+  "tokens_salida": 15195,
+  "usd": 0.7776,
+  "segundos": 92.4
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 12215,
-  "tokens_salida": 14972,
-  "usd": 0.0087,
-  "segundos": 59.1
  },
  "competidores": {
   "U001.P1": {
@@ -128,6 +128,283 @@
    "Pintorcito Con Mangas Babero Shurita Color Verde Green": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0087
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg": {
+   "busqueda": "bandas elasticas largas 5 niveles asas",
+   "producto": "Kit de 5 bandas elásticas de resistencia (loop) de distintos niveles, con bolsa de transporte",
+   "titulo_ml": "Kit x5 Bandas Elasticas Gadnic Fitness Isométricas Niveles De Resistencia Fuerza Movilidad Elongación Rehabilitación",
+   "precio_ml": 10057,
+   "unidades_ml": 1,
+   "ofertas": {
+    "870387817097": {
+     "veredicto": "otro",
+     "que_es": "bolsa de terciopelo para power bank y cables",
+     "variante": null,
+     "unidades": 1
+    },
+    "1034631360807": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela con logo para guardar bolsos",
+     "variante": null,
+     "unidades": 1
+    },
+    "819377533891": {
+     "veredicto": "otro",
+     "que_es": "bolsa de friselina con cordón",
+     "variante": null,
+     "unidades": 1
+    },
+    "1045422414775": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela con cordón para bolsos y zapatos",
+     "variante": null,
+     "unidades": 1
+    },
+    "757463636910": {
+     "veredicto": "otro",
+     "que_es": "bolsa de almacenamiento para ancla de barco",
+     "variante": null,
+     "unidades": 1
+    },
+    "851184020254": {
+     "veredicto": "otro",
+     "que_es": "mochila de cordón de tela oxford",
+     "variante": null,
+     "unidades": 1
+    },
+    "1054505941242": {
+     "veredicto": "otro",
+     "que_es": "mochila de cordón de tela oxford",
+     "variante": null,
+     "unidades": 1
+    },
+    "773617494088": {
+     "veredicto": "otro",
+     "que_es": "bolsa de friselina con cordón",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046984594454": {
+     "veredicto": "otro",
+     "que_es": "bolsa de terciopelo para power bank y auriculares",
+     "variante": null,
+     "unidades": 1
+    },
+    "776658517127": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela con cordón para joyas y regalos",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg": {
+   "busqueda": "kit bandas elasticas con tobilleras y agarres",
+   "producto": "Kit de 5 bandas elásticas de resistencia (loop, látex/TPE) de distintas resistencias: amarilla, roja, negra, violeta y verde",
+   "titulo_ml": "Kit X5 Bandas Elasticas Resistencia Entrenamiento Gym Alpina",
+   "precio_ml": 32753,
+   "unidades_ml": 1,
+   "ofertas": {
+    "639674117864": {
+     "veredicto": "variante",
+     "que_es": "banda de resistencia suelta por color/resistencia, más sets con puerta; sin kit de 5",
+     "variante": null,
+     "unidades": 1
+    },
+    "810896356013": {
+     "veredicto": "variante",
+     "que_es": "banda de resistencia suelta por color y libraje",
+     "variante": null,
+     "unidades": 1
+    },
+    "651798850638": {
+     "veredicto": "variante",
+     "que_es": "banda de resistencia suelta por color, más accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "1053796682458": {
+     "veredicto": "mismo",
+     "que_es": "bandas de resistencia sueltas y sets; incluye kit de 5 (amarilla+roja+negra+violeta+verde)",
+     "variante": 6,
+     "unidades": 1
+    },
+    "984285293756": {
+     "veredicto": "mismo",
+     "que_es": "bandas de resistencia sueltas y set de cinco piezas (amarilla, roja, negra, violeta, verde)",
+     "variante": 4,
+     "unidades": 1
+    },
+    "1063200600835": {
+     "veredicto": "mismo",
+     "que_es": "bandas de resistencia TPE sueltas y sets; incluye kit de 5 piezas",
+     "variante": 19,
+     "unidades": 1
+    },
+    "935101167009": {
+     "veredicto": "variante",
+     "que_es": "banda de resistencia suelta por color, más accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "910347485854": {
+     "veredicto": "variante",
+     "que_es": "banda de resistencia suelta por color, con o sin accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046246615168": {
+     "veredicto": "variante",
+     "que_es": "banda de resistencia suelta por color y libraje",
+     "variante": null,
+     "unidades": 1
+    },
+    "734850080643": {
+     "veredicto": "mismo",
+     "que_es": "bandas de resistencia sueltas y sets; incluye kit de 5 (amarilla+roja+negra+violeta+verde)",
+     "variante": 18,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg": {
+   "busqueda": "babero manga larga impermeable ajustable",
+   "producto": "Babero tipo delantal/pintorcito de manga larga, impermeable, con bolsillo, para niños de 1 a 4 años",
+   "titulo_ml": "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años",
+   "precio_ml": 14999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "971157389153": {
+     "veredicto": "mismo",
+     "que_es": "babero delantal impermeable de manga larga con bolsillo, tallas 90-110",
+     "variante": 13,
+     "unidades": 1
+    },
+    "959891163026": {
+     "veredicto": "mismo",
+     "que_es": "babero delantal impermeable de manga larga con bolsillo plegable, tallas 90-110",
+     "variante": 22,
+     "unidades": 1
+    },
+    "1085390114678": {
+     "veredicto": "mismo",
+     "que_es": "babero delantal de manga larga impermeable con bolsillo, tallas 90-110",
+     "variante": 10,
+     "unidades": 1
+    },
+    "972440672652": {
+     "veredicto": "mismo",
+     "que_es": "babero delantal impermeable de manga larga con bolsillo, tallas 90-110",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1002754533112": {
+     "veredicto": "mismo",
+     "que_es": "babero delantal impermeable de manga larga con bolsillo, tallas 90-110",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1070561634339": {
+     "veredicto": "mismo",
+     "que_es": "babero delantal impermeable de manga larga con bolsillo, tallas 90-110",
+     "variante": 5,
+     "unidades": 1
+    },
+    "968173087045": {
+     "veredicto": "mismo",
+     "que_es": "babero delantal impermeable de manga larga con bolsillo, tallas 90-110",
+     "variante": 0,
+     "unidades": 1
+    },
+    "968670646919": {
+     "veredicto": "mismo",
+     "que_es": "babero delantal impermeable de manga larga con bolsillo, tallas 90-110",
+     "variante": 10,
+     "unidades": 1
+    },
+    "970137847207": {
+     "veredicto": "variante",
+     "que_es": "babero con mangas que cubre la silla de comer, talla única, versión distinta",
+     "variante": null,
+     "unidades": 1
+    },
+    "1029792811096": {
+     "veredicto": "variante",
+     "que_es": "babero delantal sin mangas, de verano",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg": {
+   "busqueda": "babero impermeable manga larga ajustable bebé",
+   "producto": "Babero de manga larga impermeable para bebé (estilo BLW, cubre brazos y torso, ajustable)",
+   "titulo_ml": "Pintorcito Babero Impermeable Blw Manga Larga Ajustable",
+   "precio_ml": 18400,
+   "unidades_ml": 1,
+   "ofertas": {
+    "981117701061": {
+     "veredicto": "otro",
+     "que_es": "pantaloncito de entrenamiento / bombacha de algodón para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "771009607756": {
+     "veredicto": "mismo",
+     "que_es": "babero/bata de manga larga impermeable antimanchas para comer",
+     "variante": 6,
+     "unidades": 1
+    },
+    "747231497419": {
+     "veredicto": "otro",
+     "que_es": "body de algodón de manga larga para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "1016111807996": {
+     "veredicto": "mismo",
+     "que_es": "babero/bata de manga larga impermeable para comer, de marca bibado, talle único 6-36 meses",
+     "variante": 0,
+     "unidades": 1
+    },
+    "670706943793": {
+     "veredicto": "otro",
+     "que_es": "bolsa de dormir acolchada para niños",
+     "variante": null,
+     "unidades": 1
+    },
+    "976763043195": {
+     "veredicto": "otro",
+     "que_es": "set de 2 bodies de algodón para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "989886182031": {
+     "veredicto": "otro",
+     "que_es": "abrigo acolchado para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "778124610528": {
+     "veredicto": "otro",
+     "que_es": "body de algodón de manga larga para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "743973057037": {
+     "veredicto": "otro",
+     "que_es": "bolsa de dormir para niños con piernas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1088783462806": {
+     "veredicto": "otro",
+     "que_es": "bolsa de dormir acolchada para niños",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.7863
 }

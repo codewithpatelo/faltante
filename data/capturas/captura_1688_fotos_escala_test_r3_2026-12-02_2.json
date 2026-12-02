@@ -1,0 +1,2010 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "costo_usd": 0,
+ "pedidos": 1,
+ "errores": [],
+ "busquedas": {
+  "mochila portabebé ergonómica soporte lumbar": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "631870339448",
+     "titulo": "厂家直销一件代发婴儿腰凳宝宝背带单凳前后两用多功能四季简易",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/22759190796_950080997.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 0.927,
+     "precio_cny": 19,
+     "precio_max_cny": 36,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 19
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1903灰色腰凳+背带",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "正红色腰凳+背带",
+       "precio_cny": 31,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "珍珠灰-升级轻便款",
+       "precio_cny": 36,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅绿色腰凳+背带",
+       "precio_cny": 31,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1903薄荷绿腰凳+背带",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "耀光黑-升级轻便款",
+       "precio_cny": 36,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "砚云紫-升级轻便款",
+       "precio_cny": 36,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "太空灰腰凳+背带",
+       "precio_cny": 31,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独腰凳-太空灰",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1903粉色腰凳+背带",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独腰凳-深蓝色",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯黑色腰凳+背带",
+       "precio_cny": 33,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝色腰凳+背带",
+       "precio_cny": 31,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1903蓝色腰凳+背带",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "莫宝蓝-升级轻便款",
+       "precio_cny": 36,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.4,
+     "vendidos": 79983,
+     "recompra": 50,
+     "proveedor": "深圳市龙华区爱源美服装厂(个体工商户)",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "587191190465",
+     "titulo": "厂家直销婴儿背带腰凳可收纳宝宝腰凳横抱式前后两用双肩抱娃神器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/10372830869_1450421394.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 1.017,
+     "precio_cny": 49,
+     "precio_max_cny": 56,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 49
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "中国红(涤棉四季款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝(涤棉四季款)",
+       "precio_cny": 49,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝(涤棉透气款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红(纯棉透气）",
+       "precio_cny": 53,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红(涤棉透气款)",
+       "precio_cny": 49,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰星绿(涤棉四季款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰心绿(纯棉透气款)",
+       "precio_cny": 53,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝(涤棉四季款)",
+       "precio_cny": 49,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝(涤棉透气款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "鎏金黑（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.525,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉(纯棉四季款)",
+       "precio_cny": 56,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝(纯棉四季款)",
+       "precio_cny": 56,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉(纯棉透气款)",
+       "precio_cny": 53,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰心绿(涤棉透气款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝(纯棉透气款)",
+       "precio_cny": 53,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "玛瑙灰(纯棉四季款)",
+       "precio_cny": 56,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉(涤棉四季款)",
+       "precio_cny": 49,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "流金黑（涤棉四季）",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰星绿(纯棉四季款)",
+       "precio_cny": 56,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉(涤棉透气款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰色（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰色(涤棉四季款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝(纯棉四季款)",
+       "precio_cny": 56,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "深黑色（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.8,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.9,
+     "vendidos": 1138240,
+     "recompra": 48,
+     "proveedor": "江山市西西里母婴用品有限公司",
+     "antiguedad": 11,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1076385117201",
+     "titulo": "婴儿背带宝宝腰凳轻便四季多功能前抱式前后两用坐凳外出抱娃",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01JE2XVY7UUuC1chua_!!2222930936044-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 1.011,
+     "precio_cny": 22,
+     "precio_max_cny": 40,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 22
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "藏青《纯棉二合一款》",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色《普通款》",
+       "precio_cny": 22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰色（四季款）",
+       "precio_cny": 40,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色《普通款》",
+       "precio_cny": 22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色《普通款》",
+       "precio_cny": 22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰星绿（四季款）",
+       "precio_cny": 40,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色《纯棉二合一款》",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红（四季款）",
+       "precio_cny": 40,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色《纯棉二合一款》",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜篮（四季款）",
+       "precio_cny": 40,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝色《普通款》",
+       "precio_cny": 22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色《普通款》",
+       "precio_cny": 22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝（四季款）",
+       "precio_cny": 40,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉（四季款）",
+       "precio_cny": 40,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色《纯棉二合一款》",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.4,
+     "vendidos": 1200,
+     "recompra": 54,
+     "proveedor": "寿光安质洁百货店（个体工商户）",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "559192063567",
+     "titulo": "【爆款】爱儿宝婴儿腰凳新生儿背带宝宝前抱式多功能四季通用透气",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/4773472818_773217437.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 0.456,
+     "precio_cny": 55,
+     "precio_max_cny": 56,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 56
+      },
+      {
+       "desde": 50,
+       "precio_cny": 55.5
+      },
+      {
+       "desde": 200,
+       "precio_cny": 55
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 56,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色",
+       "precio_cny": 56,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色",
+       "precio_cny": 56,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "静灰色",
+       "precio_cny": 56,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 56,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色",
+       "precio_cny": 56,
+       "peso_kg": 0.95,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.95,
+     "vendidos": 29527,
+     "recompra": 44,
+     "proveedor": "义乌市楚爵母婴用品商行",
+     "antiguedad": 15,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "727108973559",
+     "titulo": "腰凳婴儿轻便四季前抱式宝宝背带多功能轻便抱托外出抱娃神器夏季",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01dmUlMI25qmExAdqzO_!!2215843407578-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 1.031,
+     "precio_cny": 19,
+     "precio_max_cny": 36,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 19
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "深海蓝腰凳 二合一",
+       "precio_cny": 31,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "轻便升级款-纯黑",
+       "precio_cny": 36,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅绿色腰凳 二合一",
+       "precio_cny": 31,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "太空灰单凳款",
+       "precio_cny": 19,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "太空灰腰凳 二合一",
+       "precio_cny": 31,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "深海蓝单凳款",
+       "precio_cny": 19,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "轻便升级款-浅灰",
+       "precio_cny": 36,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "轻便升级款-海蓝",
+       "precio_cny": 36,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "轻便升级款-紫色",
+       "precio_cny": 36,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "正红色腰凳 二合一",
+       "precio_cny": 31,
+       "peso_kg": 0.38,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.38,
+     "vendidos": 4543,
+     "recompra": 44,
+     "proveedor": "肇庆市高要区南岸天美广告设计部（个体工商户）",
+     "antiguedad": 4,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "932067718942",
+     "titulo": "美国egobaby breeze二子狗婴儿背带前后两用新生宝宝腰凳多功能抱",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01iChXQI1fMqJJpi0D3_!!2207576413993-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 0.929,
+     "precio_cny": 120,
+     "precio_max_cny": 190,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 120
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "Omni透气黑",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni珍珠灰",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze蓝摘心",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气绿",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze浅粉",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze黑芬芳",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni绿色",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze米色",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气粉",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe米色",
+       "precio_cny": 190,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气炭灰",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气午夜蓝",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni星空灰",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe石墨灰",
+       "precio_cny": 190,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气紫色",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni小雏菊",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe浅蓝",
+       "precio_cny": 190,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze宝石蓝",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni灰色",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze午夜蓝",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze石墨灰",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze蓝色花线",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni黑色",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni粉kitty",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze黄色花线",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni印花蓝",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气红",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni织纹灰",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni蓝kitty",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze黑色",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe黑色",
+       "precio_cny": 190,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气浅蓝",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze心连心",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni蓝色",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze珍珠灰",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze橄榄绿",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe灰色",
+       "precio_cny": 190,
+       "peso_kg": 1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 1480,
+     "recompra": 43,
+     "proveedor": "深圳市菲懿达贸易有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "579542319020",
+     "titulo": "爱儿宝多功能四季通用前抱式婴儿背带宝宝腰凳婴幼儿母婴用品跨境",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01p3ecUf1P5PXb4IQJH_!!2076721789-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 0.456,
+     "precio_cny": 57,
+     "precio_max_cny": 58,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 58
+      },
+      {
+       "desde": 60,
+       "precio_cny": 57.5
+      },
+      {
+       "desde": 300,
+       "precio_cny": 57
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "淡紫色",
+       "precio_cny": 58,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色",
+       "precio_cny": 58,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 58,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色",
+       "precio_cny": 58,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "静灰色",
+       "precio_cny": 58,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "经典黑",
+       "precio_cny": 58,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色",
+       "precio_cny": 58,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 7353,
+     "recompra": 62,
+     "proveedor": "义乌市彤旗母婴用品有限公司",
+     "antiguedad": 13,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "562192232161",
+     "titulo": "爱儿宝婴儿背带多功能四季通用单凳抱宝宝腰带坐背凳幼儿腰凳跨境",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/7392797402_426177714.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 0.456,
+     "precio_cny": 57,
+     "precio_max_cny": 59,
+     "pedido_minimo": 3,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 3,
+       "precio_cny": 59
+      },
+      {
+       "desde": 100,
+       "precio_cny": 58
+      },
+      {
+       "desde": 800,
+       "precio_cny": 57
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "经典黑色",
+       "precio_cny": 59,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄荷绿",
+       "precio_cny": 59,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "曼莎红",
+       "precio_cny": 59,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色",
+       "precio_cny": 59,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "深海蓝",
+       "precio_cny": 59,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "樱花粉",
+       "precio_cny": 59,
+       "peso_kg": 0.92,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.95,
+     "vendidos": 29145,
+     "recompra": 58,
+     "proveedor": "义乌市贝瑞母婴用品有限公司",
+     "antiguedad": 15,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "616240689747",
+     "titulo": "工厂现货  婴儿背带    婴儿腰凳   四季多功能通用 CPC  CE证书",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN015Rt29a23TImQWIs3l_!!2206928547256-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 1.017,
+     "precio_cny": 49,
+     "precio_max_cny": 56,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 49
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "中国红（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰心绿（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰心绿（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰心绿（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "玛瑙灰（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰心绿（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "玛瑙灰（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰色（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "深黑色（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰色（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "深黑色（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "深黑色（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.78,
+     "vendidos": 414770,
+     "recompra": 52,
+     "proveedor": "江山市景远母婴用品有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "707633351338",
+     "titulo": "美国同款Omn breeze二子狗婴儿背带前后两用新生儿宝宝背巾前抱式",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Pa3RGa1fMqYBzlLsi_!!2207576413993-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 0.929,
+     "precio_cny": 120,
+     "precio_max_cny": 190,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 120
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "Omni透气黑",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni珍珠灰",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze蓝摘心",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气绿",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze浅粉",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni绿色",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze米色",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气粉",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe米色",
+       "precio_cny": 190,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气炭灰",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气午夜蓝",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni星空灰",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe石墨灰",
+       "precio_cny": 190,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气紫色",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni小雏菊",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe浅蓝",
+       "precio_cny": 190,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze宝石蓝",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni灰色",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze午夜蓝",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze石墨灰",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze蓝色花线",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni黑色",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni粉kitty",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze黄色花线",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni印花蓝",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气红",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni织纹灰",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni蓝kitty",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze黑色",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe黑色",
+       "precio_cny": 190,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气浅蓝",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze心连心",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni蓝色",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze珍珠灰",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze黑色芬芳",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze橄榄绿",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe灰色",
+       "precio_cny": 190,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.85,
+     "vendidos": 2420,
+     "recompra": 43,
+     "proveedor": "深圳市菲懿达贸易有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1060896159354",
+     "titulo": "圆形饭桶保温饭盒牛津布手提饭兜铝箔加厚防水学生班族便携便当包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN0144qSaf1FJ1Jw2r7oj_!!2215872240465-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 11.61,
+     "precio_max_cny": 11.61,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 11.61
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 11.61,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏青色",
+       "precio_cny": 11.61,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 11.61,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.27,
+     "vendidos": 847,
+     "recompra": 52,
+     "proveedor": "义乌市磊网日用品有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1007611146365",
+     "titulo": "2026新款保温加厚大容量圆形饭盒包手提防水圆桶保温包圆桶保温袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN0156iZPW208HwjgfN7T_!!2088706804-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 8,
+     "precio_max_cny": 19.8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色圆桶保温包",
+       "precio_cny": 15.84,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "小号蓝色直径17高度22厘米",
+       "precio_cny": 8,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色圆桶保温包",
+       "precio_cny": 15.84,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏青圆桶保温包",
+       "precio_cny": 15.84,
+       "peso_kg": 0.27,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.27,
+     "vendidos": 105,
+     "recompra": 51,
+     "proveedor": "义乌市品能箱包有限公司",
+     "antiguedad": 13,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1080600695200",
+     "titulo": "圆形饭桶保温饭盒牛津布手提饭兜铝箔加厚防水学生班族便携便当包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01uWWnuvnd53C1chua_!!2222303523599-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 13,
+     "precio_max_cny": 13,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 13
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "藏青色",
+       "precio_cny": 13,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色",
+       "precio_cny": 13,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 13,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.015,
+     "vendidos": 22,
+     "recompra": 50,
+     "proveedor": "义乌市舒潘贸易商行(个体工商户)",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "858540701466",
+     "titulo": "跨境亚马逊新款巨能野餐包大容量饭盒保温袋车载冰包饭盒袋保温包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Kqwfua1ljBWCHUtdq_!!1818874854-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.893,
+     "precio_cny": 18.88,
+     "precio_max_cny": 19.88,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 19.88
+      },
+      {
+       "desde": 100,
+       "precio_cny": 19.58
+      },
+      {
+       "desde": 500,
+       "precio_cny": 18.88
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "巨能野餐包—藏青色加厚大号",
+       "precio_cny": 19.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "巨能野餐包—经典黑加厚大号",
+       "precio_cny": 19.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "巨能野餐包—酒红色加厚大号",
+       "precio_cny": 19.88,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.75,
+     "vendidos": 723,
+     "recompra": 50,
+     "proveedor": "义乌市誉承箱包有限公司",
+     "antiguedad": 13,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1009386700352",
+     "titulo": "圆筒保温袋饭盒手提包便携上班族保温便当包小学生专用圆形餐包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01HOxx7F1jfP7DutW4Z_!!1007934575-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 14.8,
+     "precio_max_cny": 18.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 14.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 14.8,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 14.8,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝色",
+       "precio_cny": 14.8,
+       "peso_kg": 0.27,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.27,
+     "vendidos": 208,
+     "recompra": 52,
+     "proveedor": "义乌市义纳箱包有限公司",
+     "antiguedad": 17,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1066711556921",
+     "titulo": "新款圆筒形保温包肩带款圆形多层饭盒包上班族上学手提斜挎便当包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01gP9fvm20bbKfkKsSt_!!2220820536868-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 10.71,
+     "precio_max_cny": 16.6,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 10.71
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1680D牛津布粉色中号 / 均码",
+       "precio_cny": 12.41,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布粉色大号 / 均码",
+       "precio_cny": 14.11,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布紫色小号 / 均码",
+       "precio_cny": 10.71,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布粉色小号 / 均码",
+       "precio_cny": 10.71,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布藏青中号 / 均码",
+       "precio_cny": 12.41,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布紫色中号 / 均码",
+       "precio_cny": 12.41,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布藏青小号 / 均码",
+       "precio_cny": 10.71,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布紫色大号 / 均码",
+       "precio_cny": 14.11,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布藏青大号 / 均码",
+       "precio_cny": 14.11,
+       "peso_kg": 0.25,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.25,
+     "vendidos": 874,
+     "recompra": 40,
+     "proveedor": "义乌市霖颂日用品厂（个体工商户）",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1011148451679",
+     "titulo": "新款圆桶保温包尼龙加厚铝箔保温饭盒袋圆筒冰包保鲜圆形便当包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01hqfhk81DDrb6HlgZC_!!2379210183-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 14.8,
+     "precio_max_cny": 18.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 14.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 14.8,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏青",
+       "precio_cny": 14.8,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 14.8,
+       "peso_kg": 0.26,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.26,
+     "vendidos": 10,
+     "recompra": 57,
+     "proveedor": "义乌市善存箱包有限公司",
+     "antiguedad": 12,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1072050683071",
+     "titulo": "ins风潮流户外单肩包情侣百搭手机水杯一体包通勤旅行时尚斜挎包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01KPkI3MX7oUK2b8G8_!!2222650273727-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 1.008,
+     "precio_cny": 15,
+     "precio_max_cny": 16,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 16
+      },
+      {
+       "desde": 100,
+       "precio_cny": 15.5
+      },
+      {
+       "desde": 500,
+       "precio_cny": 15
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "紫色",
+       "precio_cny": 16,
+       "peso_kg": 0.017,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色",
+       "precio_cny": 16,
+       "peso_kg": 0.017,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色",
+       "precio_cny": 16,
+       "peso_kg": 0.017,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色",
+       "precio_cny": 16,
+       "peso_kg": 0.017,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.017,
+     "vendidos": 360,
+     "recompra": 40,
+     "proveedor": "高碑店市新城乾瑞箱包厂（个体工商户）",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1065687363456",
+     "titulo": "保温饭盒袋子手提袋袋铝箔饭袋提饭的手提包圆形包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN017gCw7X1ch3GiKQgrM_!!2222703043631-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.701,
+     "precio_cny": 37.25,
+     "precio_max_cny": 46.54,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 37.25
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉色 / 大号",
+       "precio_cny": 46.54,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝 / 大号",
+       "precio_cny": 46.54,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 大号",
+       "precio_cny": 46.54,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 大号",
+       "precio_cny": 46.54,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 小号",
+       "precio_cny": 37.25,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝 / 中号",
+       "precio_cny": 42.64,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 中号",
+       "precio_cny": 42.64,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝 / 小号",
+       "precio_cny": 38.74,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 小号",
+       "precio_cny": 38.74,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 中号",
+       "precio_cny": 42.64,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 小号",
+       "precio_cny": 38.74,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 中号",
+       "precio_cny": 42.64,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 4,
+     "recompra": 24,
+     "proveedor": "广州钿昕贸易有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1064837529546",
+     "titulo": "跨境饭盒手提袋小学生专用女士高颜值保温加厚耐脏饭盒袋便当包袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01zjYobe22qNL6EOL2S_!!2218301767171-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 11.92,
+     "precio_max_cny": 14.9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 11.92
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 11.92,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏青色",
+       "precio_cny": 11.92,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 11.92,
+       "peso_kg": 0.27,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.27,
+     "vendidos": 181,
+     "recompra": 64,
+     "proveedor": "义乌市橙优日用品厂（个体工商户）",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}

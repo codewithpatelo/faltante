@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 120704,
+  "tokens_salida": 11312,
+  "usd": 0.3545,
+  "segundos": 72.2
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 11483,
-  "tokens_salida": 14477,
-  "usd": 0.0084,
-  "segundos": 55.9
  },
  "competidores": {
   "U001.P1": {
@@ -104,6 +104,421 @@
    "Mochila Porta Bebé 3 En 1 Ergonómica Cincha Lumbar Canguro": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0084
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg": {
+   "busqueda": "traba ventana corrediza con llave",
+   "producto": "Traba de seguridad para ventana corrediza, de acero inoxidable, con llave (1 unidad con 2 llaves)",
+   "titulo_ml": "Traba Seguridad Ventana Corrediza Acero Inoxidable | Fácil Instalación | Ideal Niños y Mascotas | 2 Llaves",
+   "precio_ml": 6716,
+   "unidades_ml": 1,
+   "ofertas": {
+    "617033572250": {
+     "veredicto": "mismo",
+     "que_es": "traba limitadora de ventana corrediza, aluminio o acero inoxidable, con llave",
+     "variante": 7,
+     "unidades": 1
+    },
+    "1053512484331": {
+     "veredicto": "mismo",
+     "que_es": "traba limitadora de ventana corrediza, aluminio o acero inoxidable ajustable, con llave",
+     "variante": 3,
+     "unidades": 1
+    },
+    "659524329033": {
+     "veredicto": "mismo",
+     "que_es": "traba limitadora de ventana corrediza, varios materiales y tamaños",
+     "variante": 5,
+     "unidades": 1
+    },
+    "970900488810": {
+     "veredicto": "otro",
+     "que_es": "tirador embutido de acero inoxidable para puertas de armario",
+     "variante": null,
+     "unidades": 1
+    },
+    "764427047872": {
+     "veredicto": "mismo",
+     "que_es": "traba limitadora de ventana corrediza, con llave",
+     "variante": 9,
+     "unidades": 1
+    },
+    "995970837237": {
+     "veredicto": "otro",
+     "que_es": "cubierta para cocina a gas, soporte de estante",
+     "variante": null,
+     "unidades": 1
+    },
+    "650962244213": {
+     "veredicto": "mismo",
+     "que_es": "traba limitadora de ventana corrediza, versión de acero inoxidable grande",
+     "variante": 2,
+     "unidades": 1
+    },
+    "674933631472": {
+     "veredicto": "variante",
+     "que_es": "traba de seguridad para ventana corrediza, acero inoxidable, con llave",
+     "variante": null,
+     "unidades": 1
+    },
+    "841002824317": {
+     "veredicto": "mismo",
+     "que_es": "traba limitadora de ventana corrediza, de aluminio o acero inoxidable ajustable",
+     "variante": 16,
+     "unidades": 1
+    },
+    "620087842593": {
+     "veredicto": "variante",
+     "que_es": "traba de seguridad para ventana corrediza, con llave",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg": {
+   "busqueda": "traba ventana corrediza ajustable seguridad",
+   "producto": "Traba de seguridad con llave para ventana corrediza (limitador de apertura que se fija en el riel), 3 mm, de metal, 1 unidad",
+   "titulo_ml": "Traba Para Ventana Corrediza 3mm Cierre Seguridad Llave",
+   "precio_ml": 7665,
+   "unidades_ml": 1,
+   "ofertas": {
+    "764427047872": {
+     "veredicto": "mismo",
+     "que_es": "Traba limitadora para ventana corrediza con llave, acero inoxidable o aluminio",
+     "variante": 9,
+     "unidades": 1
+    },
+    "659524329033": {
+     "veredicto": "mismo",
+     "que_es": "Traba limitadora para ventana corrediza con llave, de acero inoxidable (también hay variantes de aluminio y de hierro)",
+     "variante": 5,
+     "unidades": 1
+    },
+    "862653729311": {
+     "veredicto": "otro",
+     "que_es": "Jabonera de pared de aluminio",
+     "variante": null,
+     "unidades": 1
+    },
+    "891486219518": {
+     "veredicto": "otro",
+     "que_es": "Manija de puerta con cerradura",
+     "variante": null,
+     "unidades": 1
+    },
+    "617033572250": {
+     "veredicto": "mismo",
+     "que_es": "Traba limitadora para ventana corrediza con llave, de aluminio o acero inoxidable",
+     "variante": 7,
+     "unidades": 1
+    },
+    "836356860221": {
+     "veredicto": "otro",
+     "que_es": "Portarrollos o portapañuelos de pared",
+     "variante": null,
+     "unidades": 1
+    },
+    "742148610623": {
+     "veredicto": "otro",
+     "que_es": "Tapa para tapar agujeros de cerradura en puertas",
+     "variante": null,
+     "unidades": 1
+    },
+    "886906464930": {
+     "veredicto": "mismo",
+     "que_es": "Traba limitadora para ventana corrediza con llave, de acero inoxidable o aluminio",
+     "variante": 14,
+     "unidades": 1
+    },
+    "749592538164": {
+     "veredicto": "otro",
+     "que_es": "Cerradura de puerta de vidrio, o solo la lengüeta",
+     "variante": null,
+     "unidades": 1
+    },
+    "847933863342": {
+     "veredicto": "mismo",
+     "que_es": "Traba limitadora para ventana corrediza con llave, de acero inoxidable (también hay variantes de aluminio y de hierro)",
+     "variante": 13,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg": {
+   "busqueda": "tapa arranque desmalezadora facil reforzada",
+   "producto": "Tapa de arranque (arrancador retráctil de cuerda) para desmalezadora de 33/43/52cc, tipo 40-5/44-5, una unidad",
+   "titulo_ml": "Tapa De Arranque Gamma Elite Desmalezadora 33 43 52cc China",
+   "precio_ml": 8581,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1039483176641": {
+     "veredicto": "variante",
+     "que_es": "Arrancador manual para motor de 49cc (mini moto/cuatriciclo), no se sabe si es para desmalezadora",
+     "variante": null,
+     "unidades": 1
+    },
+    "791417428461": {
+     "veredicto": "mismo",
+     "que_es": "Arrancador de desmalezadora 40-5/44-5 (CG430/520), varias versiones",
+     "variante": 1,
+     "unidades": 1
+    },
+    "755386066810": {
+     "veredicto": "mismo",
+     "que_es": "Arrancadores de desmalezadora de varios modelos; incluye 40-5/44-5",
+     "variante": 6,
+     "unidades": 1
+    },
+    "919018240322": {
+     "veredicto": "mismo",
+     "que_es": "Arrancadores de desmalezadora de varios modelos; incluye 40-5",
+     "variante": 11,
+     "unidades": 1
+    },
+    "843036244200": {
+     "veredicto": "mismo",
+     "que_es": "Arrancadores de desmalezadora de varios modelos; incluye 40-5",
+     "variante": 9,
+     "unidades": 1
+    },
+    "962419324027": {
+     "veredicto": "mismo",
+     "que_es": "Arrancador de desmalezadora 40-5/44-5 reforzado",
+     "variante": 0,
+     "unidades": 1
+    },
+    "844840672524": {
+     "veredicto": "otro",
+     "que_es": "Arrancador para motor Kawasaki TJ53, con o sin plato; otro modelo",
+     "variante": null,
+     "unidades": 1
+    },
+    "586559598812": {
+     "veredicto": "mismo",
+     "que_es": "Arrancador de desmalezadora 40-5 en varias versiones",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1080845394930": {
+     "veredicto": "mismo",
+     "que_es": "Arrancador de desmalezadora 40-5/44-5 en varias versiones",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1042226709141": {
+     "veredicto": "otro",
+     "que_es": "Arrancador para desmalezadoras Fuxtec, modelo distinto",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg": {
+   "busqueda": "tapa arranque desmalezadora facil reforzada",
+   "producto": "Arranque de retroceso (tapa con polea y manija tipo T) para desmalezadora de 33/43/52cc, pieza de repuesto completa",
+   "titulo_ml": "Tapa Polea Arranque Tipo Moño Para Desmalezadora 33 43 52cc",
+   "precio_ml": 7999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "561871856500": {
+     "veredicto": "mismo",
+     "que_es": "Arranque de retroceso 40-5 para desmalezadora, modelo nuevo o viejo",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1043413898925": {
+     "veredicto": "mismo",
+     "que_es": "Arranque 40-5 fácil o doble resorte, con o sin copa de arranque",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1077585663747": {
+     "veredicto": "mismo",
+     "que_es": "Arranque de retroceso 43/49/52cc, opciones con 2 o 4 garras y con plato",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1061491817929": {
+     "veredicto": "mismo",
+     "que_es": "Arranque 40-5 para desmalezadora, varios tipos",
+     "variante": 1,
+     "unidades": 1
+    },
+    "835233836943": {
+     "veredicto": "variante",
+     "que_es": "Arranque para Kawasaki TH34, modelo específico de otra marca",
+     "variante": null,
+     "unidades": 1
+    },
+    "522222294065": {
+     "veredicto": "mismo",
+     "que_es": "Arranque de desmalezadora CG430/520/TL43/TL52 y sus partes sueltas",
+     "variante": 14,
+     "unidades": 1
+    },
+    "1008893666701": {
+     "veredicto": "mismo",
+     "que_es": "Arranque TL33/TL43/40-5/44-5 y piezas sueltas",
+     "variante": 2,
+     "unidades": 1
+    },
+    "691623830170": {
+     "veredicto": "mismo",
+     "que_es": "Arranque TL43/TL33 con variantes, kits con plato y manguera",
+     "variante": 6,
+     "unidades": 1
+    },
+    "599206662299": {
+     "veredicto": "mismo",
+     "que_es": "Arranque de retroceso para motor 33-49cc de 2 tiempos (moto, ATV, desmalezadora)",
+     "variante": 0,
+     "unidades": 1
+    },
+    "673908212708": {
+     "veredicto": "variante",
+     "que_es": "Arranque para Echo ES250/PB252, modelo específico de otra marca",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg": {
+   "busqueda": "mochila portabebé ergonómica con lumbar",
+   "producto": "Mochila porta bebé ergonómica 3 en 1 con asiento de cadera (hip seat) y bretes, hasta 20 kg",
+   "titulo_ml": "Mochila Porta Bebe SouthPort By Gadnic Ergonómica Hasta 20kg 3 En 1 Liviana",
+   "precio_ml": 57499,
+   "unidades_ml": 1,
+   "ofertas": {
+    "559192063567": {
+     "veredicto": "mismo",
+     "que_es": "Portabebé con asiento de cadera y bretes, multifunción",
+     "variante": 3,
+     "unidades": 1
+    },
+    "562192232161": {
+     "veredicto": "mismo",
+     "que_es": "Portabebé con asiento de cadera y bretes, multifunción",
+     "variante": 3,
+     "unidades": 1
+    },
+    "587191190465": {
+     "veredicto": "mismo",
+     "que_es": "Portabebé con asiento de cadera y bretes, desmontable, 6 combinaciones",
+     "variante": 4,
+     "unidades": 1
+    },
+    "837137924760": {
+     "veredicto": "mismo",
+     "que_es": "Portabebé con asiento de cadera y bretes, multifunción",
+     "variante": 0,
+     "unidades": 1
+    },
+    "579542319020": {
+     "veredicto": "mismo",
+     "que_es": "Portabebé con asiento de cadera y bretes, multifunción",
+     "variante": 4,
+     "unidades": 1
+    },
+    "631870339448": {
+     "veredicto": "mismo",
+     "que_es": "Portabebé con asiento de cadera, con o sin bretes, versión simple",
+     "variante": 0,
+     "unidades": 1
+    },
+    "910263793715": {
+     "veredicto": "mismo",
+     "que_es": "Portabebé con asiento de cadera y bretes, multifunción",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1036481853631": {
+     "veredicto": "mismo",
+     "que_es": "Portabebé con asiento de cadera y bretes, multifunción",
+     "variante": 0,
+     "unidades": 1
+    },
+    "910214785657": {
+     "veredicto": "mismo",
+     "que_es": "Portabebé con asiento de cadera y bretes, multifunción",
+     "variante": 0,
+     "unidades": 1
+    },
+    "616240689747": {
+     "veredicto": "mismo",
+     "que_es": "Portabebé con asiento de cadera y bretes, 6 combinaciones",
+     "variante": 0,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg": {
+   "busqueda": "mochila portabebé ergonómica con lumbar",
+   "producto": "Mochila portabebés ergonómica de 3 posiciones, reforzada, color negro (prestación principal: cargar un bebé)",
+   "titulo_ml": "Mochila Ergonómica Portabebes Love 3 Posiciones Reforzada 4008 Color Negro",
+   "precio_ml": 49139,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1007611146365": {
+     "veredicto": "otro",
+     "que_es": "bolsa térmica redonda para viandas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1042005766641": {
+     "veredicto": "otro",
+     "que_es": "bolso de hombro pequeño para niños",
+     "variante": null,
+     "unidades": 1
+    },
+    "1060896159354": {
+     "veredicto": "otro",
+     "que_es": "bolsa térmica redonda para viandas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1072050683071": {
+     "veredicto": "otro",
+     "que_es": "bolso cruzado con bolsillo para celular y botella",
+     "variante": null,
+     "unidades": 1
+    },
+    "1009386700352": {
+     "veredicto": "otro",
+     "que_es": "bolsa térmica cilíndrica para viandas",
+     "variante": null,
+     "unidades": 1
+    },
+    "858540701466": {
+     "veredicto": "otro",
+     "que_es": "bolsa térmica grande de picnic",
+     "variante": null,
+     "unidades": 1
+    },
+    "1080600695200": {
+     "veredicto": "otro",
+     "que_es": "bolsa térmica redonda para viandas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1066711556921": {
+     "veredicto": "otro",
+     "que_es": "bolsa térmica cilíndrica para viandas con correa",
+     "variante": null,
+     "unidades": 1
+    },
+    "943889092112": {
+     "veredicto": "otro",
+     "que_es": "bolsa térmica cuadrada para almuerzo",
+     "variante": null,
+     "unidades": 1
+    },
+    "1011148451679": {
+     "veredicto": "otro",
+     "que_es": "bolsa térmica redonda para viandas",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.3629
 }

@@ -1,0 +1,2048 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "costo_usd": 0,
+ "pedidos": 1,
+ "errores": [],
+ "busquedas": {
+  "soga para saltar ajustable acero": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_984841-MLA89649576333_082025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_989970-MLA100072320561_122025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "928371299978",
+     "titulo": "金属竞速钢丝跳绳跨境健身成人运动体育用品双轴承跳绳中学生训练",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01pa62CW2Afr4m7R7jk_!!2219812038231-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984841-MLA89649576333_082025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 7.5,
+     "precio_max_cny": 7.5,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 7.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "120g黑色",
+       "precio_cny": 7.5,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "120g银色",
+       "precio_cny": 7.5,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "120g粉色",
+       "precio_cny": 7.5,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "120g蓝色",
+       "precio_cny": 7.5,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "120g紫色",
+       "precio_cny": 7.5,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "120g深蓝色",
+       "precio_cny": 7.5,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "120g红色",
+       "precio_cny": 7.5,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "120g金色",
+       "precio_cny": 7.5,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "120g绿色",
+       "precio_cny": 7.5,
+       "peso_kg": 0.18,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.18,
+     "vendidos": 35394,
+     "recompra": 57,
+     "proveedor": "惠州市速跃运动用品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1024839242695",
+     "titulo": "李宁跳绳儿童小学用业中考体育考试比赛小学生竞速超轻钢丝绳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01RXbHlo1cki0HoqLEh_!!366183639.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984841-MLA89649576333_082025-F.jpg",
+     "parecido": 0.646,
+     "precio_cny": 30,
+     "precio_max_cny": 32,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 32
+      },
+      {
+       "desde": 12,
+       "precio_cny": 31
+      },
+      {
+       "desde": 24,
+       "precio_cny": 30
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "【专业竞速】红色",
+       "precio_cny": 32,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【专业竞速】黑橘色",
+       "precio_cny": 32,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【专业竞速】黑色",
+       "precio_cny": 32,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【专业竞速】蓝色",
+       "precio_cny": 32,
+       "peso_kg": 0.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 234,
+     "recompra": 34,
+     "proveedor": "四川动向未来体育用品有限公司",
+     "antiguedad": 2,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "922076470468",
+     "titulo": "铝合金手柄钢丝跳绳成人健身小学生体育中考比赛钢芯万向轴承跳绳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01uPUhU31LsBKOn83es_!!2219744581354-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984841-MLA89649576333_082025-F.jpg",
+     "parecido": 0.516,
+     "precio_cny": 9.49,
+     "precio_max_cny": 12.94,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 9.49
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "铝合金蓝色120克",
+       "precio_cny": 9.49,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金红色140克",
+       "precio_cny": 10.5,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金红色170克",
+       "precio_cny": 11,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金银色120克",
+       "precio_cny": 9.49,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金黑色170克",
+       "precio_cny": 11,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金红色120克",
+       "precio_cny": 9.49,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金黑色140克",
+       "precio_cny": 10.5,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金银色170克",
+       "precio_cny": 11,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金银色140克",
+       "precio_cny": 10.5,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金蓝色170克",
+       "precio_cny": 11,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金黑色120克",
+       "precio_cny": 9.49,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金蓝色140克",
+       "precio_cny": 10.5,
+       "peso_kg": 0.14,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.14,
+     "vendidos": 1821,
+     "recompra": 49,
+     "proveedor": "金华市铂凯体育用品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "821279767270",
+     "titulo": "儿童跳绳竞速健身跳绳学生中考训练跳绳健身运动跳绳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01gaOQyw2FtetwKN8IA_!!2216350868938-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984841-MLA89649576333_082025-F.jpg",
+     "parecido": 1.161,
+     "precio_cny": 0.8,
+     "precio_max_cny": 2.1,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "中国红【无印刷】【5.0mm磨砂绳子学生健身专用跳绳】",
+       "precio_cny": 2.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透明笔杆跳绳【学生健身专用跳绳】-黑色",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "曜石黑【无印刷】【5.0mm磨砂绳子学生健身专用跳绳】",
+       "precio_cny": 2.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透明笔杆跳绳【学生健身专用跳绳】-橙色",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄荷绿【无印刷】【5.0mm磨砂绳子学生健身专用跳绳】",
+       "precio_cny": 2.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透明笔杆跳绳【学生健身专用跳绳】-粉色",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "香芋紫【无印刷】【5.0mm磨砂绳子学生健身专用跳绳】",
+       "precio_cny": 2.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透明笔杆跳绳【学生健身专用跳绳】-蓝色",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透明笔杆跳绳【学生健身专用跳绳】-绿色",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "跳绳绳子-pvc绳子（可替换）颜色备注",
+       "precio_cny": 0.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "孔雀蓝【无印刷】【5.0mm磨砂绳子学生健身专用跳绳】",
+       "precio_cny": 2.1,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 234491,
+     "recompra": 52,
+     "proveedor": "义乌市极悦鸟体育科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "762255257376",
+     "titulo": "专业轴承跳绳防滑握把男健身器材运动女减肥铝合金轻便手柄儿童用",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ttiBpC1aSjQ77unfK_!!2217210193329-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984841-MLA89649576333_082025-F.jpg",
+     "parecido": 0.987,
+     "precio_cny": 14.6,
+     "precio_max_cny": 16.8,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 14.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "初恋粉(合金手柄/轴承设计/钢丝绳）负重条*2",
+       "precio_cny": 16.8,
+       "peso_kg": 0.999,
+       "vendidos": null
+      },
+      {
+       "nombre": "激情红(合金手柄/轴承设计/钢丝绳）负重条*2",
+       "precio_cny": 16.8,
+       "peso_kg": 0.999,
+       "vendidos": null
+      },
+      {
+       "nombre": "激情红(合金手柄/轴承设计/钢丝绳）",
+       "precio_cny": 14.6,
+       "peso_kg": 0.999,
+       "vendidos": null
+      },
+      {
+       "nombre": "初恋粉(合金手柄/轴承设计/钢丝绳）",
+       "precio_cny": 14.6,
+       "peso_kg": 0.999,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰河银(合金手柄/轴承设计/钢丝绳）",
+       "precio_cny": 14.6,
+       "peso_kg": 0.999,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰河银(合金手柄/轴承设计/钢丝绳)负重条*2",
+       "precio_cny": 16.8,
+       "peso_kg": 0.999,
+       "vendidos": null
+      },
+      {
+       "nombre": "炫酷黑(合金手柄/轴承设计/钢丝绳）",
+       "precio_cny": 14.6,
+       "peso_kg": 0.999,
+       "vendidos": null
+      },
+      {
+       "nombre": "炫酷黑(合金手柄/轴承设计/钢丝绳)负重条*2",
+       "precio_cny": 16.8,
+       "peso_kg": 0.999,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.999,
+     "vendidos": 6226,
+     "recompra": 44,
+     "proveedor": "宁波龙轩户外用品有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "531802015717",
+     "titulo": "批发十五色 PVC钢丝跳绳速度跳绳健身儿童3米长竞速跳绳中考跨境",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN010WPUmQ1IxGmI27LxZ_!!985350959-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984841-MLA89649576333_082025-F.jpg",
+     "parecido": 0.935,
+     "precio_cny": 2.75,
+     "precio_max_cny": 2.9,
+     "pedido_minimo": 2,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 2.9
+      },
+      {
+       "desde": 200,
+       "precio_cny": 2.85
+      },
+      {
+       "desde": 5000,
+       "precio_cny": 2.75
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蓝色",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "定制粉（量大可预订）",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "马卡龙（粉橙）",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "马卡龙（天蓝）",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯黑（黑头）",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "金色",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "马卡龙（湖绿）",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "马卡龙（嫩绿色）",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "马卡龙（淡紫）",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色",
+       "precio_cny": 2.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 495685,
+     "recompra": 79,
+     "proveedor": "瑞安市中阳汽车配件有限公司",
+     "antiguedad": 17,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "962662221571",
+     "titulo": "中考钢丝跳绳 运动健身竞速学生体育考试小学生比赛速度儿童跳绳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01eH0lSA29zGIfwXR0k_!!2219583048138-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984841-MLA89649576333_082025-F.jpg",
+     "parecido": 1.016,
+     "precio_cny": 2.4,
+     "precio_max_cny": 2.8,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.8
+      },
+      {
+       "desde": 100,
+       "precio_cny": 2.6
+      },
+      {
+       "desde": 5000,
+       "precio_cny": 2.4
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 2.8,
+       "peso_kg": 0.087,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色",
+       "precio_cny": 2.8,
+       "peso_kg": 0.087,
+       "vendidos": null
+      },
+      {
+       "nombre": "翠绿色",
+       "precio_cny": 2.8,
+       "peso_kg": 0.087,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色",
+       "precio_cny": 2.8,
+       "peso_kg": 0.087,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.087,
+     "vendidos": 7456,
+     "recompra": 55,
+     "proveedor": "临沂市兰山区乐阳文体用品厂(个体工商户)",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "959195156171",
+     "titulo": "铝合金金属钢丝跳绳万向轴承亚马逊专业速度体能锻炼训练健身跳绳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01kFdm7U1mxfiyBcN2y_!!2220362055021-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984841-MLA89649576333_082025-F.jpg",
+     "parecido": 0.516,
+     "precio_cny": 7.6,
+     "precio_max_cny": 9.2,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 7.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "银色140克铝合金钢丝跳绳",
+       "precio_cny": 8.6,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色170克铝合金钢丝跳绳",
+       "precio_cny": 9.2,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色120克铝合金钢丝跳绳",
+       "precio_cny": 7.6,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色140克铝合金钢丝跳绳",
+       "precio_cny": 8.6,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "金色140克铝合金钢丝跳绳",
+       "precio_cny": 8.6,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色170克铝合金钢丝跳绳",
+       "precio_cny": 9.2,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色140克铝合金钢丝跳绳",
+       "precio_cny": 8.6,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色170克铝合金钢丝跳绳",
+       "precio_cny": 9.2,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色120克铝合金钢丝跳绳",
+       "precio_cny": 7.6,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色120克铝合金钢丝跳绳",
+       "precio_cny": 7.6,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色120克铝合金钢丝跳绳",
+       "precio_cny": 7.6,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "金色120克铝合金钢丝跳绳",
+       "precio_cny": 7.6,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色140克铝合金钢丝跳绳",
+       "precio_cny": 8.6,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色140克铝合金钢丝跳绳",
+       "precio_cny": 8.6,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色170克铝合金钢丝跳绳",
+       "precio_cny": 9.2,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色120克铝合金钢丝跳绳",
+       "precio_cny": 7.6,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色170克铝合金钢丝跳绳",
+       "precio_cny": 9.2,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "金色170克铝合金钢丝跳绳",
+       "precio_cny": 9.2,
+       "peso_kg": 0.17,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.17,
+     "vendidos": 3680,
+     "recompra": 53,
+     "proveedor": "金华市徵米体育用品有限公司",
+     "antiguedad": 2,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1005246224255",
+     "titulo": "竞速钢丝跳绳双轴塑身成人健身男女运动燃脂竞速跳绳学生考试专用",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01NYJnFP1PuFf987EzS_!!2221363721900-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984841-MLA89649576333_082025-F.jpg",
+     "parecido": 0.443,
+     "precio_cny": 7.8,
+     "precio_max_cny": 9.4,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 7.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "170克银色铝合金钢丝跳绳",
+       "precio_cny": 9.4,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "120克银色铝合金钢丝跳绳",
+       "precio_cny": 7.8,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "140克黑色铝合金钢丝跳绳",
+       "precio_cny": 8.8,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "140克红色铝合金钢丝跳绳",
+       "precio_cny": 8.8,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "140克银色铝合金钢丝跳绳",
+       "precio_cny": 8.8,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "170克黑色铝合金钢丝跳绳",
+       "precio_cny": 9.4,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "170克绿色铝合金钢丝跳绳",
+       "precio_cny": 9.4,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "170克金色铝合金钢丝跳绳",
+       "precio_cny": 9.4,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "170克蓝色铝合金钢丝跳绳",
+       "precio_cny": 9.4,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "170克红色铝合金钢丝跳绳",
+       "precio_cny": 9.4,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "120克红色铝合金钢丝跳绳",
+       "precio_cny": 7.8,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "120克黑色铝合金钢丝跳绳",
+       "precio_cny": 7.8,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "120克绿色铝合金钢丝跳绳",
+       "precio_cny": 7.8,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "120克蓝色铝合金钢丝跳绳",
+       "precio_cny": 7.8,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "140克绿色铝合金钢丝跳绳",
+       "precio_cny": 8.8,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "140克金色铝合金钢丝跳绳",
+       "precio_cny": 8.8,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "120克金色铝合金钢丝跳绳",
+       "precio_cny": 7.8,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "140克蓝色铝合金钢丝跳绳",
+       "precio_cny": 8.8,
+       "peso_kg": 0.14,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.17,
+     "vendidos": 1151,
+     "recompra": 53,
+     "proveedor": "金华市轻驰体育用品有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "707385292160",
+     "titulo": "厂家直销铝合金属钢丝跳绳万向轴承专业速度体能锻炼训练健身运动",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01GNcdQQ1luApTguszO_!!2215620974878-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984841-MLA89649576333_082025-F.jpg",
+     "parecido": 0.564,
+     "precio_cny": 7.3,
+     "precio_max_cny": 9.3,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 7.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "细款外径14银色",
+       "precio_cny": 7.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粗款外径16银色",
+       "precio_cny": 8.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粗款外径18蓝色",
+       "precio_cny": 9.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径12银色",
+       "precio_cny": 7.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粗款外径18黑色",
+       "precio_cny": 9.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粗款外径18金色",
+       "precio_cny": 9.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粗款外径18银色",
+       "precio_cny": 9.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径14黑色",
+       "precio_cny": 7.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径12金色",
+       "precio_cny": 7.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粗款外径16黑色",
+       "precio_cny": 8.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径12黑色",
+       "precio_cny": 7.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粗款外径16金色",
+       "precio_cny": 8.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径14金色",
+       "precio_cny": 7.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径12红色",
+       "precio_cny": 7.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径12绿色",
+       "precio_cny": 7.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径14红色",
+       "precio_cny": 7.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径14绿色",
+       "precio_cny": 7.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粗款外径16蓝",
+       "precio_cny": 8.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "18紫色",
+       "precio_cny": 9.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "16紫色",
+       "precio_cny": 8.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径12紫色",
+       "precio_cny": 7.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径14紫色",
+       "precio_cny": 7.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粗款外径16红色",
+       "precio_cny": 8.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粗款外径16绿色",
+       "precio_cny": 8.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粗款外径18红色",
+       "precio_cny": 9.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径14蓝色",
+       "precio_cny": 7.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粗款外径18绿色",
+       "precio_cny": 9.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "细款外径12蓝色",
+       "precio_cny": 7.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 119939,
+     "recompra": 46,
+     "proveedor": "义乌博但体育用品有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "963950470632",
+     "titulo": "钢丝跳绳可调节负重小学生专用居家健身器材体育运动用品中考专用",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01QFeQSs1dTbEIGD3pp_!!2220465303737-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_989970-MLA100072320561_122025-F.jpg",
+     "parecido": 0.261,
+     "precio_cny": 2,
+     "precio_max_cny": 2,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蓝色-钢丝跳绳-总长3米",
+       "precio_cny": 2,
+       "peso_kg": 0.135,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色-钢丝跳绳-总长3米",
+       "precio_cny": 2,
+       "peso_kg": 0.135,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色-钢丝跳绳-总长3米",
+       "precio_cny": 2,
+       "peso_kg": 0.135,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色-钢丝跳绳-总长3米",
+       "precio_cny": 2,
+       "peso_kg": 0.135,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.135,
+     "vendidos": 81963,
+     "recompra": 55,
+     "proveedor": "浙江浦江聚月星电子商务有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "913183080218",
+     "titulo": "负重钢丝跳绳成人健身运动可调节长短轴承专业跳绳文体育用品批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01shrEIj1FLJG7Fd84S_!!2219488380470-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_989970-MLA100072320561_122025-F.jpg",
+     "parecido": 0.133,
+     "precio_cny": 2.1,
+     "precio_max_cny": 3.4,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "【蓝色款】3米长 无负重",
+       "precio_cny": 2.1,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色-负重款【包含160克负重铁棒】",
+       "precio_cny": 3.4,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "【红色款】3米长 无负重",
+       "precio_cny": 2.1,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "【绿色款】3米长 无负重",
+       "precio_cny": 2.1,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色-负重款【包含160克负重铁棒】",
+       "precio_cny": 3.4,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色-负重款【包含160克负重铁棒】",
+       "precio_cny": 3.4,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "【黑色款】3米长 无负重",
+       "precio_cny": 2.1,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色-负重款【包含160克负重铁棒】",
+       "precio_cny": 3.4,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 91738,
+     "recompra": 62,
+     "proveedor": "浦江县江筵贸易有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "673797706621",
+     "titulo": "亚马逊负重钢丝跳绳健身锻炼运动学生比赛轴承跳绳体育用品批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01b1xjU71SBJGc4AO75_!!2213823602208-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_989970-MLA100072320561_122025-F.jpg",
+     "parecido": 0.159,
+     "precio_cny": 1.5,
+     "precio_max_cny": 3.4,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "跳绳蓝色+铁棒负重160g",
+       "precio_cny": 3.4,
+       "peso_kg": 0.298,
+       "vendidos": null
+      },
+      {
+       "nombre": "钢丝跳绳蓝色",
+       "precio_cny": 2,
+       "peso_kg": 0.138,
+       "vendidos": null
+      },
+      {
+       "nombre": "钢丝跳绳红色",
+       "precio_cny": 2,
+       "peso_kg": 0.138,
+       "vendidos": null
+      },
+      {
+       "nombre": "钢丝跳绳黑色",
+       "precio_cny": 2,
+       "peso_kg": 0.138,
+       "vendidos": null
+      },
+      {
+       "nombre": "跳绳黑色+铁棒负重160g",
+       "precio_cny": 3.4,
+       "peso_kg": 0.298,
+       "vendidos": null
+      },
+      {
+       "nombre": "简易款跳绳（小学生使用）",
+       "precio_cny": 1.5,
+       "peso_kg": 0.057,
+       "vendidos": null
+      },
+      {
+       "nombre": "钢丝跳绳绿色",
+       "precio_cny": 2,
+       "peso_kg": 0.138,
+       "vendidos": null
+      },
+      {
+       "nombre": "跳绳红色+铁棒负重160g",
+       "precio_cny": 3.4,
+       "peso_kg": 0.298,
+       "vendidos": null
+      },
+      {
+       "nombre": "跳绳绿色+铁棒负重160g",
+       "precio_cny": 3.4,
+       "peso_kg": 0.298,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.298,
+     "vendidos": 347289,
+     "recompra": 56,
+     "proveedor": "义乌市旭益体育用品有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "980171725393",
+     "titulo": "钢丝跳绳批发健身运动有氧减脂训练跳绳中小学生中考竞速体育用品",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01KL9Guh1sPg2Fq6QXC_!!2215445895759-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_989970-MLA100072320561_122025-F.jpg",
+     "parecido": 0.319,
+     "precio_cny": 2,
+     "precio_max_cny": 3.5,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蓝+黑",
+       "precio_cny": 2,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "红黑+负重款80克*2",
+       "precio_cny": 3.5,
+       "peso_kg": 0.31,
+       "vendidos": null
+      },
+      {
+       "nombre": "红+黑",
+       "precio_cny": 2,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "金典黑",
+       "precio_cny": 2,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿+黑",
+       "precio_cny": 2,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝黑+负重款80克*2",
+       "precio_cny": 3.5,
+       "peso_kg": 0.31,
+       "vendidos": null
+      },
+      {
+       "nombre": "金典黑+负重80克*2",
+       "precio_cny": 3.5,
+       "peso_kg": 0.31,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿黑+负重款80克*2",
+       "precio_cny": 3.5,
+       "peso_kg": 0.31,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.31,
+     "vendidos": 28948,
+     "recompra": 50,
+     "proveedor": "义乌市莱吉体育用品有限公司",
+     "antiguedad": 4,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "771326248145",
+     "titulo": "钢丝跳绳现货批发健身负重训练跳绳中小学生中考竞速跳绳跨境货源",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN017gwLzL2FOW21mvK9n_!!2356558870-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_989970-MLA100072320561_122025-F.jpg",
+     "parecido": 0.159,
+     "precio_cny": 2.8,
+     "precio_max_cny": 4.2,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑绿 -不负重款（总长2.8米 可调节）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑蓝 -负重款（总长2.8米 可调节）",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "全黑 -负重款（总长2.8米 可调节）",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑红-负重款钢丝跳绳（总长2.8米 可调节）",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑蓝 -不负重款（总长2.8米 可调节）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑红-不负重款钢丝跳绳（总长2.8米 可调节）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "全黑-不负重款（总长2.8米 可调节）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑绿 -负重款（总长2.8米 可调节）",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 16807,
+     "recompra": 74,
+     "proveedor": "义乌市强锋文体用品厂",
+     "antiguedad": 12,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "731706729352",
+     "titulo": "中考专用比赛跳绳钢丝绳学生儿童亚马孙跨境爆款负重轴承pvc跳绳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01S5Og5k1FEtfik2fqz_!!2216015860456-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_989970-MLA100072320561_122025-F.jpg",
+     "parecido": 0.263,
+     "precio_cny": 1,
+     "precio_max_cny": 4.8,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "绿色/带负重/总重300克",
+       "precio_cny": 3.3,
+       "peso_kg": 0.169,
+       "vendidos": null
+      },
+      {
+       "nombre": "长款3.2米长钢丝跳绳/蓝色",
+       "precio_cny": 2.85,
+       "peso_kg": 0.154,
+       "vendidos": null
+      },
+      {
+       "nombre": "长款3.2米长钢丝跳绳/红色",
+       "precio_cny": 2.85,
+       "peso_kg": 0.149,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色/无负重/总长3米",
+       "precio_cny": 2.25,
+       "peso_kg": 0.147,
+       "vendidos": null
+      },
+      {
+       "nombre": "长款3.2米长钢丝跳绳/绿色",
+       "precio_cny": 2.85,
+       "peso_kg": 0.149,
+       "vendidos": null
+      },
+      {
+       "nombre": "长款3.2米/红色+负重/总重320克",
+       "precio_cny": 4.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色/无负重/总长3米",
+       "precio_cny": 2.25,
+       "peso_kg": 0.148,
+       "vendidos": null
+      },
+      {
+       "nombre": "长款3.2米/蓝色+负重/总重320克",
+       "precio_cny": 4.8,
+       "peso_kg": 0.169,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色/带负重/总重300克",
+       "precio_cny": 3.3,
+       "peso_kg": 0.169,
+       "vendidos": null
+      },
+      {
+       "nombre": "长款3.2米/黑色+负重/总重320克",
+       "precio_cny": 4.8,
+       "peso_kg": 0.169,
+       "vendidos": null
+      },
+      {
+       "nombre": "长款3.2米/绿色+负重/总重320克",
+       "precio_cny": 4.8,
+       "peso_kg": 0.169,
+       "vendidos": null
+      },
+      {
+       "nombre": "配件3米长-负重铁块260g 1对",
+       "precio_cny": 2,
+       "peso_kg": 0.257,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色/带负重/总重300克",
+       "precio_cny": 3.3,
+       "peso_kg": 0.169,
+       "vendidos": null
+      },
+      {
+       "nombre": "竞速笔杆跳绳/颜色随机不指定",
+       "precio_cny": 1,
+       "peso_kg": 0.169,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色/无负重/总长3米",
+       "precio_cny": 2.25,
+       "peso_kg": 0.145,
+       "vendidos": null
+      },
+      {
+       "nombre": "长款3.2米长钢丝跳绳/黑色",
+       "precio_cny": 2.85,
+       "peso_kg": 0.148,
+       "vendidos": null
+      },
+      {
+       "nombre": "配件2.8米长-负重铁块160g 1对",
+       "precio_cny": 1.3,
+       "peso_kg": 0.161,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色/无负重/总长3米",
+       "precio_cny": 2.25,
+       "peso_kg": 0.144,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色/带负重/总重300克",
+       "precio_cny": 3.3,
+       "peso_kg": 0.169,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.257,
+     "vendidos": 78064,
+     "recompra": 49,
+     "proveedor": "义乌市冷水坞电子商务有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "644226086844",
+     "titulo": "跨境有绳爆款负重钢丝跳绳加重跑步竞速健身训练中考轴承专业",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01zd3N8E1hEG4Hbm28Z_!!2209668864245-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_989970-MLA100072320561_122025-F.jpg",
+     "parecido": 0.266,
+     "precio_cny": 1.5,
+     "precio_max_cny": 4,
+     "pedido_minimo": 2,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 1.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑红+160负重块【总长3M】",
+       "precio_cny": 3.5,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色【总长3M】",
+       "precio_cny": 2.2,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑绿【总长3M】",
+       "precio_cny": 2.2,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑绿+160克负重块【总长3M】",
+       "precio_cny": 3.5,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑红【总长3M】",
+       "precio_cny": 2.2,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑蓝【总长3M】",
+       "precio_cny": 2.2,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "颜色随机+240克负重块",
+       "precio_cny": 3.7,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "【总长3.7米+160克负重块】颜色随机",
+       "precio_cny": 4,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色+160克负重块【总长3M】",
+       "precio_cny": 3.5,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "【总长3.7米】颜色随机",
+       "precio_cny": 3,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑蓝+160克负重块【总长3M】",
+       "precio_cny": 3.5,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "3.5米单绳体",
+       "precio_cny": 1.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.38,
+     "vendidos": 1624268,
+     "recompra": 58,
+     "proveedor": "袁州区跃淘淘体育用品厂",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "981474564753",
+     "titulo": "防摔负重钢丝跳绳健身锻炼运动学生比赛轴承跳绳体育用品工厂批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01T6eObh1Np5vaKFxdN_!!2213170901618-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_989970-MLA100072320561_122025-F.jpg",
+     "parecido": 0.28,
+     "precio_cny": 2.05,
+     "precio_max_cny": 3.5,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.05
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "钢丝绿黑色",
+       "precio_cny": 2.05,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "升级款红黑+负重160克",
+       "precio_cny": 3.5,
+       "peso_kg": 0.34,
+       "vendidos": null
+      },
+      {
+       "nombre": "钢丝蓝黑色",
+       "precio_cny": 2.05,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "钢丝红黑色",
+       "precio_cny": 2.05,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "钢丝经典黑色",
+       "precio_cny": 2.05,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "升级款蓝黑+负重160克",
+       "precio_cny": 3.5,
+       "peso_kg": 0.34,
+       "vendidos": null
+      },
+      {
+       "nombre": "升级款经典黑+负重160克",
+       "precio_cny": 3.5,
+       "peso_kg": 0.34,
+       "vendidos": null
+      },
+      {
+       "nombre": "升级款绿黑+负重160克",
+       "precio_cny": 3.5,
+       "peso_kg": 0.34,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.145,
+     "vendidos": 84610,
+     "recompra": 68,
+     "proveedor": "义乌市湘简日用品有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "863885234341",
+     "titulo": "2.8米【中考专用】学生款钢丝跳绳多款可选*1减脂防滑负重减脂",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01OJC6Ef1FEtZ8hi59o_!!2216015860456-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_989970-MLA100072320561_122025-F.jpg",
+     "parecido": 0.28,
+     "precio_cny": 4.51,
+     "precio_max_cny": 8.8,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.51
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑蓝【升级钢丝款】",
+       "precio_cny": 4.56,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "高级带负重 黑红【钢丝款】★",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "高级带负重 黑色【钢丝款】",
+       "precio_cny": 8.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "高级带负重 黑绿【钢丝款】",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯黑【升级钢丝款】",
+       "precio_cny": 4.51,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "高级带负重 黑蓝【钢丝款】",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑红 【升级钢丝款】",
+       "precio_cny": 4.51,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑绿【升级钢丝款】",
+       "precio_cny": 4.56,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.22,
+     "vendidos": 2009,
+     "recompra": 49,
+     "proveedor": "义乌市冷水坞电子商务有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "619551167736",
+     "titulo": "现货钢丝跳绳健身负重训练跳绳中小学生中考跳绳竞速运动器材批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/15972348978_663135547.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_989970-MLA100072320561_122025-F.jpg",
+     "parecido": 0.133,
+     "precio_cny": 0.85,
+     "precio_max_cny": 4.6,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.85
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑绿钢丝跳绳+ 240g负重块（总长3米 可调节）",
+       "precio_cny": 4.6,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑蓝钢丝跳绳+160g负重块（总长3米 可调节）",
+       "precio_cny": 3.84,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑绿钢丝跳绳+ 160g负重块（总长3米 可调节）",
+       "precio_cny": 4,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 钢丝跳绳（总长2.7米  适合一米七五以下身高）",
+       "precio_cny": 2.4,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑蓝 钢丝跳绳（加长3.5米绳）",
+       "precio_cny": 3.1,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑红钢丝跳绳+160g负重块（总长3米 可调节）",
+       "precio_cny": 3.84,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑绿 钢丝跳绳（加长3.5米绳）",
+       "precio_cny": 3.1,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑红 钢丝跳绳（总长3米 可调节）",
+       "precio_cny": 2.46,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "全黑色 钢丝跳绳（总长3米 可调节）",
+       "precio_cny": 2.55,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑红钢丝跳绳(3.5米绳）+160g负重块",
+       "precio_cny": 4.5,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑绿 钢丝跳绳（总长3米 可调节）",
+       "precio_cny": 2.46,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑蓝钢丝跳绳(3.5米绳）+160g负重块",
+       "precio_cny": 4.5,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑蓝 钢丝跳绳（总长3米 可调节）",
+       "precio_cny": 2.46,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "全黑色钢丝跳绳(3.5米绳）+160g负重块",
+       "precio_cny": 4.5,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "240克负重块一套",
+       "precio_cny": 2,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "160克负重块一套",
+       "precio_cny": 1.5,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑红 钢丝跳绳（总长2.7米  适合一米七五以下身高）",
+       "precio_cny": 2.4,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "全黑色钢丝跳绳+ 160g负重块（总长3米 可调节）",
+       "precio_cny": 3.84,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "全黑色 钢丝跳绳（加长3.5米绳）",
+       "precio_cny": 3.1,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑蓝 钢丝跳绳（总长2.7米  适合一米七五以下身高）",
+       "precio_cny": 2.4,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑绿钢丝跳绳(3.5米绳）+160g负重块",
+       "precio_cny": 4.5,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑蓝钢丝跳绳+240g负重块（总长3米 可调节）",
+       "precio_cny": 4.6,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "单条钢丝跳绳绳子4.3*2800mm",
+       "precio_cny": 0.85,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑红钢丝跳绳+240g负重块（总长3米 可调节）",
+       "precio_cny": 4.6,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑红 钢丝跳绳（加长3.5米绳）",
+       "precio_cny": 3.1,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑绿 钢丝跳绳（总长2.7米  适合一米七五以下身高）",
+       "precio_cny": 2.4,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "全黑色钢丝跳绳+ 240g负重块（总长3米 可调节）",
+       "precio_cny": 4.6,
+       "peso_kg": 0.32,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.32,
+     "vendidos": 1017021,
+     "recompra": 57,
+     "proveedor": "义乌市康耐斯科技有限公司",
+     "antiguedad": 12,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}

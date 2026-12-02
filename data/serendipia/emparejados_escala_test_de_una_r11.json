@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 282030,
+  "tokens_salida": 11889,
+  "usd": 0.6829,
+  "segundos": 70.6
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 10819,
-  "tokens_salida": 15230,
-  "usd": 0.0087,
-  "segundos": 61.3
  },
  "competidores": {
   "U001.P1": {
@@ -127,6 +127,283 @@
    "Pintorcito Con Mangas Babero Shurita Color Verde Green": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0087
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg": {
+   "busqueda": "collar gato porta airtag silicona",
+   "producto": "Collar elástico anti-ahorque para gatos con porta AirTag, negro, talle S",
+   "titulo_ml": "Collar Para Gatos Elastizado Anti Ahorque Con Porta Airtag Color Negro Elástico Tamaño del collar S",
+   "precio_ml": 14841,
+   "unidades_ml": 1,
+   "ofertas": {
+    "996710020577": {
+     "veredicto": "otro",
+     "que_es": "collar táctico para perros grandes, sin localizador",
+     "variante": null,
+     "unidades": 1
+    },
+    "896450547012": {
+     "veredicto": "variante",
+     "que_es": "collar para perros con porta AirTag, de talles S a XL",
+     "variante": null,
+     "unidades": 1
+    },
+    "1083896678689": {
+     "veredicto": "variante",
+     "que_es": "collar para perros con funda AirTag, serie Isla",
+     "variante": null,
+     "unidades": 1
+    },
+    "1071906080385": {
+     "veredicto": "otro",
+     "que_es": "cilindro de moxibustión (artículo no relacionado)",
+     "variante": null,
+     "unidades": 1
+    },
+    "807629184954": {
+     "veredicto": "otro",
+     "que_es": "correa para colgar botellas de agua",
+     "variante": null,
+     "unidades": 1
+    },
+    "658801805714": {
+     "veredicto": "variante",
+     "que_es": "collar para perros con funda AirTag, hebilla de plástico y talles XS a L",
+     "variante": null,
+     "unidades": 1
+    },
+    "1038133300929": {
+     "veredicto": "mismo",
+     "que_es": "collar elástico para gatos con porta AirTag, 20-30 cm",
+     "variante": 1,
+     "unidades": 1
+    },
+    "689036192020": {
+     "veredicto": "variante",
+     "que_es": "collar para perros con funda AirTag impermeable, talles XS a L",
+     "variante": null,
+     "unidades": 1
+    },
+    "853045373060": {
+     "veredicto": "variante",
+     "que_es": "collar de nailon para perros con porta AirTag, talles M a XL",
+     "variante": null,
+     "unidades": 1
+    },
+    "745632312248": {
+     "veredicto": "variante",
+     "que_es": "collar para perros con funda AirTag, sin localizador, y correas",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg": {
+   "busqueda": "babero manga larga impermeable ajustable",
+   "producto": "Babero tipo guardapolvo de manga larga, impermeable, con bolsillo recolector, para niños de 1 a 4 años",
+   "titulo_ml": "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años",
+   "precio_ml": 14999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "971157389153": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo de manga larga impermeable con bolsillo, varias tallas y estampas",
+     "variante": 13,
+     "unidades": 1
+    },
+    "959891163026": {
+     "veredicto": "variante",
+     "que_es": "Babero guardapolvo impermeable con bolsillo; hay versiones con manga y sin manga",
+     "variante": null,
+     "unidades": 1
+    },
+    "1085390114678": {
+     "veredicto": "variante",
+     "que_es": "Babero guardapolvo de manga larga impermeable con bolsillo plegable, estampas variadas",
+     "variante": null,
+     "unidades": 1
+    },
+    "972440672652": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo de manga larga impermeable con bolsillo, tallas y estampas variadas, algunos sets de dos piezas",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1002754533112": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo de manga larga impermeable con bolsillo, estampas infantiles",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1070561634339": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo de manga larga impermeable con bolsillo, estampas infantiles",
+     "variante": 0,
+     "unidades": 1
+    },
+    "968173087045": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo de manga larga impermeable con bolsillo, estampas infantiles",
+     "variante": 0,
+     "unidades": 1
+    },
+    "968670646919": {
+     "veredicto": "mismo",
+     "que_es": "Babero guardapolvo de manga larga impermeable con bolsillo y cierre oculto",
+     "variante": 5,
+     "unidades": 1
+    },
+    "970137847207": {
+     "veredicto": "variante",
+     "que_es": "Babero de silla alta tipo guardapolvo que cubre la mesa, talle único, con bolsa de almacenamiento",
+     "variante": null,
+     "unidades": 1
+    },
+    "1029792811096": {
+     "veredicto": "variante",
+     "que_es": "Babero guardapolvo sin mangas, estilo chaleco, de verano",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg": {
+   "busqueda": "soporte airtag collar gato silicona",
+   "producto": "Collar reflectivo para gatos con funda para AirTag y cascabel, regulable, negro; no incluye el localizador (la publicación dice 'para Airtag')",
+   "titulo_ml": "Collar Para Gatos Rastreable para Airtag y mototag Regulable Reflectivo Color Negro Liso",
+   "precio_ml": 10999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "675954547421": {
+     "veredicto": "mismo",
+     "que_es": "Collar para gato con funda Airtag y cascabel, reflectivo, sin localizador",
+     "variante": 4,
+     "unidades": 1
+    },
+    "857615383207": {
+     "veredicto": "mismo",
+     "que_es": "Collar para gato con funda Airtag y cascabel, reflectivo, sin localizador",
+     "variante": 3,
+     "unidades": 1
+    },
+    "869460916358": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectivo para gato con funda Airtag y cascabel, 22-34 cm",
+     "variante": 5,
+     "unidades": 1
+    },
+    "770396288671": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectivo para gato con funda Airtag",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1052822443868": {
+     "veredicto": "variante",
+     "que_es": "Collar reflectivo con funda de silicona de huella y localizador opcional",
+     "variante": null,
+     "unidades": 1
+    },
+    "948607188745": {
+     "veredicto": "variante",
+     "que_es": "Collar reflectivo con funda Airtag, con o sin localizador, y correas",
+     "variante": null,
+     "unidades": 1
+    },
+    "961956635003": {
+     "veredicto": "variante",
+     "que_es": "Set de collar para gato más localizador",
+     "variante": null,
+     "unidades": 1
+    },
+    "891416073177": {
+     "veredicto": "mismo",
+     "que_es": "Collar para gato con funda Airtag, sin localizador (también bolsas de embalaje)",
+     "variante": 2,
+     "unidades": 1
+    },
+    "974836449579": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectivo para gato con funda Airtag y cascabel, sin localizador",
+     "variante": 7,
+     "unidades": 1
+    },
+    "864134319738": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectivo para gato con funda Airtag",
+     "variante": 0,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg": {
+   "busqueda": "babero impermeable manga larga ajustable bebé",
+   "producto": "Babero de manga larga impermeable para bebé (estilo BLW, cubre el cuerpo y los brazos), talle ajustable; 1 unidad",
+   "titulo_ml": "Pintorcito Babero Impermeable Blw Manga Larga Ajustable",
+   "precio_ml": 18400,
+   "unidades_ml": 1,
+   "ofertas": {
+    "981117701061": {
+     "veredicto": "otro",
+     "que_es": "calzón de aprendizaje de algodón para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "771009607756": {
+     "veredicto": "mismo",
+     "que_es": "babero de manga larga impermeable para comer (bata antimanchas), con versión de babero sin mangas",
+     "variante": 0,
+     "unidades": 1
+    },
+    "747231497419": {
+     "veredicto": "otro",
+     "que_es": "body de algodón de manga larga para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "1016111807996": {
+     "veredicto": "mismo",
+     "que_es": "babero de manga larga impermeable para comer, de talle único, de marca (bibado)",
+     "variante": 0,
+     "unidades": 1
+    },
+    "670706943793": {
+     "veredicto": "otro",
+     "que_es": "saco de dormir para niños de bambú y algodón",
+     "variante": null,
+     "unidades": 1
+    },
+    "976763043195": {
+     "veredicto": "otro",
+     "que_es": "set de 2 bodies de algodón para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "989886182031": {
+     "veredicto": "otro",
+     "que_es": "campera acolchada para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "778124610528": {
+     "veredicto": "otro",
+     "que_es": "body de algodón de manga larga para bebé",
+     "variante": null,
+     "unidades": 1
+    },
+    "743973057037": {
+     "veredicto": "otro",
+     "que_es": "saco de dormir para niños con piernas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1088783462806": {
+     "veredicto": "otro",
+     "que_es": "saco de dormir acolchado para niños",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.6916
 }

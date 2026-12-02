@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
-  "tokens_entrada": 25931,
-  "tokens_salida": 1414,
-  "usd": 0.066,
-  "segundos": 8.8
+  "tokens_entrada": 55223,
+  "tokens_salida": 4963,
+  "usd": 0.1601,
+  "segundos": 32.2
  },
  "costo_competidores": {
-  "tokens_entrada": 8164,
-  "tokens_salida": 9282,
-  "usd": 0.0055,
-  "segundos": 36.1
+  "tokens_entrada": 0,
+  "tokens_salida": 0,
+  "usd": 0.0,
+  "segundos": 0
  },
  "competidores": {
   "U001.P1": {
@@ -247,7 +247,283 @@
      "unidades": 1
     }
    }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg": {
+   "busqueda": "cubre asiento auto impermeable perro",
+   "producto": "Funda protectora de asiento trasero de auto para mascotas, impermeable, tipo hamaca que cubre todo el asiento trasero con correas a los apoyacabezas",
+   "titulo_ml": "Funda Protectora Auto Camioneta Mascotas Perro Impermeable",
+   "precio_ml": 18399,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1050452411880": {
+     "veredicto": "mismo",
+     "que_es": "Cubre baúl/asiento trasero para mascotas, impermeable, varios tamaños",
+     "variante": 11,
+     "unidades": 1
+    },
+    "1080413759617": {
+     "veredicto": "variante",
+     "que_es": "Funda de asiento trasero para mascotas con doble cierre, impermeable, acolchada",
+     "variante": null,
+     "unidades": 1
+    },
+    "1041831347896": {
+     "veredicto": "variante",
+     "que_es": "Funda de asiento para mascotas, de asiento individual o trasero, varias versiones",
+     "variante": null,
+     "unidades": 1
+    },
+    "1043410986579": {
+     "veredicto": "variante",
+     "que_es": "Funda de asiento individual (delantero) para mascotas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1016116081557": {
+     "veredicto": "mismo",
+     "que_es": "Funda acolchada de asiento trasero para mascotas, varias versiones",
+     "variante": 0,
+     "unidades": 1
+    },
+    "973878939926": {
+     "veredicto": "variante",
+     "que_es": "Funda de asiento para mascotas, varias versiones (individual, doble, trasero)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1043852332584": {
+     "veredicto": "variante",
+     "que_es": "Funda de asiento para mascotas, individual o trasero con doble cierre",
+     "variante": null,
+     "unidades": 1
+    },
+    "902342710532": {
+     "veredicto": "otro",
+     "que_es": "Bozal para perros",
+     "variante": null,
+     "unidades": 1
+    },
+    "1035742933002": {
+     "veredicto": "mismo",
+     "que_es": "Funda de asiento trasero para mascotas con solapas laterales, cobertura total",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1036378015782": {
+     "veredicto": "otro",
+     "que_es": "Pelota de juguete para perros",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg": {
+   "busqueda": "cubre asiento auto mascotas impermeable",
+   "producto": "Funda cubre asiento trasero de auto para perros, impermeable, tipo hamaca, con ventana de malla, cierres laterales, bolsillos y base antideslizante",
+   "titulo_ml": "Funda Asiento Auto Cubre Tapizado Para Perros Mascotas Impermeable Premium Tipo Hamaca Con Ventana De Malla Transpirable Cierres Laterales Bolsillos Organizadores Y Base Antideslizante Universal",
+   "precio_ml": 48455,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1016116081557": {
+     "veredicto": "mismo",
+     "que_es": "Funda hamaca para asiento trasero de auto para mascotas, con variantes con malla",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1052806722178": {
+     "veredicto": "mismo",
+     "que_es": "Funda hamaca para asiento trasero para mascotas, con ventana de malla central",
+     "variante": 0,
+     "unidades": 1
+    },
+    "939672263139": {
+     "veredicto": "mismo",
+     "que_es": "Funda hamaca acolchada para asiento trasero para perros, con malla y bolsillo",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1033414018141": {
+     "veredicto": "mismo",
+     "que_es": "Funda hamaca para asiento trasero para mascotas, varios modelos (malla, bolsillos, también baúl y asiento delantero)",
+     "variante": 8,
+     "unidades": 1
+    },
+    "1085150564031": {
+     "veredicto": "mismo",
+     "que_es": "Funda hamaca para asiento trasero para mascotas, con variantes con malla y bolsillos",
+     "variante": 2,
+     "unidades": 1
+    },
+    "651072639216": {
+     "veredicto": "mismo",
+     "que_es": "Funda hamaca para asiento trasero para mascotas, muchos modelos con malla y bolsillos",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1029617547569": {
+     "veredicto": "mismo",
+     "que_es": "Funda hamaca para asiento trasero para mascotas, con modelos con malla y bolsillo",
+     "variante": 16,
+     "unidades": 1
+    },
+    "1036690661095": {
+     "veredicto": "mismo",
+     "que_es": "Funda hamaca para asiento trasero para mascotas, con malla y bolsillos",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1083129831362": {
+     "veredicto": "mismo",
+     "que_es": "Funda hamaca para asiento trasero para mascotas, con malla y bolsillo",
+     "variante": 16,
+     "unidades": 1
+    },
+    "1029266982547": {
+     "veredicto": "mismo",
+     "que_es": "Funda hamaca para asiento trasero para mascotas, con malla y bolsillo",
+     "variante": 15,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_695977-MLA100103233851_122025-F.jpg": {
+   "busqueda": "vaso silicona resina medidor",
+   "producto": "Vaso medidor de silicona de 100 ml para resina, con 4 pipetas (gotero) de 3 ml; kit de piezas distintas",
+   "titulo_ml": "Vaso Silicona Medidor Preparar Resina 100ml + 4 Pipetas 3ml",
+   "precio_ml": 7461,
+   "unidades_ml": 1,
+   "ofertas": {
+    "977340647033": {
+     "veredicto": "variante",
+     "que_es": "Vasos medidores de silicona en varios tamaños, sin pipetas",
+     "variante": null,
+     "unidades": 1
+    },
+    "651000943828": {
+     "veredicto": "variante",
+     "que_es": "Vaso medidor de silicona y accesorios sueltos para resina",
+     "variante": null,
+     "unidades": 1
+    },
+    "595204364289": {
+     "veredicto": "variante",
+     "que_es": "Herramientas sueltas para resina: vasos de 100 ml, goteros, etc.",
+     "variante": null,
+     "unidades": 1
+    },
+    "659625075458": {
+     "veredicto": "otro",
+     "que_es": "Vasos medidores de plástico PP con asa, transparentes",
+     "variante": null,
+     "unidades": 1
+    },
+    "1095654391761": {
+     "veredicto": "otro",
+     "que_es": "Vasos medidores de plástico graduados de laboratorio",
+     "variante": null,
+     "unidades": 1
+    },
+    "532048540506": {
+     "veredicto": "otro",
+     "que_es": "Vasos medidores de plástico PP con asa, de laboratorio",
+     "variante": null,
+     "unidades": 1
+    },
+    "748780044827": {
+     "veredicto": "variante",
+     "que_es": "Vasos medidores de silicona para resina, sin pipetas",
+     "variante": null,
+     "unidades": 1
+    },
+    "876900153867": {
+     "veredicto": "otro",
+     "que_es": "Vasos de plástico PP graduados de laboratorio",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046386449633": {
+     "veredicto": "variante",
+     "que_es": "Sets de herramientas para resina con vasos, palitos y goteros",
+     "variante": null,
+     "unidades": 1
+    },
+    "958901883728": {
+     "veredicto": "variante",
+     "que_es": "Vasos medidores de silicona para resina, varios tamaños, sin pipetas",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg": {
+   "busqueda": "vaso silicona resina medidor",
+   "producto": "Jarrito medidor de silicona de 100 ml con pico, reutilizable (no se pega), para resina epoxi; una unidad",
+   "titulo_ml": "Jarrito Medidor Para Resina Epoxi Chico 100 Ml No Se Pega",
+   "precio_ml": 3999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1009390101261": {
+     "veredicto": "mismo",
+     "que_es": "Vaso medidor de silicona de 100 ml para resina, varias presentaciones",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1015527736184": {
+     "veredicto": "variante",
+     "que_es": "Set de resina con vaso medidor, gotero, cucharas y accesorios; la foto muestra el vaso de 100 ml",
+     "variante": null,
+     "unidades": 1
+    },
+    "722249674017": {
+     "veredicto": "mismo",
+     "que_es": "Vaso medidor de silicona de 100 ml (6.5x7.5 cm)",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1076647687550": {
+     "veredicto": "otro",
+     "que_es": "Vasos medidores de plástico PP de laboratorio, rígidos, de varias capacidades",
+     "variante": null,
+     "unidades": 1
+    },
+    "744981019550": {
+     "veredicto": "mismo",
+     "que_es": "Vaso medidor de silicona de 100 ml, 21 g o 30 g, con o sin impresión",
+     "variante": 2,
+     "unidades": 1
+    },
+    "618476120953": {
+     "veredicto": "mismo",
+     "que_es": "Vaso medidor de silicona de 100 ml, en unidad, pack de 2 o de 4, y 750 ml",
+     "variante": 0,
+     "unidades": 1
+    },
+    "989249276589": {
+     "veredicto": "mismo",
+     "que_es": "Vaso medidor de silicona de 100 ml, de grado alimentario",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1040188137283": {
+     "veredicto": "otro",
+     "que_es": "Vasos de precipitados de plástico PP de laboratorio, rígidos",
+     "variante": null,
+     "unidades": 1
+    },
+    "727223936894": {
+     "veredicto": "mismo",
+     "que_es": "Vasos medidores de silicona de varias capacidades, con versión de 100 ml",
+     "variante": 0,
+     "unidades": 1
+    },
+    "806511654827": {
+     "veredicto": "otro",
+     "que_es": "Vasos de precipitados de plástico transparente de laboratorio",
+     "variante": null,
+     "unidades": 1
+    }
+   }
   }
  },
- "costo_acumulado_usd": 0.0715
+ "costo_acumulado_usd": 0.2316
 }
