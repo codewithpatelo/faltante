@@ -62,10 +62,9 @@ por la ganancia esperada del lote multiplicada por la probabilidad de superar es
 
 ## 4. Hipótesis y evaluación
 
-**Hipótesis** (prerregistrada en `data/evaluacion/test2/`): el workflow con herramientas descubre
+**Hipótesis** (prerregistrada en `data/evaluacion/test2/`): el workflow descubre
 más valor por peso invertido que el mismo modelo con un único prompt que recibe el objetivo, los
-mismos datos (535 mil tokens), el proceso descripto y el mismo formato de salida, pero sin
-herramientas. Las 142 búsquedas se partieron por hash en dev y test antes de leerlas; todo se iteró
+mismos datos (535 mil tokens), el proceso descripto y el mismo formato de salida. Las 142 búsquedas se partieron por hash en dev y test antes de leerlas; todo se iteró
 en dev. En test, el programa corrió 4 veces y el único prompt 11, con semillas derivadas del
 prerregistro (`harness/semillas.py`). Las hipótesis de ambos brazos pasan por el mismo embudo.
 
@@ -82,7 +81,7 @@ de superar el margen de referencia; se compara contra el costo de descubrirla.
 El programa dejó entre 3 y 9 hipótesis en cada corrida, siempre con valor positivo. El único prompt
 dejó 4 hipótesis en 11 corridas, 3 de ellas con valor esperado negativo, y 7 corridas sin ninguna.
 La diferencia de valor por peso es significativa (permutación unilateral, p = 0,0007, el mínimo
-posible con 4 contra 11 corridas). Sin herramientas, el modelo subestima el costo puesto entre 1,5
+posible con 4 contra 11 corridas). Con un único prompt, el modelo subestima el costo puesto entre 1,5
 y 2,3 veces; leer personas no mostró mejores candidatos que pedirlos de una vez, así que el valor
 está en la parte convergente. La validación humana está en curso.
 
