@@ -60,15 +60,10 @@ flowchart TD
 
 **Ejemplo real (dev, grupo S019, 73 personas de 18 búsquedas).** «Dueños de autos que hacen
 ellos mismos el mantenimiento que quieren que la pieza quede bien en su modelo a la primera pero
-lo que compran no coincide, trae piezas faltantes o no regula». El lienzo, en el formato de
-Strategyzer (mapa de valor a la izquierda, perfil del cliente a la derecha; cada ítem cita a
-quienes lo dijeron):
+lo que compran no coincide, trae piezas faltantes o no regula». Su lienzo de propuesta de valor, en el formato de
+Strategyzer (`scripts/lienzo_svg.py`; el de cada grupo está en el tablero):
 
-| Mapa de valor (lo propuesto) | Perfil del cliente (lo que dijeron) |
-|---|---|
-| **Producto.** Carburador universal con chicleres regulables y kit de juntas, orings y guías extra | **Trabajos.** Dejar el auto funcionando con una pieza equivalente a la original · que el motor y el carburador regulen bien |
-| **Aliviadores de dolores.** Chicleres regulables: corrige la mezcla sin cambiar de carburador · el kit trae las piezas que suelen faltar | **Dolores.** «El chicler que trae no regula» · al producto le faltan piezas (junta, regulador, guías) · lo que llega no es lo que esperaban |
-| **Creadores de ganancias.** Orings y juntas de más · cuerpo que no se traba como el de plástico | **Ganancias.** Que traiga piezas de más, como un oring extra · que funcione y el auto quede como nuevo · que no se trabe |
+![Lienzo de propuesta de valor del grupo S019, en el formato de Strategyzer](docs/lienzo_ejemplo.svg)
 
 Pasó los seis chequeos y salió como hipótesis: conviene importar 250 unidades.
 

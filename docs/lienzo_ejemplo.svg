@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222">
+<rect width="1200" height="600" fill="#fff"/>
+<text x="40" y="34" font-size="17" font-weight="700">Mapa de valor</text>
+<text x="1160" y="34" font-size="17" font-weight="700" text-anchor="end">Perfil del cliente</text>
+<rect x="40" y="60" width="500" height="500" fill="#fafafa" stroke="#222" stroke-width="2"/>
+<line x1="210" y1="60" x2="210" y2="560" stroke="#222" stroke-width="2"/>
+<line x1="210" y1="310" x2="540" y2="310" stroke="#222" stroke-width="2"/>
+<circle cx="900" cy="310" r="255" fill="#fafafa" stroke="#222" stroke-width="2"/>
+<line x1="645" y1="310" x2="900" y2="310" stroke="#222" stroke-width="2"/>
+<line x1="900" y1="310" x2="1046" y2="101" stroke="#222" stroke-width="2"/>
+<line x1="900" y1="310" x2="1046" y2="519" stroke="#222" stroke-width="2"/>
+<path d="M552 310 H630 M618 300 L632 310 L618 320" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M632 325 H554 M566 315 L552 325 L566 335" fill="none" stroke="#222" stroke-width="2" transform="translate(0,6)"/>
+<text x="52" y="86" font-weight="700" fill="#222">Productos y servicios</text>
+<text x="52" y="111">• Carburador universal</text>
+<text x="62" y="128">con chicleres</text>
+<text x="62" y="145">regulables y kit de</text>
+<text x="62" y="162">juntas, orings y</text>
+<text x="62" y="179">guías extra</text>
+<text x="222" y="86" font-weight="700" fill="#1a7f4b">Creadores de ganancias</text>
+<text x="222" y="111">• El cuerpo y el mecanismo están</text>
+<text x="232" y="128">pensados para no trabarse como los</text>
+<text x="232" y="145">de plástico, y el auto regula y</text>
+<text x="232" y="162">funciona parejo desde el primer</text>
+<text x="232" y="179">armado.</text>
+<text x="222" y="336" font-weight="700" fill="#b3261e">Aliviadores de dolores</text>
+<text x="222" y="361">• Los chicleres regulables permiten</text>
+<text x="232" y="378">corregir la mezcla sin cambiar de</text>
+<text x="232" y="395">carburador y el kit incluye</text>
+<text x="232" y="412">juntas, orings y guías de repuesto</text>
+<text x="232" y="429">para cubrir las piezas que suelen</text>
+<text x="232" y="446">faltar.</text>
+<text x="700" y="150" font-weight="700" fill="#1a7f4b">Ganancias</text>
+<text x="700" y="175">• Que la pieza sea de buena</text>
+<text x="710" y="192">calidad, con mejor material y</text>
+<text x="710" y="209">terminación que otras</text>
+<text x="700" y="231">• Que funcione y el auto quede</text>
+<text x="710" y="248">como nuevo o cambie para mejor</text>
+<text x="700" y="270">• Que traiga piezas de más, como</text>
+<text x="710" y="287">un oring extra</text>
+<text x="700" y="345" font-weight="700" fill="#b3261e">Dolores</text>
+<text x="700" y="370">• Al producto le faltan piezas</text>
+<text x="710" y="387">(la junta del tamizado, el</text>
+<text x="710" y="404">regulador, las guías de</text>
+<text x="710" y="421">plástico)</text>
+<text x="700" y="443">• Lo que llega no es lo que</text>
+<text x="710" y="460">esperaban o no entra en su</text>
+<text x="710" y="477">auto</text>
+<text x="700" y="499">• El chicler que trae no regula</text>
+<text x="985" y="230" font-weight="700" fill="#222">Trabajos del cliente</text>
+<text x="985" y="255">• Que el motor y el</text>
+<text x="995" y="272">carburador regulen y</text>
+<text x="995" y="289">funcionen bien</text>
+<text x="985" y="311">• Dejar el auto</text>
+<text x="995" y="328">funcionando</text>
+<text x="995" y="345">reemplazando la pieza</text>
+<text x="995" y="362">gastada o rota por</text>
+<text x="995" y="379">una equivalente a la</text>
+<text x="995" y="396">original</text>
+<text x="600" y="590" text-anchor="middle" font-size="12" fill="#555">S019.P2 · 73 personas de 18 búsquedas · formato: Value Proposition Canvas (Strategyzer; Osterwalder et al., 2014)</text>
+</svg>
