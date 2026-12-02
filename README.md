@@ -9,6 +9,29 @@ TP de IA Agéntica, Maestría en Explotación de Datos (UBA), 2026. Grupo 3.
 
 ## El proceso
 
+La regla de fondo: **el modelo que propone nunca es el que evalúa.** DeepSeek propone; Claude
+juzga qué compite y qué oferta es el mismo producto; las cuentas las hace el código.
+
+```mermaid
+flowchart TD
+    V["🗣️ Votos con las manos<br/>opiniones y preguntas"] --> A
+    P["👣 Votos con los pies<br/>+N vendidos, qué se elige y qué se deja pasar"] --> D
+    P --> C2
+    subgraph abrir["💡 Divergente: abrir (DeepSeek)"]
+        A["1 Personas<br/>cada texto, con cita verificada"] --> G["2 Grupos identificables<br/>(sin LLM: Ward, cruzan búsquedas)"] --> L["3 Lienzo de propuesta de valor<br/>trabajos, dolores, ganancias"] --> D["4 Productos sustitutos<br/>alivian dolores, crean ganancias"]
+    end
+    subgraph matar["🔪 Convergente: supuestos fatales, de barato a caro"]
+        C1{"1 ¿Se puede traer?<br/>juez de restricciones"} --> C2{"2 ¿Se paga por el problema?<br/>ventas de los líderes"}
+        C2 --> C3{"3 ¿Hay lugar?<br/>HHI y reseñas; Claude Haiku dice qué compite"}
+        C3 --> C4{"4 ¿Está en 1688?<br/>búsqueda por imagen (Apify);<br/>Claude Sonnet con visión"}
+        C4 --> C5{"5 ¿Cubre el pedido mínimo?<br/>escalones del proveedor"}
+        C5 --> C6{"6 ¿Deja plata?<br/>costo puesto, dólar y yuan de API"}
+    end
+    D --> C1
+    C6 --> OK["✅ Hipótesis «Conviene importar…» en pesos,<br/>rankeadas por ganancia esperada × probabilidad"]
+    C1 & C2 & C3 & C4 & C5 & C6 -.-> X["❌ descartado, con chequeo y motivo"]
+```
+
 **Divergente: del dato al conjunto de productos** (`harness/personas.py`, `harness/emprender.py`)
 
 1. **Personas.** Un LLM lee cada opinión y cada pregunta (votos con las manos) y anota quién

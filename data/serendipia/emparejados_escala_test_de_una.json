@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 114514,
+  "tokens_salida": 5918,
+  "usd": 0.2882,
+  "segundos": 36.7
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 18047,
-  "tokens_salida": 22540,
-  "usd": 0.0131,
-  "segundos": 92.1
  },
  "competidores": {
   "U001.P1": {
@@ -179,5 +179,558 @@
    "Bolsa Red Organizador Juguetes De Baño Infantil": null
   }
  },
- "fotos": {}
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg": {
+   "busqueda": "collar gato porta airtag",
+   "producto": "Collar elástico anti-ahorque para gatos con porta AirTag (el AirTag no se incluye), color negro, talle S",
+   "titulo_ml": "Collar Para Gatos Elastizado Anti Ahorque Con Porta Airtag Color Negro Elástico Tamaño del collar S",
+   "precio_ml": 14841,
+   "unidades_ml": 1,
+   "ofertas": {
+    "996710020577": {
+     "veredicto": "otro",
+     "que_es": "collar táctico para perros grandes con porta AirTag, talles M a XL",
+     "variante": null,
+     "unidades": 1
+    },
+    "1038133300929": {
+     "veredicto": "mismo",
+     "que_es": "collar elástico para gatos con porta AirTag, 20-30cm, varios colores",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1082152741080": {
+     "veredicto": "mismo",
+     "que_es": "collar para gatos con funda de silicona para AirTag, ajustable 24-35cm",
+     "variante": 8,
+     "unidades": 1
+    },
+    "896450547012": {
+     "veredicto": "variante",
+     "que_es": "collar para perros con porta AirTag, talles S a XL",
+     "variante": null,
+     "unidades": 1
+    },
+    "840277387525": {
+     "veredicto": "variante",
+     "que_es": "collar de nylon acolchado para perros con porta AirTag, talles S a XL",
+     "variante": null,
+     "unidades": 1
+    },
+    "658801805714": {
+     "veredicto": "variante",
+     "que_es": "collar para perros con porta AirTag, talles XS a L",
+     "variante": null,
+     "unidades": 1
+    },
+    "853045373060": {
+     "veredicto": "variante",
+     "que_es": "collar de nylon para perros con porta AirTag, talles M a XL",
+     "variante": null,
+     "unidades": 1
+    },
+    "1081981987049": {
+     "veredicto": "variante",
+     "que_es": "collar reflectante para perros con porta AirTag, talles S a XXL",
+     "variante": null,
+     "unidades": 1
+    },
+    "745632312248": {
+     "veredicto": "variante",
+     "que_es": "collar reflectante para perros con porta AirTag, talles XS a L",
+     "variante": null,
+     "unidades": 1
+    },
+    "999526505258": {
+     "veredicto": "otro",
+     "que_es": "collar táctico para perros grandes con porta AirTag, talles M a XL",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg": {
+   "busqueda": "collar gato porta airtag",
+   "producto": "Collar reflectante para gato con funda/porta AirTag (sin tracker incluido; la publicación muestra solo el collar con la funda)",
+   "titulo_ml": "Collar Reflactante Para Gato Con Porta Airtag",
+   "precio_ml": 13480,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1052822443868": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectante para gato con funda de silicona; se vende con o sin localizador",
+     "variante": 5,
+     "unidades": 1
+    },
+    "854767973922": {
+     "veredicto": "mismo",
+     "que_es": "Collar de gato con huellas, reflectante, con funda AirTag y campanilla; también la funda sola",
+     "variante": 3,
+     "unidades": 1
+    },
+    "675954547421": {
+     "veredicto": "mismo",
+     "que_es": "Collar de gato con porta AirTag reflectante y campanilla, sin localizador; también localizadores sueltos",
+     "variante": 4,
+     "unidades": 1
+    },
+    "857615383207": {
+     "veredicto": "mismo",
+     "que_es": "Collar de gato con porta AirTag de cuero sintético, reflectante, con campanilla",
+     "variante": 3,
+     "unidades": 1
+    },
+    "669461007315": {
+     "veredicto": "mismo",
+     "que_es": "Collar de nailon cuadriculado para gato con porta AirTag y campanilla; también fundas sueltas",
+     "variante": 10,
+     "unidades": 1
+    },
+    "669386865275": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectante ajustable para gato con funda de silicona AirTag y campanilla; también fundas sueltas",
+     "variante": 27,
+     "unidades": 1
+    },
+    "891416073177": {
+     "veredicto": "mismo",
+     "que_es": "Collar de gato con funda AirTag, reflectante, con campanilla; la foto muestra el collar con colgante de pez",
+     "variante": 2,
+     "unidades": 1
+    },
+    "853764565188": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectante ajustable para gato con funda de silicona AirTag y campanilla",
+     "variante": 4,
+     "unidades": 1
+    },
+    "1013170460055": {
+     "veredicto": "otro",
+     "que_es": "Localizador Bluetooth tipo AirTag con accesorios varios (llaveros, bicicleta, collares); no es principalmente el collar",
+     "variante": null,
+     "unidades": 1
+    },
+    "995523596053": {
+     "veredicto": "mismo",
+     "que_es": "Collar de gato con banda reflectante, funda de silicona AirTag y espina de pez",
+     "variante": 3,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg": {
+   "busqueda": "kit bandas elasticas resistencia entrenamiento",
+   "producto": "Kit de 5 bandas elásticas de resistencia (loop) de distintos niveles, con bolsa de transporte; prestación: 5 bandas de resistencia diferentes",
+   "titulo_ml": "Kit x5 Bandas Elasticas Gadnic Fitness Isométricas Niveles De Resistencia Fuerza Movilidad Elongación Rehabilitación",
+   "precio_ml": 10057,
+   "unidades_ml": 1,
+   "ofertas": {
+    "870387817097": {
+     "veredicto": "otro",
+     "que_es": "bolsa de terciopelo para power bank y auriculares",
+     "variante": null,
+     "unidades": 1
+    },
+    "1034631360807": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela antipolvo para carteras con logo de marca",
+     "variante": null,
+     "unidades": 1
+    },
+    "1045422414775": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela con cordón antipolvo para bolsos y zapatos",
+     "variante": null,
+     "unidades": 1
+    },
+    "757463636910": {
+     "veredicto": "otro",
+     "que_es": "bolsa de almacenamiento para ancla de barco",
+     "variante": null,
+     "unidades": 1
+    },
+    "773617494088": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela no tejida con cordón personalizable",
+     "variante": null,
+     "unidades": 1
+    },
+    "1025266733443": {
+     "veredicto": "otro",
+     "que_es": "bolsa impermeable de tela Oxford con cordón",
+     "variante": null,
+     "unidades": 1
+    },
+    "851184020254": {
+     "veredicto": "otro",
+     "que_es": "mochila de cordón de tela Oxford para deporte",
+     "variante": null,
+     "unidades": 1
+    },
+    "958633506863": {
+     "veredicto": "otro",
+     "que_es": "bolsita de satén para joyas y pelucas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046984594454": {
+     "veredicto": "otro",
+     "que_es": "bolsa de terciopelo para power bank y auriculares",
+     "variante": null,
+     "unidades": 1
+    },
+    "776658517127": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela con cordón para joyas y regalos, con logo",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg": {
+   "busqueda": "kit bandas elasticas resistencia entrenamiento",
+   "producto": "Kit de 5 bandas elásticas de resistencia (power bands) de distintas resistencias y colores (amarillo, rojo, verde, violeta, negro), para entrenamiento",
+   "titulo_ml": "Kit X5 Bandas Elasticas Resistencia Entrenamiento Gym Alpina",
+   "precio_ml": 32753,
+   "unidades_ml": 1,
+   "ofertas": {
+    "810896356013": {
+     "veredicto": "variante",
+     "que_es": "Bandas elásticas de resistencia sueltas, se elige color y resistencia, sin opción de kit",
+     "variante": null,
+     "unidades": 1
+    },
+    "639674117864": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia 2080mm vendidas por unidad, más accesorios de anclaje a la puerta",
+     "variante": null,
+     "unidades": 1
+    },
+    "1053796682458": {
+     "veredicto": "mismo",
+     "que_es": "Bandas de resistencia, sueltas o en sets; hay un set de 5 bandas amarilla+roja+negra+violeta+verde",
+     "variante": 6,
+     "unidades": 1
+    },
+    "651798850638": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia de látex vendidas por unidad, más accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "734850080643": {
+     "veredicto": "mismo",
+     "que_es": "Bandas de resistencia, sueltas o en sets; hay un set de 5 bandas amarilla+roja+negra+violeta+verde",
+     "variante": 18,
+     "unidades": 1
+    },
+    "1063200600835": {
+     "veredicto": "mismo",
+     "que_es": "Bandas de resistencia TPE, sueltas o en sets; hay un set de 5 bandas amarillo, rojo, negro, violeta y verde",
+     "variante": 21,
+     "unidades": 1
+    },
+    "935101167009": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia TPE vendidas por unidad, más accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "643809711953": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia vendidas por unidad, más anchas y de otro precio",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046246615168": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia vendidas por unidad, se elige color y resistencia",
+     "variante": null,
+     "unidades": 1
+    },
+    "43398880972": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia de TPE o látex vendidas por unidad, más una bolsa",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg": {
+   "busqueda": "pintorcito babero manga larga impermeable",
+   "producto": "Babero de manga larga impermeable con bolsillo (pintorcito) para bebé/niño, estampado flamencos, talle único",
+   "titulo_ml": "Pintorcito Babero Manga Larga Impermeable",
+   "precio_ml": 8720,
+   "unidades_ml": 1,
+   "ofertas": {
+    "569685523999": {
+     "veredicto": "mismo",
+     "que_es": "Babero/delantal impermeable manga larga con bolsillo, flamencos disponibles",
+     "variante": 1,
+     "unidades": 1
+    },
+    "845768815960": {
+     "veredicto": "mismo",
+     "que_es": "Babero/delantal impermeable manga larga con bolsillo, flamencos disponibles",
+     "variante": 7,
+     "unidades": 1
+    },
+    "961078075853": {
+     "veredicto": "mismo",
+     "que_es": "Babero impermeable manga larga para bebé, estampados de animales (sin flamenco)",
+     "variante": null,
+     "unidades": 1
+    },
+    "868104146718": {
+     "veredicto": "mismo",
+     "que_es": "Babero/delantal impermeable manga larga con bolsillo, flamencos disponibles",
+     "variante": 6,
+     "unidades": 1
+    },
+    "961075583751": {
+     "veredicto": "mismo",
+     "que_es": "Babero/delantal impermeable manga larga con bolsillo, flamencos disponibles",
+     "variante": 2,
+     "unidades": 1
+    },
+    "868893326683": {
+     "veredicto": "mismo",
+     "que_es": "Babero/delantal impermeable manga larga con bolsillo, flamencos disponibles",
+     "variante": 5,
+     "unidades": 1
+    },
+    "969933513496": {
+     "veredicto": "variante",
+     "que_es": "Babero impermeable manga larga o sin manga, estilo danés, otro material/diseño",
+     "variante": null,
+     "unidades": 1
+    },
+    "969982520623": {
+     "veredicto": "mismo",
+     "que_es": "Babero impermeable manga larga fino para jardín de infantes, con bolsillo",
+     "variante": null,
+     "unidades": 1
+    },
+    "584337796321": {
+     "veredicto": "mismo",
+     "que_es": "Babero/delantal impermeable manga larga de poliéster, varios estampados",
+     "variante": 34,
+     "unidades": 1
+    },
+    "856037112640": {
+     "veredicto": "variante",
+     "que_es": "Babero manga larga con bolsillo grande y cuello, versión más completa",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg": {
+   "busqueda": "pintorcito babero manga larga impermeable",
+   "producto": "Babero tipo camisa (delantal) de manga larga, impermeable, con bolsillo, para niños de 1 a 4 años; 1 unidad",
+   "titulo_ml": "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años",
+   "precio_ml": 14999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "959891163026": {
+     "veredicto": "mismo",
+     "que_es": "Babero camisa impermeable; la foto es el mismo modelo, pero hay versiones con y sin mangas",
+     "variante": 0,
+     "unidades": 1
+    },
+    "971157389153": {
+     "veredicto": "mismo",
+     "que_es": "Babero camisa de manga larga impermeable con bolsillo, estampado de zanahorias",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1070561634339": {
+     "veredicto": "mismo",
+     "que_es": "Babero camisa de manga larga impermeable con bolsillo",
+     "variante": 5,
+     "unidades": 1
+    },
+    "1085390114678": {
+     "veredicto": "mismo",
+     "que_es": "Babero camisa de manga larga impermeable, modelo de cuatro estaciones con bolsillo plegable",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1029792811096": {
+     "veredicto": "variante",
+     "que_es": "Babero camisa sin mangas, de verano",
+     "variante": null,
+     "unidades": 1
+    },
+    "970137847207": {
+     "veredicto": "variante",
+     "que_es": "Cobertor de silla alta que cubre la mesa, de una pieza",
+     "variante": null,
+     "unidades": 1
+    },
+    "1002754533112": {
+     "veredicto": "mismo",
+     "que_es": "Babero camisa de manga larga impermeable con bolsillo",
+     "variante": 2,
+     "unidades": 1
+    },
+    "972440672652": {
+     "veredicto": "mismo",
+     "que_es": "Babero camisa de manga larga impermeable con bolsillo, estampado de zanahorias",
+     "variante": 13,
+     "unidades": 1
+    },
+    "1073789830641": {
+     "veredicto": "mismo",
+     "que_es": "Babero camisa de manga larga impermeable con bolsillo",
+     "variante": 0,
+     "unidades": 1
+    },
+    "969977428719": {
+     "veredicto": "mismo",
+     "que_es": "Babero camisa de manga larga impermeable con bolsillo",
+     "variante": 0,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_869296-MLA82393695577_022025-F.jpg": {
+   "busqueda": "vinilo simil marmol mesada cocina",
+   "producto": "Vinilo autoadhesivo de PVC símil mármol en rollo de 60 cm x 2 m",
+   "titulo_ml": "Vinilo Autoadhesivo Pvc Símil Mármol 60cm X 2m Rollo",
+   "precio_ml": 11094,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1038727499708": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo para pared y cocina, en rollos de 60 cm de ancho",
+     "variante": 8,
+     "unidades": 1
+    },
+    "744631117023": {
+     "veredicto": "variante",
+     "que_es": "Film para cocina antigrasa, electrostático o con adhesivo, en varios tamaños",
+     "variante": null,
+     "unidades": 1
+    },
+    "994214044208": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo símil mármol antigrasa, 60 cm de ancho",
+     "variante": 2,
+     "unidades": 1
+    },
+    "953166593739": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo símil mármol, 60 cm de ancho",
+     "variante": 10,
+     "unidades": 1
+    },
+    "1091295252415": {
+     "veredicto": "variante",
+     "que_es": "Vinilo autoadhesivo símil mármol con base de aluminio, varios anchos",
+     "variante": null,
+     "unidades": 1
+    },
+    "1011300504487": {
+     "veredicto": "variante",
+     "que_es": "Vinilo autoadhesivo símil mármol con base de aluminio opaca, varios anchos",
+     "variante": null,
+     "unidades": 1
+    },
+    "1062122336344": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo de aluminio para cocina, 60 cm de ancho",
+     "variante": 2,
+     "unidades": 1
+    },
+    "975925647536": {
+     "veredicto": "variante",
+     "que_es": "Vinilo autoadhesivo para cocina, con adhesivo o electrostático",
+     "variante": null,
+     "unidades": 1
+    },
+    "693593416788": {
+     "veredicto": "variante",
+     "que_es": "Vinilo símil mármol extragrueso con base de aluminio",
+     "variante": null,
+     "unidades": 1
+    },
+    "963038251517": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo símil cerámica para pared, 60 cm de ancho",
+     "variante": 21,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_721976-MLA101900428405_122025-F.jpg": {
+   "busqueda": "vinilo simil marmol mesada cocina",
+   "producto": "Vinilo autoadhesivo de PVC símil mármol en rollo de 60cm de ancho x 10m de largo",
+   "titulo_ml": "Vinilo Autoadhesivo Pvc Símil Mármol 60cm X 10m Rollo",
+   "precio_ml": 28294,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1053756932308": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo símil mármol para cocina, 60cm de ancho, rollos de 1 a 10 m",
+     "variante": 23,
+     "unidades": 1
+    },
+    "838739544035": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo símil mármol, 60cm de ancho, rollos de 1 a 10 m",
+     "variante": 19,
+     "unidades": 1
+    },
+    "1049136031637": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo de aluminio antigrasa para cocina, 60cm de ancho, 1 a 10 m",
+     "variante": 10,
+     "unidades": 1
+    },
+    "648608584865": {
+     "veredicto": "variante",
+     "que_es": "Vinilo autoadhesivo símil mármol, varios anchos, rollos de 1 m (precio por metro)",
+     "variante": null,
+     "unidades": 1
+    },
+    "897662456970": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo de aluminio antigrasa, 60cm de ancho, 1 a 10 m",
+     "variante": 1,
+     "unidades": 1
+    },
+    "858256976437": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo símil mármol para cocina, 60cm de ancho, 1 a 20 m (también hay versión electrostática y transparente)",
+     "variante": 3,
+     "unidades": 1
+    },
+    "855275393263": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo símil mármol para cocina, 60cm de ancho, rollos de 1 a 10 m",
+     "variante": 39,
+     "unidades": 1
+    },
+    "647379217034": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo símil mármol extragrueso, varios anchos y largos",
+     "variante": 10,
+     "unidades": 1
+    },
+    "1056848331420": {
+     "veredicto": "mismo",
+     "que_es": "Vinilo autoadhesivo símil mármol extragrueso, varios anchos y largos",
+     "variante": 30,
+     "unidades": 1
+    },
+    "779138795215": {
+     "veredicto": "otro",
+     "que_es": "Papel de fibra para envolver flores, hojas sueltas",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  }
+ }
 }
