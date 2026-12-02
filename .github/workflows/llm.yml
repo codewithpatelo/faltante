@@ -12,6 +12,9 @@ on:
       tarea:
         description: "guardar (sube a la rama resultados-<id> el archivo de la corrida ARCHIVOS), serendipia (todo el programa), directo (baseline B3, zero-shot de generación), de_una (baseline B4, one-shot de punta a punta) o equivalencias (juzga, para las propuestas guardadas en ARCHIVOS, qué publicaciones son equivalentes)"
         default: "serendipia"
+      juez:
+        description: "Modelo de los jueces (C1 dolor, C4 equivalencias), de otro proveedor que el que propone, p. ej. claude-sonnet-5-5 (necesita el secreto ANTHROPIC_API_KEY). Vacío: juzga el mismo DeepSeek"
+        default: ""
       archivos:
         description: "Para equivalencias: las salidas de la divergencia a juzgar (glob)"
         default: "data/serendipia/divergente_escala_dev_api.json"
@@ -50,21 +53,29 @@ jobs:
         if: inputs.tarea == 'equivalencias'
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODELO_JUEZ: ${{ inputs.juez }}
         run: python -m harness.equivalencias ${{ inputs.archivos }}
       - name: Baseline B3 (zero-shot de generación)
         if: inputs.tarea == 'directo'
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODELO_JUEZ: ${{ inputs.juez }}
         run: python -m harness.directo ${{ inputs.particion }} B3
       - name: Volver a juzgar la prueba de los jueces (prompt viejo y nuevo)
         if: inputs.tarea == 'prueba_jueces'
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODELO_JUEZ: ${{ inputs.juez }}
         run: python data/evaluacion/humano/prueba_jueces.py rejuzgar
       - name: Baseline B4 (one-shot de punta a punta)
         if: inputs.tarea == 'de_una'
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODELO_JUEZ: ${{ inputs.juez }}
         run: python -m harness.directo ${{ inputs.particion }} B4
       - name: Modelo de oraciones para agrupar personas
         if: inputs.tarea == 'serendipia'
@@ -73,12 +84,14 @@ jobs:
         if: inputs.tarea == 'serendipia'
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODELO_JUEZ: ${{ inputs.juez }}
         run: make serendipia-api PARTICION=${{ inputs.particion }}
       - name: Juntar resultados
         if: always()
         run: |
           mkdir -p resultados
-          cp data/serendipia/*_${{ inputs.particion }}_api.json resultados/ 2>/dev/null || true
+          cp data/serendipia/*_${{ inputs.particion }}_api*.json resultados/ 2>/dev/null || true
           cp data/evaluacion/humano/prueba_jueces_llm.json resultados/ 2>/dev/null || true
       - name: Copiar los resultados completos al registro
         if: always()

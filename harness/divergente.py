@@ -4,9 +4,7 @@
     S · grupos     (código: Ward)                   gente con un dolor o un temor, agrupada por lo que es,
                                                     quiere y le pasa, sin el producto
     N · segmento   (skills/nombrar_segmento)        "quiénes quieren resolver X, hacen Y, pero sufren Z",
-                                                    o se descarta el grupo
-    T · traba      (skills/juzgar_traba)            otro llamado descarta los segmentos cuya traba es de la
-                                                    compra online (harness/personas.py)
+                                                    o se descarta el grupo (harness/personas.py)
     B · propuestas (skills/proponer_a_un_segmento) por segmento, qué traer que lo resuelva y
                                                     no ve en su góndola, como propuesta de valor; dos
                                                     tandas, la segunda distinta de la primera

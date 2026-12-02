@@ -209,11 +209,9 @@ def test_paso_n_la_frase_completa_con_voces_del_grupo_de_dos_busquedas_o_se_desc
     assert any("no es del grupo" in e for e in errores_de_nombre({**ok, "personas": ok["personas"] + ["PZ.o9"]}, grupo, MIEMBROS, todos))
 
 
-def test_solo_pasan_al_paso_b_los_segmentos_nombrados_cuya_traba_es_del_problema():
-    assert es_segmento_valido({"comparten": True, "traba": "problema"})
-    assert not es_segmento_valido({"comparten": True, "traba": "compra"})
-    assert not es_segmento_valido({"comparten": False})
-    assert not es_segmento_valido({"comparten": True})          # sin juzgar la traba no pasa
+def test_pasan_al_paso_b_los_grupos_que_el_paso_n_nombro():
+    assert es_segmento_valido({"comparten": True}) and es_segmento_valido({"comparten": True, "traba": "compra"})
+    assert not es_segmento_valido({"comparten": False}) and not es_segmento_valido({})
 
 
 def test_los_grupos_cruzan_busquedas_solo_con_dos_personas_en_cada_una():

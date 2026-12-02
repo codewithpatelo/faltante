@@ -14,17 +14,15 @@ la misma traba, aunque hayan comprado cosas distintas.
                                                "[quiénes] que quieren resolver X, hacen Y, pero
                                                sufren Z", citando sus voces, o que no comparten un
                                                problema.
-    T  traba     (skills/juzgar_traba)        otro llamado, que solo ve la frase, dice si la traba
-                                               es del problema o de la compra online (foto, medida
-                                               informada, envío): esa la resuelve el vendedor, no
-                                               un producto importado, y el segmento se descarta.
 
 Versiones anteriores (BITACORA.md): (1) el LLM definía los grupos por la "situación", que falta
 en el 67% de las tarjetas, y salían por categoría; (2) un paso reescribía cada tarjeta como un
 "trabajo" sin el producto y se agrupaban los trabajos: la revisión humana del 19/11 lo encontró
 redundante y ruidoso. La exploración del 19/11 (rama explorar-segmentos) comparó que el LLM arme
 la lista de segmentos (TnT-LLM) contra agrupar por parecido y que el LLM nombre o descarte: a
-ciegas, 2 de 6 contra 3 de 4 (data/evaluacion/segmentos/).
+ciegas, 2 de 6 contra 3 de 4 (data/evaluacion/segmentos/). Un juez aparte que descartaba los
+segmentos con "traba de la compra online" se probó el 1/12 y se sacó: Patricio marcó válidos los 6
+que descartó, y acordó con él en 5 de 12 contra 11 de "nunca descartar" (juicio_patricio_traba.json).
 
 Todo se guarda en data/serendipia/personas_<particion>_api.json y se reusa.
 """
@@ -39,7 +37,6 @@ from harness.voces import RAIZ, productos, sin_acentos, textos_con_id
 
 SKILL_A = RAIZ / "skills/leer_personas/SKILL.md"
 SKILL_N = RAIZ / "skills/nombrar_segmento/SKILL.md"
-SKILL_T = RAIZ / "skills/juzgar_traba/SKILL.md"
 MIN_PALABRAS_OPINION = 8          # decisión: "Excelente, llegó rápido" no cuenta nada de quien lo escribe; las preguntas se leen todas
 VOCES_POR_LLAMADA = 50
 MIN_PERSONAS_POR_BUSQUEDA = 2    # lo que el paso B necesita para proponer: 2 personas de cada una de 2 búsquedas
@@ -151,7 +148,7 @@ def agrupar(tarjetas: dict[str, dict]) -> tuple[list[dict], dict[str, str]]:
     return segmentos, asignaciones
 
 
-# --- N · Quiénes son (LLM) y T · de qué es la traba (otro llamado) ------------------------------
+# --- N · Quiénes son (LLM) ------------------------------------------------------------------
 
 def linea_de_persona(t: dict, todos: dict) -> str:
     return f"[{t['id']}] {todos[t['producto']]['busqueda']} | " + " | ".join(f"{c}: {t[c]}" for c in CAMPOS_DEL_SEGMENTO if t.get(c))
@@ -191,14 +188,6 @@ def nombrar(cliente, segmento: dict, tarjetas: dict, todos: dict, traza: list) -
     return {"comparten": True, **{p: d[p] for p in PARTES}, "personas": list(dict.fromkeys(d["personas"]))}
 
 
-def juzgar_traba(cliente, nombre: dict, traza: list, etiqueta: str) -> dict:
-    """Solo la frase: no sabe de qué productos ni de qué personas salió."""
-    prompt = (f"{SKILL_T.read_text(encoding='utf-8')}\n\n---\n\nSEGMENTO\n{frase(nombre)}\n\nRespondé SOLO con el JSON de la salida.")
-    validar = lambda d: {} if d.get("traba") in ("problema", "compra") else {"traba": ["tiene que ser problema o compra"]}
-    d = con_reintento(cliente, prompt, validar, traza, f"T {etiqueta}")
-    return {"traba": d.get("traba"), "razon_traba": d.get("razon", "")}
-
-
 def personas_de_la_particion(cliente, particion: str, traza: list) -> dict:
     """Tarjetas, grupos y segmentos de la partición; se calculan una vez y se guardan."""
     archivo = RAIZ / f"data/serendipia/personas_{particion}_api.json"
@@ -219,9 +208,6 @@ def personas_de_la_particion(cliente, particion: str, traza: list) -> dict:
         nombres = en_paralelo(lambda s: nombrar(cliente, s, tarjetas, todos, traza), cruzan)
         for s, n in zip(cruzan, nombres):
             s |= n
-        con_nombre = [s for s in cruzan if s["comparten"]]
-        for s, t in zip(con_nombre, en_paralelo(lambda s: juzgar_traba(cliente, s, traza, s["id"]), con_nombre)):
-            s |= t
         guardado |= {"agrupacion": AGRUPACION, "segmentos": segmentos, "asignaciones": asignaciones}
         guardar()
     return guardado
@@ -240,8 +226,8 @@ def eleccion_en_la_busqueda(captura: dict | None) -> dict:
 
 
 def es_segmento_valido(segmento: dict) -> bool:
-    """Lo nombró el paso N (comparten un problema, con voces de 2 búsquedas) y su traba es del problema."""
-    return segmento.get("comparten") is True and segmento.get("traba") == "problema"
+    """Lo nombró el paso N: comparten un problema, con voces de 2 búsquedas."""
+    return segmento.get("comparten") is True
 
 
 def mapa_de_empatia(segmento: dict, miembros: list[dict], todos: dict, capturas: dict) -> dict:

@@ -21,9 +21,13 @@ serendipia:
 # PARTICION: escala_dev o escala_test. Las búsquedas nuevas que proponga el modelo hay que
 # capturarlas con scripts/captura_ml.js para C4 y C5, y volver a correr harness.correr.
 PARTICION ?= escala_dev
+# Con MODELO_JUEZ (otro proveedor, p. ej. claude-sonnet-5-5): los jueces son de ese modelo para todos los
+# métodos (B3 y B4 se vuelven a juzgar sin volver a proponer) y los archivos llevan el sufijo __juez-<modelo>.
+SUFIJO = $$($(PY) -c 'import os; from harness.modelo import MODELO, sufijo; print(sufijo(os.environ.get("MODELO_LLM") or MODELO, os.environ.get("MODELO_JUEZ") or None))')
 serendipia-api:
 	$(PY) -m harness.divergente $(PARTICION)
-	$(PY) -m harness.correr $(PARTICION)_api
+	if [ -n "$$MODELO_JUEZ" ]; then $(PY) -m harness.directo $(PARTICION) B3 --rejuzgar && $(PY) -m harness.directo $(PARTICION) B4 --rejuzgar; fi
+	$(PY) -m harness.correr $(PARTICION)_api$(SUFIJO)
 
 # Todo lo que corre sin red ni claves.
 todo: test serendipia

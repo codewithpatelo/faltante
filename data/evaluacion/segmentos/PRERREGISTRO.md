@@ -26,3 +26,11 @@ también contra B3 en dev (31 de 230). Además Patricio juzga a ciegas una muest
 que T aceptó y las que descartó por compra, mezcladas, con la pregunta "¿es un grupo identificable
 que vive el mismo problema con una traba concreta que un producto podría resolver?". Una sola
 corrida, por el plazo; se declara. Test no se vuelve a correr.
+
+**Enmienda (1/12, después de la primera corrida y antes de medir C4).** Patricio juzgó a ciegas 12
+segmentos de esa corrida: los que nombró el paso N son válidos en 11 de 12; los 6 que el paso T
+descartó por "traba de la compra" los marcó válidos a todos (`juicio_patricio_traba.json`). T
+acuerda con él en 5 de 12 y "nunca descartar" en 11: no le gana a la regla tonta y se saca. Se
+vuelve a correr el paso B con los 45 segmentos nombrados. Además, para evitar que el modelo se
+juzgue a sí mismo, los jueces (C1 y C4) pasan a ser de otro proveedor (Claude) que el que propone
+(DeepSeek). La regla de adopción no cambia.
