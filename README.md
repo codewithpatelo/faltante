@@ -1,237 +1,232 @@
-# Detección automatizada de desfasajes de importación
+# Faltante: detección automatizada de desfasajes de importación
 
 TP integrador de IA Agéntica, Maestría en Explotación de Datos (UBA), 2026. Grupo 3.
 
-## Qué hace y para quién
+Miles de compradores escriben cada día en Mercado Libre qué intentaban lograr con un producto y
+por qué no lo lograron. Esa señal anticipa qué conviene importar, pero nadie la lee a escala.
+Faltante la lee con modelos de lenguaje, agrupa a las personas por el problema que comparten,
+propone qué traer de China para resolverlo y somete cada propuesta a los seis chequeos que haría
+un importador, con datos reales de Mercado Libre y de 1688. Sobre una partición de test
+prerregistrada, 224 propuestas se redujeron a 9 hipótesis de importación verificadas, a USD 1,13
+cada una. El mismo modelo con un único prompt dejó 1 de 6: cinco de sus recomendaciones no
+resistían los datos.
 
-**Usuario.** El importador chico que vende en Mercado Libre Argentina y tiene que decidir qué
-traer de China en su próximo pedido. Hoy lo resuelve copiando lo que ya se vende.
+## 1. El problema
 
-**Qué hace.** Automatiza la función empresarial (Kirzner; Huerta de Soto): lee lo que la gente
-dice y hace en Mercado Libre, detecta grupos con un problema sin resolver, propone qué importar
-para resolverlo y descarta con datos lo que no cierra. Lo que sobrevive sale como hipótesis para
-probar, en pesos, ordenadas por ganancia esperada y riesgo.
+La función empresarial consiste en descubrir desajustes entre lo que la gente necesita y lo que
+el mercado le ofrece (Kirzner, 1973; Huerta de Soto, 1992). El conocimiento para descubrirlos
+existe, pero está disperso (Hayek, 1945): lo producen los consumidores todo el tiempo, en cada
+compra, cada queja y cada pregunta, como datos sin estructura, repartidos en miles de
+publicaciones y que cambian de una semana a otra. Nadie lo ve entero.
 
-**Por qué necesita un modelo de lenguaje.** La materia prima es texto libre (43.900 opiniones y
-preguntas) y lo que se extrae es abierto: qué quiere lograr cada persona y qué se lo impide. Con
-reglas no se puede enumerar de antemano. El LLM trabaja en cuatro pasos (leer personas, armar el
-lienzo, proponer productos, juzgar restricciones) y dos jueces (qué compite, qué oferta es el
-mismo producto); agrupar, contar y calcular costos lo hace el código.
+Argentina importa bienes de consumo como nunca: USD 5.362 millones en el primer semestre de 2026,
+20,7 % por encima del récord de 2018 y 15,1 % del total importado, la proporción más alta en 22
+años (CEPA). Las compras puerta a puerta ya equivalen a cerca del 40 % de lo que venden los
+shoppings en ropa, electrónica, deportes, muebles, decoración y juguetes (Analytica, junio de
+2026). En ese mercado entran cada mes importadores nuevos que deciden qué traer con capital
+inmovilizado durante meses y sin vuelta atrás.
 
-## El proceso
+Lo que esa decisión necesita es un *desfasaje*: un grupo de compradores cuyo problema la oferta
+local deja sin resolver, resuelve a medias o resuelve mal, y un producto que existe en origen y lo
+resuelve con margen. Las herramientas del vendedor (Nubimetrics, Jungle Scout, Helium 10) miden
+cuánto se vende y cuánta competencia hay; ninguna dice qué necesidad está mal atendida ni para
+quién. Ese cruce hoy se hace leyendo reseñas a mano, de a un producto por vez.
 
-La regla de fondo: **el modelo que propone nunca es el que evalúa.** DeepSeek propone; Claude
-juzga qué compite y qué oferta es el mismo producto; las cuentas las hace el código.
+**Usuario.** El importador chico o mediano que vende en Mercado Libre y arma su próximo pedido a
+China. Faltante le entrega una lista corta de hipótesis, cada una con su expediente: quiénes
+tienen el problema y con qué palabras lo dicen, qué se vende hoy, qué oferta de 1688 es el mismo
+producto, el costo puesto en pesos y lo que podría salir mal.
 
-![Arquitectura: del dato a las hipótesis, parte divergente y parte convergente](docs/arquitectura.svg)
+## 2. Por qué ahora
 
-**Divergente: del dato al conjunto de productos** (`harness/personas.py`, `harness/emprender.py`)
+En Mercado Libre los compradores votan de dos maneras. Votan con las manos cuando escriben una
+opinión o una pregunta: ahí cuentan qué querían hacer y qué les falló. Votan con los pies cuando
+compran una publicación y dejan pasar otras: eso queda en el «+N vendidos», el precio y las reseñas
+de cada una. La primera señal dice qué falta; la segunda, si alguien paga por resolverlo.
 
-1. **Personas.** Un LLM lee cada opinión y cada pregunta (votos con las manos) y anota quién
-   habla: situación, qué quiere lograr, qué le duele, qué gana, qué teme. Cada anotación cita el
-   texto; un guardrail rechaza las citas que no están.
-2. **Grupos identificables.** Sin LLM: las personas con un dolor o un temor se agrupan por
-   significado (modelo de oraciones y Ward) sin mirar qué producto compraron. Solo siguen los
-   grupos que juntan gente de búsquedas distintas.
-3. **Lienzo de propuesta de valor** (Osterwalder et al., 2014). Para cada grupo, el LLM escribe
-   «‹grupo› que quiere ‹hacer› pero ‹problema›» y su perfil: trabajos, dolores y ganancias, cada
-   ítem citando a quienes lo dijeron.
-4. **Productos.** Sobre el lienzo, el LLM propone de 3 a 6 productos sustitutos de al menos 2
-   categorías, y dice qué dolores alivia y qué ganancias crea cada uno. Ve también los votos con
-   los pies del grupo: qué se elige y qué se deja pasar en sus búsquedas.
+La señal con las manos es texto libre: 43.900 opiniones y preguntas en nuestro corpus. Contar
+palabras o sentimientos no alcanza; hay que inferir qué intentaba hacer cada persona y qué se lo
+impidió, y eso no se enumera de antemano con reglas. Timoshenko y Hauser (2019) necesitaron un
+clasificador supervisado y analistas humanos para extraer necesidades de reseñas; un modelo de
+lenguaje hace esa lectura por centavos (8.585 personas por USD 0,97). La verificación también era
+manual: encontrar en 1688 el mismo producto que se vende en Mercado Libre exige comparar fotos, y
+hoy un modelo con visión lo hace a escala.
 
-**Ejemplo real (dev, grupo S019, 73 personas de 18 búsquedas).** «Dueños de autos que hacen
-ellos mismos el mantenimiento que quieren que la pieza quede bien en su modelo a la primera pero
-lo que compran no coincide, trae piezas faltantes o no regula». Su lienzo de propuesta de valor, en el formato de
-Strategyzer (`scripts/lienzo_svg.py`; el de cada grupo está en el tablero):
+## 3. Método
 
-![Lienzo de propuesta de valor del grupo S019, en el formato de Strategyzer](docs/lienzo_ejemplo.svg)
+![Arquitectura: del dato a las hipótesis](docs/arquitectura.svg)
 
-Pasó los seis chequeos y salió como hipótesis: conviene importar 250 unidades.
+El proceso sigue la lógica del emprendedor: primero abrir posibilidades, después intentar
+matarlas, empezando por los supuestos fatales más baratos de verificar.
 
-**Convergente: lo que chequea un importador, de lo más barato a lo más caro**
-(`harness/converger.py`, `harness/emparejar.py`, `harness/proveedores.py`)
+**Divergente** (`harness/personas.py`, `harness/emprender.py`). Un modelo lee cada opinión y cada
+pregunta y anota qué quiere lograr esa persona, qué le duele y qué ganaría; cada anotación cita el
+texto y un control en código rechaza las citas inexistentes. Sin modelo de lenguaje, las personas
+se agrupan por el significado de su problema (embeddings y Ward), no por el producto que
+compraron, y solo siguen los grupos que cruzan búsquedas distintas. Para cada grupo, el modelo
+escribe «‹grupo› que quiere ‹hacer› pero ‹problema›» y su lienzo de propuesta de valor
+(Osterwalder et al., 2014), y propone de 3 a 6 productos sustitutos que alivien esos dolores y
+creen esas ganancias, mirando qué se compra y qué se deja pasar en sus búsquedas. Un ejemplo de
+dev, 73 personas de 18 búsquedas:
 
-| # | Pregunta | Con qué dato | Descarta si |
+![Lienzo de propuesta de valor del grupo S019](docs/lienzo_ejemplo.svg)
+
+**Convergente** (`harness/converger.py`, `harness/emparejar.py`, `harness/proveedores.py`). Seis
+chequeos, de lo más barato a lo más caro de verificar:
+
+| # | Pregunta | Dato | Descarta si |
 |---|---|---|---|
-| 1 | ¿Se puede traer? | Régimen de importación (juez LLM) | Está prohibido; el trámite queda como riesgo |
-| 2 | ¿Se paga por resolver el problema? | "+N vendidos" de los líderes de todos los productos del grupo | Suman menos de 3.000 |
-| 3 | ¿Hay lugar? | Ventas y reseñas de los líderes que compiten con el producto | Ventas concentradas (HHI > 2.500) o líder típico con 500 reseñas o más |
-| 4 | ¿Está en 1688? | Búsqueda por imagen con la foto de los líderes sin marca; un modelo con visión dice qué ofertas son el mismo producto | Ninguna oferta es el mismo producto |
-| 5 | ¿La demanda cubre el pedido mínimo? | Primer escalón de cantidad del proveedor contra lo que vendió el competidor típico | El mínimo supera ese lote |
-| 6 | ¿Deja plata? | Precio en Mercado Libre contra costo puesto (flete, arancel, tasa, comisión, impuestos, publicidad, devoluciones), con el precio del escalón del lote y el dólar del día | El margen neto base no llega a la referencia del sector (5,19 %) |
+| 1 | ¿Se puede traer? | Régimen de importación | Está prohibido; un trámite queda como riesgo |
+| 2 | ¿Se paga por resolver el problema? | Ventas de los líderes de todos los productos del grupo | Suman menos de 3.000 |
+| 3 | ¿Hay lugar? | Ventas y reseñas de los líderes que compiten | HHI > 2.500 o líder típico con 500 reseñas o más |
+| 4 | ¿Está en 1688? | Búsqueda por imagen con la foto de los líderes | Ninguna oferta es el mismo producto |
+| 5 | ¿La demanda cubre el pedido mínimo? | Escalones de cantidad del proveedor | El mínimo supera el lote |
+| 6 | ¿Deja plata? | Costo puesto con flete, arancel, tasas, comisión, impuestos, publicidad y devoluciones, al dólar y yuan del día | Margen neto bajo la referencia del sector (5,19 %) |
 
-**De dónde sale cada umbral** (ninguno es propio). 3.000 ventas entre los 10 líderes y menos de
-500 reseñas: checklist de investigación de producto de Jungle Scout; allá las ventas son
-mensuales y Mercado Libre muestra el acumulado, así que acá el piso es más laxo. HHI > 2.500:
-«mercado altamente concentrado» en las guías de fusiones del DOJ y la FTC (2010). Margen de 5,19 %:
-margen neto del comercio minorista en línea según Damodaran. Cada uno está citado junto a su
-constante, arriba de `harness/converger.py` y `harness/costo_puesto.py`.
+Ningún umbral es propio: 3.000 ventas y 500 reseñas vienen del checklist de Jungle Scout, 2.500 de
+HHI de las guías de fusiones del DOJ y la FTC, y 5,19 % del margen neto del comercio minorista según
+Damodaran. Quien propone (DeepSeek) nunca evalúa su propia propuesta: los jueces son de otro
+proveedor (Claude), porque un juez LLM favorece lo que él mismo generó (Zheng et al., 2023).
 
-**Salida.** «Conviene importar N unidades de X de 1688 a $A puestas en Argentina y venderlo a $B
-en Mercado Libre a ‹grupo› que quiere … pero …», con ganancia esperada del lote (estimación de
-tres puntos sobre los escenarios optimista, base y pesimista), probabilidad de superar el margen
-de referencia y riesgos anotados. `scripts/tablero.py` arma la página con el ranking y el lienzo
-de cada grupo.
+La salida es una frase verificable: «Conviene importar N unidades de X de 1688 a $A puestas en
+Argentina y venderlo a $B en Mercado Libre a ‹grupo› que quiere … pero …». Se ordena por ganancia
+esperada del lote, estimada en tres puntos (optimista, base y pesimista), por la probabilidad de
+superar el margen de referencia.
 
-## ¿Sirve? Hipótesis y evaluación
+## 4. Hipótesis y diseño experimental
 
-**Hipótesis** (prerregistrada antes de correr, `data/evaluacion/test2/PRERREGISTRO.md`):
-descomponer el trabajo en pasos con verificación deja más hipótesis de importación válidas que
-pedirle lo mismo al modelo en un solo prompt.
+**Hipótesis** (prerregistrada, `data/evaluacion/test2/PRERREGISTRO.md`): descomponer el trabajo en
+pasos con herramientas y verificación deja más hipótesis de importación válidas que pedirle lo
+mismo al modelo en un solo prompt.
 
-**Baseline: un solo prompt** (`data/evaluacion/test2/de_una.md`). El mismo modelo (DeepSeek
-Flash), una sola llamada: recibe el objetivo, los mismos datos que lee el programa (las voces de
-los 136 productos y lo que se ofrece en sus búsquedas, 535 mil tokens), el proceso del programa
-descripto en el prompt y el mismo formato de salida. No tiene herramientas: lo que el programa
-busca en 1688 y en las reseñas, lo estima.
+**Baseline.** El mismo modelo en una sola llamada recibe el objetivo, los mismos datos que lee el
+programa (535 mil tokens), el proceso descripto paso por paso y el mismo formato de salida
+(`data/evaluacion/test2/de_una.md`). Es el rival más fuerte sin herramientas: lo que el programa
+busca en 1688 y en las reseñas, el baseline lo estima.
 
-**Partición fija.** Las 142 búsquedas se repartieron por hash en dev y test antes de leerlas.
-Todo se iteró en dev; test se corre una sola vez. Las hipótesis de los dos brazos pasan por el
-mismo embudo, con los mismos datos reales, jueces y umbrales, y Patricio y Darío validan a
-ciegas las que quedan, con los dos brazos mezclados.
+**Partición.** Las 142 búsquedas se repartieron por hash en dev y test antes de leerlas. Todo se
+iteró en dev; test se corrió una sola vez. Las hipótesis de los dos brazos pasan por el mismo
+embudo, con los mismos datos, jueces y umbrales. Medidas: hipótesis que pasan el embudo, validez
+según dos personas a ciegas (Patricio y Darío, con los brazos mezclados), dónde muere cada
+producto, costo y tiempo.
 
-| | Proponen | Quedan tras el embudo | Tasa | Costo total | Tiempo de proponer |
+## 5. Resultados
+
+| | Proponen | Pasan el embudo | Tasa | Costo total | Tiempo de proponer |
 |---|---|---|---|---|---|
 | Programa, dev | 254 productos | 3 | 1,2 % | unos USD 20 | 86 min |
-| **Programa, test** | 224 productos | **9** | 4,0 % | USD 10,16 | 13 min (las personas ya estaban leídas) |
-| **Baseline de un solo prompt, test** | 6 hipótesis | **1** | 16,7 % | USD 0,53 más Apify | 2 min |
+| **Programa, test** | 224 productos | **9** | 4,0 % | USD 10,16 | 13 min |
+| **Baseline, test** | 6 hipótesis | **1** | 16,7 % | USD 0,53 más Apify | 2 min |
 
-**Resultado en test (2/12/2026, una sola corrida por brazo).** El programa deja más hipótesis que
-pasan el embudo (9 contra 1), pero con menor tasa (4,0 % contra 16,7 %; Fisher unilateral a favor
-del programa, p = 0,98) y unas 19 veces el costo. La regla prerregistrada pedía más hipótesis
-válidas **y** mayor tasa: la segunda condición no se cumple, así que **no queda demostrado que el
-programa le gane al modelo con un solo prompt**; lo que aporta es volumen (USD 1,13 por
-hipótesis). Falta la medida 2: la validación humana a ciegas de las 10 hipótesis
-(`data/evaluacion/test2/validacion.json`).
+El programa deja nueve veces más hipótesis verificadas. La regla prerregistrada exigía además una
+tasa mayor y no se cumple (Fisher unilateral, p = 0,98), así que no queda demostrado que el
+programa supere al baseline en precisión. Las tasas, con todo, no miden lo mismo: las 224 del
+programa son candidatas sin filtrar y las 6 del baseline ya son su selección final; con 6 casos, 1
+de 6 es compatible con cualquier tasa entre 0,4 % y 64 %.
 
-**Cómo se lee.** Las tasas no miden lo mismo: los 224 del programa son candidatos antes de
-filtrar y los 6 del baseline son los que él mismo ya filtró; con 6 casos, además, 1 de 6 es
-compatible con cualquier tasa entre 0,4 % y 64 %. Lo que el test sí muestra: (1) sin
-verificación, 5 de las 6 hipótesis del modelo eran falsas, y fueron las herramientas del programa
-(1688, reseñas, costo puesto) las que lo detectaron; (2) no hay evidencia de que leer personas y
-armar el lienzo genere mejores candidatos que pedírselos al modelo de una vez. El valor medido
-está en la parte convergente, no en la divergente.
+Dos resultados son firmes. Sin verificación, cinco de las seis recomendaciones del modelo eran
+falsas: subestimó el costo puesto entre 1,5 y 2,3 veces y eligió un mercado concentrado. Y no hay
+evidencia de que leer personas y armar el lienzo genere mejores candidatos que pedírselos al modelo
+de una vez: el valor medido está en la parte convergente.
 
-**Dónde murió cada producto.** Programa: 120 por saturación (ventas concentradas o líderes con
-500 reseñas o más), 15 porque 1688 no tiene el mismo producto, 77 por rentabilidad, 3 sin nadie
-que lo venda. Baseline: 3 por rentabilidad (el costo puesto real fue de 1,5 a 2,3 veces el que
-estimó), 1 por ventas concentradas y 1 por el piso de demanda; sin ese piso cae igual, por
-rentabilidad (margen −52 %). El piso no descartó ningún grupo del programa: el resultado no
-depende de él.
+En el programa, 120 productos murieron por saturación, 15 porque 1688 no tiene el mismo producto,
+77 por rentabilidad y 3 por no tener precio local de referencia. Las nueve hipótesis: sartén de
+hierro fundido, cargador USB de auto a rosca, abrigo impermeable para perros grandes, cortador de
+papas, top deportivo, power bank de 20.000 mAh, barra de cortina sin taladrar, palancas de
+desmontaje de tapizado y fuente bebedero (esta última con ganancia esperada negativa en el
+escenario pesimista). La del baseline: collar de gato para AirTag. La validación humana a ciegas
+está en curso (`data/evaluacion/test2/validacion.json`).
 
-**Las 9 del programa:** sartén de hierro fundido, cargador USB de auto a rosca, abrigo
-impermeable para perros grandes, cortador de papas, top deportivo, power bank de 20.000 mAh,
-barra de cortina sin taladrar, palancas de desmontaje de tapizado y fuente bebedero (esta última
-con ganancia esperada negativa: pasa el margen base pero no el escenario pesimista). **La del
-baseline:** collar de gato para AirTag.
+## 6. Problemas encontrados y cómo se resolvieron
 
-## Qué tan confiable es
+- **1688 exige cuenta con teléfono chino** para buscar por imagen. Se usa un actor de Apify que no
+  la necesita.
+- **El primer actor devolvía el precio minorista**: pedido mínimo 1 y el precio de la variante más
+  barata en el 87 % de las ofertas. El segundo trae escalones por cantidad, variantes y peso.
+- **La búsqueda por imagen trae lo parecido, no lo mismo**: para un destornillador de $74.533 la
+  mediana daba ¥2 (puntas sueltas). Un juez con visión decide si es el mismo producto y qué variante.
+- **Se comparaba contra publicaciones de marca o packs.** El juez de competidores marca las marcas
+  reconocidas y las unidades por paquete, y el precio se ajusta.
+- **La API de Mercado Libre responde 403.** Se captura desde un navegador con sesión, leyendo los
+  datos embebidos en la página (2 a 3 s por búsqueda).
+- **Pedir reseñas en tanda dispara el anti-bot.** Se piden de a una, con pausa.
+- **El HHI marca saturado con tres vendedores parejos.** Solo se aplica con cuatro o más.
+- **El programa anterior** (jueces de dolor y de competencia, hasta el commit b11d196) le ganaba a
+  reglas sin LLM pero no al modelo solo, y sus jueces fallaban en los casos límite. Se reemplazó por
+  este proceso. El relato completo está en `BITACORA.md`.
 
-- **Jueces contra una persona** (Patricio, a ciegas, `data/evaluacion/emparejar/`): el de
-  competidores acuerda en 9 de 11 (regla tonta: 7); el de fotos, en 10 de 15 (regla tonta: 9) y
-  acierta 6 de las 8 que acepta. Sirven, con margen de error declarado; 15 casos no alcanzan
-  para afirmar más.
-- **Errores vistos en las hipótesis de dev:** no reconoce marcas nacionales; confundió un
-  bebedero con un comedero doble. De las 3, solo el carburador es limpia.
-- **Chequeos que casi no descartan:** la demanda del problema (0 de 47 grupos en dev) y el
-  pedido mínimo.
-- **Supuestos:** arancel del 20 % al 35 % sin posición arancelaria; medidas del producto estimadas
-  por el LLM; el lote es lo que vendió el competidor típico, sin saber en cuánto tiempo.
-- **Potencia y ciego.** El baseline entregó 6 hipótesis: con tan pocas, la comparación de tasas
-  tiene poca potencia. Patricio vio cuál es la hipótesis del baseline al revisar resultados: el
-  ciego vale solo para Darío.
+## 7. Confiabilidad y limitaciones
+
+Los jueces se midieron contra una persona a ciegas: el de competidores acuerda en 9 de 11 casos (la
+regla tonta, 7) y el de fotos en 10 de 15 (la regla tonta, 9), con 6 aciertos en las 8 que acepta.
+Sirven con margen de error declarado. Errores vistos: no reconoce marcas nacionales y confundió un
+bebedero con un comedero doble. El arancel se toma entre 20 % y 35 % sin posición arancelaria; las
+medidas del producto las estima el modelo; el lote sale de ventas acumuladas, sin saber en cuánto
+tiempo. Hubo una sola corrida por brazo y Patricio conoció cuál era la hipótesis del baseline antes
+de validar: el ciego vale para Darío.
+
+## 8. Utilidad
+
+Para un importador, el costo de una mala decisión es un pedido inmovilizado; el de una hipótesis
+de Faltante, USD 1,13 y una revisión de minutos. El programa no reemplaza el criterio del
+importador: le entrega candidatos con la evidencia que no los pudo refutar, en el orden en que
+conviene cotizarlos. El experimento siguiente es comercial: publicar las tres primeras en
+preventa y medir conversión.
 
 ## Datos
 
 | Qué | Volumen | Dónde |
 |---|---|---|
-| Productos ancla: los 2 más vendidos de cada búsqueda | dev: 133 de 71 búsquedas; test: 136 de 71 | `data/escala/` |
-| Opiniones y preguntas | 43.900 textos (dev: 21.745 → 9.205 personas) | mismos archivos |
-| Búsquedas de los productos propuestos | dev: 254; test: 224 del programa y 6 del baseline; primera página | `data/capturas/captura_ml_*` |
-| Ofertas de 1688 por imagen | dev: 146 productos; test: 110 y 5; con escalones de precio, variantes y peso | `data/capturas/captura_1688_fotos_*` |
-| Reseñas de líderes | dev: 52 publicaciones de los finalistas; test: 63 y 4 | `data/capturas/captura_resenas_*` |
-| Tipo de cambio | yuan y dólar oficial del día de la captura, de API | dentro de cada captura de 1688 |
+| Productos ancla (los 2 más vendidos de cada búsqueda) | dev 133, test 136 | `data/escala/` |
+| Opiniones y preguntas | 43.900 | mismos archivos |
+| Búsquedas de lo propuesto, primera página | dev 254; test 224 y 6 | `data/capturas/captura_ml_*` |
+| Ofertas de 1688 por imagen | dev 146 productos; test 110 y 5 | `data/capturas/captura_1688_fotos_*` |
+| Reseñas de líderes | dev 52; test 63 y 4 | `data/capturas/captura_resenas_*` |
 
-**Actualización.** Capturados entre el 5/11 y el 2/12/2026; cada archivo lleva su fecha y se
-vuelve a capturar con `scripts/`. **Licencia.** No tienen licencia abierta: son páginas públicas
-de Mercado Libre y 1688, sujetas a sus términos de uso; el repo guarda solo lo necesario para
-replicar. Mercado Libre se lee desde un navegador con sesión
-iniciada (la API devuelve 403); 1688, con un actor de Apify que no necesita cuenta. Solo datos
-públicos, sin nombres de usuarios; uso académico. Los datos crudos se agregan, nunca se editan.
+Capturados entre el 5/11 y el 2/12/2026; cada archivo lleva su fecha y se agrega, nunca se edita.
+Son páginas públicas de Mercado Libre y 1688, sin licencia abierta y sujetas a sus términos de uso;
+no se guardan nombres de usuarios. Uso académico.
 
-## Costo, latencia y elección de modelo
+## Costo, latencia y modelos
 
-| Paso | Modelo | Por qué | Costo en dev | Tiempo |
-|---|---|---|---|---|
-| Personas, lienzo, productos, restricciones | DeepSeek Flash | 1,5 millones de tokens: el más barato que sigue el formato | USD 1,14 | 86 min |
-| Qué publicaciones compiten | Claude Haiku 5.5 | otro proveedor que quien propone; tarea de texto simple | unos USD 14 entre los dos jueces | minutos |
-| ¿Es el mismo producto? | Claude Sonnet 5.5 | necesita visión para comparar fotos | | |
-| Búsqueda por imagen en 1688 | Apify (`laptime/1688-scraper`) | no exige cuenta china | USD 9,67 en todo el proyecto (50 corridas, medido en la API de Apify); el test del programa, USD 2,78 | sin medir |
+| Paso | Modelo | Por qué | Costo en test |
+|---|---|---|---|
+| Personas, lienzo, productos, restricciones | DeepSeek Flash | 1,3 millones de tokens: el más barato que cumple el formato | USD 0,97 |
+| Qué compite | Claude Haiku 5.5 | otro proveedor que quien propone | USD 0,55 |
+| ¿Es el mismo producto? | Claude Sonnet 5.5 | necesita visión | USD 5,86 |
+| Búsqueda por imagen | Apify | no exige cuenta china | USD 2,78 |
 
-**Alternativas descartadas.** Un solo modelo para todo: quien propone se evaluaría a sí mismo.
-Claude también para proponer: más caro por token justo en el paso de mayor volumen. Modelo local:
-no medido; el paso de fotos exige visión. Cuenta propia en 1688 en vez de Apify: pide un
-teléfono chino verificado.
+Una llamada de Claude para proponer costaría varias veces más por token en el paso de mayor
+volumen; un modelo local no se midió. Cada llamada queda en la traza con tokens, dólares y segundos.
 
-Por hipótesis final: unos USD 7 en dev y USD 1,13 en test. Cada llamada queda en la traza de su salida con tokens,
-dólares y segundos.
+## Antecedentes y aporte
 
-## Antecedentes
+Jungle Scout y Nubimetrics miden demanda y competencia; Timoshenko y Hauser (2019) extraen
+necesidades de reseñas; Si et al. (2024) y Terwiesch et al. (2026) comparan ideas de LLM con las de
+personas; Zheng et al. (2023) calibran jueces LLM contra humanos. Faltante une las dos mitades:
+parte de la necesidad de un grupo identificable y la contrasta con el mercado real antes de
+recomendarla. Métodos y métricas de cada trabajo, en `CONSIGNA.md`.
 
-**Mercado.** Nubimetrics, Jungle Scout y Helium 10 miden cuánto se vende y cuánta competencia hay;
-los importadores completan el circuito a mano (ven el producto, lo buscan en 1688, cotizan con un
-agente). Ninguna dice qué necesidad queda sin atender ni para quién, ni intenta refutar la idea
-antes de recomendarla. **Diferenciación:** parte de la gente
-y su problema, no del producto, y cada recomendación llega con el dato que no la pudo matar. De
-Jungle Scout tomamos su checklist como chequeos 2 y 3.
-**Literatura.** Timoshenko y Hauser (2019) extraen necesidades de reseñas; Terwiesch et al. (2026)
-y Si et al. (2024) miden ideas de LLM contra personas; Zheng et al. (2023) muestran que un juez
-LLM hay que calibrarlo contra humanos; Osterwalder et al. (2014) dan el lienzo. Métodos, métricas
-y resultados de referencia de cada trabajo: `CONSIGNA.md`.
+## Áreas de profundización
 
-## Áreas trabajadas en profundidad
-
-De la lista de la consigna:
-
-1. **Orquestación.** Un workflow, no un agente: encadenamiento de pasos con validación en cada
-   uno y un loop de verificación y reintento contra un criterio automático (las citas existen en
-   el texto, el JSON cumple el contrato; si falla, el error vuelve al modelo). `harness/modelo.py`,
-   `harness/emprender.py`.
-2. **Evaluación.** Benchmark propio con partición fija, prerregistro, baseline de un solo prompt
-   por el mismo embudo, y jueces LLM calibrados contra evaluación humana a ciegas y contra la
-   regla tonta. `data/evaluacion/`.
-3. **Uso de herramientas e integración vía HTTP.** Búsqueda por imagen en 1688 (Apify), tipo de
-   cambio (dos API) y visión, con contrato de salida y manejo de errores: un lote caído se anota
-   y se reintenta. `harness/proveedores.py`.
-
-También: **skills** (`skills/`, uno por paso con LLM) y **observabilidad y guardrails** (traza de
-cada llamada con tokens, dólares, segundos e intentos).
-
-## Limitaciones y próximos pasos
-
-Pocas hipótesis por corrida (3 de 254 en dev, 9 de 224 en test) y una sola corrida por brazo.
-El lote sale de ventas acumuladas, sin saber en cuánto tiempo. Faltan la posición arancelaria y las medidas reales de cada producto, el
-reconocimiento de marcas nacionales y mostrarle el resultado a importadores reales.
+Orquestación (workflow encadenado con validación y reintento contra un criterio automático,
+`harness/modelo.py`); evaluación (partición fija, prerregistro, baseline y jueces calibrados contra
+humanos, `data/evaluacion/`); herramientas vía HTTP (Apify, visión y tipo de cambio, con contrato y
+manejo de errores, `harness/proveedores.py`). Además, un skill por paso con LLM (`skills/`) y
+trazas de costo por llamada.
 
 ## Correrlo
 
 ```
 make setup        # dependencias
 make test         # 24 pruebas, sin red
-make converger    # el embudo sobre lo guardado -> data/serendipia/hipotesis_escala_dev.json
-make tablero      # la página con el ranking y los lienzos
-make todo         # test, converger y tablero
+make converger    # el embudo sobre los datos guardados
+make tablero      # ranking y lienzos en una página
+make todo         # todo lo anterior; también con docker build y docker run
 ```
 
-Con Docker: `docker build -t faltante . && docker run faltante` corre `make todo`.
+Los pasos con claves corren en GitHub Actions (workflow `llm`), con las claves como secretos.
 
-Los pasos con claves corren en GitHub Actions (workflow `llm`; tareas `emprender`, `emparejar`,
-`proveedores`, `de_una`), con las claves como secretos del repo.
-
-## Mapa y relato del desarrollo
-
-`harness/` el programa · `skills/` los prompts, uno por paso con LLM · `scripts/` captura y
-tablero · `data/` capturas, salidas y evaluaciones · `AGENTS.md` reglas para agentes de código ·
-`BITACORA.md` qué se probó, qué no funcionó y qué cambió el rumbo (incluido el programa anterior,
-hasta el commit b11d196) · `CONSIGNA.md` cada requisito de la consigna y dónde se cumple.
+`harness/` programa · `skills/` prompts · `scripts/` captura y diagramas · `data/` datos y
+evaluaciones · `AGENTS.md` reglas para agentes · `BITACORA.md` desarrollo · `CONSIGNA.md`
+requisitos y dónde se cumplen.
