@@ -6,7 +6,7 @@ laptime/1688-scraper, que no necesita cuenta de 1688. Token en APIFY_TOKEN.
 
 Se buscan solo los productos que ya pasaron restricciones, demanda y saturación (harness/converger.py):
 es el chequeo más caro y no se gasta en lo descartado. De cada producto, la foto de sus líderes en
-Mercado Libre; el resultado queda en data/capturas/captura_1688_imagen_<particion>_<fecha>.json.
+Mercado Libre; el resultado queda en data/capturas/captura_1688_fotos_<particion>_<fecha>.json.
 
     python -m harness.proveedores escala_dev
     python -m harness.proveedores probar <url de imagen> [...]
@@ -27,7 +27,7 @@ from harness.voces import RAIZ
 ACTOR = "laptime~1688-scraper"            # busca por foto y abre cada oferta: escalones por cantidad, variantes y peso, sin cuenta de 1688
 IMAGENES_POR_PRODUCTO = 2       # las fotos de los dos líderes: una sola puede ser un combo o una foto de ambiente
 OFERTAS_POR_IMAGEN = 10         # las primeras del resultado: 1688 ordena por parecido con la foto
-IMAGENES_POR_LLAMADA = 6        # una llamada sincrónica de Apify corta a los 300 s
+IMAGENES_POR_LLAMADA = 4        # una llamada sincrónica de Apify corta a los 300 s
 EN_PARALELO = 4
 VARIANTES_QUE_GUARDA = 40       # una oferta puede tener cientos (color por modelo); con 40 alcanza para ubicar la de la foto
 ESPERA_S = 280
@@ -75,7 +75,7 @@ def pendientes(particion: str) -> dict[str, list[str]]:
     """Búsqueda de Mercado Libre -> fotos de sus líderes, para los productos a los que solo les falta 1688."""
     from harness import converger as C
     emprendido = json.loads((RAIZ / f"data/serendipia/emprender_{particion}.json").read_text(encoding="utf-8"))
-    ml, hecho = C.capturas("captura_ml_*.json"), C.capturas("captura_1688_imagen_*.json")
+    ml, hecho = C.capturas("captura_ml_*.json"), C.capturas("captura_1688_fotos_*.json")
     faltan = {}
     for g in C.converger(emprendido, ml, {}, None)["grupos"]:
         for p in g["productos"]:
@@ -109,11 +109,11 @@ def capturar(particion: str, tope: int | None = None) -> dict:
     fecha = datetime.date.today().isoformat()
     salida = {"fecha": fecha, "fuente": f"búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify {ACTOR})",
               "cambios": cambios(), "pedidos": len(faltan), "errores": errores, "busquedas": busquedas}
-    destino = RAIZ / f"data/capturas/captura_1688_imagen_{particion}_{fecha}.json"
+    destino = RAIZ / f"data/capturas/captura_1688_fotos_{particion}_{fecha}.json"
     n = 1
     while destino.exists():                         # los datos crudos se agregan, no se pisan
         n += 1
-        destino = destino.with_name(f"captura_1688_imagen_{particion}_{fecha}_{n}.json")
+        destino = destino.with_name(f"captura_1688_fotos_{particion}_{fecha}_{n}.json")
     destino.write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(busquedas)} de {len(faltan)} productos con ofertas de 1688; {len(errores)} lotes con error -> {destino.name}")
     for e in errores[:3]:

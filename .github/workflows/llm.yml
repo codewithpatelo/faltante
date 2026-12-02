@@ -63,7 +63,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "resultados-${{ github.run_id }}"
-          git add -f data/capturas/captura_1688_imagen_*.json
+          git add -f data/capturas/captura_1688_fotos_*.json
           git commit -m "Proveedores de 1688 por imagen, ${{ inputs.particion }} (corrida ${{ github.run_id }})"
           git push origin "resultados-${{ github.run_id }}"
       - name: Emparejar (tarea emparejar; un modelo con visión dice qué ofertas de 1688 son el mismo producto)

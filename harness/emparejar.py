@@ -91,7 +91,7 @@ def emparejar(juez, particion: str) -> dict:
     destino = RAIZ / f"data/serendipia/emparejados_{particion}.json"
     previo = json.loads(destino.read_text(encoding="utf-8")) if destino.exists() else {}
     fotos = dict(previo.get("fotos", {})) if previo.get("version") == VERSION else {}
-    casos = [c for c in pares(C.capturas("captura_ml_*.json"), C.capturas("captura_1688_imagen_*.json")) if c["foto"] not in fotos]
+    casos = [c for c in pares(C.capturas("captura_ml_*.json"), C.capturas("captura_1688_fotos_*.json")) if c["foto"] not in fotos]
     traza = []
     for caso, juicio in zip(casos, en_paralelo(lambda c: juzgar(juez, c, traza), casos)):
         if juicio:
