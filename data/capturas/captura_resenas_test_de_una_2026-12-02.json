@@ -1,0 +1,10 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "cantidad de reseñas en la página de cada publicación, navegando una por una desde el navegador. Los 5 primeros líderes que compiten con cada producto del baseline de un solo prompt (test) que llegó a hipótesis; la de articulo.mercadolibre.com.ar no se leyó, igual que en dev.",
+ "resenas": {
+  "https://www.mercadolibre.com.ar/collar-para-gatos-elastizado-anti-ahorque-con-porta-airtag-color-negro-elastico-tamano-del-collar-s/p/MLA52271229": 521,
+  "https://www.mercadolibre.com.ar/collar-para-gatos-rastreable-para-airtag-y-mototag-regulable-reflectivo-color-negro-liso/p/MLA52268228": 570,
+  "https://www.mercadolibre.com.ar/collar-gato-reflectivo-ajustable-con-porta-airtag-premium/up/MLAU4413181335": 95,
+  "https://www.mercadolibre.com.ar/boop-reflectivo-gato-collar-ajustable-con-porta-airtag-patitas-tamano-del-collar-s-color-rosa/p/MLA52303340": 438
+ }
+}

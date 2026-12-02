@@ -47,6 +47,20 @@ flowchart TD
    categorías, y dice qué dolores alivia y qué ganancias crea cada uno. Ve también los votos con
    los pies del grupo: qué se elige y qué se deja pasar en sus búsquedas.
 
+**Ejemplo real (dev, grupo S019, 73 personas de 18 búsquedas).** «Dueños de autos que hacen
+ellos mismos el mantenimiento que quieren que la pieza quede bien en su modelo a la primera pero
+lo que compran no coincide, trae piezas faltantes o no regula». El lienzo, en el formato de
+Strategyzer (mapa de valor a la izquierda, perfil del cliente a la derecha; cada ítem cita a
+quienes lo dijeron):
+
+| Mapa de valor (lo propuesto) | Perfil del cliente (lo que dijeron) |
+|---|---|
+| **Producto.** Carburador universal con chicleres regulables y kit de juntas, orings y guías extra | **Trabajos.** Dejar el auto funcionando con una pieza equivalente a la original · que el motor y el carburador regulen bien |
+| **Aliviadores de dolores.** Chicleres regulables: corrige la mezcla sin cambiar de carburador · el kit trae las piezas que suelen faltar | **Dolores.** «El chicler que trae no regula» · al producto le faltan piezas (junta, regulador, guías) · lo que llega no es lo que esperaban |
+| **Creadores de ganancias.** Orings y juntas de más · cuerpo que no se traba como el de plástico | **Ganancias.** Que traiga piezas de más, como un oring extra · que funcione y el auto quede como nuevo · que no se trabe |
+
+Pasó los seis chequeos y salió como hipótesis: conviene importar 250 unidades.
+
 **Convergente: lo que chequea un importador, de lo más barato a lo más caro**
 (`harness/converger.py`, `harness/emparejar.py`, `harness/proveedores.py`)
 
@@ -58,6 +72,13 @@ flowchart TD
 | 4 | ¿Está en 1688? | Búsqueda por imagen con la foto de los líderes sin marca; un modelo con visión dice qué ofertas son el mismo producto | Ninguna oferta es el mismo producto |
 | 5 | ¿La demanda cubre el pedido mínimo? | Primer escalón de cantidad del proveedor contra lo que vendió el competidor típico | El mínimo supera ese lote |
 | 6 | ¿Deja plata? | Precio en Mercado Libre contra costo puesto (flete, arancel, tasa, comisión, impuestos, publicidad, devoluciones), con el precio del escalón del lote y el dólar del día | El margen neto base no llega a la referencia del sector (5,19 %) |
+
+**De dónde sale cada umbral** (ninguno es propio). 3.000 ventas entre los 10 líderes y menos de
+500 reseñas: checklist de investigación de producto de Jungle Scout; allá las ventas son
+mensuales y Mercado Libre muestra el acumulado, así que acá el piso es más laxo. HHI > 2.500:
+«mercado altamente concentrado» en las guías de fusiones del DOJ y la FTC (2010). Margen de 5,19 %:
+margen neto del comercio minorista en línea según Damodaran. Cada uno está citado junto a su
+constante, arriba de `harness/converger.py` y `harness/costo_puesto.py`.
 
 **Salida.** «Conviene importar N unidades de X de 1688 a $A puestas en Argentina y venderlo a $B
 en Mercado Libre a ‹grupo› que quiere … pero …», con ganancia esperada del lote (estimación de
