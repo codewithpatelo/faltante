@@ -147,10 +147,10 @@ def agrupar(tarjetas: dict[str, dict]) -> tuple[list[dict], dict[str, str]]:
 
 
 def personas_guardadas(particion: str) -> dict | None:
-    """Tarjetas y grupos ya calculados de la partición, o None si falta alguno."""
+    """Tarjetas y grupos ya calculados de la partición con la agrupación actual, o None."""
     archivo = RAIZ / f"data/serendipia/personas_{particion}_api.json"
     guardado = json.loads(archivo.read_text(encoding="utf-8")) if archivo.exists() else {}
-    return guardado if guardado.get("tarjetas") and guardado.get("segmentos") else None
+    return guardado if guardado.get("tarjetas") and guardado.get("agrupacion") == AGRUPACION else None
 
 
 def personas_de_la_particion(cliente, particion: str, traza: list) -> dict:

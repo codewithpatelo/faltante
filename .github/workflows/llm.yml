@@ -75,6 +75,13 @@ jobs:
         run: |
           python data/evaluacion/mirofish/control.py
           git add -f data/evaluacion/mirofish/control.json
+      - name: Baseline de un solo prompt (tarea de_una)
+        if: inputs.tarea == 'de_una'
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          python data/evaluacion/test2/de_una.py ${{ inputs.particion }}
+          git add -f data/serendipia/emprender_${{ inputs.particion }}_de_una.json
       - name: Dejar el resultado en la rama de la corrida
         if: inputs.tarea != 'imagen'
         run: |
