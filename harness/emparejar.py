@@ -23,7 +23,7 @@ from harness.voces import RAIZ
 
 SKILL = RAIZ / "skills/mismo_producto/SKILL.md"
 MODELO = "claude-sonnet-5-5"        # con visión y de otro proveedor que quien propone (DeepSeek)
-VERSION = "mismo_producto_1"        # si cambia, se rehace lo guardado
+VERSION = "mismo_producto_2"        # si cambia, se rehace lo guardado
 VEREDICTOS = ("mismo", "variante", "otro")
 LADO_PX = 300                       # miniaturas: alcanzan para reconocer el producto y cuestan ~120 tokens cada una
 
@@ -47,11 +47,14 @@ def imagen(url: str) -> dict | None:
     return {"type": "image", "source": {"type": "base64", "media_type": tipo, "data": base64.b64encode(datos).decode()}}
 
 
-def errores(d: dict, n: int) -> list[str]:
+def errores(d: dict, variantes: list[int]) -> list[str]:
+    n = len(variantes)
     ofertas = d.get("ofertas") or []
     if sorted(o.get("i") for o in ofertas) != list(range(n)):
         return [f"`ofertas` tiene que traer exactamente una entrada por oferta, i de 0 a {n - 1}"]
-    return [f"oferta {o['i']}: veredicto tiene que ser uno de {VEREDICTOS}" for o in ofertas if o.get("veredicto") not in VEREDICTOS]
+    return [f"oferta {o['i']}: veredicto tiene que ser uno de {VEREDICTOS}" for o in ofertas if o.get("veredicto") not in VEREDICTOS] \
+        + [f"oferta {o['i']}: variante tiene que ser null o el número de una de sus variantes" for o in ofertas
+           if o.get("variante") is not None and not (isinstance(o["variante"], int) and 0 <= o["variante"] < variantes[o["i"]])]
 
 
 def pares(ml: dict, c1688: dict) -> list[dict]:
@@ -78,13 +81,17 @@ def juzgar(juez, caso: dict, traza: list) -> dict | None:
     contenido = [{"type": "text", "text": f"{SKILL.read_text(encoding='utf-8')}\n\n---\n\nPUBLICACIÓN DE MERCADO LIBRE\n"
                                           f"Título: {p['titulo']}\nPrecio: ${p['precio']:,} pesos argentinos\nFoto:"}, foto]
     for n, (o, i) in enumerate(vistas):
-        contenido += [{"type": "text", "text": f"OFERTA {n} DE 1688\nTítulo: {o['titulo']}\nPrecio desde: ¥{o['precio_cny']}\nFoto:"}, i]
+        lista = "".join(f"\n  {k}. {v['nombre']} (¥{v['precio_cny']})" for k, v in enumerate(o.get("variantes") or []))
+        contenido += [{"type": "text", "text": f"OFERTA {n} DE 1688\nTítulo: {o['titulo']}\nPrecio desde: ¥{o['precio_cny']}"
+                                               f"\nVariantes:{lista or ' no lista'}\nFoto:"}, i]
     contenido.append({"type": "text", "text": "Respondé SOLO con el JSON de la salida."})
-    d = con_reintento(juez, contenido, lambda x: errores(x, len(vistas)), traza, f"M {caso['busqueda']}", pensar=False)
-    if errores(d, len(vistas)):
+    cuantas = [len(o.get("variantes") or []) for o, _ in vistas]
+    d = con_reintento(juez, contenido, lambda x: errores(x, cuantas), traza, f"M {caso['busqueda']}", pensar=False)
+    if errores(d, cuantas):
         return None
     return {"producto": d.get("producto"), "titulo_ml": p["titulo"], "precio_ml": p["precio"],
-            "ofertas": {vistas[o["i"]][0]["id"]: {"veredicto": o["veredicto"], "que_es": o.get("que_es")} for o in d["ofertas"]}}
+            "ofertas": {vistas[o["i"]][0]["id"]: {"veredicto": o["veredicto"], "que_es": o.get("que_es"), "variante": o.get("variante")}
+                        for o in d["ofertas"]}}
 
 
 def emparejar(juez, particion: str) -> dict:

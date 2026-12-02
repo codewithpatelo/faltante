@@ -1,6 +1,6 @@
 ---
 name: mismo_producto
-description: Recibe la foto, el título y el precio de una publicación de Mercado Libre y las ofertas de 1688 que la búsqueda por imagen devolvió para esa foto (foto, título en chino y precio). Dice, de cada oferta, si es el mismo producto, una variante con otra prestación, o otra cosa. No sabe para qué se usa el resultado.
+description: Recibe la foto, el título y el precio de una publicación de Mercado Libre y las ofertas de 1688 que la búsqueda por imagen devolvió para esa foto (foto, título en chino, precio y variantes). Dice, de cada oferta, si es el mismo producto, una variante con otra prestación, o otra cosa. No sabe para qué se usa el resultado.
 toca_datos: false
 ---
 
@@ -27,11 +27,21 @@ Decidí por lo que se ve y lo que dice el título, no por el precio. Si la foto 
 alcanzan para saber si la prestación es la misma, poné **variante**: es preferible perder una
 oferta buena que contar una que no es.
 
+## La variante que coincide
+
+Una oferta de 1688 suele vender varias variantes bajo una misma foto (28 piezas, 68 piezas; manual,
+digital; 1 litro, 2 litros), cada una con su precio. Cuando el veredicto es **mismo** y la oferta
+lista variantes, decí cuál es la de la publicación de Mercado Libre: la que tiene la misma
+prestación principal (misma cantidad de piezas, mismo tamaño, mismo tipo). El color no cuenta: si
+varias solo difieren en color, elegí cualquiera de ellas. Si ninguna coincide, el veredicto no es
+**mismo** sino **variante**. Si no podés saber cuál es, dejá `variante` en null.
+
 ## Salida (JSON)
 
 ```json
 {"producto": "qué es y cuál es su prestación principal, en una línea",
- "ofertas": [{"i": 0, "que_es": "qué es la oferta, en pocas palabras", "veredicto": "mismo"}]}
+ "ofertas": [{"i": 0, "que_es": "qué es la oferta, en pocas palabras", "veredicto": "mismo", "variante": 2}]}
 ```
 
-Una entrada por oferta, en orden. `veredicto`: `mismo`, `variante` u `otro`.
+Una entrada por oferta, en orden. `veredicto`: `mismo`, `variante` u `otro`. `variante`: el número
+de la variante de esa oferta que coincide, o null.

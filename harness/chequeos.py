@@ -180,13 +180,13 @@ def precio_pedido(p) -> int | None:
     return precios[len(precios) // 2] if precios else None
 
 
-def margen(fob: dict, precio_ars: float, ars_por_usd: float | None = None) -> dict:
+def margen(fob: dict, precio_ars: float, ars_por_usd: float | None = None, lote: int | None = None) -> dict:
     """Margen neto sobre el precio en tres escenarios (optimista, base, pesimista: proveedor,
     arancel, comisión, impuestos, publicidad, devoluciones y seguro en su extremo) y el FOB máximo
     que en el escenario base deja la ganancia de referencia del sector: es lo que hay que pedirle
     al proveedor."""
     ars_por_usd = ars_por_usd or cp.TIPO_CAMBIO
-    lote = min(U.UNIDADES_MAX_PRIMER_LOTE, int(1 / (fob["volumen_m3"] * cp.EMBALAJE)))
+    lote = lote or min(U.UNIDADES_MAX_PRIMER_LOTE, int(1 / (fob["volumen_m3"] * cp.EMBALAJE)))
     envio = U.ENVIO_DEBAJO_DEL_PISO if precio_ars < U.PRECIO_DESDE_EL_QUE_EL_ENVIO_ES_GRATIS else U.ENVIO_ARRIBA_DEL_PISO
     escenarios = {}
     for k, nombre in enumerate(cp.ESCENARIOS):

@@ -18,6 +18,7 @@ import datetime
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -27,23 +28,34 @@ from harness.voces import RAIZ
 ACTOR = "laptime~1688-scraper"            # busca por foto y abre cada oferta: escalones por cantidad, variantes y peso, sin cuenta de 1688
 IMAGENES_POR_PRODUCTO = 2       # las fotos de los dos líderes: una sola puede ser un combo o una foto de ambiente
 OFERTAS_POR_IMAGEN = 10         # las primeras del resultado: 1688 ordena por parecido con la foto
-IMAGENES_POR_LLAMADA = 4        # una llamada sincrónica de Apify corta a los 300 s
-EN_PARALELO = 4
+IMAGENES_POR_LLAMADA = 40       # fotos por corrida del actor
+EN_PARALELO = 3                 # corridas a la vez (el plan gratuito de Apify admite 5)
 VARIANTES_QUE_GUARDA = 40       # una oferta puede tener cientos (color por modelo); con 40 alcanza para ubicar la de la foto
-ESPERA_S = 280
+ESPERA_S = 2400                 # tope de espera de una corrida
+
+
+def _apify(ruta: str, cuerpo: dict | None = None):
+    pedido = urllib.request.Request(f"https://api.apify.com/v2/{ruta}", data=json.dumps(cuerpo).encode() if cuerpo is not None else None,
+                                    headers={"Content-Type": "application/json", "Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"})
+    try:
+        with urllib.request.urlopen(pedido, timeout=120) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Apify respondió {e.code}: {e.read().decode()[:300]} (APIFY_TOKEN de {len(os.environ['APIFY_TOKEN'])} caracteres)")
 
 
 def buscar(imagenes: list[str], detalle: bool = True, por_imagen: int = OFERTAS_POR_IMAGEN) -> list[dict]:
-    """Ofertas de 1688 parecidas a cada imagen; cada fila trae sourceImageUrl."""
-    cuerpo = json.dumps({"imageUrls": imagenes, "maxResults": por_imagen, "includeDetails": detalle, "excludeAds": True}).encode()
-    pedido = urllib.request.Request(
-        f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items?timeout={ESPERA_S}", data=cuerpo,
-        headers={"Content-Type": "application/json", "Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"})
-    try:
-        with urllib.request.urlopen(pedido, timeout=ESPERA_S + 20) as r:
-            return json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"Apify respondió {e.code}: {e.read().decode()[:400]} (APIFY_TOKEN de {len(os.environ['APIFY_TOKEN'])} caracteres)")
+    """Ofertas de 1688 parecidas a cada imagen; cada fila trae searchImageUrl. Lanza una corrida del actor,
+    espera a que termine y baja sus filas (una corrida larga en vez de muchas cortas: el plan gratuito de
+    Apify admite pocas corridas a la vez)."""
+    corrida = _apify(f"acts/{ACTOR}/runs", {"imageUrls": imagenes, "maxResults": por_imagen, "includeDetails": detalle, "excludeAds": True})["data"]
+    limite = time.time() + ESPERA_S
+    while corrida["status"] in ("READY", "RUNNING"):
+        if time.time() > limite:
+            break                                   # se baja lo que haya juntado; lo que falte se reintenta al volver a correr
+        time.sleep(15)
+        corrida = _apify(f"actor-runs/{corrida['id']}")["data"]
+    return _apify(f"datasets/{corrida['defaultDatasetId']}/items?clean=true")
 
 
 def oferta(f: dict) -> dict:
