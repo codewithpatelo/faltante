@@ -188,6 +188,13 @@ def nombrar(cliente, segmento: dict, tarjetas: dict, todos: dict, traza: list) -
     return {"comparten": True, **{p: d[p] for p in PARTES}, "personas": list(dict.fromkeys(d["personas"]))}
 
 
+def personas_guardadas(particion: str) -> dict | None:
+    """Tarjetas y grupos ya calculados de la partición, o None si falta alguno."""
+    archivo = RAIZ / f"data/serendipia/personas_{particion}_api.json"
+    guardado = json.loads(archivo.read_text(encoding="utf-8")) if archivo.exists() else {}
+    return guardado if guardado.get("tarjetas") and guardado.get("segmentos") else None
+
+
 def personas_de_la_particion(cliente, particion: str, traza: list) -> dict:
     """Tarjetas, grupos y segmentos de la partición; se calculan una vez y se guardan."""
     archivo = RAIZ / f"data/serendipia/personas_{particion}_api.json"
