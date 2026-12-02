@@ -24,8 +24,8 @@ BH=46; Y0=78; WMIN,WMAX,WFIN=330,760,300
 ym=Y0+4*BH; yf=ym+6*BH
 def ancho(y):
     return WMIN+(WMAX-WMIN)*(y-Y0)/(ym-Y0) if y<=ym else WMAX+(WFIN-WMAX)*(y-ym)/(yf-ym)
-ICO={"ml":"#c98a00","f":"#b45309","ds":"#1d4ed8","cl":"#6d28d9","cod":"#4b5563"}
-LOGOS={"ml":"mercadolibre","f":"1688","ds":"deepseek","cl":"claude"}
+ICO={"ml":"#c98a00","f":"#b45309","ap":"#1f7a4d","ds":"#1d4ed8","cl":"#6d28d9","cod":"#4b5563"}
+LOGOS={"ml":"mercadolibre","f":"1688","ap":"apify","ds":"deepseek","cl":"claude"}
 def logo(k):
     for ext,tipo in ((".svg","image/svg+xml"),(".png","image/png")):
         f=Path(__file__).resolve().parent.parent/"docs/logos"/(LOGOS.get(k,"-")+ext)
@@ -39,12 +39,14 @@ def icono(k,x,y,s=16):
         g+='<path d="M3 5h10l-1 10H4z" fill="'+c+'" fill-opacity=".18"/><path d="M6 6V4a2 2 0 0 1 4 0v2"/>'
     elif k=="f":  # fábrica
         g+='<path d="M1 15V7l4 3V7l4 3V7l4 3V2h2v13z" fill="'+c+'" fill-opacity=".18"/>'
+    elif k=="ap":  # lupa
+        g+='<circle cx="7" cy="7" r="5" fill="'+c+'" fill-opacity=".18"/><path d="M11 11l4 4"/>'
     elif k in("ds","cl"):  # chip
         g+='<rect x="4" y="4" width="8" height="8" rx="1" fill="'+c+'" fill-opacity=".18"/><path d="M6 1v3M10 1v3M6 12v3M10 12v3M1 6h3M1 10h3M12 6h3M12 10h3"/>'
     else:         # código
         g+='<path d="M5 4L1 8l4 4M11 4l4 4-4 4M9 3L7 13"/>'
     return g+'</g>'
-QUIEN={"llm":"ds","cod":"cod","cla":"cl","api":"f"}
+QUIEN={"llm":"ds","cod":"cod","cla":"cl","api":"ap"}
 o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1d1c1a">',
    '<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>',
    f'<rect width="{W}" height="{H}" fill="#fff"/>']
@@ -52,6 +54,7 @@ for i,(t,d,k,q,n) in enumerate(div+con):
     y=Y0+i*BH; a,b=ancho(y),ancho(y+BH); bg,fg=T[k]
     o.append(f'<polygon points="{CX-a/2:.0f},{y} {CX+a/2:.0f},{y} {CX+b/2:.0f},{y+BH} {CX-b/2:.0f},{y+BH}" fill="{bg}" stroke="#fff" stroke-width="2"/>')
     o.append(f'<text x="{CX}" y="{y+19}" text-anchor="middle" font-weight="700">{html.escape(t)}</text>')
+    if "1688" in t: o.append(icono("f",CX+68,y+6,16))
     o.append(f'<text class="d" data-w="{min(a,b):.0f}" x="{CX}" y="{y+36}" text-anchor="middle" font-size="11.5">{html.escape(d)}</text>')
     o.append(icono(QUIEN[k],CX+386,y+7,15))
     o.append(f'<text x="{CX+408}" y="{y+19}" font-size="11.5" font-weight="700" fill="{fg}">{html.escape(q)}</text>')
@@ -71,7 +74,7 @@ o.append(icono("ml",7,ym-30,14))
 o.append(f'<path d="M164 {ym} H{CX-WMAX/2-3}" stroke="#333" stroke-width="1.5" marker-end="url(#f)"/>')
 o.append(f'<path d="M{CX} {yf} V{yf+21}" stroke="#333" stroke-width="1.5" marker-end="url(#f)"/>')
 caja(CX-330,yf+24,660,46,"9 hipótesis, rankeadas por ganancia esperada × probabilidad",["«Conviene importar N unidades de X de 1688 a $A puestas en Argentina y venderlo a $B a ‹grupo›…», en pesos"])
-ley=[("ml","Mercado Libre: de dónde salen los datos"),("f","1688: proveedores (búsqueda vía Apify)"),("ds","DeepSeek Flash: propone"),("cl","Claude: juzga"),("cod","código: cuenta y calcula")]
+ley=[("ml","Mercado Libre: los datos"),("f","1688: proveedores"),("ap","Apify: busca en 1688"),("ds","DeepSeek Flash: propone"),("cl","Claude: juzga"),("cod","código: cuenta y calcula")]
 xl=30
 for k,txt in ley:
     o.append(icono(k,xl,H-48,15)); o.append(f'<text x="{xl+21}" y="{H-36}" font-size="11.5" fill="{ICO[k]}" font-weight="700">{html.escape(txt)}</text>'); xl+=len(txt)*6.25+46
