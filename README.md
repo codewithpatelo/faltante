@@ -109,15 +109,32 @@ Todo se iteró en dev; test se corre una sola vez. Las hipótesis de los dos bra
 mismo embudo, con los mismos datos reales, jueces y umbrales, y Patricio y Darío validan a
 ciegas las que quedan, con los dos brazos mezclados.
 
-| | Proponen | Quedan tras el embudo | Costo de proponer | Tiempo |
-|---|---|---|---|---|
-| Programa, dev | 254 productos | 3 | USD 1,14 | 86 min |
-| Baseline, test | 6 hipótesis | 1 | USD 0,18 | 2 min |
-| Programa, test | RESULTADO_PENDIENTE | | | |
+| | Proponen | Quedan tras el embudo | Tasa | Costo total | Tiempo de proponer |
+|---|---|---|---|---|---|
+| Programa, dev | 254 productos | 3 | 1,2 % | unos USD 20 | 86 min |
+| **Programa, test** | 224 productos | **9** | 4,0 % | USD 10,16 | 13 min (las personas ya estaban leídas) |
+| **Baseline de un solo prompt, test** | 6 hipótesis | **1** | 16,7 % | USD 0,53 más Apify | 2 min |
 
-Del baseline en test cayeron 3 por rentabilidad (el costo puesto real era de 1,5 a 2,3 veces
-el que estimó), 1 por ventas concentradas y 1 por el piso de demanda; queda un collar de gato para
-AirTag, con margen neto de 7,3 %.
+**Resultado en test (2/12/2026, una sola corrida por brazo).** El programa deja más hipótesis que
+pasan el embudo (9 contra 1), pero con menor tasa (4,0 % contra 16,7 %; Fisher unilateral a favor
+del programa, p = 0,98) y unas 19 veces el costo. La regla prerregistrada pedía más hipótesis
+válidas **y** mayor tasa: la segunda condición no se cumple, así que **no queda demostrado que el
+programa le gane al modelo con un solo prompt**; lo que aporta es volumen (USD 1,13 por
+hipótesis). Falta la medida 2: la validación humana a ciegas de las 10 hipótesis
+(`data/evaluacion/test2/validacion.json`).
+
+**Dónde murió cada producto.** Programa: 120 por saturación (ventas concentradas o líderes con
+500 reseñas o más), 15 porque 1688 no tiene el mismo producto, 77 por rentabilidad, 3 sin nadie
+que lo venda. Baseline: 3 por rentabilidad (el costo puesto real fue de 1,5 a 2,3 veces el que
+estimó), 1 por ventas concentradas y 1 por el piso de demanda; sin ese piso cae igual, por
+rentabilidad (margen −52 %). El piso no descartó ningún grupo del programa: el resultado no
+depende de él.
+
+**Las 9 del programa:** sartén de hierro fundido, cargador USB de auto a rosca, abrigo
+impermeable para perros grandes, cortador de papas, top deportivo, power bank de 20.000 mAh,
+barra de cortina sin taladrar, palancas de desmontaje de tapizado y fuente bebedero (esta última
+con ganancia esperada negativa: pasa el margen base pero no el escenario pesimista). **La del
+baseline:** collar de gato para AirTag.
 
 ## Qué tan confiable es
 
@@ -131,8 +148,9 @@ AirTag, con margen neto de 7,3 %.
   pedido mínimo.
 - **Supuestos:** arancel del 20 % al 35 % sin posición arancelaria; medidas del producto estimadas
   por el LLM; el lote es lo que vendió el competidor típico, sin saber en cuánto tiempo.
-- **Potencia.** Con 1 a 3 hipótesis por brazo, una diferencia chica no será significativa: se
-  informa la prueba exacta de Fisher y se declara.
+- **Potencia y ciego.** El baseline entregó 6 hipótesis: con tan pocas, la comparación de tasas
+  tiene poca potencia. Patricio vio cuál es la hipótesis del baseline al revisar resultados: el
+  ciego vale solo para Darío.
 
 ## Datos
 
@@ -140,9 +158,9 @@ AirTag, con margen neto de 7,3 %.
 |---|---|---|
 | Productos ancla: los 2 más vendidos de cada búsqueda | dev: 133 de 71 búsquedas; test: 136 de 71 | `data/escala/` |
 | Opiniones y preguntas | 43.900 textos (dev: 21.745 → 9.205 personas) | mismos archivos |
-| Búsquedas de los productos propuestos | dev: 254, primera página | `data/capturas/captura_ml_*` |
-| Ofertas de 1688 por imagen | dev: 146 productos, con escalones de precio, variantes y peso | `data/capturas/captura_1688_fotos_*` |
-| Reseñas de líderes | dev: 52 publicaciones de los finalistas | `data/capturas/captura_resenas_*` |
+| Búsquedas de los productos propuestos | dev: 254; test: 224 del programa y 6 del baseline; primera página | `data/capturas/captura_ml_*` |
+| Ofertas de 1688 por imagen | dev: 146 productos; test: 110 y 5; con escalones de precio, variantes y peso | `data/capturas/captura_1688_fotos_*` |
+| Reseñas de líderes | dev: 52 publicaciones de los finalistas; test: 63 y 4 | `data/capturas/captura_resenas_*` |
 | Tipo de cambio | yuan y dólar oficial del día de la captura, de API | dentro de cada captura de 1688 |
 
 **Actualización.** Capturados entre el 5/11 y el 2/12/2026; cada archivo lleva su fecha y se
@@ -166,7 +184,7 @@ Claude también para proponer: más caro por token justo en el paso de mayor vol
 no medido; el paso de fotos exige visión. Cuenta propia en 1688 en vez de Apify: pide un
 teléfono chino verificado.
 
-Por hipótesis final en dev: unos USD 7. Cada llamada queda en la traza de su salida con tokens,
+Por hipótesis final: unos USD 7 en dev y USD 1,13 en test. Cada llamada queda en la traza de su salida con tokens,
 dólares y segundos.
 
 ## Antecedentes
@@ -202,7 +220,8 @@ cada llamada con tokens, dólares, segundos e intentos).
 
 ## Limitaciones y próximos pasos
 
-Pocas hipótesis por corrida (3 de 254 en dev): la comparación tiene poca potencia. Faltan la posición arancelaria y las medidas reales de cada producto, el
+Pocas hipótesis por corrida (3 de 254 en dev, 9 de 224 en test) y una sola corrida por brazo.
+El lote sale de ventas acumuladas, sin saber en cuánto tiempo. Faltan la posición arancelaria y las medidas reales de cada producto, el
 reconocimiento de marcas nacionales y mostrarle el resultado a importadores reales.
 
 ## Correrlo

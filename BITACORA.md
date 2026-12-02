@@ -667,3 +667,46 @@ sin peso.
 
 **Pendiente.** Correr test con prerregistro; un baseline que proponga productos sin el lienzo y
 pase por el mismo embudo; posición arancelaria y medidas reales del producto; marcas nacionales.
+
+## 2026-12-02 (tarde) — Test: el programa contra el modelo con un solo prompt
+
+**Qué probamos.** La hipótesis del TP sobre la partición de test, con prerregistro
+(`data/evaluacion/test2/`): ¿el workflow deja más hipótesis de importación que el mismo modelo con
+un solo prompt? El baseline recibe el objetivo, los mismos datos (535 mil tokens), el proceso
+descripto y el mismo formato de salida; sus hipótesis pasan por el mismo embudo con datos reales.
+
+**Qué esperábamos.** Que el programa dejara más hipótesis y con mayor tasa.
+
+**Qué pasó.** Programa: 224 productos, 9 hipótesis (4,0 %), USD 10,16. Baseline: 6 hipótesis, 1
+pasa (16,7 %), USD 0,53. Fisher unilateral a favor del programa, p = 0,98. El programa gana en
+número y pierde en tasa y en costo: por la regla prerregistrada no queda demostrado que le gane.
+El baseline subestimó el costo puesto entre 1,5 y 2,3 veces: sin herramientas no puede saber el
+precio de 1688 ni el flete. Las reseñas volvieron a ser el chequeo más duro: de 15 dejaron 9.
+
+**Qué no funcionó en el camino.**
+- *El baseline, tres veces.* Las dos primeras versiones no eran un prompt de una sola pasada (una
+  listaba los criterios y corría por producto; la otra no describía el proceso). Patricio las
+  rechazó antes de mirar resultados; quedó un único prompt para toda la partición.
+- *La rama de resultados.* El paso que guarda la salida fallaba si el archivo ya existía en main;
+  se detectó con una corrida corta y se canceló la larga a los 11 minutos para no perderla.
+- *Sacar la captura del navegador.* La herramienta devuelve poco texto: las capturas se suben
+  desde la sesión de GitHub del navegador. Las reseñas se leen pidiendo cada página con pausa.
+- *MiroFish* (simulación multiagente para validar ideas): 1 caso, 436 créditos, no llegó al
+  veredicto y respondió lo mismo que una llamada simple, apoyado en un dato filtrado de la web.
+  No se usa (`data/evaluacion/mirofish/resultado.json`).
+
+**Qué decidimos.** Informar el resultado como salió. El piso de demanda de 3.000 (Jungle Scout)
+queda, con su origen explicado; el resultado no depende de él. El costo de Apify se mide desde su
+API. El README se reordenó según los requisitos de la consigna y muestra el lienzo como diagrama
+de Strategyzer.
+
+**Cómo usamos asistentes de IA.** Casi todo el código lo escribió un agente (Claude Code) dirigido
+por Patricio, con las reglas de `AGENTS.md`. Lo que funcionó: pedirle la causa raíz, prerregistrar
+antes de correr y hacerle comparar cada juez con la regla tonta. Lo que hubo que corregirle:
+inventaba bloqueantes en vez de buscar alternativas (el SMS de 1688, las reseñas, el costo de
+Apify), no leía el material de la materia antes de diseñar (el baseline), gastaba créditos sin
+avisar, y resumía en tablas lo que se había pedido como diagrama. La dirección y cada decisión de
+diseño fueron humanas; el agente ejecutó.
+
+**Pendiente.** La validación humana a ciegas de las 10 hipótesis (Patricio y Darío); mostrarle
+el resultado a importadores; posición arancelaria y medidas reales.

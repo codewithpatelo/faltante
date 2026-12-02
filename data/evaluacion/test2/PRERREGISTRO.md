@@ -56,3 +56,25 @@ indicó Patricio: es la comparación de la materia entre un modelo con un prompt
 rinden el mismo examen. Las corridas anteriores del baseline se cancelaron sin mirar su salida.
 La medida 1 se cuenta sobre hipótesis entregadas por cada brazo, no cada 100 productos: el baseline
 entrega solo las que él considera que pasan.
+
+## Resultado (2/12/2026)
+
+| | Entregan | Pasan el embudo | Tasa | Costo |
+|---|---|---|---|---|
+| Programa | 224 productos | 9 | 4,0 % | USD 10,16 (DeepSeek 0,97; Claude 6,41; Apify 2,78) |
+| Baseline de un solo prompt | 6 hipótesis | 1 | 16,7 % | USD 0,53 más Apify |
+
+Medida 1: la tasa del programa es menor (Fisher unilateral a favor del programa, p = 0,98;
+bilateral, p = 0,24). Por la regla, el programa no aporta frente al baseline en tasa; deja más
+hipótesis en número (9 contra 1). Medida 2: pendiente, `validacion.json` (10 hipótesis mezcladas;
+la clave está en `validacion_clave.json`). Medida 3: programa, 120 por saturación, 15 por proveedor,
+77 por rentabilidad, 3 sin vendedor local; baseline, 3 por rentabilidad, 1 por saturación, 1 por
+demanda. Medida 4: en la tabla; proponer llevó 13 minutos al programa (con las personas ya leídas)
+y 2 al baseline.
+
+**Desvíos del prerregistro, declarados.** La primera corrida del programa se canceló a los 11
+minutos por una falla del paso que guarda el resultado y se relanzó sin cambios en el programa.
+Se agregó una variable para anular el piso de demanda y medir la sensibilidad: sin el piso, el
+baseline queda igual (su sexto producto cae por rentabilidad) y el programa no cambia. Patricio
+conoció cuál es la hipótesis del baseline antes de validar: el ciego vale solo para Darío.
+
