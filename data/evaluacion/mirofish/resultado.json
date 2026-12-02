@@ -1,0 +1,13 @@
+{
+ "fecha": "2026-12-02",
+ "prueba": "¿MiroFish (simulación multiagente de mirofish.work, modo profesional, GPT-6 Luna) predice cuál de dos publicaciones vendió más mejor que una sola llamada a un modelo? 6 pares de data/evaluacion/mirofish/pares.json con respuesta conocida.",
+ "control_una_llamada": {"modelo": "claude-sonnet-5-5", "aciertos": 4, "de": 6, "archivo": "control.json"},
+ "mirofish": {
+  "casos_corridos": 1,
+  "caso_1": {"respuesta_de_los_4_agentes": "B", "confianza": "50 a 51 %", "correcta": "B", "veredicto_final": null,
+   "que_paso": "el paso 6 de 6 (Merge) devolvió dos veces una respuesta inutilizable y la plataforma pausó la corrida: no hubo veredicto final",
+   "contaminacion": "la semilla buscó en la web y encontró la etiqueta MÁS VENDIDO de la publicación B; los agentes eligieron B solo por esa etiqueta, que es la respuesta misma",
+   "creditos_gastados": 436, "creditos_restantes": 745}
+ },
+ "conclusion": "Con lo medido no aporta: en el único caso que corrió, los agentes dieron la misma respuesta que una llamada simple, con menos confianza, apoyados en un dato filtrado de la web y sin llegar al veredicto. Los créditos que quedan alcanzan para un caso más, no para los 5 restantes: 1 caso no permite afirmar más que esto."
+}
