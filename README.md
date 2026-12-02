@@ -13,27 +13,13 @@ resistían los datos.
 
 ## 1. El problema
 
-La función empresarial consiste en descubrir desajustes entre lo que la gente necesita y lo que
-el mercado le ofrece (Kirzner, 1973; Huerta de Soto, 1992). El conocimiento para descubrirlos
-existe, pero está disperso (Hayek, 1945): lo producen los consumidores todo el tiempo, en cada
-compra, cada queja y cada pregunta, como datos sin estructura, repartidos en miles de
-publicaciones y que cambian de una semana a otra. Nadie lo ve entero.
-
-Si ese conocimiento se puede reunir en un solo lugar fue la pregunta del debate del cálculo
-económico (Mises, 1920; Hayek, 1945). El proyecto Cybersyn (Chile, 1971-1973, Stafford Beer)
-intentó hacerlo para un planificador central: una red de télex reportaba indicadores de
-producción de las fábricas a una sala de operaciones, y solo veía lo que cabía en esos
-indicadores. Faltante toma el camino inverso. No reemplaza al empresario ni centraliza la
-decisión: le amplía la vista. Un modelo de lenguaje lee el conocimiento disperso donde está
-escrito, en las palabras de quien lo produjo, y se lo entrega a quien decide y arriesga su
-capital.
-
-Argentina importa bienes de consumo como nunca: USD 5.362 millones en el primer semestre de 2026,
-20,7 % por encima del récord de 2018 y 15,1 % del total importado, la proporción más alta en 22
-años (CEPA). Las compras puerta a puerta ya equivalen a cerca del 40 % de lo que venden los
-shoppings en ropa, electrónica, deportes, muebles, decoración y juguetes (Analytica, junio de
-2026). En ese mercado entran cada mes importadores nuevos que deciden qué traer con capital
-inmovilizado durante meses y sin vuelta atrás.
+La función empresarial descubre desajustes entre lo que la gente necesita y lo que el mercado
+ofrece (Kirzner, 1973). El conocimiento para verlos lo producen los consumidores todo el tiempo,
+pero está disperso, sin estructura y cambia cada semana (Hayek, 1945); Cybersyn intentó
+centralizarlo y solo vio indicadores. Faltante no centraliza: un modelo de lenguaje lo lee donde
+está escrito y se lo entrega a quien arriesga su capital. Y hoy esa apuesta pesa más: la
+importación de bienes de consumo marcó un récord de USD 5.362 millones en el primer semestre de
+2026 (CEPA).
 
 Lo que esa decisión necesita es un *desfasaje*: un grupo de compradores cuyo problema la oferta
 local deja sin resolver, resuelve a medias o resuelve mal, y un producto que existe en origen y lo
