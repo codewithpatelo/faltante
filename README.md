@@ -86,17 +86,24 @@ auto a rosca y abrigo impermeable para perros grandes; la validación humana est
 
 ## 6. Problemas encontrados y cómo los resolvimos
 
-- 1688 solo permite buscar por imagen con una cuenta verificada con un teléfono chino. Lo
+En orden cronológico:
+
+- **5/11.** La API de búsqueda de Mercado Libre respondió 403, desde la nube y desde una conexión
+  hogareña. Pasamos a capturar desde un navegador con sesión iniciada.
+- **6/11.** El mismo modelo que proponía (DeepSeek) decidía qué publicaciones competían con su
+  propia propuesta, y estaba sesgado: un juez independiente acertó 32 de 40 desacuerdos juzgados a
+  ciegas, contra 8 del criterio de DeepSeek, y las propuestas que sobrevivían bajaron de 16,7 a 8,7
+  por corrida. Desde entonces quien propone nunca juzga.
+- **16 al 19/11.** El programa anterior le ganaba a reglas sin LLM pero no al modelo solo. Lo
+  reemplazamos por este proceso; el relato completo está en `BITACORA.md`.
+- **2/12.** 1688 solo permite buscar por imagen con una cuenta verificada con un teléfono chino. Lo
   resolvimos con un actor de Apify que busca sin cuenta.
-- La búsqueda por imagen devolvía productos parecidos, no iguales: para un destornillador de
-  $74.533, la mediana de las ofertas era ¥2 porque traía puntas sueltas. Agregamos un juez con
+- **2/12.** Ese primer actor devolvía el precio de venta suelta (pedido mínimo 1 en el 87 % de las
+  ofertas). Lo cambiamos por otro que trae los escalones de precio por cantidad, que es lo que paga
+  un mayorista.
+- **2/12.** La búsqueda por imagen devolvía productos parecidos, no iguales: para un destornillador
+  de $74.533, la mediana de las ofertas era ¥2 porque traía puntas sueltas. Agregamos un juez con
   visión que decide si cada oferta es el mismo producto y cuál de sus variantes coincide.
-- El primer actor devolvía el precio de venta suelta (pedido mínimo 1 en el 87 % de las ofertas).
-  Lo cambiamos por otro que trae los escalones de precio por cantidad, que es lo que paga un
-  mayorista.
-- La API de Mercado Libre respondió 403. Pasamos a capturar desde un navegador con sesión iniciada.
-- El programa anterior le ganaba a reglas sin LLM pero no al modelo solo. Lo reemplazamos por este
-  proceso; el relato completo está en `BITACORA.md`.
 
 ## 7. Limitaciones y próximos pasos
 
