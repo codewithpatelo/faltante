@@ -1,0 +1,19 @@
+{
+  "que": "Juicio a ciegas de Patricio (19/11/2026): ¿es un grupo identificable que vive el mismo problema con una traba concreta común, más allá del producto? Opciones: sí / genérico / una categoría / incoherente. Brazos mezclados en orden aleatorio (semilla 11).",
+  "fuente": "rama explorar-segmentos, scripts/explorar_taxonomia.py, corrida de Actions 44549564808 (dev, 4.234 personas con dolor o temor)",
+  "brazos": {"parecido": "Ward sobre las tarjetas, 30 grupos; el LLM nombra cada uno o dice que no comparten un problema (aceptó 4)",
+             "llm": "TnT-LLM: el LLM arma la lista de 30 segmentos leyendo 4 tandas de 200 personas y después clasifica a cada persona"},
+  "casos": [
+    {"orden": 1, "id": "P14", "brazo": "parecido", "busquedas": 7, "frase": "Usan equipos grandes o pesados en el escritorio y a veces en la mochila; quieren la pantalla a la altura de la mirada sin que se caliente; buscan algo plegable y regulable; sufren que queda chico, inestable o endeble", "respuesta": "incoherente"},
+    {"orden": 2, "id": "L15", "brazo": "llm", "busquedas": 11, "frase": "Usan equipos mientras se mueven por la casa, el auto o el baño; quieren no depender de un enchufe cercano; sufren cable corto, batería lenta o no intercambiable", "respuesta": "incoherente"},
+    {"orden": 3, "id": "P02", "brazo": "parecido", "busquedas": 23, "frase": "Eligen por color o tono guiándose por fotos o muestras; quieren el color exacto que vieron; sufren que el color real no coincide o falta el tono", "respuesta": "sí"},
+    {"orden": 4, "id": "P07", "brazo": "parecido", "busquedas": 15, "frase": "Necesitan medir, regular o bloquear calor o frío; quieren un efecto térmico real y confiable; sufren que la medición no refleja lo real o lo que aísla deja pasar", "respuesta": "sí"},
+    {"orden": 5, "id": "L05", "brazo": "llm", "busquedas": 42, "frase": "Necesitan que algo encaje en un objeto, vehículo, mascota o cuerpo; comparan medidas y talles; sufren que no sirve por modelo o talle y no pueden probarlo antes", "respuesta": "incoherente"},
+    {"orden": 6, "id": "L18", "brazo": "llm", "busquedas": 52, "frase": "Someten lo que compran a fuerza, lavado o uso intenso; quieren que resista; sufren roturas, deformaciones, bolitas", "respuesta": "genérico"},
+    {"orden": 7, "id": "P26", "brazo": "parecido", "busquedas": 9, "frase": "Viven con gatos y están pendientes de cuánto toman; quieren que tomen más agua sin depender de la canilla; sufren que el gato desconfía de lo nuevo y lo rechaza", "respuesta": "sí"},
+    {"orden": 8, "id": "L20", "brazo": "llm", "busquedas": 2, "frase": "Instalan comederos o bebederos automáticos para cuando no están; sufren trabas, derrames, ruido, fallas de app y no pueden confiar", "respuesta": "sí"},
+    {"orden": 9, "id": "L27", "brazo": "llm", "busquedas": 2, "frase": "Conviven con dolor de espalda o cuello y buscan alivio en casa; sufren que el aparato no llega a la zona o el alivio no dura", "respuesta": "sí"},
+    {"orden": 10, "id": "L12", "brazo": "llm", "busquedas": 11, "frase": "Usan materiales en contacto con alimentos, piel o plantas; quieren que no contaminen ni dejen sabor; sufren sabor a plástico y dudas de toxicidad", "respuesta": "genérico"}
+  ],
+  "resultado": "parecido + LLM que nombra: 3 de 4; LLM que arma la lista: 2 de 6, y sus dos 'sí' salen de 2 búsquedas (una categoría); entre los suyos que cruzan muchas búsquedas, 0 de 4."
+}
