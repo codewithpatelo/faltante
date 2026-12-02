@@ -1,8 +1,8 @@
 {
  "fuente": "API de Apify, usageTotalUsd de cada corrida de la cuenta",
- "corridas": 43,
- "usd": 6.8269,
+ "corridas": 50,
+ "usd": 9.6729,
  "usd_por_dia": {
-  "2026-12-02": 6.8269
+  "2026-12-02": 9.6729
  }
 }

@@ -177,7 +177,7 @@ públicos, sin nombres de usuarios; uso académico. Los datos crudos se agregan,
 | Personas, lienzo, productos, restricciones | DeepSeek Flash | 1,5 millones de tokens: el más barato que sigue el formato | USD 1,14 | 86 min |
 | Qué publicaciones compiten | Claude Haiku 5.5 | otro proveedor que quien propone; tarea de texto simple | unos USD 14 entre los dos jueces | minutos |
 | ¿Es el mismo producto? | Claude Sonnet 5.5 | necesita visión para comparar fotos | | |
-| Búsqueda por imagen en 1688 | Apify (`laptime/1688-scraper`) | no exige cuenta china | USD 6,83 (43 corridas, medido en la API de Apify; incluye pruebas y el baseline de test) | sin medir |
+| Búsqueda por imagen en 1688 | Apify (`laptime/1688-scraper`) | no exige cuenta china | USD 9,67 en todo el proyecto (50 corridas, medido en la API de Apify); el test del programa, USD 2,78 | sin medir |
 
 **Alternativas descartadas.** Un solo modelo para todo: quien propone se evaluaría a sí mismo.
 Claude también para proponer: más caro por token justo en el paso de mayor volumen. Modelo local:
