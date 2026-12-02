@@ -176,6 +176,8 @@ def emparejar(juez, particion: str) -> dict:
             fotos[caso["foto"]] = {"busqueda": caso["busqueda"], **juicio}
     salida = {"version": VERSION, "version_competidores": VERSION_COMPETIDORES, "juez": juez.modelo, "juez_de_competidores": lector.modelo,
               "costo": costo(traza, juez.modelo), "costo_competidores": costo(traza_c, lector.modelo), "competidores": compiten, "fotos": fotos}
+    # lo gastado en todas las corridas de esta partición (cada corrida solo juzga lo nuevo)
+    salida["costo_acumulado_usd"] = round((previo.get("costo_acumulado_usd") or 0) + salida["costo"]["usd"] + salida["costo_competidores"]["usd"], 4)
     destino.write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
     v = [o["veredicto"] for f in fotos.values() for o in f["ofertas"].values()]
     print(f"{len(compiten)} productos con sus competidores; {len(fotos)} fotos juzgadas ({len(casos)} nuevas): "
