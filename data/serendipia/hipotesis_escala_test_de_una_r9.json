@@ -1,0 +1,880 @@
+{
+ "particion": "escala_test_de_una_r9",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "U001",
+   "enunciado": "Padres de bebés de 6 a 24 meses que empiezan alimentación complementaria y buscan que el bebé coma solo sin manchar la ropa que quiere Darle de comer al bebé con autonomía, sin cambiarle la ropa ni lavar prendas manchadas varias veces por día pero Los pintorcitos manga larga que consigue son finitos, no son realmente impermeables, tienen cuello ancho y el abrojo se gasta rápido",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 7500,
+   "productos": [
+    {
+     "id": "U001.P1",
+     "producto": "Pack x2 de pintorcito impermeable de TPU reforzado, manga larga, cuello ajustable con botones y bolsillo, talla 6-24 meses",
+     "busqueda_ml": "pintorcito babero manga larga impermeable",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -12.9% a $11,859 (referencia del sector: 5.2%); costo puesto $4,576",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 7500,
+       "hhi": 1111,
+       "precio_mediano": 14654,
+       "vendidos_del_lider_tipico": 750,
+       "resenas_del_lider_tipico": 399,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 11859,
+       "publicaciones_halladas": [
+        "Pintorcito Babero Manga Larga Impermeable",
+        "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 16,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 7.0,
+         "lote": 7.0,
+         "mejor": 7.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "959891163026",
+         "titulo": "宝宝罩衣吃饭儿童防水反穿衣围兜宝宝吃饭围嘴超软防水婴儿饭兜",
+         "proveedor": "晋州市伊莎服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 86641,
+         "peso_kg": 0.13
+        },
+        {
+         "minimo": 1,
+         "chico": 6.6,
+         "lote": 6.6,
+         "mejor": 6.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "971157389153",
+         "titulo": "宝宝吃饭罩衣防水儿童围兜宝宝吃饭围嘴反穿衣防水婴幼儿园饭兜",
+         "proveedor": "河北金恰服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 10192,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 1,
+         "chico": 8.0,
+         "lote": 8.0,
+         "mejor": 8.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1070561634339",
+         "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+         "proveedor": "晋州市伊莎服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 4910,
+         "peso_kg": 0.06
+        },
+        {
+         "minimo": 1,
+         "chico": 12.8,
+         "lote": 12.8,
+         "mejor": 12.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1085390114678",
+         "titulo": "婴儿衣服宝宝罩衣四季长袖防水围兜防脏防污儿童饭兜幼儿园围裙",
+         "proveedor": "安阳禧贝服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 60,
+         "peso_kg": 0.15
+        },
+        {
+         "minimo": 1,
+         "chico": 6.9,
+         "lote": 6.9,
+         "mejor": 6.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1002754533112",
+         "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+         "proveedor": "晋州市沐芽服装店(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 4382,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 6.6,
+         "lote": 6.6,
+         "mejor": 6.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "972440672652",
+         "titulo": "儿童罩衣宝宝长袖防水反穿护衣婴幼儿园辅食饭兜吃饭围兜外穿薄款",
+         "proveedor": "河北金恰服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 4510,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 8.0,
+         "lote": 8.0,
+         "mejor": 8.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1073789830641",
+         "titulo": "宝宝吃饭围兜儿童防水罩衣婴儿辅食饭兜反穿衣幼儿园长袖防脏围裙",
+         "proveedor": "晋州市伊莎服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 1235,
+         "peso_kg": 0.06
+        },
+        {
+         "minimo": 1,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "969977428719",
+         "titulo": "宝宝围兜吃饭罩衣围裙防水防脏幼儿园婴儿辅食反穿衣儿童饭兜护衣",
+         "proveedor": "晋州市牛兮兮服装厂",
+         "tipo": "生产加工",
+         "antiguedad": 4,
+         "vendidos": 21316,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 5.2,
+         "lote": 5.2,
+         "mejor": 5.2,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "569685523999",
+         "titulo": "雪欧妮宝宝罩衣儿童防水吃饭衣婴幼儿卡通反穿衣韩风倒褂免洗围兜",
+         "proveedor": "益阳市俏恬恬服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 10714,
+         "peso_kg": 0.03
+        },
+        {
+         "minimo": 1,
+         "chico": 5.0,
+         "lote": 5.0,
+         "mejor": 5.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "845768815960",
+         "titulo": "秋冬宝宝一体K饭衣儿童反穿衣带兜罩衣清新满印吃饭反穿衣画画衣",
+         "proveedor": "曹县安蔡楼镇贝依母婴用品厂(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 40360,
+         "peso_kg": 0.036
+        },
+        {
+         "minimo": 1,
+         "chico": 6.9,
+         "lote": 6.145,
+         "mejor": 5.39,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "961078075853",
+         "titulo": "新品婴儿反穿衣宝宝饭衣新生儿防水罩衣男女童卡通吃饭衣围嘴围兜",
+         "proveedor": "曹县贝多服饰店（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 182353,
+         "peso_kg": 0.036
+        },
+        {
+         "minimo": 1,
+         "chico": 4.7,
+         "lote": 4.7,
+         "mejor": 4.7,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "868104146718",
+         "titulo": "外贸工厂加工反穿衣防水宝宝罩衣婴儿童免洗吃饭衣围兜围嘴画画衣",
+         "proveedor": "曹县多罗服饰店(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 148917,
+         "peso_kg": 0.036
+        },
+        {
+         "minimo": 1,
+         "chico": 4.9,
+         "lote": 4.9,
+         "mejor": 4.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "961075583751",
+         "titulo": "新生儿反穿衣婴儿印花罩衣男女童吃饭衣倒挂宝宝免洗罩衣围兜",
+         "proveedor": "曹县贝多服饰店（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 138091,
+         "peso_kg": 0.032
+        },
+        {
+         "minimo": 1,
+         "chico": 4.9,
+         "lote": 4.9,
+         "mejor": 4.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "868893326683",
+         "titulo": "婴儿罩衣儿童防水吃饭衣宝宝卡通反穿衣INS风倒挂男女童免洗围兜",
+         "proveedor": "曹县阿妮娅服装工作室",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 65467,
+         "peso_kg": 0.036
+        },
+        {
+         "minimo": 1,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "969982520623",
+         "titulo": "新款宝宝防水罩衣幼儿园吃饭长袖护衣儿童薄款防污反穿衣婴儿饭兜",
+         "proveedor": "晋州市晴文商贸有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 8922,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 4.9,
+         "lote": 4.5,
+         "mejor": 4.5,
+         "escalon": 120,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "584337796321",
+         "titulo": "外贸工厂加工罩衣反穿衣防水宝宝婴儿童免洗吃饭衣围兜围嘴画画衣",
+         "proveedor": "苍南青城服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 13,
+         "vendidos": 34308,
+         "peso_kg": 0.06
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.67,
+        0.97,
+        1.92
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 4.9,
+        "lote": 4.5,
+        "mejor": 4.5,
+        "escalon": 120,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+        "id": "584337796321",
+        "titulo": "外贸工厂加工罩衣反穿衣防水宝宝婴儿童免洗吃饭衣围兜围嘴画画衣",
+        "proveedor": "苍南青城服饰有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 13,
+        "vendidos": 34308,
+        "peso_kg": 0.06
+       }
+      },
+      "margen": {
+       "precio_ars": 11859,
+       "lote": 750,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 3840,
+         "costo_puesto_ars": 3969,
+         "margen_neto_pct": -1.1
+        },
+        "base": {
+         "ingreso_neto_ars": 3051,
+         "costo_puesto_ars": 4576,
+         "margen_neto_pct": -12.9
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 1654,
+         "costo_puesto_ars": 7134,
+         "margen_neto_pct": -46.2
+        }
+       },
+       "fob_maximo_usd": -0.09
+      },
+      "oportunidad": {
+       "lote": 750,
+       "fob_ars": 1591,
+       "costo_puesto_ars": 4576,
+       "precio_ars": 11859,
+       "ganancia_por_unidad_ars": {
+        "optimista": -129,
+        "base": -1525,
+        "pesimista": -5480
+       },
+       "ganancia_esperada_del_lote_ars": -1463625,
+       "inversion_ars": 3432000,
+       "retorno_esperado_pct": -42.6,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": -2926,
+       "riesgos": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 7500"
+  },
+  {
+   "id": "U002",
+   "enunciado": "Dueños de perros que transportan a la mascota en el asiento trasero y no quieren ensuciar ni mojar el tapizado que quiere Llevar al perro en el auto con seguridad, sin pelos, barro, agua ni rasguños en el asiento pero Las fundas universales no calzan bien, los elásticos se rompen, la tela atrapa pelos y no son realmente impermeables",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 17000,
+   "productos": [
+    {
+     "id": "U002.P1",
+     "producto": "Cubre asiento trasero para perros tipo hamaca, impermeable, acolchado, con correas de anclaje a apoyacabezas y laterales, medidas 137x147 cm",
+     "busqueda_ml": "cubre asiento auto mascotas impermeable",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -121.0% a $33,427 (referencia del sector: 5.2%); costo puesto $49,102",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 17000,
+       "hhi": 1955,
+       "precio_mediano": 42149,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 33427,
+       "publicaciones_halladas": [
+        "Funda Protectora Auto Camioneta Mascotas Perro Impermeable",
+        "Funda Asiento Auto Cubre Tapizado Para Perros Mascotas Impermeable Premium Tipo Hamaca Con Ventana De Malla Transpirable Cierres Laterales Bolsillos Organizadores Y Base Antideslizante Universal"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 12,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 7.51,
+         "lote": 7.51,
+         "mejor": 7.51,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+         "id": "1050452411880",
+         "titulo": "跨境宠物防水防污垫汽车后备箱垫车载宠物垫耐用后备箱狗狗垫SUV",
+         "proveedor": "义乌市歆珺贸易有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 28552,
+         "peso_kg": 0.7
+        },
+        {
+         "minimo": 1,
+         "chico": 32.3,
+         "lote": 32.3,
+         "mejor": 32.3,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+         "id": "1035742933002",
+         "titulo": "车载宠物垫安全全包围汽车后排宠物垫耐脏猫狗宠物坐垫厂家直销",
+         "proveedor": "天台县晟悦汽车用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 232,
+         "peso_kg": 1.4
+        },
+        {
+         "minimo": 1,
+         "chico": 36.25,
+         "lote": 36.25,
+         "mejor": 36.25,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+         "id": "1016116081557",
+         "titulo": "跨境车用后排宠物垫安全舒适狗狗宠物车载垫加厚牛津布车载宠物垫",
+         "proveedor": "义乌市凌途汽车用品厂（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 2972,
+         "peso_kg": 1.5
+        },
+        {
+         "minimo": 1,
+         "chico": 40.85,
+         "lote": 40.85,
+         "mejor": 40.85,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+         "id": "1052806722178",
+         "titulo": "跨境新款车用后排宠物坐垫防水易打理汽车后座狗狗座垫后备箱垫子",
+         "proveedor": "天台凯拓汽车用品厂(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 43,
+         "peso_kg": 1.3
+        },
+        {
+         "minimo": 1,
+         "chico": 45.0,
+         "lote": 39.0,
+         "mejor": 39.0,
+         "escalon": 500,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+         "id": "939672263139",
+         "titulo": "车载狗垫防脏防水车载宠物后排垫绗缝棉狗狗车载垫汽车后座宠物垫",
+         "proveedor": "嘉兴魔仔宠物用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 3097,
+         "peso_kg": 1
+        },
+        {
+         "minimo": 1,
+         "chico": 37.6,
+         "lote": 37.6,
+         "mejor": 37.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+         "id": "1033414018141",
+         "titulo": "跨境宠物车载后排垫加厚牛津布车载宠物垫防水汽车后备箱垫宠物垫",
+         "proveedor": "天台县晟悦汽车用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 259,
+         "peso_kg": 2.5
+        },
+        {
+         "minimo": 1,
+         "chico": 33.94,
+         "lote": 33.94,
+         "mejor": 33.94,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+         "id": "1085150564031",
+         "titulo": "跨境热销车载宠物垫加厚牛津布防水耐磨可折叠汽车后排宠物坐垫",
+         "proveedor": "天台县崇和汽车用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 1437,
+         "peso_kg": 1.4
+        },
+        {
+         "minimo": 1,
+         "chico": 41.0,
+         "lote": 41.0,
+         "mejor": 41.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+         "id": "651072639216",
+         "titulo": "跨境宠物汽车垫车载狗垫子防水防抓耐磨后排宠物专用车垫厂家批发",
+         "proveedor": "义乌市森尼宠物用品厂",
+         "tipo": "生产加工",
+         "antiguedad": 11,
+         "vendidos": 63624,
+         "peso_kg": 1.5
+        },
+        {
+         "minimo": 1,
+         "chico": 36.27,
+         "lote": 36.27,
+         "mejor": 36.27,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+         "id": "1029617547569",
+         "titulo": "跨境热销车载宠物垫安全舒适汽车后排狗垫加厚牛津布宠物车载坐垫",
+         "proveedor": "天台县凯途汽车用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 7775,
+         "peso_kg": 2.6
+        },
+        {
+         "minimo": 1,
+         "chico": 38.0,
+         "lote": 38.0,
+         "mejor": 38.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+         "id": "1036690661095",
+         "titulo": "车载宠物垫汽车后排耐磨防水狗狗座垫加厚牛津布汽车宠物垫批发",
+         "proveedor": "天台县轮悦汽车用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 78,
+         "peso_kg": 3
+        },
+        {
+         "minimo": 1,
+         "chico": 38.0,
+         "lote": 38.0,
+         "mejor": 38.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+         "id": "1083129831362",
+         "titulo": "厂家直销车载宠物垫防污防水汽车后排宠物垫600D加厚牛津布宠物垫",
+         "proveedor": "天台县崇和汽车用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 23,
+         "peso_kg": 3.2
+        },
+        {
+         "minimo": 1,
+         "chico": 38.0,
+         "lote": 38.0,
+         "mejor": 38.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+         "id": "1029266982547",
+         "titulo": "跨境车载后排宠物垫防水汽车后座宠物窝600D牛津布防抓宠物垫批发",
+         "proveedor": "义乌市芳琦汽车用品厂（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 2042,
+         "peso_kg": 2.5
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        1.12,
+        5.66,
+        6.74
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 7.51,
+        "lote": 7.51,
+        "mejor": 7.51,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+        "id": "1050452411880",
+        "titulo": "跨境宠物防水防污垫汽车后备箱垫车载宠物垫耐用后备箱狗狗垫SUV",
+        "proveedor": "义乌市歆珺贸易有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 2,
+        "vendidos": 28552,
+        "peso_kg": 0.7
+       }
+      },
+      "margen": {
+       "precio_ars": 33427,
+       "lote": 1000,
+       "envio_ars": 7000,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 10868,
+         "costo_puesto_ars": 39934,
+         "margen_neto_pct": -87.0
+        },
+        "base": {
+         "ingreso_neto_ars": 8645,
+         "costo_puesto_ars": 49102,
+         "margen_neto_pct": -121.0
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 4699,
+         "costo_puesto_ars": 55235,
+         "margen_neto_pct": -151.2
+        }
+       },
+       "fob_maximo_usd": -15.24
+      },
+      "oportunidad": {
+       "lote": 1000,
+       "fob_ars": 9282,
+       "costo_puesto_ars": 49102,
+       "precio_ars": 33427,
+       "ganancia_por_unidad_ars": {
+        "optimista": -29066,
+        "base": -40457,
+        "pesimista": -50536
+       },
+       "ganancia_esperada_del_lote_ars": -40238333,
+       "inversion_ars": 49102000,
+       "retorno_esperado_pct": -81.9,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": 0,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 17000"
+  },
+  {
+   "id": "U003",
+   "enunciado": "Artesanos y emprendedores de resina epoxi, yeso y manualidades que preparan mezclas pequeñas que quiere Medir y verter resina o yeso sin desperdiciar, sin deformar el vaso y sin manchar la mesa pero Los vasos de silicona de 100 ml son chicos, se deforman al verter y no tienen pico ni escala clara para mezclas grandes",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 4100,
+   "productos": [
+    {
+     "id": "U003.P1",
+     "producto": "Set de 2 vasos medidores de silicona reutilizables, 250 ml y 500 ml, con escala marcada y pico vertedor",
+     "busqueda_ml": "vaso silicona resina medidor",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -223.2% a $3,999 (referencia del sector: 5.2%); costo puesto $8,380",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 4100,
+       "hhi": 1969,
+       "precio_mediano": 5415,
+       "vendidos_del_lider_tipico": 100,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 3999,
+       "publicaciones_halladas": [
+        "Jarrito Medidor Para Resina Epoxi Chico 100 Ml No Se Pega"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 6,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 0.8,
+         "lote": 0.8,
+         "mejor": 0.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+         "id": "1009390101261",
+         "titulo": "跨境水晶滴胶免洗硅胶量杯 DIY制作工具带刻度100ml毫升调胶杯",
+         "proveedor": "浦江县晨启贸易有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 4750,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 2,
+         "chico": 0.7,
+         "lote": 0.7,
+         "mejor": 0.7,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+         "id": "722249674017",
+         "titulo": "硅胶量杯516插片蜡烛翻糖滴胶饼干模果冻布丁模具",
+         "proveedor": "宁海鑫优橡胶制品厂",
+         "tipo": "生产加工",
+         "antiguedad": 5,
+         "vendidos": 425699,
+         "peso_kg": 0.05
+        },
+        {
+         "minimo": 1,
+         "chico": 0.68,
+         "lote": 0.68,
+         "mejor": 0.68,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+         "id": "744981019550",
+         "titulo": "胖丫丫 滴胶模具100ml印字硅胶量杯模具100毫升免洗刻度量杯滴胶",
+         "proveedor": "东莞市胖丫丫饰品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 5,
+         "vendidos": 82595,
+         "peso_kg": 0.28
+        },
+        {
+         "minimo": 2,
+         "chico": 0.8,
+         "lote": 0.8,
+         "mejor": 0.8,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+         "id": "618476120953",
+         "titulo": "100ml750ml带刻度水晶滴胶免洗硅胶量杯手工调胶杯计量杯大容量",
+         "proveedor": "浦江县所然网络科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 340353,
+         "peso_kg": 0.14
+        },
+        {
+         "minimo": 10,
+         "chico": 0.75,
+         "lote": 0.75,
+         "mejor": 0.75,
+         "escalon": 10,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+         "id": "989249276589",
+         "titulo": "跨境水晶滴胶免洗硅胶量杯DIY制作工具带刻度100ml烘培蜡烛模具",
+         "proveedor": "东莞市臻荣硅橡胶制品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 11057,
+         "peso_kg": 0.026
+        },
+        {
+         "minimo": 2,
+         "chico": 1.1,
+         "lote": 1.1,
+         "mejor": 1.1,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+         "id": "727223936894",
+         "titulo": "diy30 50 100 250 350 450  600 1000ml水晶滴胶硅胶量杯分装杯模",
+         "proveedor": "东莞市横沥虞美人饰品厂",
+         "tipo": "生产加工",
+         "antiguedad": 11,
+         "vendidos": 1751963,
+         "peso_kg": 0.2
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.1,
+        0.12,
+        0.16
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 0.68,
+        "lote": 0.68,
+        "mejor": 0.68,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+        "id": "744981019550",
+        "titulo": "胖丫丫 滴胶模具100ml印字硅胶量杯模具100毫升免洗刻度量杯滴胶",
+        "proveedor": "东莞市胖丫丫饰品有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 5,
+        "vendidos": 82595,
+        "peso_kg": 0.28
+       }
+      },
+      "margen": {
+       "precio_ars": 3999,
+       "lote": 100,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": -279,
+         "costo_puesto_ars": 8331,
+         "margen_neto_pct": -215.3
+        },
+        "base": {
+         "ingreso_neto_ars": -545,
+         "costo_puesto_ars": 8380,
+         "margen_neto_pct": -223.2
+        },
+        "pesimista": {
+         "ingreso_neto_ars": -768,
+         "costo_puesto_ars": 8987,
+         "margen_neto_pct": -243.9
+        }
+       },
+       "fob_maximo_usd": -4.4
+      },
+      "oportunidad": {
+       "lote": 100,
+       "fob_ars": 197,
+       "costo_puesto_ars": 8380,
+       "precio_ars": 3999,
+       "ganancia_por_unidad_ars": {
+        "optimista": -8610,
+        "base": -8925,
+        "pesimista": -9755
+       },
+       "ganancia_esperada_del_lote_ars": -901083,
+       "inversion_ars": 838000,
+       "retorno_esperado_pct": -107.5,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": 0,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 4100"
+  }
+ ]
+}

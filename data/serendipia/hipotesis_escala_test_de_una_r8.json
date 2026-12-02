@@ -1,0 +1,835 @@
+{
+ "particion": "escala_test_de_una_r8",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "U001",
+   "enunciado": "Hogares con 1 a 3 gatos (y algunos perros chicos) donde el animal solo bebe de la canilla y el dueño pasa 8-10 horas fuera de casa que quiere Que el gato tome más agua durante el día sin depender de que alguien le abra la canilla, y no gastar en un aparato que a los dos meses quede tirado pero Las fuentes económicas usan un filtro de esponja que se sale al desarmarlas, no se consiguen repuestos, la bomba se calcifica y deja de tirar agua, y la luz LED queda encendida 24 h sin interruptor",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 600,
+   "productos": [
+    {
+     "id": "U001.P1",
+     "producto": "Fuente bebedero 2.5 L con tapa de acero inoxidable, bomba sumergible de rotor cerámico, filtro de carbón activado reutilizable (pack de 6 repuestos en la caja), sensor de nivel que corta la bomba e interruptor para apagar el LED",
+     "busqueda_ml": "bebedero fuente gato filtro repuesto",
+     "estado": "descartado",
+     "en": "2 demanda",
+     "motivo": "descartado en 2 demanda: los líderes de sus productos vendieron 600 (< 3000)",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 2,
+       "vendidos_de_los_lideres": 600,
+       "hhi": 7222,
+       "precio_mediano": 35035,
+       "vendidos_del_lider_tipico": 300,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "descartado en 2 demanda: los líderes de sus productos vendieron 600 (< 3000)"
+  },
+  {
+   "id": "U002",
+   "enunciado": "Familias con chicos de 1 a 6 años y/o mascotas que viven en deptos con aberturas de aluminio Modena, A30 o similares, e inquilinos que no quieren perforar que quiere Trabar la hoja corrediza que no usan para que el chico no se escape al balcón o el gato no salga, sin agujerear ni llamar a un cerrajero pero La traba genérica no calza en el perfil: o no entra, o entra tan justa que no se puede regular, o hay que sacarle la goma al riel; la que traía la abertura ya se rompió y el repuesto no se consigue",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 36000,
+   "productos": [
+    {
+     "id": "U002.P1",
+     "producto": "Traba/tope de seguridad para puerta y ventana corrediza con cuerpo de ABS y tornillo de expansión regulable de 25 a 60 mm, tope de goma que no raya el aluminio y traba de seguridad para que no la corra un nene",
+     "busqueda_ml": "traba ventana corrediza ajustable seguridad",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -19.7% a $7,190 (referencia del sector: 5.2%); costo puesto $2,329",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 36000,
+       "hhi": 2357,
+       "precio_mediano": 7439,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 7190,
+       "publicaciones_halladas": [
+        "Traba Para Ventana Corrediza 3mm Cierre Seguridad Llave",
+        "Traba Seguridad Ventana Corrediza Acero Inoxidable | Fácil Instalación | Ideal Niños y Mascotas | 2 Llaves"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 8,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+         "id": "764427047872",
+         "titulo": "厂家直销窗户限位器安全锁扣免打孔儿童开窗铝合金加厚家用防盗锁",
+         "proveedor": "广州精为五金制品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 390423,
+         "peso_kg": 0.122
+        },
+        {
+         "minimo": 1,
+         "chico": 5.0,
+         "lote": 5.0,
+         "mejor": 5.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+         "id": "659524329033",
+         "titulo": "免打孔窗户限位器不锈钢窗锁扣铝合金推拉门儿童防护神器安全防盗",
+         "proveedor": "揭阳市榕城区永诚五金制品厂",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 623469,
+         "peso_kg": 0.13
+        },
+        {
+         "minimo": 1,
+         "chico": 6.2,
+         "lote": 6.2,
+         "mejor": 6.2,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+         "id": "617033572250",
+         "titulo": "厂家直销窗户限位器免打孔防护儿童固定安全锁铝合金防盗窗户锁扣",
+         "proveedor": "广州精为五金制品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 786876,
+         "peso_kg": 0.076
+        },
+        {
+         "minimo": 1,
+         "chico": 6.8,
+         "lote": 6.8,
+         "mejor": 6.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+         "id": "886906464930",
+         "titulo": "窗户锁扣隐形纱窗防开扣免打孔移动门儿童加厚安全防盗开窗固定器",
+         "proveedor": "广州精为五金制品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 75966,
+         "peso_kg": 1
+        },
+        {
+         "minimo": 1,
+         "chico": 5.0,
+         "lote": 5.0,
+         "mejor": 5.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+         "id": "847933863342",
+         "titulo": "不锈钢免打孔窗户限位器儿童防护安全窗锁扣推拉门开窗固定器防盗",
+         "proveedor": "揭阳市榕城区德固邦五金制品厂(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 17889,
+         "peso_kg": 0.65
+        },
+        {
+         "minimo": 1,
+         "chico": 4.4,
+         "lote": 4.4,
+         "mejor": 4.4,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+         "id": "1053512484331",
+         "titulo": "窗户限位器安全锁定位器限位固定儿童推拉窗门窗移窗卡扣铝合金",
+         "proveedor": "揭阳市揭东区磐东诺锋五金制品厂（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 8547,
+         "peso_kg": 0.15
+        },
+        {
+         "minimo": 1,
+         "chico": 5.0,
+         "lote": 5.0,
+         "mejor": 5.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+         "id": "650962244213",
+         "titulo": "免打孔窗户限位器门窗锁扣家用儿童固定器卡扣推拉门锁防盗月牙锁",
+         "proveedor": "广州精为五金制品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 98160,
+         "peso_kg": 0.076
+        },
+        {
+         "minimo": 1,
+         "chico": 4.5,
+         "lote": 4.5,
+         "mejor": 4.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+         "id": "841002824317",
+         "titulo": "窗户定位器限位器铝合金儿童推拉窗门窗锁扣安全锁玻璃窗移窗卡扣",
+         "proveedor": "广州萨利姆五金有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 12,
+         "vendidos": 5846,
+         "peso_kg": 0.2
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.66,
+        0.75,
+        1.02
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 4.4,
+        "lote": 4.4,
+        "mejor": 4.4,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+        "id": "1053512484331",
+        "titulo": "窗户限位器安全锁定位器限位固定儿童推拉窗门窗移窗卡扣铝合金",
+        "proveedor": "揭阳市揭东区磐东诺锋五金制品厂（个体工商户）",
+        "tipo": "生产加工",
+        "antiguedad": 2,
+        "vendidos": 8547,
+        "peso_kg": 0.15
+       }
+      },
+      "margen": {
+       "precio_ars": 7190,
+       "lote": 1000,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 1393,
+         "costo_puesto_ars": 2148,
+         "margen_neto_pct": -10.5
+        },
+        "base": {
+         "ingreso_neto_ars": 915,
+         "costo_puesto_ars": 2329,
+         "margen_neto_pct": -19.7
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 215,
+         "costo_puesto_ars": 3182,
+         "margen_neto_pct": -41.3
+        }
+       },
+       "fob_maximo_usd": -0.13
+      },
+      "oportunidad": {
+       "lote": 1000,
+       "fob_ars": 1230,
+       "costo_puesto_ars": 2329,
+       "precio_ars": 7190,
+       "ganancia_por_unidad_ars": {
+        "optimista": -755,
+        "base": -1414,
+        "pesimista": -2967
+       },
+       "ganancia_esperada_del_lote_ars": -1563000,
+       "inversion_ars": 2329000,
+       "retorno_esperado_pct": -67.1,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": 0,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 36000"
+  },
+  {
+   "id": "U003",
+   "enunciado": "Dueños de desmalezadoras y motoguadañas chinas (Gamma, Lusqtoff, Omaha, Hyundai, clones de Stihl) que cortan su propio terreno o hacen changas de jardinería los fines de semana que quiere Arrancar la máquina al primer o segundo tirón y terminar el trabajo sin quedarse a pie a mitad del lote pero La tapa de arranque genérica se desarma: el resorte espiral salta a los pocos tirones, la cuerda no retorna y el plástico del tirador se quiebra, y no hay forma de saber cuál repuesto va a durar",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 27000,
+   "productos": [
+    {
+     "id": "U003.P1",
+     "producto": "Tapa de arranque (carraca) reforzada universal 33/43/52 cc con carcasa de nylon PA66, resorte de acero inoxidable, leva metálica de doble trinquete, cuerda de 3 mm y tirador ergonómico; incluye calco de referencia y código de medida de carcasa",
+     "busqueda_ml": "tapa arranque desmalezadora facil reforzada",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -22.5% a $8,290 (referencia del sector: 5.2%); costo puesto $3,280",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 27000,
+       "hhi": 2154,
+       "precio_mediano": 7920,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 8290,
+       "publicaciones_halladas": [
+        "Tapa Polea Arranque Tipo Moño Para Desmalezadora 33 43 52cc",
+        "Tapa De Arranque Gamma Elite Desmalezadora 33 43 52cc China"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 15,
+       "ofertas": [
+        {
+         "minimo": 2,
+         "chico": 5.0,
+         "lote": 5.0,
+         "mejor": 5.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+         "id": "561871856500",
+         "titulo": "40-5割草机拉盘430二冲程割灌机打草机配件老款新款钢丝款启动器",
+         "proveedor": "平乡县双晓机械设备有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 25599,
+         "peso_kg": 0.15
+        },
+        {
+         "minimo": 1,
+         "chico": 4.5,
+         "lote": 4.5,
+         "mejor": 4.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+         "id": "1043413898925",
+         "titulo": "二冲程割草机拉盘启动器割灌机启动拉盘40-5地钻起动器430配件",
+         "proveedor": "深圳市龙华区田立机械配件商行(个体工商户)",
+         "tipo": null,
+         "antiguedad": 2,
+         "vendidos": 6600,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+         "id": "1077585663747",
+         "titulo": "52CC割草机发动机反冲启动器43CC拉力套件 43CC 49CC 52CC 启动器",
+         "proveedor": "丽水市森菱园林机械有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 91,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 4.1,
+         "lote": 4.1,
+         "mejor": 4.1,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+         "id": "1061491817929",
+         "titulo": "批发Anmu40-5汽油割灌机拉盘双簧易启动背负侧挂式款割草机启动器",
+         "proveedor": "永康市安牧五金制品厂（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 767,
+         "peso_kg": 0.252
+        },
+        {
+         "minimo": 3,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 3,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+         "id": "522222294065",
+         "titulo": "CG430 520 TL43 TL52割草机启动器 40-5 44-5拉盘 拨盘 钢丝 易",
+         "proveedor": "丽水帕丁动力机械有限责任公司",
+         "tipo": "生产加工",
+         "antiguedad": 12,
+         "vendidos": 34890,
+         "peso_kg": 0.39
+        },
+        {
+         "minimo": 1,
+         "chico": 4.2,
+         "lote": 4.2,
+         "mejor": 4.2,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+         "id": "1008893666701",
+         "titulo": "CG430 hand puller 工厂批发44-5启动器520 TL33 TL43 40-5启动器",
+         "proveedor": "永康市贞观贸易有限公司",
+         "tipo": null,
+         "antiguedad": 1,
+         "vendidos": 199,
+         "peso_kg": 0.25
+        },
+        {
+         "minimo": 1,
+         "chico": 8.5,
+         "lote": 8.5,
+         "mejor": 8.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+         "id": "691623830170",
+         "titulo": "适用于割草机三菱TU43/TU33拉盘430/330启动器总成TL43/TL33拉盘",
+         "proveedor": "金华市磐盾工具有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 7920,
+         "peso_kg": 0.35
+        },
+        {
+         "minimo": 1,
+         "chico": 8.0,
+         "lote": 5.0,
+         "mejor": 5.0,
+         "escalon": 50,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+         "id": "599206662299",
+         "titulo": "33CC43CC47CC49CC2冲程微型摩托车越野车ATV启动器手拉器点火开关",
+         "proveedor": "永康市金源车业有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 11,
+         "vendidos": 177,
+         "peso_kg": 0.08
+        },
+        {
+         "minimo": 1,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+         "id": "791417428461",
+         "titulo": "汽油割草机40-5/44-5钢丝轴承超易启动拉盘CG430/520汽油总成拉盘",
+         "proveedor": "永康市时昕园林工具有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 310,
+         "peso_kg": 0.26
+        },
+        {
+         "minimo": 1,
+         "chico": 4.5,
+         "lote": 4.5,
+         "mejor": 4.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+         "id": "755386066810",
+         "titulo": "割草机启动器拉盘 139/140/GX35/40-5背负侧挂式打草机通用起动器",
+         "proveedor": "永康市成田园林工具有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 4,
+         "vendidos": 2963,
+         "peso_kg": 0.366
+        },
+        {
+         "minimo": 1,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+         "id": "919018240322",
+         "titulo": "跨境割草机启动拉盘汽油打草机启动器易拉手拉盘园林工具配件批发",
+         "proveedor": "永康市维泰力五金工具商行(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 221,
+         "peso_kg": 0.05
+        },
+        {
+         "minimo": 1,
+         "chico": 4.5,
+         "lote": 4.5,
+         "mejor": 4.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+         "id": "843036244200",
+         "titulo": "割草机配件139f 140 gx35 40-5割草机启动器绿篱机打草机地钻拉盘",
+         "proveedor": "邢台诚货通商贸有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 188,
+         "peso_kg": null
+        },
+        {
+         "minimo": 1,
+         "chico": 4.99,
+         "lote": 4.8,
+         "mejor": 4.8,
+         "escalon": 1000,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+         "id": "962419324027",
+         "titulo": "40-5割草机拉盘易启动拉盘44-5割草机打草机除草机启动器02257",
+         "proveedor": "永康市维发电子商务有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 16,
+         "peso_kg": 0.181
+        },
+        {
+         "minimo": 2,
+         "chico": 4.5,
+         "lote": 4.5,
+         "mejor": 4.5,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+         "id": "586559598812",
+         "titulo": "40-5汽油割灌机拉盘双簧易启动地钻轴承款430割草机启动器总成",
+         "proveedor": "平乡县双晓机械设备有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 58826,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 5.0,
+         "lote": 5.0,
+         "mejor": 5.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+         "id": "1080845394930",
+         "titulo": "割草机启动拉盘 40-5/44-5割草机割灌机启动器配件双簧易启动拉盘",
+         "proveedor": "永康市科客隆工贸有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 1,
+         "peso_kg": 0.236
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.61,
+        0.75,
+        1.27
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 4.1,
+        "lote": 4.1,
+        "mejor": 4.1,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+        "id": "1061491817929",
+        "titulo": "批发Anmu40-5汽油割灌机拉盘双簧易启动背负侧挂式款割草机启动器",
+        "proveedor": "永康市安牧五金制品厂（个体工商户）",
+        "tipo": "生产加工",
+        "antiguedad": 2,
+        "vendidos": 767,
+        "peso_kg": 0.252
+       }
+      },
+      "margen": {
+       "precio_ars": 8290,
+       "lote": 1000,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 1970,
+         "costo_puesto_ars": 3001,
+         "margen_neto_pct": -12.4
+        },
+        "base": {
+         "ingreso_neto_ars": 1418,
+         "costo_puesto_ars": 3280,
+         "margen_neto_pct": -22.5
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 554,
+         "costo_puesto_ars": 4756,
+         "margen_neto_pct": -50.7
+        }
+       },
+       "fob_maximo_usd": -0.39
+      },
+      "oportunidad": {
+       "lote": 1000,
+       "fob_ars": 1230,
+       "costo_puesto_ars": 3280,
+       "precio_ars": 8290,
+       "ganancia_por_unidad_ars": {
+        "optimista": -1031,
+        "base": -1862,
+        "pesimista": -4202
+       },
+       "ganancia_esperada_del_lote_ars": -2113500,
+       "inversion_ars": 3280000,
+       "retorno_esperado_pct": -64.4,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": -2,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 27000"
+  },
+  {
+   "id": "U004",
+   "enunciado": "Padres y madres que caminan, viajan en transporte público o van a la playa o a la montaña con bebés de 3 meses a 3 años, y que no quieren (o no pueden) sacar el cochecito que quiere Llevar al bebé con las manos libres durante horas sin que le duela la espalda ni la cintura, y poder ponerla y sacarla sola pero Las mochilas portabebé económicas tienen la cintura corta (a partir de talle grande no cierra), no traen ningún instructivo de armado y el broche entre los hombros está tan alto que es imposible abrocharlo sin ayuda",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 5800,
+   "productos": [
+    {
+     "id": "U004.P1",
+     "producto": "Mochila portabebé ergonómica 3 en 1 (asiento desmontable con cierre, panel dorsal de malla ventilada) con cintura extendida hasta 135 cm, broche trasero desplazado a la altura del omóplato, instructivo impreso con QR a video y bolsillos laterales con cierre",
+     "busqueda_ml": "mochila portabebe ergonomica 3 en 1",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -30.4% a $57,499 (referencia del sector: 5.2%); costo puesto $37,113",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 5800,
+       "hhi": 1421,
+       "precio_mediano": 55344,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 57499,
+       "publicaciones_halladas": [
+        "Mochila Porta Bebe SouthPort By Gadnic Ergonómica Hasta 20kg 3 En 1 Liviana"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 6,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 32.0,
+         "lote": 32.0,
+         "mejor": 32.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+         "id": "631870339448",
+         "titulo": "厂家直销一件代发婴儿腰凳宝宝背带单凳前后两用多功能四季简易",
+         "proveedor": "深圳市龙华区爱源美服装厂(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 79983,
+         "peso_kg": 0.4
+        },
+        {
+         "minimo": 1,
+         "chico": 49.0,
+         "lote": 49.0,
+         "mejor": 49.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+         "id": "587191190465",
+         "titulo": "厂家直销婴儿背带腰凳可收纳宝宝腰凳横抱式前后两用双肩抱娃神器",
+         "proveedor": "江山市西西里母婴用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 11,
+         "vendidos": 1138240,
+         "peso_kg": 0.9
+        },
+        {
+         "minimo": 1,
+         "chico": 56.0,
+         "lote": 55.0,
+         "mejor": 55.0,
+         "escalon": 200,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+         "id": "559192063567",
+         "titulo": "【爆款】爱儿宝婴儿腰凳新生儿背带宝宝前抱式多功能四季通用透气",
+         "proveedor": "义乌市楚爵母婴用品商行",
+         "tipo": "生产加工",
+         "antiguedad": 15,
+         "vendidos": 29527,
+         "peso_kg": 0.95
+        },
+        {
+         "minimo": 3,
+         "chico": 59.0,
+         "lote": 58.0,
+         "mejor": 57.0,
+         "escalon": 100,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+         "id": "562192232161",
+         "titulo": "爱儿宝婴儿背带多功能四季通用单凳抱宝宝腰带坐背凳幼儿腰凳跨境",
+         "proveedor": "义乌市贝瑞母婴用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 15,
+         "vendidos": 29145,
+         "peso_kg": 0.95
+        },
+        {
+         "minimo": 1,
+         "chico": 49.0,
+         "lote": 49.0,
+         "mejor": 49.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+         "id": "616240689747",
+         "titulo": "工厂现货  婴儿背带    婴儿腰凳   四季多功能通用 CPC  CE证书",
+         "proveedor": "江山市景远母婴用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 414770,
+         "peso_kg": 0.78
+        },
+        {
+         "minimo": 1,
+         "chico": 58.0,
+         "lote": 54.0,
+         "mejor": 54.0,
+         "escalon": 200,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+         "id": "837137924760",
+         "titulo": "跨境多功能婴儿腰凳方便舒适出行四季适用透气宝宝腰凳批发",
+         "proveedor": "宁波茉恩母婴用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 222,
+         "peso_kg": 0.65
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        4.79,
+        7.71,
+        8.84
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 32.0,
+        "lote": 32.0,
+        "mejor": 32.0,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+        "id": "631870339448",
+        "titulo": "厂家直销一件代发婴儿腰凳宝宝背带单凳前后两用多功能四季简易",
+        "proveedor": "深圳市龙华区爱源美服装厂(个体工商户)",
+        "tipo": "生产加工",
+        "antiguedad": 10,
+        "vendidos": 79983,
+        "peso_kg": 0.4
+       }
+      },
+      "margen": {
+       "precio_ars": 57499,
+       "lote": 500,
+       "envio_ars": 7000,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 23484,
+         "costo_puesto_ars": 31226,
+         "margen_neto_pct": -13.5
+        },
+        "base": {
+         "ingreso_neto_ars": 19660,
+         "costo_puesto_ars": 37113,
+         "margen_neto_pct": -30.4
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 12115,
+         "costo_puesto_ars": 42886,
+         "margen_neto_pct": -53.5
+        }
+       },
+       "fob_maximo_usd": -2.42
+      },
+      "oportunidad": {
+       "lote": 500,
+       "fob_ars": 12644,
+       "costo_puesto_ars": 37113,
+       "precio_ars": 57499,
+       "ganancia_por_unidad_ars": {
+        "optimista": -7742,
+        "base": -17453,
+        "pesimista": -30771
+       },
+       "ganancia_esperada_del_lote_ars": -9027083,
+       "inversion_ars": 18556500,
+       "retorno_esperado_pct": -48.6,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": 0,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 5800"
+  }
+ ]
+}

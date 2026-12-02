@@ -22,6 +22,22 @@ COSTO_CORRIDA_1 = {"escala_test": {"claude": 0.5499 + 5.863, "apify": 2.7796},
                    "escala_test_de_una": {"claude": 0.0131 + 0.2882, "apify": 0.1064}}
 
 
+DESDE = "2026-12-02T20:00"         # las corridas de Apify de las repeticiones empiezan después de esta hora (UTC)
+
+
+def apify_por_captura() -> dict:
+    """Costo de Apify de cada captura de las repeticiones. Algunas guardaron 0 porque Apify termina de
+    contabilizar después de que la corrida devuelve; lo que la API registra en la ventana y no quedó
+    atribuido se reparte entre esas capturas por cantidad de fotos, así la suma coincide con la API."""
+    caps = {f: json.loads(f.read_text(encoding="utf-8")) for f in (RAIZ / "data/capturas").glob("captura_1688_fotos_escala_test*_r*_2*.json")}
+    fotos = {f: sum(len(b["imagenes"]) for b in c["busquedas"].values()) for f, c in caps.items()}
+    api = sum(u for s, u in json.loads((RAIZ / "data/evaluacion/costo_apify.json").read_text(encoding="utf-8"))["detalle"] if s >= DESDE)
+    sin = [f for f, c in caps.items() if not c.get("costo_usd")]
+    resto = api - sum(c.get("costo_usd") or 0 for c in caps.values())
+    por_foto = resto / sum(fotos[f] for f in sin) if sin else 0
+    return {f.name: (c.get("costo_usd") or fotos[f] * por_foto) for f, c in caps.items()}
+
+
 def corrida(nombre: str) -> dict | None:
     s = RAIZ / "data/serendipia"
     archivos = [s / f"emprender_{nombre}.json", s / f"hipotesis_{nombre}.json", s / f"emparejados_{nombre}.json"]
@@ -35,8 +51,7 @@ def corrida(nombre: str) -> dict | None:
         claude, apify = COSTO_CORRIDA_1[nombre]["claude"], COSTO_CORRIDA_1[nombre]["apify"]
     else:
         claude = par["costo_acumulado_usd"]
-        apify = sum(json.loads(f.read_text(encoding="utf-8")).get("costo_usd", 0)
-                    for f in (RAIZ / "data/capturas").glob(f"captura_1688_fotos_{nombre}_2*.json"))
+        apify = sum(u for f, u in APIFY.items() if f.startswith(f"captura_1688_fotos_{nombre}_2"))
     usd = emp["costo"]["usd"] + claude + apify
     valor = sum(r["puntaje"] for r in hip["ranking"])
     return {"corrida": nombre, "hipotesis": len(hip["ranking"]), "valor_ars": valor, "costo_usd": round(usd, 4),
@@ -54,6 +69,7 @@ def permutacion(a: list, b: list) -> float:
 
 
 if __name__ == "__main__":
+    APIFY = apify_por_captura()
     res = {}
     for brazo, (base, rango) in BRAZOS.items():
         res[brazo] = [c for n in rango if (c := corrida(base if n == 1 else f"{base}_r{n}"))]

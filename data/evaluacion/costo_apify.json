@@ -1,9 +1,9 @@
 {
  "fuente": "API de Apify, usageTotalUsd de cada corrida de la cuenta",
- "corridas": 50,
- "usd": 9.6729,
+ "corridas": 76,
+ "usd": 17.7861,
  "usd_por_dia": {
-  "2026-12-02": 9.6729
+  "2026-12-02": 17.7861
  },
  "detalle": [
   [
@@ -205,6 +205,145 @@
   [
    "2026-12-02T17:50:05.413Z",
    0.1596
+  ],
+  [
+   "2026-12-02T20:03:07.245Z",
+   0.532
+  ],
+  [
+   "2026-12-02T20:03:07.246Z",
+   0.532
+  ],
+  [
+   "2026-12-02T20:03:07.254Z",
+   0.532
+  ],
+  [
+   "2026-12-02T20:03:13.408Z",
+   0.532
+  ],
+  [
+   "2026-12-02T20:03:13.445Z",
+   0.532
+  ],
+  [
+   "2026-12-02T20:03:13.448Z",
+   0.532
+  ],
+  [
+   "2026-12-02T20:03:17.090Z",
+   0.0532
+  ],
+  [
+   "2026-12-02T20:03:18.495Z",
+   0.532
+  ],
+  [
+   "2026-12-02T20:03:18.543Z",
+   0.532
+  ],
+  [
+   "2026-12-02T20:03:18.546Z",
+   0.532
+  ],
+  [
+   "2026-12-02T20:03:19.528Z",
+   0.0532
+  ],
+  [
+   "2026-12-02T20:03:27.170Z",
+   0.0532
+  ],
+  [
+   "2026-12-02T20:03:33.222Z",
+   0.0798
+  ],
+  [
+   "2026-12-02T20:03:33.798Z",
+   0.0532
+  ],
+  [
+   "2026-12-02T20:03:37.124Z",
+   0.0798
+  ],
+  [
+   "2026-12-02T20:03:41.730Z",
+   0.0798
+  ],
+  [
+   "2026-12-02T20:03:43.958Z",
+   0.0532
+  ],
+  [
+   "2026-12-02T20:03:44.559Z",
+   0.0532
+  ],
+  [
+   "2026-12-02T20:04:53.719Z",
+   0.532
+  ],
+  [
+   "2026-12-02T20:04:53.754Z",
+   0.3059
+  ],
+  [
+   "2026-12-02T20:05:00.656Z",
+   0.532
+  ],
+  [
+   "2026-12-02T20:05:00.983Z",
+   0.532
+  ],
+  [
+   "2026-12-02T20:05:06.445Z",
+   0.4389
+  ],
+  [
+   "2026-12-02T20:05:15.798Z",
+   0.3724
+  ],
+  [
+   "2026-12-02T20:08:32.224Z",
+   0.0266
+  ],
+  [
+   "2026-12-02T20:08:33.004Z",
+   0.0266
   ]
- ]
+ ],
+ "limites": {
+  "monthlyUsageCycle": {
+   "startAt": "2026-12-02T00:00:00.000Z",
+   "endAt": "2027-01-01T23:59:59.999Z"
+  },
+  "limits": {
+   "maxMonthlyUsageUsd": 30,
+   "maxMonthlyActorComputeUnits": 1999999,
+   "maxMonthlyExternalDataTransferGbytes": 999999,
+   "maxMonthlyProxySerps": 9999999,
+   "maxMonthlyUnblockerUnits": 99999990,
+   "maxMonthlyResidentialProxyGbytes": 49999,
+   "maxActorMemoryGbytes": 64,
+   "maxActorCount": 500,
+   "maxActorTaskCount": 5000,
+   "maxScheduleCount": 100,
+   "maxConcurrentActorJobs": 32,
+   "maxTeamAccountSeatCount": 999,
+   "dataRetentionDays": 31
+  },
+  "current": {
+   "monthlyUsageUsd": 17.858059865850432,
+   "monthlyActorComputeUnits": 0,
+   "monthlyExternalDataTransferGbytes": 0.25886741653084755,
+   "monthlyProxySerps": 0,
+   "monthlyUnblockerUnits": 0,
+   "monthlyResidentialProxyGbytes": 0,
+   "actorMemoryGbytes": 0,
+   "actorCount": 0,
+   "actorTaskCount": 0,
+   "scheduleCount": 0,
+   "activeActorJobCount": 0,
+   "teamAccountSeatCount": 1
+  }
+ }
 }

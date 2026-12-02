@@ -1,0 +1,327 @@
+{
+ "particion": "escala_test_de_una_r4",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "U001",
+   "enunciado": "Dueños de gatos de interior que viven en departamentos y quieren proteger sillones y paredes que quiere evitar que el gato arañe el sillón sin llenar la casa de torres rascadoras pero los rascadores autoadhesivos económicos se despegan en los bordes, las sopapas no agarran y el gato los arranca",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 34100,
+   "productos": [
+    {
+     "id": "U001.P1",
+     "producto": "Rascador autoadhesivo de sisal 100x50 cm con adhesivo acrílico reforzado y kit de fijación con ganchos/tornillos, bordes cosidos",
+     "busqueda_ml": "rascador autoadhesivo sillón gato",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 2606 (> 2500); los 2 primeros tienen el 59%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 34100,
+       "hhi": 2606,
+       "precio_mediano": 19449,
+       "vendidos_del_lider_tipico": 750,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 34100"
+  },
+  {
+   "id": "U002",
+   "enunciado": "Padres y madres de bebés de 6 a 24 meses que empiezan alimentación complementaria que quiere dar de comer sin cambiar ropa ni lavar a diario, incluso fuera de casa pero los pintorcitos económicos filtran líquidos, el cuello queda grande y el abrojo se gasta rápido",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 5700,
+   "productos": [
+    {
+     "id": "U002.P1",
+     "producto": "Pack 2 pintorcitos impermeables manga larga, cuello ajustable, puños elásticos y bolsillo contenedor, PU libre de BPA, talles 6-24 meses",
+     "busqueda_ml": "pintorcito impermeable manga larga",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "el líder típico tiene 601 reseñas (≥ 500)",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 5700,
+       "hhi": 1314,
+       "precio_mediano": 17500,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": 601
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 5700"
+  },
+  {
+   "id": "U003",
+   "enunciado": "Personas que cocinan y hacen meal prep y quieren cortar verduras rápido y parejo que quiere preparar ensaladas, guisos y papas en menos tiempo sin depender de cuchillo y tabla pero las mandolinas económicas son chicas, inestables y sin protección, por lo que se mueven y producen cortes",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 32000,
+   "productos": [
+    {
+     "id": "U003.P1",
+     "producto": "Mandolina multifunción 12 en 1 con guante anticorte, empujador de seguridad, recipiente de 4 L y cuchillas de acero inoxidable",
+     "busqueda_ml": "mandolina cortador verduras seguridad",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -15.7% a $27,153 (referencia del sector: 5.2%); costo puesto $14,301",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 32000,
+       "hhi": 2266,
+       "precio_mediano": 16358,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": 313,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 27153,
+       "publicaciones_halladas": [
+        "Mandolina Picador Cortador Rallador Vegetales Papa Veoquiero",
+        "Cortador Mandolina Rallador Multiples Vegetal+taper+colador"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 7,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 13.06,
+         "lote": 13.06,
+         "mejor": 13.06,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+         "id": "956276536760",
+         "titulo": "切菜器多功能切丁器切丝器刨丝器切片器切片机多功能擦丝神器",
+         "proveedor": "义乌市晨蝶日用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 11,
+         "vendidos": 1637,
+         "peso_kg": 0.8
+        },
+        {
+         "minimo": 1,
+         "chico": 15.0,
+         "lote": 15.0,
+         "mejor": 15.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+         "id": "918613837230",
+         "titulo": "跨境亚马逊多功能厨房切菜神器土豆切丁切丝器家用切丁器刨丝器",
+         "proveedor": "义乌市简伊电子商务商行",
+         "tipo": "生产加工",
+         "antiguedad": 11,
+         "vendidos": 1563,
+         "peso_kg": 0.75
+        },
+        {
+         "minimo": 1,
+         "chico": 14.8,
+         "lote": 14.8,
+         "mejor": 14.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+         "id": "714729217479",
+         "titulo": "多功能切菜神器刨丝器土豆切丝器厨房萝卜擦丝器切丁器蔬菜切片机",
+         "proveedor": "义乌市美铃日用品厂(个体工商户)",
+         "tipo": "经销批发",
+         "antiguedad": 10,
+         "vendidos": 44655,
+         "peso_kg": 1.5
+        },
+        {
+         "minimo": 1,
+         "chico": 12.0,
+         "lote": 12.0,
+         "mejor": 12.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+         "id": "1071498556254",
+         "titulo": "跨境批发厨房蔬果切丁器刨丝器擦丝器蔬菜切碎器多功能切菜神器",
+         "proveedor": "台州市黄岩俱宏塑料厂",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 2,
+         "peso_kg": 1
+        },
+        {
+         "minimo": 1,
+         "chico": 13.0,
+         "lote": 13.0,
+         "mejor": 13.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+         "id": "969308185820",
+         "titulo": "多功能切菜器切丁器土豆切丝器擦丝器切片器家用必备神器跨境货源",
+         "proveedor": "义乌市乔栖电子商务商行(个体工商户)",
+         "tipo": "经销批发",
+         "antiguedad": 3,
+         "vendidos": 942,
+         "peso_kg": 0.7
+        },
+        {
+         "minimo": 1,
+         "chico": 26.9,
+         "lote": 26.9,
+         "mejor": 26.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+         "id": "867966081795",
+         "titulo": "跨境新款多功能切菜器蔬菜水果切丝切片神器家用厨房刨丝器切丁器",
+         "proveedor": "义乌市世博塑料制品厂",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 33998,
+         "peso_kg": 0.66
+        },
+        {
+         "minimo": 1,
+         "chico": 15.0,
+         "lote": 15.0,
+         "mejor": 15.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+         "id": "918102989801",
+         "titulo": "多功能切菜神器跨境亚马逊厨房切丁器刨丝器擦丝器套件蔬菜切碎器",
+         "proveedor": "义乌市简伊电子商务商行",
+         "tipo": "生产加工",
+         "antiguedad": 11,
+         "vendidos": 4470,
+         "peso_kg": 0.8
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        1.8,
+        2.22,
+        4.03
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 12.0,
+        "lote": 12.0,
+        "mejor": 12.0,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+        "id": "1071498556254",
+        "titulo": "跨境批发厨房蔬果切丁器刨丝器擦丝器蔬菜切碎器多功能切菜神器",
+        "proveedor": "台州市黄岩俱宏塑料厂",
+        "tipo": "生产加工",
+        "antiguedad": 1,
+        "vendidos": 2,
+        "peso_kg": 1
+       }
+      },
+      "margen": {
+       "precio_ars": 27153,
+       "lote": 1000,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 11855,
+         "costo_puesto_ars": 13448,
+         "margen_neto_pct": -5.9
+        },
+        "base": {
+         "ingreso_neto_ars": 10049,
+         "costo_puesto_ars": 14301,
+         "margen_neto_pct": -15.7
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 6366,
+         "costo_puesto_ars": 19549,
+         "margen_neto_pct": -48.6
+        }
+       },
+       "fob_maximo_usd": -0.59
+      },
+      "oportunidad": {
+       "lote": 1000,
+       "fob_ars": 3641,
+       "costo_puesto_ars": 14301,
+       "precio_ars": 27153,
+       "ganancia_por_unidad_ars": {
+        "optimista": -1593,
+        "base": -4252,
+        "pesimista": -13183
+       },
+       "ganancia_esperada_del_lote_ars": -5297333,
+       "inversion_ars": 14301000,
+       "retorno_esperado_pct": -37.0,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": -1369,
+       "riesgos": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 32000"
+  },
+  {
+   "id": "U004",
+   "enunciado": "Dueños de perros y gatos que comen rápido o se aburren y rompen cosas que quiere entretener a la mascota y hacer que coma más lento sin darle un juguete que resuelva en segundos pero los platos interactivos son demasiado fáciles, livianos y las tapitas se corren solas",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 1050,
+   "productos": [
+    {
+     "id": "U004.P1",
+     "producto": "Plato puzzle interactivo para perros y gatos con 4 compartimentos, tapas de resistencia ajustable y base antideslizante, 30x30 cm",
+     "busqueda_ml": "plato interactivo perro gato",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 2687 (> 2500); los 2 primeros tienen el 57%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 1050,
+       "hhi": 2687,
+       "precio_mediano": 11251,
+       "vendidos_del_lider_tipico": 75,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "descartado en 2 demanda: los líderes de sus productos vendieron 1050 (< 3000)"
+  }
+ ]
+}

@@ -1,0 +1,843 @@
+{
+ "particion": "escala_test_de_una_r11",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [
+  {
+   "id": "U004.P1",
+   "grupo": "U004",
+   "puntaje": -812286,
+   "hipotesis": "Conviene importar 750 unidades de «Babero manga larga impermeable de PU con bolsillo catcher, cuello ajustable, puños elásticos y talle real desde 6 meses» de 1688 (≈ $1,689 cada una en origen, $3,231 puesta en Argentina; p. ej. oferta 968173087045, desde 1 unidades) y venderlo a ≈ $16,699 en Mercado Libre a Padres de bebés que empiezan la alimentación complementaria y quieren que coman solos sin manchar ropa ni cuello que quiere Dar de comer al bebé en casa y fuera, permitir que explore la comida y lavar rápido sin cambiar toda la ropa pero Los baberos manga larga no son 100% impermeables, el cuello queda grande y pasa comida, el abrojo se gasta y el talle es enorme para bebés de 6 meses. Ganancia esperada del lote: $-3,778,375 sobre $2,423,250 invertidos (-155.9%); probabilidad de superar el margen de referencia: 21%."
+  }
+ ],
+ "grupos": [
+  {
+   "id": "U001",
+   "enunciado": "Personas que preparan café en casa y quieren moler al momento sin electricidad ni comprar un molinillo profesional que quiere Moler café con un grosor repetible para espresso, moka o prensa francesa, sin depender de un molinillo eléctrico caro pero Los molinillos manuales baratos tienen muelas plásticas, ajuste a ojo, tapa que no traba y limpieza difícil; los premium cuestan más de $100.000",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 12500,
+   "productos": [
+    {
+     "id": "U001.P1",
+     "producto": "Molinillo manual de café de 30 g con muelas cónicas de acero inoxidable, ajuste externo de 36 clics y manivela plegable",
+     "busqueda_ml": "molinillo cafe manual muelas acero",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 3299 (> 2500); los 2 primeros tienen el 80%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 12500,
+       "hhi": 3299,
+       "precio_mediano": 60766,
+       "vendidos_del_lider_tipico": 300,
+       "resenas_del_lider_tipico": 1434
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 12500"
+  },
+  {
+   "id": "U002",
+   "enunciado": "Dueños de gatos con salida al exterior que quieren ponerles un AirTag sin que se les caiga ni los ahorque que quiere Localizar al gato si se escapa y que el collar sea seguro, cómodo y resistente al uso diario pero Los collares con porta AirTag dejan el localizador expuesto, son anchos, se estiran o no tienen broche de seguridad; el gato se rasca y puede engancharse",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 6000,
+   "productos": [
+    {
+     "id": "U002.P1",
+     "producto": "Collar para gato elastizado con porta AirTag cerrado, cinta reflectiva y broche de seguridad anti-ahorque",
+     "busqueda_ml": "collar gato airtag elastizado",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base 2.7% a $12,920 (referencia del sector: 5.2%); costo puesto $3,182",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 6000,
+       "hhi": 1111,
+       "precio_mediano": 12749,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": 479,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 12920,
+       "publicaciones_halladas": [
+        "Collar Para Gatos Elastizado Anti Ahorque Con Porta Airtag Color Negro Elástico Tamaño del collar S",
+        "Collar Para Gatos Rastreable para Airtag y mototag Regulable Reflectivo Color Negro Liso"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 4,
+       "ofertas": [
+        {
+         "minimo": 10,
+         "chico": 8.57,
+         "lote": 8.57,
+         "mejor": 8.57,
+         "escalon": 10,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+         "id": "1038133300929",
+         "titulo": "宠物跨境airtag猫项圈可伸缩猫项圈防走丢可装定位追踪器壳",
+         "proveedor": "广州星宝科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 360,
+         "peso_kg": 0.021
+        },
+        {
+         "minimo": 1,
+         "chico": 3.92,
+         "lote": 3.92,
+         "mejor": 3.92,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+         "id": "675954547421",
+         "titulo": "新款专利宠物Airtag猫咪项圈防丢失可定位追踪反光铃铛小猫脖颈圈",
+         "proveedor": "宠创优品(广州)供应链有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 445086,
+         "peso_kg": 0.025
+        },
+        {
+         "minimo": 1,
+         "chico": 6.3,
+         "lote": 6.3,
+         "mejor": 6.3,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+         "id": "857615383207",
+         "titulo": "现货适用宠物Airtag猫咪项圈防丢失智能可定位追踪小猫反光铃铛圈",
+         "proveedor": "艾马逊宠物用品（广州）有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 79043,
+         "peso_kg": 0.03
+        },
+        {
+         "minimo": 2,
+         "chico": 4.3,
+         "lote": 3.85,
+         "mejor": 3.85,
+         "escalon": 500,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+         "id": "770396288671",
+         "titulo": "现货反光宠物定位项圈适用Airtag宠物追踪器防丢失猫咪定位项圈",
+         "proveedor": "东莞市瑞兴宠物用品科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 4,
+         "vendidos": 26445,
+         "peso_kg": 0.1
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.58,
+        0.77,
+        1.28
+       ],
+       "ejemplo": {
+        "minimo": 2,
+        "chico": 4.3,
+        "lote": 3.85,
+        "mejor": 3.85,
+        "escalon": 500,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+        "id": "770396288671",
+        "titulo": "现货反光宠物定位项圈适用Airtag宠物追踪器防丢失猫咪定位项圈",
+        "proveedor": "东莞市瑞兴宠物用品科技有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 4,
+        "vendidos": 26445,
+        "peso_kg": 0.1
+       }
+      },
+      "margen": {
+       "precio_ars": 12920,
+       "lote": 500,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 4396,
+         "costo_puesto_ars": 2804,
+         "margen_neto_pct": 12.3
+        },
+        "base": {
+         "ingreso_neto_ars": 3537,
+         "costo_puesto_ars": 3182,
+         "margen_neto_pct": 2.7
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 1981,
+         "costo_puesto_ars": 4625,
+         "margen_neto_pct": -20.5
+        }
+       },
+       "fob_maximo_usd": 0.61
+      },
+      "oportunidad": {
+       "lote": 500,
+       "fob_ars": 1263,
+       "costo_puesto_ars": 3182,
+       "precio_ars": 12920,
+       "ganancia_por_unidad_ars": {
+        "optimista": 1592,
+        "base": 355,
+        "pesimista": -2644
+       },
+       "ganancia_esperada_del_lote_ars": 30667,
+       "inversion_ars": 1591000,
+       "retorno_esperado_pct": 1.9,
+       "probabilidad_de_superar_el_piso": 0.19,
+       "puntaje": 5952,
+       "riesgos": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 6000"
+  },
+  {
+   "id": "U003",
+   "enunciado": "Padres que cambian pañales fuera de casa y necesitan una superficie firme, grande e impermeable que quiere Cambiar al bebé en el auto, baño público o casa ajena sin que quede incómodo, sucio ni inseguro pero Los cambiadores portátiles son finos, chicos, sin laterales rígidos y no protegen si el bebé se mueve; algunos no entran en el bolso",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 1225,
+   "productos": [
+    {
+     "id": "U003.P1",
+     "producto": "Cambiador portátil plegable de 70x45 cm con laterales rígidos, almohadilla acolchada, bolsillos y exterior impermeable",
+     "busqueda_ml": "cambiador portatil bebe rigido",
+     "estado": "descartado",
+     "en": "2 demanda",
+     "motivo": "descartado en 2 demanda: los líderes de sus productos vendieron 1225 (< 3000)",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 1225,
+       "hhi": 2103,
+       "precio_mediano": 23190,
+       "vendidos_del_lider_tipico": 100,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "descartado en 2 demanda: los líderes de sus productos vendieron 1225 (< 3000)"
+  },
+  {
+   "id": "U004",
+   "enunciado": "Padres de bebés que empiezan la alimentación complementaria y quieren que coman solos sin manchar ropa ni cuello que quiere Dar de comer al bebé en casa y fuera, permitir que explore la comida y lavar rápido sin cambiar toda la ropa pero Los baberos manga larga no son 100% impermeables, el cuello queda grande y pasa comida, el abrojo se gasta y el talle es enorme para bebés de 6 meses",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 7500,
+   "productos": [
+    {
+     "id": "U004.P1",
+     "producto": "Babero manga larga impermeable de PU con bolsillo catcher, cuello ajustable, puños elásticos y talle real desde 6 meses",
+     "busqueda_ml": "babero manga larga impermeable",
+     "estado": "hipótesis",
+     "en": null,
+     "motivo": "margen neto base 12.2%; lote de 750",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 7500,
+       "hhi": 1111,
+       "precio_mediano": 14654,
+       "vendidos_del_lider_tipico": 750,
+       "resenas_del_lider_tipico": 399,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 16699,
+       "publicaciones_halladas": [
+        "Pintorcito Babero Impermeable Blw Manga Larga Ajustable",
+        "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 30,
+       "ofertas": [
+        {
+         "minimo": 2,
+         "chico": 19.0,
+         "lote": 19.0,
+         "mejor": 19.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+         "id": "771009607756",
+         "titulo": "安旦婴儿围兜宝宝吃饭罩衣儿童四季防水饭兜防油防脏污围嘴反穿衣",
+         "proveedor": "绍兴安旦纺织品有限公司",
+         "tipo": "经销批发",
+         "antiguedad": 6,
+         "vendidos": 8680,
+         "peso_kg": 0.05
+        },
+        {
+         "minimo": 1,
+         "chico": 128.26,
+         "lote": 128.26,
+         "mejor": 128.26,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+         "id": "1016111807996",
+         "titulo": "bibado围兜宝宝吃饭罩衣婴儿防水防脏一体式辅食衣儿童围嘴饭兜冬",
+         "proveedor": "福州泽思远贸易有限公司",
+         "tipo": "经销批发",
+         "antiguedad": 13,
+         "vendidos": 12,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 6.6,
+         "lote": 6.6,
+         "mejor": 6.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "971157389153",
+         "titulo": "宝宝吃饭罩衣防水儿童围兜宝宝吃饭围嘴反穿衣防水婴幼儿园饭兜",
+         "proveedor": "河北金恰服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 10192,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 1,
+         "chico": 6.6,
+         "lote": 6.6,
+         "mejor": 6.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "972440672652",
+         "titulo": "儿童罩衣宝宝长袖防水反穿护衣婴幼儿园辅食饭兜吃饭围兜外穿薄款",
+         "proveedor": "河北金恰服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 4510,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 6.9,
+         "lote": 6.9,
+         "mejor": 6.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1002754533112",
+         "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+         "proveedor": "晋州市沐芽服装店(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 4382,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 8.0,
+         "lote": 8.0,
+         "mejor": 8.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1070561634339",
+         "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+         "proveedor": "晋州市伊莎服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 4910,
+         "peso_kg": 0.06
+        },
+        {
+         "minimo": 1,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "968173087045",
+         "titulo": "儿童罩衣男宝宝吃饭防水防脏反穿衣女孩长袖薄款围裙婴儿围兜外穿",
+         "proveedor": "晋州市晴文商贸有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 7045,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 6.88,
+         "lote": 6.88,
+         "mejor": 6.88,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "968670646919",
+         "titulo": "宝宝罩衣秋冬外穿儿童吃饭防水防脏幼儿园护衣女孩吃饭辅食围兜",
+         "proveedor": "晋州市晴文商贸有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 5165,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 2,
+         "chico": 19.0,
+         "lote": 19.0,
+         "mejor": 19.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+         "id": "771009607756",
+         "titulo": "安旦婴儿围兜宝宝吃饭罩衣儿童四季防水饭兜防油防脏污围嘴反穿衣",
+         "proveedor": "绍兴安旦纺织品有限公司",
+         "tipo": "经销批发",
+         "antiguedad": 6,
+         "vendidos": 8680,
+         "peso_kg": 0.05
+        },
+        {
+         "minimo": 1,
+         "chico": 128.26,
+         "lote": 128.26,
+         "mejor": 128.26,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+         "id": "1016111807996",
+         "titulo": "bibado围兜宝宝吃饭罩衣婴儿防水防脏一体式辅食衣儿童围嘴饭兜冬",
+         "proveedor": "福州泽思远贸易有限公司",
+         "tipo": "经销批发",
+         "antiguedad": 13,
+         "vendidos": 12,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 6.6,
+         "lote": 6.6,
+         "mejor": 6.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "971157389153",
+         "titulo": "宝宝吃饭罩衣防水儿童围兜宝宝吃饭围嘴反穿衣防水婴幼儿园饭兜",
+         "proveedor": "河北金恰服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 10192,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 1,
+         "chico": 8.0,
+         "lote": 8.0,
+         "mejor": 8.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1070561634339",
+         "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+         "proveedor": "晋州市伊莎服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 4910,
+         "peso_kg": 0.06
+        },
+        {
+         "minimo": 1,
+         "chico": 6.9,
+         "lote": 6.9,
+         "mejor": 6.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1002754533112",
+         "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+         "proveedor": "晋州市沐芽服装店(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 4382,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 6.6,
+         "lote": 6.6,
+         "mejor": 6.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "972440672652",
+         "titulo": "儿童罩衣宝宝长袖防水反穿护衣婴幼儿园辅食饭兜吃饭围兜外穿薄款",
+         "proveedor": "河北金恰服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 4510,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 2,
+         "chico": 19.0,
+         "lote": 19.0,
+         "mejor": 19.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+         "id": "771009607756",
+         "titulo": "安旦婴儿围兜宝宝吃饭罩衣儿童四季防水饭兜防油防脏污围嘴反穿衣",
+         "proveedor": "绍兴安旦纺织品有限公司",
+         "tipo": "经销批发",
+         "antiguedad": 6,
+         "vendidos": 8680,
+         "peso_kg": 0.05
+        },
+        {
+         "minimo": 1,
+         "chico": 128.26,
+         "lote": 128.26,
+         "mejor": 128.26,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+         "id": "1016111807996",
+         "titulo": "bibado围兜宝宝吃饭罩衣婴儿防水防脏一体式辅食衣儿童围嘴饭兜冬",
+         "proveedor": "福州泽思远贸易有限公司",
+         "tipo": "经销批发",
+         "antiguedad": 13,
+         "vendidos": 12,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 6.6,
+         "lote": 6.6,
+         "mejor": 6.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "971157389153",
+         "titulo": "宝宝吃饭罩衣防水儿童围兜宝宝吃饭围嘴反穿衣防水婴幼儿园饭兜",
+         "proveedor": "河北金恰服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 10192,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 1,
+         "chico": 6.6,
+         "lote": 6.6,
+         "mejor": 6.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "972440672652",
+         "titulo": "儿童罩衣宝宝长袖防水反穿护衣婴幼儿园辅食饭兜吃饭围兜外穿薄款",
+         "proveedor": "河北金恰服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 4510,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 6.9,
+         "lote": 6.9,
+         "mejor": 6.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1002754533112",
+         "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+         "proveedor": "晋州市沐芽服装店(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 4382,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 8.0,
+         "lote": 8.0,
+         "mejor": 8.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1070561634339",
+         "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+         "proveedor": "晋州市伊莎服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 4910,
+         "peso_kg": 0.06
+        },
+        {
+         "minimo": 1,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "968173087045",
+         "titulo": "儿童罩衣男宝宝吃饭防水防脏反穿衣女孩长袖薄款围裙婴儿围兜外穿",
+         "proveedor": "晋州市晴文商贸有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 7045,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 6.88,
+         "lote": 6.88,
+         "mejor": 6.88,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "968670646919",
+         "titulo": "宝宝罩衣秋冬外穿儿童吃饭防水防脏幼儿园护衣女孩吃饭辅食围兜",
+         "proveedor": "晋州市晴文商贸有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 5165,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 2,
+         "chico": 19.0,
+         "lote": 19.0,
+         "mejor": 19.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+         "id": "771009607756",
+         "titulo": "安旦婴儿围兜宝宝吃饭罩衣儿童四季防水饭兜防油防脏污围嘴反穿衣",
+         "proveedor": "绍兴安旦纺织品有限公司",
+         "tipo": "经销批发",
+         "antiguedad": 6,
+         "vendidos": 8680,
+         "peso_kg": 0.05
+        },
+        {
+         "minimo": 1,
+         "chico": 128.26,
+         "lote": 128.26,
+         "mejor": 128.26,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+         "id": "1016111807996",
+         "titulo": "bibado围兜宝宝吃饭罩衣婴儿防水防脏一体式辅食衣儿童围嘴饭兜冬",
+         "proveedor": "福州泽思远贸易有限公司",
+         "tipo": "经销批发",
+         "antiguedad": 13,
+         "vendidos": 12,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 6.6,
+         "lote": 6.6,
+         "mejor": 6.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "971157389153",
+         "titulo": "宝宝吃饭罩衣防水儿童围兜宝宝吃饭围嘴反穿衣防水婴幼儿园饭兜",
+         "proveedor": "河北金恰服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 10192,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 1,
+         "chico": 6.6,
+         "lote": 6.6,
+         "mejor": 6.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "972440672652",
+         "titulo": "儿童罩衣宝宝长袖防水反穿护衣婴幼儿园辅食饭兜吃饭围兜外穿薄款",
+         "proveedor": "河北金恰服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 4510,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 8.0,
+         "lote": 8.0,
+         "mejor": 8.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1070561634339",
+         "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+         "proveedor": "晋州市伊莎服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 4910,
+         "peso_kg": 0.06
+        },
+        {
+         "minimo": 1,
+         "chico": 6.9,
+         "lote": 6.9,
+         "mejor": 6.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1002754533112",
+         "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+         "proveedor": "晋州市沐芽服装店(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 4382,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "968173087045",
+         "titulo": "儿童罩衣男宝宝吃饭防水防脏反穿衣女孩长袖薄款围裙婴儿围兜外穿",
+         "proveedor": "晋州市晴文商贸有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 7045,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 6.88,
+         "lote": 6.88,
+         "mejor": 6.88,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "968670646919",
+         "titulo": "宝宝罩衣秋冬外穿儿童吃饭防水防脏幼儿园护衣女孩吃饭辅食围兜",
+         "proveedor": "晋州市晴文商贸有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 5165,
+         "peso_kg": 0.3
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.97,
+        1.03,
+        19.21
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 6.5,
+        "lote": 6.5,
+        "mejor": 6.5,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+        "id": "968173087045",
+        "titulo": "儿童罩衣男宝宝吃饭防水防脏反穿衣女孩长袖薄款围裙婴儿围兜外穿",
+        "proveedor": "晋州市晴文商贸有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 10,
+        "vendidos": 7045,
+        "peso_kg": 0.3
+       }
+      },
+      "margen": {
+       "precio_ars": 16699,
+       "lote": 750,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 6376,
+         "costo_puesto_ars": 3116,
+         "margen_neto_pct": 19.5
+        },
+        "base": {
+         "ingreso_neto_ars": 5266,
+         "costo_puesto_ars": 3231,
+         "margen_neto_pct": 12.2
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 3145,
+         "costo_puesto_ars": 44772,
+         "margen_neto_pct": -249.3
+        }
+       },
+       "fob_maximo_usd": 1.61
+      },
+      "oportunidad": {
+       "lote": 750,
+       "fob_ars": 1689,
+       "costo_puesto_ars": 3231,
+       "precio_ars": 16699,
+       "ganancia_por_unidad_ars": {
+        "optimista": 3260,
+        "base": 2035,
+        "pesimista": -41627
+       },
+       "ganancia_esperada_del_lote_ars": -3778375,
+       "inversion_ars": 2423250,
+       "retorno_esperado_pct": -155.9,
+       "probabilidad_de_superar_el_piso": 0.21,
+       "puntaje": -812286,
+       "riesgos": []
+      }
+     },
+     "hipotesis": "Conviene importar 750 unidades de «Babero manga larga impermeable de PU con bolsillo catcher, cuello ajustable, puños elásticos y talle real desde 6 meses» de 1688 (≈ $1,689 cada una en origen, $3,231 puesta en Argentina; p. ej. oferta 968173087045, desde 1 unidades) y venderlo a ≈ $16,699 en Mercado Libre a Padres de bebés que empiezan la alimentación complementaria y quieren que coman solos sin manchar ropa ni cuello que quiere Dar de comer al bebé en casa y fuera, permitir que explore la comida y lavar rápido sin cambiar toda la ropa pero Los baberos manga larga no son 100% impermeables, el cuello queda grande y pasa comida, el abrojo se gasta y el talle es enorme para bebés de 6 meses. Ganancia esperada del lote: $-3,778,375 sobre $2,423,250 invertidos (-155.9%); probabilidad de superar el margen de referencia: 21%."
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 7500"
+  }
+ ]
+}

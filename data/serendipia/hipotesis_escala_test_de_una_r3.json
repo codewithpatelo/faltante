@@ -1,0 +1,237 @@
+{
+ "particion": "escala_test_de_una_r3",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "U001",
+   "enunciado": "Dueños de 1 a 3 gatos (y de perros chicos) que trabajan todo el día fuera de casa y quieren que el animal tome más agua para prevenir problemas renales que quiere Tener una fuente de agua que funcione sola, limpia y silenciosa, sin tener que revisarla ni comprar insumos cada mes pero La fuente se queda sin agua, la bomba gira en seco y se quema; el filtro no queda fijo, no se consigue repuesto y el equipo llega sin enchufe (solo cable USB)",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 14400,
+   "productos": [
+    {
+     "id": "U001.P1",
+     "producto": "Bebedero fuente automática 3 L con sensor de nivel y corte de bomba en seco, tapa y bebedero de acero inoxidable, luz LED con interruptor, fuente 220 V incluida y 4 filtros de repuesto en la caja",
+     "busqueda_ml": "bebedero fuente gato automatico acero",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 2606 (> 2500); los 2 primeros tienen el 69%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 14400,
+       "hhi": 2606,
+       "precio_mediano": 65959,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 14400"
+  },
+  {
+   "id": "U002",
+   "enunciado": "Materos que toman solos o se cuelgan entre cebada y cebada (home office, taller, viaje) y que ya probaron el mate térmico grande que quiere Tomar mate caliente sin cambiar la yerba ni recargar el termo, sin gastar media bolsa de yerba por mateada pero Los mates térmicos de acero son todos de 236 ml o más, cargan mucha yerba (cara) y vienen con una bombilla de lata que se dobla, se despinta o es demasiado corta",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 27000,
+   "productos": [
+    {
+     "id": "U002.P1",
+     "producto": "Mate térmico de acero inoxidable doble pared de 180 ml con bombilla de acero con filtro desmontable, virola rosca y tapa a presión (medida chica, versión compacta del 236 ml)",
+     "busqueda_ml": "mate termico acero 180 ml",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -27.2% a $13,749 (referencia del sector: 5.2%); costo puesto $7,659",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 27000,
+       "hhi": 2154,
+       "precio_mediano": 11744,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": [
+        "Matesur",
+        "Stanley"
+       ],
+       "precio_de_las_halladas": 13749,
+       "publicaciones_halladas": [
+        "Mate Térmico De Acero Inoxidable Con Bombilla De Color Negro"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 1,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 16.5,
+         "lote": 16.5,
+         "mejor": 16.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+         "id": "899283645895",
+         "titulo": "跨境亚马逊12oz蛋壳杯双层不锈钢大肚水杯鸡蛋杯咖啡杯带勺子批发",
+         "proveedor": "永康市诺韵工贸有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 15274,
+         "peso_kg": 0.44
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        2.47,
+        2.47,
+        2.47
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 16.5,
+        "lote": 16.5,
+        "mejor": 16.5,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+        "id": "899283645895",
+        "titulo": "跨境亚马逊12oz蛋壳杯双层不锈钢大肚水杯鸡蛋杯咖啡杯带勺子批发",
+        "proveedor": "永康市诺韵工贸有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 3,
+        "vendidos": 15274,
+        "peso_kg": 0.44
+       }
+      },
+      "margen": {
+       "precio_ars": 13749,
+       "lote": 1000,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 4830,
+         "costo_puesto_ars": 7659,
+         "margen_neto_pct": -20.6
+        },
+        "base": {
+         "ingreso_neto_ars": 3916,
+         "costo_puesto_ars": 7659,
+         "margen_neto_pct": -27.2
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 2236,
+         "costo_puesto_ars": 8430,
+         "margen_neto_pct": -45.0
+        }
+       },
+       "fob_maximo_usd": 0.26
+      },
+      "oportunidad": {
+       "lote": 1000,
+       "fob_ars": 4051,
+       "costo_puesto_ars": 7659,
+       "precio_ars": 13749,
+       "ganancia_por_unidad_ars": {
+        "optimista": -2829,
+        "base": -3743,
+        "pesimista": -6194
+       },
+       "ganancia_esperada_del_lote_ars": -3999167,
+       "inversion_ars": 7659000,
+       "retorno_esperado_pct": -52.2,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": 0,
+       "riesgos": [
+        "una sola oferta verificada en 1688",
+        "compite con marcas reconocidas (Matesur, Stanley)",
+        "reseñas de los líderes sin medir"
+       ]
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 27000"
+  },
+  {
+   "id": "U003",
+   "enunciado": "Padres de bebés de 12 a 36 meses que ya compraron un vaso con sorbete caro y lo siguen usando a diario que quiere Estirar la vida útil del vaso que ya pagaron, sin volver a comprar otro de $30.000 cada vez que el nene muerde la bombilla pero La bombilla de silicona se corta o se muerde y no se consigue el repuesto en Argentina; el vaso queda inutilizable porque la tapa tiene una traba que impide usar una bombilla común",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 2500,
+   "productos": [
+    {
+     "id": "U003.P1",
+     "producto": "Pack de 4 sorbetes de silicona grado alimenticio con válvula antiderrame y adaptador, compatibles con vasos infantiles de sorbete (Avent y similares, diámetro 6 mm), en bolsita con instructivo",
+     "busqueda_ml": "repuesto sorbete silicona vaso bebe",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 2800 (> 2500); los 2 primeros tienen el 60%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 4,
+       "vendidos_de_los_lideres": 2500,
+       "hhi": 2800,
+       "precio_mediano": 23999,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "descartado en 2 demanda: los líderes de sus productos vendieron 2500 (< 3000)"
+  },
+  {
+   "id": "U004",
+   "enunciado": "Personas que entrenan fuerza en casa o vuelven de una lesión de hombro y espalda y progresan con bandas elásticas que quiere Ir subiendo la resistencia de la rutina sin volver al gimnasio, con un kit que dure y que no se le desarme en la mano pero El kit que se vende trae cinco bandas que en la práctica tienen la misma resistencia y los agarres con velcro se descosen a los pocos usos",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 59000,
+   "productos": [
+    {
+     "id": "U004.P1",
+     "producto": "Kit de 5 bandas tubulares de látex natural con resistencias reales escalonadas (5/10/15/20/25 kg) impresas en cada banda, 2 manijas con costura reforzada y mosquetón, 2 tobilleras, anclaje de puerta metálico y bolso organizador con folleto de ejercicios",
+     "busqueda_ml": "kit bandas elasticas resistencia gym",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "el líder típico tiene 1077 reseñas (≥ 500)",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 59000,
+       "hhi": 1520,
+       "precio_mediano": 25849,
+       "vendidos_del_lider_tipico": 7500,
+       "resenas_del_lider_tipico": 1077
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 59000"
+  }
+ ]
+}

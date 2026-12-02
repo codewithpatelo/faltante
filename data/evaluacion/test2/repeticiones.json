@@ -7,6 +7,27 @@
     "valor_ars": 15712277,
     "costo_usd": 10.1644,
     "valor_por_peso": 939.7
+   },
+   {
+    "corrida": "escala_test_r2",
+    "hipotesis": 6,
+    "valor_ars": 4510086,
+    "costo_usd": 11.398,
+    "valor_por_peso": 240.5
+   },
+   {
+    "corrida": "escala_test_r3",
+    "hipotesis": 3,
+    "valor_ars": 2882480,
+    "costo_usd": 10.1078,
+    "valor_por_peso": 173.4
+   },
+   {
+    "corrida": "escala_test_r4",
+    "hipotesis": 6,
+    "valor_ars": 5667968,
+    "costo_usd": 13.2503,
+    "valor_por_peso": 260.0
    }
   ],
   "un_solo_prompt": [
@@ -18,21 +39,84 @@
     "valor_por_peso": 169.9
    },
    {
+    "corrida": "escala_test_de_una_r2",
+    "hipotesis": 0,
+    "valor_ars": 0,
+    "costo_usd": 1.0715,
+    "valor_por_peso": 0.0
+   },
+   {
+    "corrida": "escala_test_de_una_r3",
+    "hipotesis": 0,
+    "valor_ars": 0,
+    "costo_usd": 0.6425,
+    "valor_por_peso": 0.0
+   },
+   {
+    "corrida": "escala_test_de_una_r4",
+    "hipotesis": 0,
+    "valor_ars": 0,
+    "costo_usd": 0.5804,
+    "valor_por_peso": 0.0
+   },
+   {
+    "corrida": "escala_test_de_una_r5",
+    "hipotesis": 1,
+    "valor_ars": -814567,
+    "costo_usd": 1.175,
+    "valor_por_peso": -421.4
+   },
+   {
+    "corrida": "escala_test_de_una_r6",
+    "hipotesis": 1,
+    "valor_ars": -814802,
+    "costo_usd": 0.8026,
+    "valor_por_peso": -617.1
+   },
+   {
+    "corrida": "escala_test_de_una_r7",
+    "hipotesis": 0,
+    "valor_ars": 0,
+    "costo_usd": 0.7334,
+    "valor_por_peso": 0.0
+   },
+   {
+    "corrida": "escala_test_de_una_r8",
+    "hipotesis": 0,
+    "valor_ars": 0,
+    "costo_usd": 0.6187,
+    "valor_por_peso": 0.0
+   },
+   {
+    "corrida": "escala_test_de_una_r9",
+    "hipotesis": 0,
+    "valor_ars": 0,
+    "costo_usd": 0.4197,
+    "valor_por_peso": 0.0
+   },
+   {
     "corrida": "escala_test_de_una_r10",
     "hipotesis": 0,
     "valor_ars": 0,
     "costo_usd": 0.1785,
     "valor_por_peso": 0.0
+   },
+   {
+    "corrida": "escala_test_de_una_r11",
+    "hipotesis": 1,
+    "valor_ars": -812286,
+    "costo_usd": 0.9229,
+    "valor_por_peso": -535.0
    }
   ]
  },
  "medias": [
-  939.7,
-  84.95
+  403.40000000000003,
+  -127.6
  ],
  "medianas": [
-  939.7,
-  84.95
+  250.25,
+  0.0
  ],
- "p_permutacion_unilateral": null
+ "p_permutacion_unilateral": 0.0006799932000679993
 }
