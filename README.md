@@ -12,9 +12,9 @@ modelo con un único prompt dejó 1 de 6.
 ## 1. Problema y usuario
 
 La función empresarial detecta huecos en el mercado. La información para detectarlos la
-producimos los consumidores todo el tiempo, pero es dispersa, desestructurada y cambiante. Este
-trabajo está motivado por Cybersyn (Chile, 1971-1973), que procesaba información económica en
-tiempo real.
+producimos los consumidores todo el tiempo, pero es dispersa, desestructurada y cambiante. Eso motivó
+Cyberseren, la propuesta de automatizar la función empresarial; este trabajo la aplica a la
+importación.
 
 Buscamos *desfasajes*: un grupo cuyo problema la oferta local deja sin resolver, resuelve a medias
 o resuelve mal, y un producto de origen que lo resuelve con margen. Nubimetrics o Jungle Scout
