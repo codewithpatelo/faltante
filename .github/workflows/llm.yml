@@ -70,6 +70,11 @@ jobs:
         run: |
           python -m harness.proveedores gastado
           git add -f data/evaluacion/costo_apify.json
+      - name: Validación humana final (hipótesis de los dos brazos, mezcladas, con sus fotos)
+        if: inputs.tarea == 'validacion'
+        run: |
+          python data/evaluacion/test2/validacion.py
+          git add -f data/evaluacion/test2/validacion.json data/evaluacion/test2/validacion_clave.json
       - name: Muestra para juzgar a ciegas a los jueces de emparejar
         if: inputs.tarea == 'muestra'
         run: |
