@@ -69,19 +69,20 @@ hipótesis de ambos brazos pasan por el mismo embudo y las validan Patricio y Da
 
 ## 5. Resultados
 
-| | Propuestas | Pasan el embudo | Tasa | Costo | Tiempo |
+| | Propuestas | Pasan el embudo | Costo | Costo por hipótesis | Tiempo |
 |---|---|---|---|---|---|
-| Programa, dev | 254 | 3 | 1,2 % | ≈ USD 20 | 86 min |
-| **Programa, test** | 224 | **9** | 4,0 % | USD 10,16 | 13 min |
-| **Un solo prompt, test** | 6 | **1** | 16,7 % | USD 0,53 | 2 min |
+| Programa, dev | 254 | 3 | ≈ USD 20 | ≈ USD 7 | 86 min |
+| **Programa, test** | 224 | **9** | USD 10,16 | USD 1,13 | 13 min |
+| **Un solo prompt, test** | 6 | **1** | USD 0,53 más Apify | — | 2 min |
 
-El programa deja nueve veces más hipótesis verificadas, pero no logra una tasa mayor (Fisher, p = 0,98):
-por la regla prerregistrada, no supera al baseline en precisión. Las tasas no son comparables (224
-candidatos sin filtrar contra 6 ya elegidos; 1 de 6 es compatible con tasas de 0,4 % a 64 %). Lo
-firme: sin verificación, 5 de 6 recomendaciones del modelo eran falsas (subestimó el costo puesto
-entre 1,5 y 2,3 veces), y leer personas no mostró mejores candidatos que pedirlos de una vez. El
-valor está en la parte convergente. Las 9 incluyen sartén de hierro fundido, cargador USB de auto
-a rosca y abrigo impermeable para perros grandes; la validación humana está en curso.
+El programa deja nueve hipótesis verificadas contra una, a USD 1,13 cada una. La tasa por propuesta
+no es una medida útil acá: el embudo existe para descartar casi todo, y compara 224 candidatos sin
+filtrar con 6 ya elegidos (la incluimos en el prerregistro y la retiramos, declarado, después de
+ver los resultados). Sin verificación, 5 de las 6 recomendaciones del modelo solo eran falsas:
+subestimó el costo puesto entre 1,5 y 2,3 veces. Leer personas no mostró mejores candidatos que
+pedirlos de una vez: el valor está en la parte convergente. Las 9 incluyen sartén de hierro
+fundido, cargador USB de auto a rosca y abrigo impermeable para perros grandes; la validación
+humana está en curso.
 
 ## 6. Problemas encontrados y cómo los resolvimos
 

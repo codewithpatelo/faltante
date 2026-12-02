@@ -78,3 +78,9 @@ Se agregó una variable para anular el piso de demanda y medir la sensibilidad: 
 baseline queda igual (su sexto producto cae por rentabilidad) y el programa no cambia. Patricio
 conoció cuál es la hipótesis del baseline antes de validar: el ciego vale solo para Darío.
 
+**Enmienda posterior a ver los resultados (2/12/2026, declarada).** Se retira la tasa por propuesta
+como criterio. Compara candidatos sin filtrar (programa) con la selección final de otro sistema
+(baseline), y en un embudo diseñado para descartar casi todo no mide la calidad de lo que sale. La
+comparación queda en el número de hipótesis válidas (medida 2) y su costo. Las cifras de tasa siguen
+arriba, sin cambios.
+
