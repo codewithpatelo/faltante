@@ -63,8 +63,11 @@ por la ganancia esperada del lote multiplicada por la probabilidad de superar es
 ## 4. Hipótesis y evaluación
 
 **Hipótesis** (prerregistrada en `data/evaluacion/test2/`): el workflow descubre
-más valor por peso invertido que el mismo modelo con un único prompt que recibe el objetivo, los
-mismos datos (535 mil tokens), el proceso descripto y el mismo formato de salida. Las 142 búsquedas se partieron por hash en dev y test antes de leerlas; todo se iteró
+más valor por peso invertido que el mismo modelo con un único prompt que recibe el objetivo, las
+mismas opiniones, preguntas y búsquedas de Mercado Libre (535 mil tokens), el proceso descripto y
+el mismo formato de salida. Las ofertas de 1688 y las reseñas de los competidores dependen de qué
+producto se proponga, así que no se pueden dar de antemano: el programa las consulta para cada
+propuesta y el único prompt las estima. Las 142 búsquedas se partieron por hash en dev y test antes de leerlas; todo se iteró
 en dev. En test, el programa corrió 4 veces y el único prompt 11, con semillas derivadas del
 prerregistro (`harness/semillas.py`). Las hipótesis de ambos brazos pasan por el mismo embudo.
 

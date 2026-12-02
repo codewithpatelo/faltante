@@ -3,7 +3,8 @@
 Es el mismo modelo que usa el programa (DeepSeek Flash, razonando), con el mismo objetivo, los
 mismos datos que lee el programa (las voces que lee el paso A y lo que se ofrece en cada búsqueda),
 el proceso del programa descripto en el prompt y la misma salida. Lo único que cambia es que lo
-resuelve de una, sin pasos separados, sin guardrails y sin herramientas. Lo que responde es su
+resuelve de una, sin pasos separados ni guardrails; las ofertas de 1688 y las reseñas, que el
+programa consulta para cada propuesta, las estima. Lo que responde es su
 resultado final; después se mide con los mismos datos que al programa (harness/converger.py).
 
 Guarda data/serendipia/emprender_<particion>_de_una.json con la forma que lee harness/converger.py,
