@@ -18,13 +18,14 @@ import sys
 import urllib.request
 
 from harness import converger as C
-from harness.equivalencias import juzgar as juzgar_equivalencia
+from harness.equivalencias import juzgar_con_marca
 from harness.modelo import Claude, con_reintento, costo, en_paralelo
 from harness.voces import RAIZ
 
 SKILL = RAIZ / "skills/mismo_producto/SKILL.md"
 MODELO = "claude-sonnet-5-5"        # con visión y de otro proveedor que quien propone (DeepSeek)
-VERSION = "mismo_producto_2"        # si cambia, se rehace lo guardado
+VERSION = "mismo_producto_3"        # si cambia, se rehace lo guardado
+VERSION_COMPETIDORES = "competidores_con_marca_1"
 VEREDICTOS = ("mismo", "variante", "otro")
 LADO_PX = 300                       # miniaturas: alcanzan para reconocer el producto y cuestan ~120 tokens cada una
 
@@ -58,14 +59,17 @@ def errores(d: dict, variantes: list[int]) -> list[str]:
            if o.get("variante") is not None and not (isinstance(o["variante"], int) and 0 <= o["variante"] < variantes[o["i"]])]
 
 
-def pares(ml: dict, c1688: dict) -> list[dict]:
-    """Un caso por foto de Mercado Libre que trajo ofertas: la publicación y sus ofertas de 1688."""
+def pares(ml: dict, c1688: dict, solo: set[str] | None = None) -> list[dict]:
+    """Un caso por foto de Mercado Libre que trajo ofertas: la publicación y sus ofertas de 1688.
+    `solo`: las fotos que hacen falta (las de los líderes de productos que llegaron hasta acá)."""
     casos = []
     for busqueda, captura in c1688.items():
         if captura.get("fuente") != "imagen":
             continue
         de_la_foto = {C.en_jpg(p["imagen"]): p for p in (ml.get(busqueda) or {}).get("publicaciones", []) if p.get("imagen")}
         for foto in captura["imagenes"]:
+            if solo is not None and foto not in solo:
+                continue
             ofertas = [o for o in captura["ofertas"] if o["imagen_ml"] == foto and o.get("imagen")]
             if ofertas and foto in de_la_foto:
                 casos.append({"busqueda": busqueda, "foto": foto, "publicacion": de_la_foto[foto], "ofertas": ofertas})
@@ -90,8 +94,10 @@ def juzgar(juez, caso: dict, traza: list) -> dict | None:
     d = con_reintento(juez, contenido, lambda x: errores(x, cuantas), traza, f"M {caso['busqueda']}", pensar=False)
     if errores(d, cuantas):
         return None
-    return {"producto": d.get("producto"), "titulo_ml": p["titulo"], "precio_ml": p["precio"],
-            "ofertas": {vistas[o["i"]][0]["id"]: {"veredicto": o["veredicto"], "que_es": o.get("que_es"), "variante": o.get("variante")}
+    entero = lambda x: x if isinstance(x, int) and x >= 1 else 1
+    return {"producto": d.get("producto"), "titulo_ml": p["titulo"], "precio_ml": p["precio"], "unidades_ml": entero(d.get("unidades_ml")),
+            "ofertas": {vistas[o["i"]][0]["id"]: {"veredicto": o["veredicto"], "que_es": o.get("que_es"), "variante": o.get("variante"),
+                                                  "unidades": entero(o.get("unidades"))}
                         for o in d["ofertas"]}}
 
 
@@ -112,7 +118,7 @@ def competidores(juez, particion: str, previos: dict, traza: list) -> dict:
     def uno(p):
         pubs = sorted(C.locales(ml[p["busqueda_ml"]]), key=lambda x: -x["vendidos"])[:MAX_PUBLICACIONES]
         try:
-            return juzgar_equivalencia(juez, p["producto"], p["como"], pubs, traza)
+            return juzgar_con_marca(juez, p["producto"], p["como"], pubs, traza)
         except Exception as e:
             fallas.append(f"{type(e).__name__}: {str(e)[:200]}")
             return None                              # queda sin juzgar: se reintenta al volver a correr
@@ -122,23 +128,38 @@ def competidores(juez, particion: str, previos: dict, traza: list) -> dict:
     return {**previos, **{p["id"]: t for p, t in zip(faltan, juzgados) if t is not None}}
 
 
+def fotos_a_juzgar(particion: str, compiten: dict, fotos: dict) -> set[str]:
+    """Las fotos de los productos a los que solo les falta este juicio: no se gasta en lo ya descartado."""
+    emprendido = json.loads((RAIZ / f"data/serendipia/emprender_{particion}.json").read_text(encoding="utf-8"))
+    ml = C.capturas("captura_ml_*.json")
+    productos = {p["id"]: p for s in emprendido["segmentos"] for p in s.get("productos") or []}
+    faltan = set()
+    for g in C.converger(emprendido, ml, C.capturas_1688(), {"cny_por_usd": 1.0, "ars_por_usd": 1.0}, fotos, None, compiten)["grupos"]:
+        for fila in g["productos"]:
+            if fila["estado"] == "falta dato" and "juzgar si las ofertas" in fila["motivo"]:
+                p = productos[fila["id"]]
+                de = compiten.get(p["id"])
+                faltan |= set(C.fotos_de(C.sin_marca(C.lideres(ml[p["busqueda_ml"]], de), de)))
+    return faltan
+
+
 def emparejar(juez, particion: str) -> dict:
     destino = RAIZ / f"data/serendipia/emparejados_{particion}.json"
     previo = json.loads(destino.read_text(encoding="utf-8")) if destino.exists() else {}
-    previo = previo if previo.get("version") == VERSION else {}
-    fotos, traza = dict(previo.get("fotos", {})), []
-    lector, traza_c = Claude(MODELO_DE_COMPETIDORES), []
-    compiten = competidores(lector, particion, previo.get("competidores", {}), traza_c)
-    casos = [c for c in pares(C.capturas("captura_ml_*.json"), C.capturas_1688()) if c["foto"] not in fotos]
+    fotos = dict(previo.get("fotos", {})) if previo.get("version") == VERSION else {}
+    ya = previo.get("competidores", {}) if previo.get("version_competidores") == VERSION_COMPETIDORES else {}
+    lector, traza, traza_c = Claude(MODELO_DE_COMPETIDORES), [], []
+    compiten = competidores(lector, particion, ya, traza_c)
+    casos = [c for c in pares(C.capturas("captura_ml_*.json"), C.capturas_1688(), fotos_a_juzgar(particion, compiten, fotos)) if c["foto"] not in fotos]
     for caso, juicio in zip(casos, en_paralelo(lambda c: juzgar(juez, c, traza), casos)):
         if juicio:
             fotos[caso["foto"]] = {"busqueda": caso["busqueda"], **juicio}
-    salida = {"version": VERSION, "juez": juez.modelo, "costo": costo(traza, juez.modelo), "costo_competidores": costo(traza_c, lector.modelo),
-              "juez_de_competidores": lector.modelo, "competidores": compiten, "fotos": fotos}
+    salida = {"version": VERSION, "version_competidores": VERSION_COMPETIDORES, "juez": juez.modelo, "juez_de_competidores": lector.modelo,
+              "costo": costo(traza, juez.modelo), "costo_competidores": costo(traza_c, lector.modelo), "competidores": compiten, "fotos": fotos}
     destino.write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
     v = [o["veredicto"] for f in fotos.values() for o in f["ofertas"].values()]
     print(f"{len(compiten)} productos con sus competidores; {len(fotos)} fotos juzgadas ({len(casos)} nuevas): "
-          + ", ".join(f"{k} {v.count(k)}" for k in VEREDICTOS) + f"; USD {salida['costo']['usd']}")
+          + ", ".join(f"{k} {v.count(k)}" for k in VEREDICTOS) + f"; USD {salida['costo']['usd']} + {salida['costo_competidores']['usd']}")
     return salida
 
 

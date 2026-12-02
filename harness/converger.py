@@ -82,12 +82,19 @@ def locales(captura: dict | None) -> list[dict]:
     return [p for p in (captura or {}).get("publicaciones", []) if p.get("precio") and p.get("url") and not p.get("internacional")]
 
 
-def lideres(captura: dict | None, compiten: list[str] | None = None) -> list[dict]:
+def lideres(captura: dict | None, compiten: list[str] | dict | None = None) -> list[dict]:
     """Las que más vendieron. Con `compiten` (los títulos que un juez dijo que son lo propuesto o un sustituto,
     harness/emparejar.py), solo esas: los primeros de una búsqueda suelen ser otra cosa (la funda, no el kit
     para sujetarla)."""
     pubs = [p for p in locales(captura) if compiten is None or p["titulo"] in compiten]
     return sorted(pubs, key=lambda p: -p["vendidos"])[:LIDERES]
+
+
+def sin_marca(lid: list[dict], compiten: list[str] | dict | None) -> list[dict]:
+    """Los líderes que no son de una marca reconocida (el juez de competidores la anota): un genérico importado
+    no se vende al precio de Bosch, así que la foto y el precio de referencia salen de estos."""
+    marcas = compiten if isinstance(compiten, dict) else {}
+    return [x for x in lid if not marcas.get(x["titulo"])]
 
 
 def fotos_de(lid: list[dict]) -> list[str]:
@@ -156,6 +163,9 @@ def proveedor(captura: dict | None, juicios: dict, cambio: dict | None, lote: in
         j = juicios[o["imagen_ml"]]["ofertas"].get(str(o["id"]))
         precio = precio_por_cantidad(o, j.get("variante"), lote) if j and j["veredicto"] == "mismo" else None
         if precio:
+            # la publicación de Mercado Libre puede ser un pack y la oferta la unidad (o al revés): se lleva a lo que vende Mercado Libre
+            packs = max(1, int(juicios[o["imagen_ml"]].get("unidades_ml") or 1)) / max(1, int(j.get("unidades") or 1))
+            precio = {**precio, **{k: precio[k] * packs for k in ("chico", "lote", "mejor")}, "unidades_por_venta": packs}
             mismas.append({**precio, "foto": o["imagen_ml"], "id": o["id"], "titulo": o["titulo"], "proveedor": o.get("proveedor"), "tipo": o.get("tipo"),
                            "antiguedad": o.get("antiguedad"), "vendidos": o.get("vendidos"), "peso_kg": o.get("peso_kg")})
     alcanzables = [m for m in mismas if m["minimo"] <= lote]
@@ -173,7 +183,7 @@ def proveedor(captura: dict | None, juicios: dict, cambio: dict | None, lote: in
 # --- Los chequeos de un producto ----------------------------------------------------------------
 
 def converger_producto(p: dict, ml: dict, c1688: dict, cambio: dict | None, juicios: dict | None = None, resenas: dict | None = None,
-                       compiten: list[str] | None = None) -> dict:
+                       compiten: list[str] | dict | None = None) -> dict:
     """Chequeos 1 y 3 a 6 de un producto. Devuelve estado, en qué se detuvo y la evidencia."""
     ev = {"restriccion": p.get("restriccion") or {}}
     r = ev["restriccion"]
@@ -201,7 +211,12 @@ def converger_producto(p: dict, ml: dict, c1688: dict, cambio: dict | None, juic
     if m["resenas_del_lider_tipico"] is not None and m["resenas_del_lider_tipico"] >= MAX_RESENAS:
         return fin("descartado", "3 saturación", f"el líder típico tiene {m['resenas_del_lider_tipico']} reseñas (≥ {MAX_RESENAS})")
     lote = max(1, min(m["vendidos_del_lider_tipico"], U.UNIDADES_MAX_PRIMER_LOTE))
-    prov = proveedor(c1688.get(p["busqueda_ml"]), juicios or {}, cambio, lote, fotos_de(lid))
+    genericos = sin_marca(lid, compiten)
+    m["lideres_de_marca"] = sorted({compiten[x["titulo"]] for x in lid if x not in genericos}) if isinstance(compiten, dict) else []
+    if not genericos:
+        return fin("falta dato", "4 proveedor", f"los líderes que compiten son todos de marca reconocida ({', '.join(m['lideres_de_marca'])}): "
+                                                  "no hay precio de referencia para un genérico")
+    prov = proveedor(c1688.get(p["busqueda_ml"]), juicios or {}, cambio, lote, fotos_de(genericos))
     if isinstance(prov, str):
         return fin("falta dato", "4 proveedor", f"falta {prov}")
     ev["proveedor_1688"] = prov
@@ -212,8 +227,8 @@ def converger_producto(p: dict, ml: dict, c1688: dict, cambio: dict | None, juic
     volumen = max(p["largo_cm"] * p["ancho_cm"] * p["alto_cm"] / 1e6, 1e-4)
     # el precio de venta es el de las publicaciones cuyo producto se encontró en 1688, no el de toda la búsqueda
     halladas = {o["foto"] for o in prov["ofertas"]}
-    m["precio_de_las_halladas"] = int(statistics.median(x["precio"] for x in lid if en_jpg(x.get("imagen") or "") in halladas))
-    m["publicaciones_halladas"] = [x["titulo"] for x in lid if en_jpg(x.get("imagen") or "") in halladas]
+    m["precio_de_las_halladas"] = int(statistics.median(x["precio"] for x in genericos if en_jpg(x.get("imagen") or "") in halladas))
+    m["publicaciones_halladas"] = [x["titulo"] for x in genericos if en_jpg(x.get("imagen") or "") in halladas]
     mg = margen({"fob": prov["fob_usd"], "die": list(ARANCEL), "volumen_m3": volumen}, m["precio_de_las_halladas"], cambio["ars_por_usd"], lote)
     ev["margen"] = mg
     ev["oportunidad"] = oportunidad(mg, lote, ev, cambio)
@@ -239,7 +254,8 @@ def oportunidad(mg: dict, lote: int, ev: dict, cambio: dict) -> dict:
     prob = (1 - 0.5 * (1 + math.erf((piso - media) / (desvio * math.sqrt(2))))) if desvio else float(media >= piso)
     prov, r, m = ev["proveedor_1688"], ev["restriccion"], ev["mercado_libre"]
     riesgos = ([f"trámite ante {r.get('organismo')}"] if r.get("regimen") == "tramite" else []) \
-        + ([f"una sola oferta verificada en 1688"] if len(prov["ofertas"]) == 1 else []) \
+        + (["una sola oferta verificada en 1688"] if len(prov["ofertas"]) == 1 else []) \
+        + ([f"compite con marcas reconocidas ({', '.join(m['lideres_de_marca'])})"] if m.get("lideres_de_marca") else []) \
         + (["reseñas de los líderes sin medir"] if m["resenas_del_lider_tipico"] is None else [])
     return {"lote": lote, "fob_ars": round(prov["fob_usd"][1] * cambio["ars_por_usd"]),
             "costo_puesto_ars": e["base"]["costo_puesto_ars"], "precio_ars": mg["precio_ars"],

@@ -19,8 +19,9 @@ Después mirá cada oferta de 1688 (foto y título) y clasificala:
   comparable, misma cantidad de piezas. No importan el color, la marca, el embalaje ni el fondo
   de la foto.
 - **variante**: es la misma clase de producto pero con otra prestación que cambia el precio: manual
-  en vez de digital o eléctrico, otro tamaño o capacidad, la unidad suelta cuando Mercado Libre
-  vende el kit (o al revés), sin motor, sin batería, sin el accesorio que hace la diferencia.
+  en vez de digital o eléctrico, otro tamaño o capacidad, la pieza suelta cuando Mercado Libre
+  vende un kit de piezas distintas (o al revés), sin motor, sin batería, sin el accesorio que hace
+  la diferencia.
 - **otro**: un repuesto, una parte, un accesorio del producto, o un producto distinto.
 
 Decidí por lo que se ve y lo que dice el título, no por el precio. Si la foto o el título no
@@ -36,12 +37,21 @@ prestación principal (misma cantidad de piezas, mismo tamaño, mismo tipo). El 
 varias solo difieren en color, elegí cualquiera de ellas. Si ninguna coincide, el veredicto no es
 **mismo** sino **variante**. Si no podés saber cuál es, dejá `variante` en null.
 
+## Cuántas unidades
+
+Un pack de unidades iguales no es otro producto: es el mismo, en otra cantidad. Si Mercado Libre
+vende "x 10" o "pack de 3" y la oferta de 1688 vende la unidad (o al revés), el veredicto es
+**mismo** y la diferencia se anota: en `unidades_ml`, cuántas unidades iguales trae la publicación
+de Mercado Libre (1 si es una sola o un kit de piezas distintas); en `unidades` de cada oferta,
+cuántas unidades iguales cubre el precio de la variante elegida (o de la oferta, si no lista
+variantes). Si no se puede saber, 1.
+
 ## Salida (JSON)
 
 ```json
-{"producto": "qué es y cuál es su prestación principal, en una línea",
- "ofertas": [{"i": 0, "que_es": "qué es la oferta, en pocas palabras", "veredicto": "mismo", "variante": 2}]}
+{"producto": "qué es y cuál es su prestación principal, en una línea", "unidades_ml": 1,
+ "ofertas": [{"i": 0, "que_es": "qué es la oferta, en pocas palabras", "veredicto": "mismo", "variante": 2, "unidades": 1}]}
 ```
 
 Una entrada por oferta, en orden. `veredicto`: `mismo`, `variante` u `otro`. `variante`: el número
-de la variante de esa oferta que coincide, o null.
+de la variante de esa oferta que coincide, o null. `unidades_ml` y `unidades`: enteros de 1 en adelante.

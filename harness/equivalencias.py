@@ -60,6 +60,11 @@ def indices_que_compiten(d: dict) -> list:
 
 def juzgar(cliente, que_traer: str, para_que: str, publicaciones: list[dict], traza: list, skill: Path = SKILL) -> list[str]:
     """Los títulos de `publicaciones` que compiten con lo propuesto."""
+    return sorted(juzgar_con_marca(cliente, que_traer, para_que, publicaciones, traza, skill))
+
+
+def juzgar_con_marca(cliente, que_traer: str, para_que: str, publicaciones: list[dict], traza: list, skill: Path = SKILL) -> dict[str, str | None]:
+    """Los títulos que compiten con lo propuesto, cada uno con su marca reconocida (o None)."""
     lineas = "\n".join(f"[{i}] {x['titulo']} | ${x.get('precio') or '?'}" for i, x in enumerate(publicaciones))
     prompt = (f"{skill.read_text(encoding='utf-8')}\n\n---\n\nPROPUESTA: {que_traer}\nPARA QUÉ: {para_que}\n\n"
               f"PUBLICACIONES\n{lineas}\n\nRespondé SOLO con el JSON de la salida.")
@@ -70,7 +75,8 @@ def juzgar(cliente, que_traer: str, para_que: str, publicaciones: list[dict], tr
             return {"publicaciones": [f"tiene que haber una entrada por cada una de las {len(publicaciones)} publicaciones"]}
         return {}
     d = con_reintento(cliente, prompt, validar, traza, f"equivalencia {que_traer[:30]}")
-    return sorted({publicaciones[i]["titulo"] for i in indices_que_compiten(d) if isinstance(i, int) and 0 <= i < len(publicaciones)})
+    marcas = {x.get("i"): x.get("marca") or None for x in d.get("publicaciones", []) if isinstance(x, dict)}
+    return {publicaciones[i]["titulo"]: marcas.get(i) for i in indices_que_compiten(d) if isinstance(i, int) and 0 <= i < len(publicaciones)}
 
 
 def pendientes(propuestas, juez: str | None = None) -> dict[str, tuple]:

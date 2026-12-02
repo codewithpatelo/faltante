@@ -40,11 +40,20 @@ caliente).
 - "Termo Acero Inoxidable 1L Doble Pared" → compite: misma función; el infusor es una mejora puntual.
 - "Infusor De Té Acero Malla Fina" → no: es un accesorio.
 
+## Marca
+
+Un genérico importado no se vende al precio de una marca. Para cada publicación anotá en `marca`
+el nombre de la marca **solo si** es de un fabricante que el comprador reconoce y por la que paga
+más (Bosch, Stanley, Makita, Philips, Revlon, Tramontina, Royal Canin). Poné `null` si el título no
+nombra marca, o si la que nombra es de un importador o un vendedor que le pone su nombre a un
+producto genérico. Ante la duda, `null`. La marca no cambia si compite: se anota aparte.
+
 ## Salida (JSON)
 
 ```json
 {"funcion_propuesta": "...",
- "publicaciones": [{"i": 0, "funcion": "...", "compite": true}, {"i": 1, "funcion": "...", "compite": false}]}
+ "publicaciones": [{"i": 0, "funcion": "...", "compite": true, "marca": null},
+                   {"i": 1, "funcion": "...", "compite": false, "marca": "Bosch"}]}
 ```
 
 Una entrada por publicación de la lista, en orden.

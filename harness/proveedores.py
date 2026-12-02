@@ -94,7 +94,8 @@ def pendientes(particion: str) -> dict[str, list[str]]:
         for fila in g["productos"]:
             if fila["estado"] == "falta dato" and fila["motivo"] == "falta buscarlo por imagen en 1688":
                 p = productos[fila["id"]]
-                fotos = C.fotos_de(C.lideres(ml[p["busqueda_ml"]], compiten.get(p["id"]) if compiten else None))
+                de = compiten.get(p["id"]) if compiten else None
+                fotos = C.fotos_de(C.sin_marca(C.lideres(ml[p["busqueda_ml"]], de), de))
                 nuevas = [f for f in fotos if f not in (hecho.get(p["busqueda_ml"]) or {}).get("imagenes", [])]
                 if nuevas:
                     faltan[p["busqueda_ml"]] = list(dict.fromkeys(faltan.get(p["busqueda_ml"], []) + nuevas))

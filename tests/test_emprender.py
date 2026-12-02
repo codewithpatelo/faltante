@@ -139,3 +139,19 @@ def test_solo_cuentan_las_publicaciones_que_compiten_con_lo_propuesto_y_su_preci
     assert r["estado"] == "hipótesis" and r["evidencia"]["mercado_libre"]["precio_de_las_halladas"] == 90000
     assert r["evidencia"]["mercado_libre"]["lideres"] == 2 and r["evidencia"]["oportunidad"]["lote"] == 300
     assert converge(ml=ml, compiten=[])["motivo"].startswith("nadie vende lo propuesto")
+
+
+def test_la_marca_no_da_precio_de_referencia_y_el_pack_se_lleva_a_lo_que_vende_mercado_libre():
+    # p0 (el que más vendió) es Bosch: la foto y el precio salen de p1, el primer genérico
+    foto1 = "https://http2.mlstatic.com/D_NQ_NP_2X_1-F.jpg"
+    compiten = {"p0": "Bosch", "p1": None, "p2": None, "p3": None, "p4": None}
+    ml = {"guia angulo": {"publicaciones": [{**x, "precio": 300000 if x["titulo"] == "p0" else 80000} for x in REPARTIDO["guia angulo"]["publicaciones"]]}}
+    assert converge(ml=ml, compiten=compiten)["motivo"] == "falta buscarlo por imagen en 1688"
+    ofertas = {"guia angulo": {"fuente": "imagen", "imagenes": [foto1], "ofertas": [{**OFERTAS["guia angulo"]["ofertas"][0], "imagen_ml": foto1}]}}
+    r = converge(ml=ml, ofertas=ofertas, juicios={foto1: JUICIOS[FOTO]}, compiten=compiten)
+    assert r["evidencia"]["mercado_libre"]["precio_de_las_halladas"] == 80000
+    assert "compite con marcas reconocidas (Bosch)" in r["evidencia"]["oportunidad"]["riesgos"]
+    assert converge(ml=ml, compiten={"p0": "Bosch"})["motivo"].startswith("los líderes que compiten son todos de marca")
+    # Mercado Libre vende el pack de 10 y 1688 la unidad: el costo de lo que se vende es 10 veces el de la unidad
+    pack = {FOTO: {"unidades_ml": 10, "ofertas": {"1": {"veredicto": "mismo", "variante": 1, "unidades": 1}, "2": {"veredicto": "otro"}}}}
+    assert converge(juicios=pack)["evidencia"]["proveedor_1688"]["fob_usd"][1] == round(10 * 32 / 7, 2)
