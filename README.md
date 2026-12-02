@@ -11,14 +11,10 @@ modelo con un único prompt dejó 1 de 6.
 
 ## 1. Problema y usuario
 
-La función empresarial descubre desajustes entre lo que la gente necesita y lo que el mercado
-ofrece (Kirzner, 1973). El conocimiento para verlos lo producen los consumidores todo el tiempo,
-pero está disperso, sin estructura y cambia cada semana (Hayek, 1945). El trabajo se
-inspira en Cybersyn (Chile, 1971-1973), que procesaba información económica en tiempo real con
-télex y modelos cibernéticos. Faltante aplica esa idea a lo que escriben y compran los
-consumidores en Mercado Libre, con modelos de lenguaje. Y hoy esa apuesta pesa más: la
-importación de bienes de consumo marcó un récord de USD 5.362 millones en el primer semestre de
-2026 (CEPA).
+La función empresarial detecta huecos en el mercado. La información para detectarlos la
+producimos los consumidores todo el tiempo, pero es dispersa, desestructurada y cambiante. Este
+trabajo está motivado por Cybersyn (Chile, 1971-1973), que procesaba información económica en
+tiempo real.
 
 Buscamos *desfasajes*: un grupo cuyo problema la oferta local deja sin resolver, resuelve a medias
 o resuelve mal, y un producto de origen que lo resuelve con margen. Nubimetrics o Jungle Scout
