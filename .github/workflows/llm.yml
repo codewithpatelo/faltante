@@ -78,8 +78,18 @@ jobs:
           git add -f data/serendipia/emparejados_${{ inputs.particion }}.json
           git commit -m "Emparejados ${{ inputs.particion }} (corrida ${{ github.run_id }})"
           git push origin "resultados-${{ github.run_id }}"
+      - name: Muestra para juzgar a ciegas a los jueces de emparejar (tarea muestra)
+        if: inputs.tarea == 'muestra'
+        run: |
+          python scripts/muestra_jueces.py ${{ inputs.particion }}
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "resultados-${{ github.run_id }}"
+          git add -f data/evaluacion/emparejar/muestra.json
+          git commit -m "Muestra para juzgar a los jueces (corrida ${{ github.run_id }})"
+          git push origin "resultados-${{ github.run_id }}"
       - run: make test
-        if: inputs.tarea != 'guardar' && inputs.tarea != 'imagen' && inputs.tarea != 'proveedores' && inputs.tarea != 'emparejar'
+        if: inputs.tarea != 'guardar' && inputs.tarea != 'imagen' && inputs.tarea != 'proveedores' && inputs.tarea != 'emparejar' && inputs.tarea != 'muestra'
       - name: Equivalencias de las propuestas guardadas
         if: inputs.tarea == 'equivalencias'
         env:
