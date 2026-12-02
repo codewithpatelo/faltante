@@ -68,6 +68,13 @@ jobs:
         run: |
           python scripts/muestra_jueces.py ${{ inputs.particion }}
           git add -f data/evaluacion/emparejar/muestra.json
+      - name: Control de la prueba de MiroFish (una sola llamada, sin simulación)
+        if: inputs.tarea == 'control_mirofish'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTROPHIC_API_KEY }}
+        run: |
+          python data/evaluacion/mirofish/control.py
+          git add -f data/evaluacion/mirofish/control.json
       - name: Dejar el resultado en la rama de la corrida
         if: inputs.tarea != 'imagen'
         run: |
