@@ -114,5 +114,10 @@ for k, t in (("prompt", "instrucciones"), ("llm", "modelo"), ("cod", "código"),
     x += 36 + len(t) * 6.4 + 28
 o.append(f'<rect x="{x}" y="{ly}" width="28" height="16" rx="4" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>')
 texto(x + 36, ly + 12, "borde de un agente (los jueces son agentes aparte)", 11.5)
-o.append("</svg>")
+# título arriba: se corre todo el dibujo hacia abajo
+TITULO, ALTO = "¿El problema justifica ingeniería?", 50
+o[0] = o[0].replace(f'viewBox="0 0 {W} {H}"', f'viewBox="0 0 {W} {H + ALTO}"')
+o[2] = f'<rect width="{W}" height="{H + ALTO}" fill="#fff"/>'
+o.insert(3, f'<text x="{W / 2}" y="34" text-anchor="middle" font-size="24" font-weight="700">{E(TITULO)}</text><g transform="translate(0,{ALTO})">')
+o.append("</g></svg>")
 Path(__file__).resolve().parent.parent.joinpath("docs/variantes.svg").write_text("\n".join(o), encoding="utf-8")
