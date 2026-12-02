@@ -81,12 +81,20 @@
     fuente: "primera página de listado.mercadolibre.com.ar, navegador con sesión iniciada (scripts/captura_ml.js)",
     busquedas: {},
   };
-  window.__captura = { estado: "corriendo", hechas: 0, de: BUSQUEDAS.length, salida };
-  for (const b of BUSQUEDAS) {
-    salida.busquedas[b] = await capturar(b);
-    window.__captura.hechas++;
-    console.log(`[captura] ${b}: ${salida.busquedas[b].publicaciones.length} publicaciones`);
-  }
+  // retoma lo ya capturado en esta pestaña y reparte el resto entre varios marcos a la vez
+  const PARALELO = window.__capturaParalelo || 1;
+  try { Object.assign(salida.busquedas, (JSON.parse(sessionStorage.getItem("__captura") || "{}").busquedas) || {}); } catch (e) {}
+  const pendientes = BUSQUEDAS.filter((b) => !(salida.busquedas[b] && salida.busquedas[b].publicaciones.length));
+  window.__captura = { estado: "corriendo", hechas: BUSQUEDAS.length - pendientes.length, de: BUSQUEDAS.length, salida };
+  await Promise.all(Array.from({ length: PARALELO }, async () => {
+    while (pendientes.length) {
+      const b = pendientes.shift();
+      salida.busquedas[b] = await capturar(b);
+      window.__captura.hechas++;
+      try { sessionStorage.setItem("__captura", JSON.stringify(salida)); } catch (e) {}
+      console.log(`[captura] ${b}: ${salida.busquedas[b].publicaciones.length} publicaciones`);
+    }
+  }));
   window.__captura.estado = "listo";
 
   if (DESCARGAR) {
