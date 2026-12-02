@@ -106,13 +106,19 @@ def competidores(juez, particion: str, previos: dict, traza: list) -> dict:
     faltan = [p for s in emprendido["segmentos"] if s.get("comparten") for p in s.get("productos", [])
               if p["id"] not in previos and (p.get("restriccion") or {}).get("regimen") != "prohibido" and C.locales(ml.get(p["busqueda_ml"]))]
 
+    fallas = []
+
     def uno(p):
         pubs = sorted(C.locales(ml[p["busqueda_ml"]]), key=lambda x: -x["vendidos"])[:MAX_PUBLICACIONES]
         try:
             return juzgar_equivalencia(juez, p["producto"], p["como"], pubs, traza)
-        except Exception:
+        except Exception as e:
+            fallas.append(f"{type(e).__name__}: {str(e)[:200]}")
             return None                              # queda sin juzgar: se reintenta al volver a correr
-    return {**previos, **{p["id"]: t for p, t in zip(faltan, en_paralelo(uno, faltan)) if t is not None}}
+    juzgados = en_paralelo(uno, faltan)
+    for f in sorted(set(fallas))[:5]:
+        print(f"  competidores sin juzgar ({fallas.count(f)}): {f}")
+    return {**previos, **{p["id"]: t for p, t in zip(faltan, juzgados) if t is not None}}
 
 
 def emparejar(juez, particion: str) -> dict:
