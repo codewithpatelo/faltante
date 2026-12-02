@@ -25,6 +25,7 @@ import json
 import re
 import sys
 
+from harness import semillas as S
 from harness import personas as P
 from harness.modelo import clientes, con_reintento, costos, en_paralelo
 from harness.voces import RAIZ, productos
@@ -75,6 +76,8 @@ def errores_de_lienzo(d: dict, miembros: set[str], tarjetas: dict, todos: dict) 
 
 def armar_lienzo(cliente, segmento: dict, tarjetas: dict, todos: dict, traza: list) -> dict:
     leidas = segmento["tipicos"][:PERSONAS_QUE_LEE]
+    if S.corrida() > 1:                 # repeticiones: mismas personas, en otro orden (harness/semillas.py)
+        leidas = S.azar("programa", segmento["id"]).sample(leidas, len(leidas))
     prompt = (f"{SKILL_L.read_text(encoding='utf-8')}\n\n---\n\nPERSONAS DEL GRUPO ({len(segmento['tipicos'])}; "
               f"estas son las {len(leidas)} más típicas)\n" + "\n".join(linea(tarjetas[i], todos) for i in leidas)
               + "\n\nRespondé SOLO con el JSON de la salida.")
@@ -193,7 +196,8 @@ def emprender(cliente, juez, particion: str, capturas: dict, previo: dict | None
     trazas = {cliente.modelo: traza} if juez is cliente else {cliente.modelo: traza, juez.modelo: traza_juez}
     if juez is cliente:
         traza += traza_juez
-    return {"version": VERSION, "particion": particion, "quien": cliente.modelo, "juez_de_restricciones": juez.modelo,
+    return {"version": VERSION, "particion": particion, "corrida": S.corrida(), "semilla": S.semilla("programa", S.corrida()),
+            "quien": cliente.modelo, "juez_de_restricciones": juez.modelo,
             "costo": costos(trazas), "personas": len(tarjetas), "grupos": len(gente["segmentos"]),
             "grupos_que_cruzan_busquedas": len(cruzan), "segmentos": segmentos}
 
@@ -201,7 +205,7 @@ def emprender(cliente, juez, particion: str, capturas: dict, previo: dict | None
 if __name__ == "__main__":
     from harness.converger import capturas
     particion = sys.argv[1] if len(sys.argv) > 1 else "escala_dev"
-    destino = RAIZ / f"data/serendipia/emprender_{particion}.json"
+    destino = RAIZ / f"data/serendipia/emprender_{particion}{S.sufijo()}.json"
     previo = json.loads(destino.read_text(encoding="utf-8")) if destino.exists() else None
     cliente, juez = clientes()
     salida = emprender(cliente, juez, particion, capturas("captura_ml_*.json"), previo)

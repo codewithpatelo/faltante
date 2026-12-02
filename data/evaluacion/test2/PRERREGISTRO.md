@@ -93,3 +93,28 @@ Sonnet 0,29, Apify 0,11). Dólar oficial venta $1.645. No incluye el costo de le
 test, hecho antes con la versión anterior del paso A. El valor se apoya en el modelo de costos del
 programa y en la validación humana pendiente.
 
+
+## Repeticiones para el test estadístico (escrito el 2/12/2026, antes de correrlas)
+
+**Por qué.** Con una corrida por brazo la diferencia de valor por peso (940 contra 170) es
+descriptiva: no hay variabilidad para testear.
+
+**Qué se corre.** Programa: 3 corridas más de la parte que propone (lienzo, productos y
+restricciones; las personas ya leídas no cambian), corridas 2 a 4. Baseline de un solo prompt: 10
+corridas más, 2 a 11. La corrida de hoy es la 1 de cada brazo. Cada corrida pasa por el mismo
+embudo, con los mismos jueces, umbrales y dólar de la corrida 1 ($1.645).
+
+**Semillas.** Los modelos por API no aceptan semilla: la variación entre corridas es el muestreo
+del modelo. La semilla controla el orden en que se presentan los datos dentro de cada prompt (el
+contenido no cambia) y el test de permutación. Semilla madre: los primeros 8 bytes del SHA-256 de
+este archivo hasta el párrafo anterior a este título. Semilla de cada corrida: los primeros 8 bytes
+del SHA-256 de «madre:brazo:corrida» (`harness/semillas.py`); son reproducibles e independientes
+entre sí.
+
+**Medida.** Por corrida, valor de las oportunidades ajustado por riesgo (suma de ganancia esperada
+del primer lote por probabilidad de superar el margen) dividido por el costo de descubrirlas, ambos
+en pesos.
+
+**Test.** Permutación unilateral (programa mayor que baseline) sobre la diferencia de medias del
+valor por peso, 100.000 permutaciones con la semilla madre, α = 0,05. Se informa también la
+mediana de cada brazo. Si una corrida no deja ninguna hipótesis, su valor es 0 y cuenta.

@@ -14,6 +14,9 @@ on:
       juez:
         description: "Modelo del juez de restricciones, de otro proveedor que el que propone, p. ej. claude-sonnet-5-5. Vacío: el mismo DeepSeek"
         default: ""
+      corrida:
+        description: "Repetición de test (harness/semillas.py): 1 es la del 2/12; 2 en adelante escriben archivos _r<n>"
+        default: "1"
       demanda_minima:
         description: "Vacío: el piso del programa (3.000). 0 para el análisis de sensibilidad sin el piso de demanda"
         default: ""
@@ -27,6 +30,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       DEMANDA_MINIMA: ${{ inputs.demanda_minima }}
+      CORRIDA: ${{ inputs.corrida }}
+      SUF: ${{ inputs.corrida != '1' && format('_r{0}', inputs.corrida) || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,7 +55,7 @@ jobs:
           MODELO_JUEZ: ${{ inputs.juez }}
         run: |
           python -m harness.emprender ${{ inputs.particion }}
-          git add -f data/serendipia/emprender_${{ inputs.particion }}.json data/serendipia/personas_${{ inputs.particion }}_api.json
+          git add -f data/serendipia/emprender_${{ inputs.particion }}$SUF.json data/serendipia/personas_${{ inputs.particion }}_api.json
       - name: Emparejar (qué publicaciones compiten y qué ofertas de 1688 son el mismo producto)
         if: inputs.tarea == 'emparejar'
         env:
@@ -96,7 +101,7 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: |
           python data/evaluacion/test2/de_una.py ${{ inputs.particion }}
-          git add -f data/serendipia/emprender_${{ inputs.particion }}_de_una.json data/evaluacion/test2/de_una_respuesta_${{ inputs.particion }}.json
+          git add -f data/serendipia/emprender_${{ inputs.particion }}_de_una$SUF.json data/evaluacion/test2/de_una_respuesta_${{ inputs.particion }}$SUF.json
       - name: Limpiar ramas (las de resultados viejas, las temporales y las ya fusionadas en main)
         if: inputs.tarea == 'limpiar_ramas'
         run: |
@@ -108,12 +113,22 @@ jobs:
               echo "queda $b (tiene commits que no están en main)"
             fi
           done
-      - name: Dejar el resultado en la rama resultados (una sola, que cada corrida pisa y se borra al traerlo a main)
+      - name: Dejar el resultado en la rama resultados (una sola; cada corrida le suma sus archivos y se borra al traerlo a main)
         if: inputs.tarea != 'imagen' && inputs.tarea != 'limpiar_ramas'
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git diff --cached --name-only -z > /tmp/salidas
-          git checkout --orphan resultados && git rm -rfq --cached . && xargs -0 git add -f < /tmp/salidas
-          git commit -m "${{ inputs.tarea }} ${{ inputs.particion }} (corrida ${{ github.run_id }})"
-          git push --force origin resultados
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --name-only > /tmp/salidas
+          for intento in 1 2 3 4 5 6; do
+            rm -rf /tmp/r && git worktree prune
+            if git fetch -q origin resultados 2>/dev/null; then
+              git worktree add -q -f /tmp/r FETCH_HEAD && git -C /tmp/r checkout -q -B resultados
+            else
+              git worktree add -q -f --detach /tmp/r && git -C /tmp/r checkout -q --orphan resultados && git -C /tmp/r rm -rfq --ignore-unmatch .
+            fi
+            while read -r f; do mkdir -p "/tmp/r/$(dirname "$f")" && cp "$f" "/tmp/r/$f"; done < /tmp/salidas
+            git -C /tmp/r add -f $(cat /tmp/salidas)
+            git -C /tmp/r commit -qm "${{ inputs.tarea }} ${{ inputs.particion }} corrida ${{ inputs.corrida }} (${{ github.run_id }})"
+            git -C /tmp/r push -q origin resultados && break
+            sleep $((RANDOM % 20 + 5))
+          done

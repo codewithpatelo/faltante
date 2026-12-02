@@ -226,3 +226,11 @@ def test_claude_rechaza_un_modelo_sin_precio():
 
 # --- De punta a punta --------------------------------------------------------------------
 
+
+
+def test_semillas_atadas_al_prerregistro_y_distintas():
+    from harness import semillas as S
+    assert S.madre_del_prerregistro() == S.SEMILLA_MADRE           # si alguien edita el plan, la madre ya no coincide
+    todas = {S.semilla(b, c) for b in ("programa", "de_una") for c in range(1, 12)}
+    assert len(todas) == 22                                        # una distinta por brazo y corrida
+    assert S.semilla("de_una", 3) == S.semilla("de_una", 3)        # reproducible
