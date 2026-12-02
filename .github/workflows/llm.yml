@@ -51,10 +51,23 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
           IMAGENES: ${{ inputs.archivos }}
         run: python -m harness.proveedores probar $IMAGENES
+      - name: Proveedores de 1688 por imagen (tarea proveedores; ARCHIVOS = tope de productos, o vacío para todos)
+        if: inputs.tarea == 'proveedores'
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
+          TOPE: ${{ inputs.archivos }}
+        run: |
+          python -m harness.proveedores ${{ inputs.particion }} "$TOPE"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "resultados-${{ github.run_id }}"
+          git add -f data/capturas/captura_1688_imagen_*.json
+          git commit -m "Proveedores de 1688 por imagen, ${{ inputs.particion }} (corrida ${{ github.run_id }})"
+          git push origin "resultados-${{ github.run_id }}"
       - run: pip install -r requirements.txt
-        if: inputs.tarea != 'guardar' && inputs.tarea != 'imagen'
+        if: inputs.tarea != 'guardar' && inputs.tarea != 'imagen' && inputs.tarea != 'proveedores'
       - run: make test
-        if: inputs.tarea != 'guardar' && inputs.tarea != 'imagen'
+        if: inputs.tarea != 'guardar' && inputs.tarea != 'imagen' && inputs.tarea != 'proveedores'
       - name: Equivalencias de las propuestas guardadas
         if: inputs.tarea == 'equivalencias'
         env:

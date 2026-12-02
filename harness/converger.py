@@ -16,7 +16,8 @@ Los criterios 2, 3 y 4 son los del checklist de investigación de producto de Ju
 (demanda de los 10 líderes, ventas repartidas, margen) adaptados a lo que Mercado Libre muestra;
 1 y 5 son práctica de importadores (iProfesional, 16/7/2026). Lo que pasa todo sale como
 hipótesis: «conviene importar X de 1688 y venderlo a $ en Mercado Libre al grupo ...».
-Los datos salen del navegador (scripts/captura_ml.js y scripts/captura_1688.js). Sin LLM.
+Mercado Libre se captura desde el navegador (scripts/captura_ml.js); 1688, por imagen con la foto de
+los líderes (harness/proveedores.py) o, si falta, por palabra (scripts/captura_1688.js). Sin LLM.
 
     python -m harness.converger escala_dev
 """
@@ -52,8 +53,8 @@ def capturas(patron: str) -> dict:
 
 
 def cny_por_usd() -> float | None:
-    archivos = sorted((RAIZ / "data/capturas").glob("captura_1688_*.json"))
-    return json.loads(archivos[-1].read_text(encoding="utf-8")).get("cny_por_usd") if archivos else None
+    cambios = [json.loads(f.read_text(encoding="utf-8")).get("cny_por_usd") for f in sorted((RAIZ / "data/capturas").glob("captura_1688_*.json"))]
+    return next((c for c in reversed(cambios) if c), None)
 
 
 def lideres(captura: dict | None) -> list[dict]:
@@ -104,7 +105,7 @@ def converger_producto(p: dict, ml: dict, c1688: dict, cambio: float | None) -> 
     if not lid:
         return {"estado": "falta dato", "en": "4 rentabilidad", "evidencia": ev,
                 "motivo": "nadie lo vende con stock local: no hay precio de referencia; el experimento es una preventa"}
-    prov = proveedor(c1688.get(p["busqueda_1688"]), cambio)
+    prov = proveedor(c1688.get(p["busqueda_ml"]) or c1688.get(p["busqueda_1688"]), cambio)   # por imagen (harness/proveedores.py) o por palabra
     if prov is None:
         return {"estado": "falta dato", "en": "4 rentabilidad", "motivo": "falta capturar su búsqueda en 1688", "evidencia": ev}
     ev["proveedor_1688"] = prov
