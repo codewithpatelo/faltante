@@ -97,8 +97,19 @@ jobs:
         run: |
           python data/evaluacion/test2/de_una.py ${{ inputs.particion }}
           git add -f data/serendipia/emprender_${{ inputs.particion }}_de_una.json data/evaluacion/test2/de_una_respuesta_${{ inputs.particion }}.json
+      - name: Limpiar ramas (las de resultados viejas, las temporales y las ya fusionadas en main)
+        if: inputs.tarea == 'limpiar_ramas'
+        run: |
+          git fetch -q origin '+refs/heads/*:refs/remotes/origin/*'
+          for b in $(git branch -r | sed 's# *origin/##' | grep -v '^main$\|^HEAD'); do
+            if echo "$b" | grep -q '^resultados\|^tmp-resenas$' || git merge-base --is-ancestor "origin/$b" origin/main; then
+              git push -q origin --delete "$b" && echo "borrada $b"
+            else
+              echo "queda $b (tiene commits que no están en main)"
+            fi
+          done
       - name: Dejar el resultado en la rama resultados (una sola, que cada corrida pisa y se borra al traerlo a main)
-        if: inputs.tarea != 'imagen'
+        if: inputs.tarea != 'imagen' && inputs.tarea != 'limpiar_ramas'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
