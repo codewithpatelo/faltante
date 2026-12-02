@@ -18,7 +18,8 @@ Buscamos *desfasajes*: un grupo cuyo problema la oferta local deja sin resolver,
 o resuelve mal, y un producto de origen que lo resuelve con margen. Nubimetrics o Jungle Scout
 miden cuánto se vende y cuánta competencia hay, no qué necesidad está mal atendida ni para quién.
 El usuario es el importador chico o mediano que vende en Mercado Libre y arma su próximo pedido a
-China.
+China. Recibe una lista corta de hipótesis, cada una con su evidencia: quiénes tienen el problema,
+qué oferta de 1688 es el mismo producto y cuánto deja.
 
 ## 2. Por qué ahora
 
@@ -47,9 +48,9 @@ de 3 a 6 productos sustitutos. Un ejemplo de dev, 73 personas de 18 búsquedas:
 |---|---|---|
 | 1 | ¿Se puede traer? | Está prohibido |
 | 2 | ¿Se paga por resolver el problema? | Los líderes del grupo vendieron menos de 3.000 |
-| 3 | ¿Hay lugar? | HHI > 2.500 o líder típico con 500 reseñas o más |
+| 3 | ¿Hay lugar para competir? | HHI > 2.500 o líder típico con 500 reseñas o más |
 | 4 | ¿Está en 1688? | Ninguna oferta hallada por imagen es el mismo producto |
-| 5 | ¿Cubre el pedido mínimo? | El mínimo del proveedor supera el lote |
+| 5 | ¿La demanda cubre el pedido mínimo del proveedor? | El mínimo del proveedor supera el lote |
 | 6 | ¿Deja plata? | Margen neto, con costo puesto al dólar y yuan del día, bajo 5,19 % |
 
 Los umbrales vienen de Jungle Scout (2 y 3), las guías de fusiones del DOJ y la FTC (HHI) y
@@ -82,25 +83,26 @@ entre 1,5 y 2,3 veces), y leer personas no mostró mejores candidatos que pedirl
 valor está en la parte convergente. Las 9 incluyen sartén de hierro fundido, cargador USB de auto
 a rosca y abrigo impermeable para perros grandes; la validación humana está en curso.
 
-## 6. Problemas y soluciones
+## 6. Problemas encontrados y cómo los resolvimos
 
-- 1688 exige teléfono chino: se busca por imagen con Apify.
-- La búsqueda trae lo parecido: un juez con visión decide si es el mismo producto y qué variante.
-- El precio era minorista: se usan los escalones por cantidad de cada oferta.
-- La API de Mercado Libre responde 403: se captura desde el navegador con sesión.
-- El programa anterior no le ganaba al modelo solo y se reemplazó (relato en `BITACORA.md`).
+- 1688 solo permite buscar por imagen con una cuenta verificada con un teléfono chino. Lo
+  resolvimos con un actor de Apify que busca sin cuenta.
+- La búsqueda por imagen devolvía productos parecidos, no iguales: para un destornillador de
+  $74.533, la mediana de las ofertas era ¥2 porque traía puntas sueltas. Agregamos un juez con
+  visión que decide si cada oferta es el mismo producto y cuál de sus variantes coincide.
+- El primer actor devolvía el precio de venta suelta (pedido mínimo 1 en el 87 % de las ofertas).
+  Lo cambiamos por otro que trae los escalones de precio por cantidad, que es lo que paga un
+  mayorista.
+- La API de Mercado Libre respondió 403. Pasamos a capturar desde un navegador con sesión iniciada.
+- El programa anterior le ganaba a reglas sin LLM pero no al modelo solo. Lo reemplazamos por este
+  proceso; el relato completo está en `BITACORA.md`.
 
-## 7. Limitaciones
+## 7. Limitaciones y próximos pasos
 
 Los jueces acuerdan con una persona en 9 de 11 y 10 de 15 casos (la regla tonta: 7 y 9). El
 arancel no usa posición arancelaria, las medidas las estima el modelo y el lote sale de ventas
-acumuladas. Hubo una corrida por brazo, y Patricio no validó a ciegas.
-
-## 8. Utilidad
-
-Una mala importación inmoviliza un pedido; una hipótesis de Faltante cuesta USD 1,13 y llega con
-la evidencia que no pudo refutarla. El próximo experimento es comercial: preventa de las tres
-primeras.
+acumuladas. Hubo una corrida por brazo, y Patricio no validó a ciegas. El próximo paso es probar las primeras
+hipótesis en el mercado con una preventa.
 
 ## Datos, costos y antecedentes
 
