@@ -1,9 +1,13 @@
 """Dibuja docs/arquitectura.svg: la parte divergente como cono que abre y la convergente como embudo.
-Los íconos son genéricos (bolsa, fábrica, chip, código), no logos de las marcas.
+Los íconos son genéricos (bolsa, fábrica, chip, código). Para usar logos propios, poné en docs/logos/
+un PNG o SVG por fuente con estos nombres: mercadolibre, 1688, deepseek, claude (p. ej.
+docs/logos/claude.png) y volvé a correrlo: cada archivo que encuentre reemplaza su ícono.
 
     python scripts/arquitectura_svg.py
 """
+import base64
 import html
+from pathlib import Path
 W,H=1130,690; CX=560
 T={"llm":("#e6edfd","#1d4ed8"),"cod":("#eef0f3","#4b5563"),"cla":("#f1e8fd","#6d28d9"),"api":("#fdeedd","#b45309")}
 div=[("1 · Personas","cada texto: qué quiere, qué le duele, qué gana","llm","DeepSeek Flash + guardrail","8.585 personas"),
@@ -21,7 +25,15 @@ ym=Y0+4*BH; yf=ym+6*BH
 def ancho(y):
     return WMIN+(WMAX-WMIN)*(y-Y0)/(ym-Y0) if y<=ym else WMAX+(WFIN-WMAX)*(y-ym)/(yf-ym)
 ICO={"ml":"#c98a00","f":"#b45309","ds":"#1d4ed8","cl":"#6d28d9","cod":"#4b5563"}
+LOGOS={"ml":"mercadolibre","f":"1688","ds":"deepseek","cl":"claude"}
+def logo(k):
+    for ext,tipo in ((".svg","image/svg+xml"),(".png","image/png")):
+        f=Path(__file__).resolve().parent.parent/"docs/logos"/(LOGOS.get(k,"-")+ext)
+        if f.exists():
+            return f"data:{tipo};base64,"+base64.b64encode(f.read_bytes()).decode()
 def icono(k,x,y,s=16):
+    if logo(k):
+        return f'<image href="{logo(k)}" x="{x}" y="{y}" width="{s}" height="{s}" preserveAspectRatio="xMidYMid meet"/>'
     c=ICO[k]; g=f'<g transform="translate({x},{y}) scale({s/16})" fill="none" stroke="{c}" stroke-width="1.6" stroke-linejoin="round">'
     if k=="ml":   # bolsa de compras
         g+='<path d="M3 5h10l-1 10H4z" fill="'+c+'" fill-opacity=".18"/><path d="M6 6V4a2 2 0 0 1 4 0v2"/>'
