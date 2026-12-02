@@ -5,7 +5,7 @@ TP integrador de IA Agéntica, Maestría en Explotación de Datos (UBA), 2026. G
 Los compradores escriben cada día en Mercado Libre qué querían lograr y por qué no lo lograron.
 Esa señal anticipa qué conviene importar, pero nadie la lee a escala. Faltante la lee con modelos
 de lenguaje, agrupa a las personas por el problema que comparten, propone qué traer de China y
-somete cada propuesta a los seis chequeos de un importador, con datos reales de Mercado Libre y
+somete cada propuesta a los seis chequeos que haría un importador experimentado, con datos reales de Mercado Libre y
 1688. En test, 224 propuestas dejaron 9 hipótesis verificadas, a USD 1,13 cada una; el mismo
 modelo con un único prompt dejó 1 de 6.
 
