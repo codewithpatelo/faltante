@@ -58,6 +58,11 @@ def cambios() -> dict | None:
     return next((c for c in reversed(todos) if c), None)
 
 
+def en_jpg(imagen: str) -> str:
+    """La miniatura .webp del listado no la lee 1688; la misma foto en .jpg sí (probado el 2/12)."""
+    return imagen.replace("/D_Q_NP_", "/D_NQ_NP_").replace("-E.webp", "-F.jpg").replace(".webp", ".jpg")
+
+
 def lideres(captura: dict | None) -> list[dict]:
     """Las publicaciones con stock local, no patrocinadas y con precio que más vendieron."""
     pubs = [p for p in (captura or {}).get("publicaciones", []) if p.get("precio") and p.get("url") and not p.get("internacional")]

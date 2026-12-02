@@ -46,11 +46,6 @@ def buscar(imagenes: list[str], detalle: bool = True, por_imagen: int = OFERTAS_
         raise RuntimeError(f"Apify respondió {e.code}: {e.read().decode()[:400]} (APIFY_TOKEN de {len(os.environ['APIFY_TOKEN'])} caracteres)")
 
 
-def en_jpg(imagen: str) -> str:
-    """La miniatura .webp del listado no la lee 1688; la misma foto en .jpg sí (probado el 2/12)."""
-    return imagen.replace("/D_Q_NP_", "/D_NQ_NP_").replace("-E.webp", "-F.jpg").replace(".webp", ".jpg")
-
-
 def vendidos(texto) -> int:
     """'1100+', '<10', '2.3万+' -> unidades (万 = 10.000)."""
     m = re.search(r"([\d.]+)\s*(万)?", str(texto or ""))
@@ -58,9 +53,13 @@ def vendidos(texto) -> int:
 
 
 def oferta(f: dict) -> dict:
-    return {"id": f.get("offerId"), "titulo": f.get("title"), "precio_cny": f.get("priceValue"), "pedido_minimo": f.get("moq"),
-            "vendidos": vendidos(f.get("soldCount")), "imagen": f.get("image"), "imagen_ml": f.get("sourceImageUrl"),
-            "proveedor": f.get("supplierName"), "antiguedad": f.get("supplierYears"), "fabrica": f.get("bizType") == "生产加工"}
+    """`precio_cny` es el "desde" de la oferta (su variante más barata) y `precio_max_cny` la más cara: el actor
+    no dice cuál variante es la de la foto, así que el costo se calcula con el rango."""
+    precios = [e.get("unitPrice") for e in f.get("tierPricing") or [] if e.get("unitPrice")] or [f.get("priceValue")]
+    return {"id": f.get("offerId"), "titulo": f.get("title"), "precio_cny": f.get("priceValue"), "precio_max_cny": max(precios),
+            "pedido_minimo": f.get("moq"), "vendidos": vendidos(f.get("soldCount")), "recompra": f.get("offerRepurchaseRate"),
+            "imagen": f.get("image"), "imagen_ml": f.get("sourceImageUrl"), "proveedor": f.get("supplierName"),
+            "antiguedad": f.get("supplierYears"), "fabrica": f.get("bizType") == "生产加工", "por_unidad": "一件代发" in json.dumps(f, ensure_ascii=False)}
 
 
 def cambios() -> dict:
@@ -83,7 +82,7 @@ def pendientes(particion: str) -> dict[str, list[str]]:
     for g in C.converger(emprendido, ml, {}, None)["grupos"]:
         for p in g["productos"]:
             if p["estado"] == "falta dato" and "1688" in p["motivo"] and p["busqueda_ml"] not in hecho:
-                fotos = [en_jpg(x["imagen"]) for x in C.lideres(ml[p["busqueda_ml"]]) if (x.get("imagen") or "").startswith("http")]
+                fotos = [C.en_jpg(x["imagen"]) for x in C.lideres(ml[p["busqueda_ml"]]) if (x.get("imagen") or "").startswith("http")]
                 if fotos:
                     faltan[p["busqueda_ml"]] = fotos[:IMAGENES_POR_PRODUCTO]
     return faltan
