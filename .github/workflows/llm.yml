@@ -63,6 +63,13 @@ jobs:
         run: |
           python -m harness.proveedores ${{ inputs.particion }} "$TOPE"
           git add -f data/capturas/captura_1688_fotos_*.json
+      - name: Costo de Apify (lo que cobró cada corrida, de su API)
+        if: inputs.tarea == 'costo_apify'
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
+        run: |
+          python -m harness.proveedores gastado
+          git add -f data/evaluacion/costo_apify.json
       - name: Muestra para juzgar a ciegas a los jueces de emparejar
         if: inputs.tarea == 'muestra'
         run: |

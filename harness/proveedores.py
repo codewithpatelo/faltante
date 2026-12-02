@@ -10,6 +10,7 @@ Mercado Libre; el resultado queda en data/capturas/captura_1688_fotos_<particion
 
     python -m harness.proveedores escala_dev
     python -m harness.proveedores probar <url de imagen> [...]
+    python -m harness.proveedores gastado        # lo que Apify cobró, de su API
 """
 
 from __future__ import annotations
@@ -43,6 +44,19 @@ def _apify(ruta: str, cuerpo: dict | None = None):
         raise RuntimeError(f"Apify respondió {e.code}: {e.read().decode()[:300]} (APIFY_TOKEN de {len(os.environ['APIFY_TOKEN'])} caracteres)")
 
 
+COSTOS: list[float] = []         # USD que Apify cobró por cada corrida de esta ejecución (usageTotalUsd)
+
+
+def gastado() -> dict:
+    """Lo que Apify cobró por todas las corridas de la cuenta, de su API: total, por día y cantidad de corridas."""
+    corridas = _apify("actor-runs?limit=1000&desc=1")["data"]["items"]
+    por_dia: dict[str, float] = {}
+    for c in corridas:
+        por_dia[c["startedAt"][:10]] = round(por_dia.get(c["startedAt"][:10], 0) + (c.get("usageTotalUsd") or 0), 4)
+    return {"fuente": "API de Apify, usageTotalUsd de cada corrida de la cuenta", "corridas": len(corridas),
+            "usd": round(sum(por_dia.values()), 4), "usd_por_dia": dict(sorted(por_dia.items()))}
+
+
 def buscar(imagenes: list[str], detalle: bool = True, por_imagen: int = OFERTAS_POR_IMAGEN) -> list[dict]:
     """Ofertas de 1688 parecidas a cada imagen; cada fila trae searchImageUrl. Lanza una corrida del actor,
     espera a que termine y baja sus filas (una corrida larga en vez de muchas cortas: el plan gratuito de
@@ -54,6 +68,7 @@ def buscar(imagenes: list[str], detalle: bool = True, por_imagen: int = OFERTAS_
             break                                   # se baja lo que haya juntado; lo que falte se reintenta al volver a correr
         time.sleep(15)
         corrida = _apify(f"actor-runs/{corrida['id']}")["data"]
+    COSTOS.append(corrida.get("usageTotalUsd") or 0)
     return _apify(f"datasets/{corrida['defaultDatasetId']}/items?clean=true")
 
 
@@ -124,7 +139,7 @@ def capturar(particion: str, tope: int | None = None) -> dict:
     busquedas = {b: c for b, c in busquedas.items() if c["ofertas"]}        # sin ofertas no se guarda: se reintenta
     fecha = datetime.date.today().isoformat()
     salida = {"fecha": fecha, "fuente": f"búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify {ACTOR})",
-              "cambios": cambios(), "pedidos": len(faltan), "errores": errores, "busquedas": busquedas}
+              "cambios": cambios(), "costo_usd": round(sum(COSTOS), 4), "pedidos": len(faltan), "errores": errores, "busquedas": busquedas}
     destino = RAIZ / f"data/capturas/captura_1688_fotos_{particion}_{fecha}.json"
     n = 1
     while destino.exists():                         # los datos crudos se agregan, no se pisan
@@ -138,7 +153,11 @@ def capturar(particion: str, tope: int | None = None) -> dict:
 
 
 if __name__ == "__main__":
-    if sys.argv[1] == "probar":
+    if sys.argv[1] == "gastado":
+        g = gastado()
+        (RAIZ / "data/evaluacion/costo_apify.json").write_text(json.dumps(g, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(json.dumps(g, ensure_ascii=False))
+    elif sys.argv[1] == "probar":
         filas = buscar(sys.argv[2:], por_imagen=5)
         print(len(filas), "ofertas; campos con dato en la primera:", sorted(k for k, v in (filas[0] if filas else {}).items() if v not in (None, [], "")))
         for f in filas:
