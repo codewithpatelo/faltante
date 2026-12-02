@@ -34,3 +34,9 @@ acuerda con él en 5 de 12 y "nunca descartar" en 11: no le gana a la regla tont
 vuelve a correr el paso B con los 45 segmentos nombrados. Además, para evitar que el modelo se
 juzgue a sí mismo, los jueces (C1 y C4) pasan a ser de otro proveedor (Claude) que el que propone
 (DeepSeek). La regla de adopción no cambia.
+
+**Resultado (2/12, corrida 46796178950 más equivalencias 46877178133).** Dev, mismo embudo y jueces
+(DeepSeek): 175 propuestas, 163 pasan el guardrail, 89 C1, 41 C4, 17 C5; **17 oportunidades distintas
+no descartadas**, contra 30 de la versión por trabajos y 31 de B3. **No se cumple la regla:** la
+versión nueva deja menos. Lo que sí mejora es lo que juzgó Patricio: los segmentos son grupos
+identificables en 11 de 12 casos.
