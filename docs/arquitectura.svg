@@ -1,64 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 650" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1d1c1a">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 650" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1d1c1a">
 <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>
-<rect width="1040" height="650" fill="#fff"/>
-<polygon points="305,78 635,78 689,124 251,124" fill="#e6edfd" stroke="#fff" stroke-width="2"/>
-<text x="470" y="97" text-anchor="middle" font-weight="700">1 · Personas</text>
-<text class="d" data-w="330" x="470" y="114" text-anchor="middle" font-size="11.5">cada texto: qué quiere, qué le duele, qué gana</text>
-<text x="862" y="97" font-size="11.5" font-weight="700" fill="#1d4ed8">DeepSeek Flash + guardrail</text>
-<text x="862" y="114" font-size="11.5" fill="#444">8.585 personas</text>
-<polygon points="251,124 689,124 742,170 198,170" fill="#eef0f3" stroke="#fff" stroke-width="2"/>
-<text x="470" y="143" text-anchor="middle" font-weight="700">2 · Grupos identificables</text>
-<text class="d" data-w="438" x="470" y="160" text-anchor="middle" font-size="11.5">por el problema que comparten, no por el producto que compraron</text>
-<text x="862" y="143" font-size="11.5" font-weight="700" fill="#4b5563">código (embeddings + Ward)</text>
-<text x="862" y="160" font-size="11.5" fill="#444">62 grupos</text>
-<polygon points="198,170 742,170 796,216 144,216" fill="#e6edfd" stroke="#fff" stroke-width="2"/>
-<text x="470" y="189" text-anchor="middle" font-weight="700">3 · Lienzo de propuesta de valor</text>
-<text class="d" data-w="545" x="470" y="206" text-anchor="middle" font-size="11.5">«‹grupo› que quiere ‹hacer› pero ‹problema›»: trabajos, dolores y ganancias</text>
-<text x="862" y="189" font-size="11.5" font-weight="700" fill="#1d4ed8">DeepSeek Flash + guardrail</text>
-<text x="862" y="206" font-size="11.5" fill="#444">43 lienzos</text>
-<polygon points="144,216 796,216 850,262 90,262" fill="#e6edfd" stroke="#fff" stroke-width="2"/>
-<text x="470" y="235" text-anchor="middle" font-weight="700">4 · Productos sustitutos</text>
-<text class="d" data-w="652" x="470" y="252" text-anchor="middle" font-size="11.5">de 3 a 6 por grupo, de 2 categorías o más: qué dolores alivian y qué ganancias crean</text>
-<text x="862" y="235" font-size="11.5" font-weight="700" fill="#1d4ed8">DeepSeek Flash + guardrail</text>
-<text x="862" y="252" font-size="11.5" fill="#444">224 productos</text>
-<polygon points="90,262 850,262 812,308 128,308" fill="#e6edfd" stroke="#fff" stroke-width="2"/>
-<text x="470" y="281" text-anchor="middle" font-weight="700">1 · ¿Se puede traer?</text>
-<text class="d" data-w="683" x="470" y="298" text-anchor="middle" font-size="11.5">régimen de importación: prohibido, con trámite o libre</text>
-<text x="862" y="281" font-size="11.5" font-weight="700" fill="#1d4ed8">DeepSeek Flash</text>
-<polygon points="128,308 812,308 773,354 167,354" fill="#eef0f3" stroke="#fff" stroke-width="2"/>
-<text x="470" y="327" text-anchor="middle" font-weight="700">2 · ¿Se paga por resolver el problema?</text>
-<text class="d" data-w="607" x="470" y="344" text-anchor="middle" font-size="11.5">ventas de los líderes de todos los productos del grupo</text>
-<text x="862" y="327" font-size="11.5" font-weight="700" fill="#4b5563">código</text>
-<polygon points="167,354 773,354 735,400 205,400" fill="#f1e8fd" stroke="#fff" stroke-width="2"/>
-<text x="470" y="373" text-anchor="middle" font-weight="700">3 · ¿Hay lugar?</text>
-<text class="d" data-w="530" x="470" y="390" text-anchor="middle" font-size="11.5">ventas repartidas (HHI) y líderes con menos de 500 reseñas</text>
-<text x="862" y="373" font-size="11.5" font-weight="700" fill="#6d28d9">Claude Haiku: qué compite</text>
-<text x="862" y="390" font-size="11.5" fill="#b3261e">✗ descarta 123</text>
-<polygon points="205,400 735,400 697,446 243,446" fill="#fdeedd" stroke="#fff" stroke-width="2"/>
-<text x="470" y="419" text-anchor="middle" font-weight="700">4 · ¿Está en 1688?</text>
-<text class="d" data-w="453" x="470" y="436" text-anchor="middle" font-size="11.5">búsqueda por imagen con la foto de los líderes</text>
-<text x="862" y="419" font-size="11.5" font-weight="700" fill="#b45309">Apify + Claude Sonnet</text>
-<text x="862" y="436" font-size="11.5" fill="#b3261e">✗ descarta 15</text>
-<polygon points="243,446 697,446 658,492 282,492" fill="#eef0f3" stroke="#fff" stroke-width="2"/>
-<text x="470" y="465" text-anchor="middle" font-weight="700">5 · ¿La demanda cubre el pedido mínimo?</text>
-<text class="d" data-w="377" x="470" y="482" text-anchor="middle" font-size="11.5">escalones de cantidad del proveedor</text>
-<text x="862" y="465" font-size="11.5" font-weight="700" fill="#4b5563">código</text>
-<polygon points="282,492 658,492 620,538 320,538" fill="#eef0f3" stroke="#fff" stroke-width="2"/>
-<text x="470" y="511" text-anchor="middle" font-weight="700">6 · ¿Deja plata?</text>
-<text class="d" data-w="300" x="470" y="528" text-anchor="middle" font-size="11.5">costo puesto, con dólar y yuan de API</text>
-<text x="862" y="511" font-size="11.5" font-weight="700" fill="#4b5563">código</text>
-<text x="862" y="528" font-size="11.5" fill="#b3261e">✗ descarta 77</text>
+<rect width="1130" height="650" fill="#fff"/>
+<polygon points="395,78 725,78 779,124 341,124" fill="#e6edfd" stroke="#fff" stroke-width="2"/>
+<text x="560" y="97" text-anchor="middle" font-weight="700">1 · Personas</text>
+<text class="d" data-w="330" x="560" y="114" text-anchor="middle" font-size="11.5">cada texto: qué quiere, qué le duele, qué gana</text>
+<text x="952" y="97" font-size="11.5" font-weight="700" fill="#1d4ed8">DeepSeek Flash + guardrail</text>
+<text x="952" y="114" font-size="11.5" fill="#444">8.585 personas</text>
+<polygon points="341,124 779,124 832,170 288,170" fill="#eef0f3" stroke="#fff" stroke-width="2"/>
+<text x="560" y="143" text-anchor="middle" font-weight="700">2 · Grupos identificables</text>
+<text class="d" data-w="438" x="560" y="160" text-anchor="middle" font-size="11.5">por el problema que comparten, no por el producto que compraron</text>
+<text x="952" y="143" font-size="11.5" font-weight="700" fill="#4b5563">código (embeddings + Ward)</text>
+<text x="952" y="160" font-size="11.5" fill="#444">62 grupos</text>
+<polygon points="288,170 832,170 886,216 234,216" fill="#e6edfd" stroke="#fff" stroke-width="2"/>
+<text x="560" y="189" text-anchor="middle" font-weight="700">3 · Lienzo de propuesta de valor</text>
+<text class="d" data-w="545" x="560" y="206" text-anchor="middle" font-size="11.5">«‹grupo› que quiere ‹hacer› pero ‹problema›»: trabajos, dolores y ganancias</text>
+<text x="952" y="189" font-size="11.5" font-weight="700" fill="#1d4ed8">DeepSeek Flash + guardrail</text>
+<text x="952" y="206" font-size="11.5" fill="#444">43 lienzos</text>
+<polygon points="234,216 886,216 940,262 180,262" fill="#e6edfd" stroke="#fff" stroke-width="2"/>
+<text x="560" y="235" text-anchor="middle" font-weight="700">4 · Productos sustitutos</text>
+<text class="d" data-w="652" x="560" y="252" text-anchor="middle" font-size="11.5">de 3 a 6 por grupo, de 2 categorías o más: qué dolores alivian y qué ganancias crean</text>
+<text x="952" y="235" font-size="11.5" font-weight="700" fill="#1d4ed8">DeepSeek Flash + guardrail</text>
+<text x="952" y="252" font-size="11.5" fill="#444">224 productos</text>
+<polygon points="180,262 940,262 902,308 218,308" fill="#e6edfd" stroke="#fff" stroke-width="2"/>
+<text x="560" y="281" text-anchor="middle" font-weight="700">1 · ¿Se puede traer?</text>
+<text class="d" data-w="683" x="560" y="298" text-anchor="middle" font-size="11.5">régimen de importación: prohibido, con trámite o libre</text>
+<text x="952" y="281" font-size="11.5" font-weight="700" fill="#1d4ed8">DeepSeek Flash</text>
+<polygon points="218,308 902,308 863,354 257,354" fill="#eef0f3" stroke="#fff" stroke-width="2"/>
+<text x="560" y="327" text-anchor="middle" font-weight="700">2 · ¿Se paga por resolver el problema?</text>
+<text class="d" data-w="607" x="560" y="344" text-anchor="middle" font-size="11.5">ventas de los líderes de todos los productos del grupo</text>
+<text x="952" y="327" font-size="11.5" font-weight="700" fill="#4b5563">código</text>
+<polygon points="257,354 863,354 825,400 295,400" fill="#f1e8fd" stroke="#fff" stroke-width="2"/>
+<text x="560" y="373" text-anchor="middle" font-weight="700">3 · ¿Hay lugar?</text>
+<text class="d" data-w="530" x="560" y="390" text-anchor="middle" font-size="11.5">ventas repartidas (HHI) y líderes con menos de 500 reseñas</text>
+<text x="952" y="373" font-size="11.5" font-weight="700" fill="#6d28d9">Claude Haiku: qué compite</text>
+<text x="952" y="390" font-size="11.5" fill="#b3261e">✗ descarta 123</text>
+<polygon points="295,400 825,400 787,446 333,446" fill="#fdeedd" stroke="#fff" stroke-width="2"/>
+<text x="560" y="419" text-anchor="middle" font-weight="700">4 · ¿Está en 1688?</text>
+<text class="d" data-w="453" x="560" y="436" text-anchor="middle" font-size="11.5">búsqueda por imagen con la foto de los líderes</text>
+<text x="952" y="419" font-size="11.5" font-weight="700" fill="#b45309">Apify + Claude Sonnet</text>
+<text x="952" y="436" font-size="11.5" fill="#b3261e">✗ descarta 15</text>
+<polygon points="333,446 787,446 748,492 372,492" fill="#eef0f3" stroke="#fff" stroke-width="2"/>
+<text x="560" y="465" text-anchor="middle" font-weight="700">5 · ¿La demanda cubre el pedido mínimo?</text>
+<text class="d" data-w="377" x="560" y="482" text-anchor="middle" font-size="11.5">escalones de cantidad del proveedor</text>
+<text x="952" y="465" font-size="11.5" font-weight="700" fill="#4b5563">código</text>
+<polygon points="372,492 748,492 710,538 410,538" fill="#eef0f3" stroke="#fff" stroke-width="2"/>
+<text x="560" y="511" text-anchor="middle" font-weight="700">6 · ¿Deja plata?</text>
+<text class="d" data-w="300" x="560" y="528" text-anchor="middle" font-size="11.5">costo puesto, con dólar y yuan de API</text>
+<text x="952" y="511" font-size="11.5" font-weight="700" fill="#4b5563">código</text>
+<text x="952" y="528" font-size="11.5" fill="#b3261e">✗ descarta 77</text>
 <text x="10" y="138" font-size="15" font-weight="700" fill="#444">DIVERGENTE</text><text x="10" y="156" font-size="12" fill="#666">abrir: del dato</text><text x="10" y="171" font-size="12" fill="#666">a los productos</text>
 <text x="10" y="447" font-size="15" font-weight="700" fill="#444">CONVERGENTE</text><text x="10" y="465" font-size="12" fill="#666">supuestos fatales,</text><text x="10" y="480" font-size="12" fill="#666">de barato a caro</text>
-<rect x="300" y="8" width="340" height="44" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/><text x="470.0" y="27" text-anchor="middle" font-weight="700">Votos con las manos</text>
-<text x="470.0" y="44" text-anchor="middle" font-size="11.5">43.900 opiniones y preguntas de compradores</text>
-<path d="M470 52 V75" stroke="#333" stroke-width="1.5" marker-end="url(#f)"/>
-<rect x="4" y="228" width="80" height="68" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/><text x="44.0" y="247" text-anchor="middle" font-weight="700">Votos</text>
-<text x="44.0" y="264" text-anchor="middle" font-size="11.5">con los pies:</text>
-<text x="44.0" y="279" text-anchor="middle" font-size="11.5">+N vendidos</text>
-<path d="M84 262 H87.0" stroke="#333" stroke-width="1.5" marker-end="url(#f)"/>
-<path d="M470 538 V559" stroke="#333" stroke-width="1.5" marker-end="url(#f)"/>
-<rect x="140" y="562" width="660" height="46" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/><text x="470.0" y="581" text-anchor="middle" font-weight="700">9 hipótesis, rankeadas por ganancia esperada × probabilidad</text>
-<text x="470.0" y="598" text-anchor="middle" font-size="11.5">«Conviene importar N unidades de X de 1688 a $A puestas en Argentina y venderlo a $B a ‹grupo›…», en pesos</text>
-<text x="520" y="642" text-anchor="middle" font-size="11.5" fill="#555">Cantidades de la corrida de test (2/12/2026). El modelo que propone (DeepSeek) nunca es el que evalúa (Claude); contar y calcular costos lo hace el código.</text>
+<rect x="390" y="8" width="340" height="44" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/><text x="560.0" y="27" text-anchor="middle" font-weight="700">Votos con las manos</text>
+<text x="560.0" y="44" text-anchor="middle" font-size="11.5">43.900 opiniones y preguntas de compradores</text>
+<path d="M560 52 V75" stroke="#333" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="4" y="228" width="156" height="68" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/><text x="82.0" y="247" text-anchor="middle" font-weight="700">Votos con los pies</text>
+<text x="82.0" y="264" text-anchor="middle" font-size="11.5">+N vendidos, precios y</text>
+<text x="82.0" y="279" text-anchor="middle" font-size="11.5">reseñas de lo que se ofrece</text>
+<path d="M160 262 H177.0" stroke="#333" stroke-width="1.5" marker-end="url(#f)"/>
+<path d="M560 538 V559" stroke="#333" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="230" y="562" width="660" height="46" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/><text x="560.0" y="581" text-anchor="middle" font-weight="700">9 hipótesis, rankeadas por ganancia esperada × probabilidad</text>
+<text x="560.0" y="598" text-anchor="middle" font-size="11.5">«Conviene importar N unidades de X de 1688 a $A puestas en Argentina y venderlo a $B a ‹grupo›…», en pesos</text>
+<text x="610" y="642" text-anchor="middle" font-size="11.5" fill="#555">Cantidades de la corrida de test (2/12/2026). El modelo que propone (DeepSeek) nunca es el que evalúa (Claude); contar y calcular costos lo hace el código.</text>
 </svg>
