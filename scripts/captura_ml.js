@@ -28,7 +28,14 @@
     return;
   }
   const DESCARGAR = window.__capturaDescargar !== false;
-  const espera = (ms) => new Promise((r) => setTimeout(r, ms));
+  // El reloj corre en un worker: en una pestaña que no está al frente el navegador frena los
+  // temporizadores de la página (hasta uno por minuto) y la captura se estanca.
+  const reloj = new Worker(URL.createObjectURL(new Blob(
+    ["onmessage = (e) => setTimeout(() => postMessage(e.data.id), e.data.ms)"], { type: "text/javascript" })));
+  const esperando = new Map();
+  reloj.onmessage = (e) => { esperando.get(e.data)(); esperando.delete(e.data); };
+  let turno = 0;
+  const espera = (ms) => new Promise((r) => { esperando.set(++turno, r); reloj.postMessage({ id: turno, ms }); });
 
   function leer(doc) {
     return [...doc.querySelectorAll("li.ui-search-layout__item")].map((li) => {
@@ -83,7 +90,7 @@
   };
   // retoma lo ya capturado en esta pestaña y reparte el resto entre varios marcos a la vez
   const PARALELO = window.__capturaParalelo || 1;
-  try { Object.assign(salida.busquedas, (JSON.parse(sessionStorage.getItem("__captura") || "{}").busquedas) || {}); } catch (e) {}
+  try { Object.assign(salida.busquedas, (JSON.parse(localStorage.getItem("__captura") || "{}").busquedas) || {}); } catch (e) {}
   const pendientes = BUSQUEDAS.filter((b) => !(salida.busquedas[b] && salida.busquedas[b].publicaciones.length));
   window.__captura = { estado: "corriendo", hechas: BUSQUEDAS.length - pendientes.length, de: BUSQUEDAS.length, salida };
   await Promise.all(Array.from({ length: PARALELO }, async () => {
@@ -91,7 +98,7 @@
       const b = pendientes.shift();
       salida.busquedas[b] = await capturar(b);
       window.__captura.hechas++;
-      try { sessionStorage.setItem("__captura", JSON.stringify(salida)); } catch (e) {}
+      try { localStorage.setItem("__captura", JSON.stringify(salida)); } catch (e) {}
       console.log(`[captura] ${b}: ${salida.busquedas[b].publicaciones.length} publicaciones`);
     }
   }));
