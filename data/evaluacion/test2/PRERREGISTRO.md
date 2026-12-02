@@ -84,3 +84,12 @@ como criterio. Compara candidatos sin filtrar (programa) con la selección final
 comparación queda en el número de hipótesis válidas (medida 2) y su costo. Las cifras de tasa siguen
 arriba, sin cambios.
 
+**Medida principal, definida por Patricio después de ver los resultados (2/12/2026, declarada).**
+Valor de las oportunidades descubiertas, en pesos y ajustado por riesgo (suma de ganancia esperada
+del primer lote por probabilidad de superar el margen de referencia), contra el costo de
+descubrirlas. Programa: $15.712.277 por USD 10,16 (DeepSeek 0,97, Claude Haiku 0,55, Claude Sonnet
+5,86, Apify 2,78). Baseline: $165.194 por USD 0,59 (DeepSeek 0,18, Claude Haiku 0,01, Claude
+Sonnet 0,29, Apify 0,11). Dólar oficial venta $1.645. No incluye el costo de leer las personas de
+test, hecho antes con la versión anterior del paso A. El valor se apoya en el modelo de costos del
+programa y en la validación humana pendiente.
+

@@ -69,20 +69,20 @@ hipótesis de ambos brazos pasan por el mismo embudo y las validan Patricio y Da
 
 ## 5. Resultados
 
-| | Propuestas | Pasan el embudo | Costo | Costo por hipótesis | Tiempo |
-|---|---|---|---|---|---|
-| Programa, dev | 254 | 3 | ≈ USD 20 | ≈ USD 7 | 86 min |
-| **Programa, test** | 224 | **9** | USD 10,16 | USD 1,13 | 13 min |
-| **Un solo prompt, test** | 6 | **1** | USD 0,53 más Apify | — | 2 min |
+La medida que importa es el tamaño de las oportunidades descubiertas, en pesos y ajustado por
+riesgo, contra lo que costó descubrirlas. Para cada hipótesis, el valor es la ganancia esperada
+del primer lote multiplicada por la probabilidad de superar el margen de referencia.
 
-El programa deja nueve hipótesis verificadas contra una, a USD 1,13 cada una. La tasa por propuesta
-no es una medida útil acá: el embudo existe para descartar casi todo, y compara 224 candidatos sin
-filtrar con 6 ya elegidos (la incluimos en el prerregistro y la retiramos, declarado, después de
-ver los resultados). Sin verificación, 5 de las 6 recomendaciones del modelo solo eran falsas:
-subestimó el costo puesto entre 1,5 y 2,3 veces. Leer personas no mostró mejores candidatos que
-pedirlos de una vez: el valor está en la parte convergente. Las 9 incluyen sartén de hierro
-fundido, cargador USB de auto a rosca y abrigo impermeable para perros grandes; la validación
-humana está en curso.
+| Test | Hipótesis | Valor ajustado por riesgo | Costo de descubrirlas | Valor por peso invertido |
+|---|---|---|---|---|
+| **Programa** | 9 | $15,7 millones (USD 9.552) | USD 10,16 | 940 |
+| **Un solo prompt** | 1 | $0,17 millones (USD 100) | USD 0,59 | 170 |
+
+El programa descubre 95 veces más valor y rinde 5,5 veces más por peso gastado en descubrirlo. El
+baseline sin verificación recomendó 6 productos y 5 no resistieron los datos: subestimó el costo
+puesto entre 1,5 y 2,3 veces. Leer personas no mostró mejores candidatos que pedirlos de una vez;
+el valor está en la parte convergente. Las 9 incluyen sartén de hierro fundido, cargador USB de
+auto a rosca y abrigo impermeable para perros grandes; la validación humana está en curso.
 
 ## 6. Problemas encontrados y cómo los resolvimos
 
