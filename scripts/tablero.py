@@ -75,12 +75,14 @@ def pagina(particion: str) -> str:
     ranking = []
     for n, h in enumerate(hip["ranking"], 1):
         p, s = filas[h["id"]], segmentos[h["grupo"]]
-        o, x = p["evidencia"]["oportunidad"], p["evidencia"]["proveedor_1688"]["ejemplo"]
+        o, v = p["evidencia"]["oportunidad"], p["evidencia"]["proveedor_1688"]
+        x = v["ejemplo"]
         riesgos = "".join(f'<span class="chip falta">{e(r)}</span>' for r in o["riesgos"]) or '<span class="chip ok">sin alertas</span>'
         ranking.append(f'''<tr><td class="num">{n}</td>
 <td><b>{e(p["producto"])}</b><br><a href="#{s["id"]}">{s["id"]}</a> · {e(s["grupo"].strip()[:110])}…
 <details><summary>hipótesis completa</summary><p>{e(h["hipotesis"])}</p>
-<p><a href="https://detail.1688.com/offer/{x["id"]}.html">oferta {x["id"]} en 1688</a> · {e(str(x.get("proveedor") or ""))} · {e(str(x.get("tipo") or ""))}</p></details></td>
+<p>En Mercado Libre se comparó con: {e(" · ".join(p["evidencia"]["mercado_libre"]["publicaciones_halladas"]))}.</p>
+<p>En 1688: {v["mismo_producto"]} ofertas del mismo producto entre {v["ofertas_vistas"]} parecidas a la foto; p. ej. <a href="https://detail.1688.com/offer/{x["id"]}.html">oferta {x["id"]}</a> ({e(str(x.get("titulo") or ""))}), desde {x["minimo"]} unidades.</p></details></td>
 <td class="num">{pesos(o["precio_ars"])}</td><td class="num">{pesos(o["costo_puesto_ars"])}</td><td class="num">{o["lote"]}</td>
 <td class="num"><b>{pesos(o["ganancia_esperada_del_lote_ars"])}</b><br><span class="n">{o["retorno_esperado_pct"]}% sobre {pesos(o["inversion_ars"])}</span></td>
 <td class="num">{round(o["probabilidad_de_superar_el_piso"] * 100)}%</td><td>{riesgos}</td></tr>''')
