@@ -1,6 +1,8 @@
-"""Baseline de la corrida de test: un solo prompt (de_una.md) por producto ancla, sin leer personas
-una por una, sin grupos y sin lienzo. El modelo recibe las mismas voces y el mismo mercado y decide
-solo qué importar. Sus productos pasan por la misma parte convergente que los del programa.
+"""Baseline de la corrida de test: un solo prompt (de_una.md). Se le da el input (las voces de un
+producto ancla y lo que se ofrece en su búsqueda) y se le pide el output (qué importar, para quién
+y por qué), sin pasos, sin criterios y sin lienzo. Va uno por producto ancla porque las 22.155 voces
+de test no entran en una llamada. Lo que responde es su recomendación final; después se mide con
+los mismos datos que al programa (harness/converger.py), que acá es instrumento y no parte del baseline.
 
 Guarda data/serendipia/emprender_<particion>_de_una.json con la forma que lee harness/converger.py.
 
@@ -49,7 +51,7 @@ def recomendar(cliente, pid: str, producto: dict, mercado: dict, traza: list) ->
                        f"{' | Compra Internacional' if x.get('internacional') else ''}" for x in pubs if x.get("titulo"))
     prompt = (f"{(AQUI / 'de_una.md').read_text(encoding='utf-8')}\n\n---\n\nPRODUCTO: {producto['titulo']} (búsqueda: {producto['busqueda']}; "
               f"${producto['precio']:,}; +{producto['vendidos']} vendidos)\n\nTEXTOS\n" + "\n".join(f"[{i}] {t[:400]}" for i, t in textos.items())
-              + f"\n\nLO QUE HOY SE OFRECE EN LA BÚSQUEDA\n{oferta}\n\nRespondé SOLO con el JSON de la salida.")
+              + f"\n\nLO QUE HOY SE OFRECE EN LA BÚSQUEDA\n{oferta}")
     d = con_reintento(cliente, prompt, lambda x: {"productos": e} if (e := errores(x)) else {}, traza, f"de_una {pid}")
     return [] if errores(d) else d["productos"]
 
@@ -66,7 +68,7 @@ def correr(cliente, particion: str) -> dict:
                               "productos": [{**{k: p[k] for k in ("producto", "categoria", "como", "busqueda_ml", "busqueda_1688",
                                                                    "largo_cm", "ancho_cm", "alto_cm") if k in p},
                                              "id": f"{pid}.{n}.P1", "restriccion": {"regimen": p["regimen"], "organismo": p.get("organismo"), "por_que": None}}]})
-    return {"version": "de_una_1", "particion": f"{particion}_de_una", "quien": cliente.modelo, "costo": costos({cliente.modelo: traza}),
+    return {"version": "de_una_2", "particion": f"{particion}_de_una", "quien": cliente.modelo, "costo": costos({cliente.modelo: traza}),
             "productos_ancla": len(ps), "segmentos": segmentos}
 
 

@@ -5,9 +5,11 @@ de valor y proponer productos sobre el lienzo) deja más hipótesis de importaci
 pedirle lo mismo al modelo en un solo prompt?
 
 **Brazos.** Los dos proponen con el mismo modelo (DeepSeek Flash) y leen las mismas voces y el
-mismo mercado. Programa: `harness/emprender.py`. Baseline: un solo prompt por producto ancla
-(`de_una.md`), que decide solo qué importar aplicando él mismo los criterios. Los productos de los
-dos pasan por la misma parte convergente (`harness/converger.py`), con los mismos jueces
+mismo mercado. Programa: `harness/emprender.py`. Baseline: un solo prompt (`de_una.md`): se le da
+el input (las voces de un producto ancla y lo que se ofrece en su búsqueda) y se le pide el output
+(qué importar, para quién y por qué), sin pasos ni criterios; va uno por producto ancla porque las
+22.155 voces de test no entran en una llamada. Lo que responde es su recomendación final. Las
+recomendaciones de los dos se miden con los mismos datos (`harness/converger.py`), con los mismos jueces
 (competidores: Claude Haiku; fotos: Claude Sonnet), la misma búsqueda por imagen en 1688 y los
 mismos umbrales.
 
@@ -35,3 +37,8 @@ así la prueba casi no tiene potencia, y una diferencia chica no será significa
 problema suma los líderes de todos los productos del grupo; el baseline propone de a un producto,
 así que ese chequeo le es algo más exigente. Los jueces acuerdan con una persona en 9 de 11 y 10 de
 15 casos: por eso la medida 2 es humana.
+
+**Enmienda (2/12, antes de ver ningún resultado).** La primera versión del prompt del baseline le
+listaba los seis criterios del programa; Patricio marcó que eso no es un prompt de una sola pasada
+como el que sugirió la cátedra. Se canceló esa corrida sin mirarla y el prompt quedó en input y
+output, sin criterios.
