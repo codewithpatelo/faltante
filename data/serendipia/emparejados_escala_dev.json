@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
-  "tokens_entrada": 1571060,
-  "tokens_salida": 121774,
-  "usd": 4.3599,
-  "segundos": 774.5
+  "tokens_entrada": 136658,
+  "tokens_salida": 9855,
+  "usd": 0.3719,
+  "segundos": 63.1
  },
  "costo_competidores": {
-  "tokens_entrada": 696284,
-  "tokens_salida": 1088188,
-  "usd": 0.6137,
-  "segundos": 4352.6
+  "tokens_entrada": 0,
+  "tokens_salida": 0,
+  "usd": 0.0,
+  "segundos": 0
  },
  "competidores": {
   "S001.P1": {
@@ -17686,6 +17686,972 @@
     "832829847693": {
      "veredicto": "otro",
      "que_es": "Estacionamiento con forma de neumático y autos",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_905495-MLA45402826950_032021-F.jpg": {
+   "busqueda": "cinta doble faz vhb alta resistencia exterior",
+   "producto": "Cinta adhesiva doble faz transparente de nano gel, lavable y reutilizable, rollo de 3 metros",
+   "titulo_ml": "Cinta Adhesiva De 3 Metros Doble Faz Transparente Lavable",
+   "precio_ml": 8853,
+   "unidades_ml": 1,
+   "ofertas": {
+    "863263273863": {
+     "veredicto": "mismo",
+     "que_es": "Cinta nano doble faz transparente lavable, varias medidas",
+     "variante": 2,
+     "unidades": 1
+    },
+    "635043094264": {
+     "veredicto": "mismo",
+     "que_es": "Cinta nano doble faz transparente, varias medidas",
+     "variante": 6,
+     "unidades": 1
+    },
+    "1025854416008": {
+     "veredicto": "variante",
+     "que_es": "Cinta nano doble faz transparente de alta adherencia; las variantes son de 1 m o 2,5 m, ninguna de 3 m",
+     "variante": null,
+     "unidades": 1
+    },
+    "591213109124": {
+     "veredicto": "otro",
+     "que_es": "Junta o arandela de goma para mangueras y medidores",
+     "variante": null,
+     "unidades": 1
+    },
+    "1006225246580": {
+     "veredicto": "mismo",
+     "que_es": "Cinta nano doble faz transparente, varias medidas",
+     "variante": 7,
+     "unidades": 1
+    },
+    "1003168520729": {
+     "veredicto": "otro",
+     "que_es": "Cinta protectora antigolpes de silicona de una sola cara para esquinas de mesa",
+     "variante": null,
+     "unidades": 1
+    },
+    "910167908552": {
+     "veredicto": "mismo",
+     "que_es": "Cinta nano doble faz transparente lavable, varias medidas",
+     "variante": 20,
+     "unidades": 1
+    },
+    "653158849133": {
+     "veredicto": "mismo",
+     "que_es": "Cinta nano doble faz transparente, varias medidas",
+     "variante": 10,
+     "unidades": 1
+    },
+    "947412519941": {
+     "veredicto": "mismo",
+     "que_es": "Cinta nano doble faz transparente lavable, varias medidas",
+     "variante": 17,
+     "unidades": 1
+    },
+    "664801045832": {
+     "veredicto": "mismo",
+     "que_es": "Cinta nano doble faz transparente, varias medidas",
+     "variante": 4,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_990117-MLA95081455232_102025-F.jpg": {
+   "busqueda": "cinta doble faz vhb alta resistencia exterior",
+   "producto": "Cinta de espuma VHB de doble cara (tipo 3M 4950), 19 mm de ancho x 5 m de largo, un rollo",
+   "titulo_ml": "Cinta de espuma VHB de doble cara, 19 mm x 5 m, 4950",
+   "precio_ml": 54271,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1045197531305": {
+     "veredicto": "otro",
+     "que_es": "Cinta de enmascarar de papel washi 3M, de una sola cara",
+     "variante": null,
+     "unidades": 1
+    },
+    "599329014391": {
+     "veredicto": "otro",
+     "que_es": "Cinta de tela de una sola cara, de colores",
+     "variante": null,
+     "unidades": 1
+    },
+    "709783973776": {
+     "veredicto": "otro",
+     "que_es": "Cinta de embalaje transparente de una sola cara",
+     "variante": null,
+     "unidades": 1
+    },
+    "802760189466": {
+     "veredicto": "otro",
+     "que_es": "Cinta de embalaje transparente de una sola cara",
+     "variante": null,
+     "unidades": 1
+    },
+    "1081720868560": {
+     "veredicto": "otro",
+     "que_es": "Cinta de embalaje transparente de una sola cara",
+     "variante": null,
+     "unidades": 1
+    },
+    "1065396441272": {
+     "veredicto": "otro",
+     "que_es": "Cinta de embalaje transparente de una sola cara",
+     "variante": null,
+     "unidades": 1
+    },
+    "818647337942": {
+     "veredicto": "otro",
+     "que_es": "Cinta de embalaje transparente de una sola cara",
+     "variante": null,
+     "unidades": 1
+    },
+    "709457345099": {
+     "veredicto": "otro",
+     "que_es": "Cinta de embalaje transparente de una sola cara",
+     "variante": null,
+     "unidades": 1
+    },
+    "902973052322": {
+     "veredicto": "mismo",
+     "que_es": "Cinta de espuma de doble cara de alta adherencia, 2,5 mm de espesor, 6 m de largo, en varios anchos",
+     "variante": 11,
+     "unidades": 1
+    },
+    "923211986664": {
+     "veredicto": "otro",
+     "que_es": "Cinta de embalaje de color de una sola cara",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_938262-MLA99588793082_122025-F.jpg": {
+   "busqueda": "vaso bebe sorbete silicona antiderrame",
+   "producto": "Vaso de silicona para bebé con dos asas, tapa con sorbete y tapa extra para snacks (doble uso), una unidad",
+   "titulo_ml": "Vaso Silicona Doble Uso Antiderrame Baby Pops Con Sorbete y Contenedor Rosa",
+   "precio_ml": 9840,
+   "unidades_ml": 1,
+   "ofertas": {
+    "977895620234": {
+     "veredicto": "variante",
+     "que_es": "set de vajilla de silicona para bebé (plato, babero, cubiertos, vaso suelto como una variante)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1047654678467": {
+     "veredicto": "otro",
+     "que_es": "set de 10 piezas de vajilla de silicona con vaso con sorbete incluido",
+     "variante": null,
+     "unidades": 1
+    },
+    "1078153712169": {
+     "veredicto": "variante",
+     "que_es": "set de vajilla de silicona (plato, babero, cubiertos) con vaso con sorbete como una variante",
+     "variante": null,
+     "unidades": 1
+    },
+    "972865197069": {
+     "veredicto": "variante",
+     "que_es": "set de vajilla de silicona para bebé; el vaso con sorbete es una variante suelta",
+     "variante": null,
+     "unidades": 1
+    },
+    "1062715567574": {
+     "veredicto": "variante",
+     "que_es": "vaso de silicona con dos asas y sorbete, sin tapa de snack",
+     "variante": null,
+     "unidades": 1
+    },
+    "1071580999290": {
+     "veredicto": "otro",
+     "que_es": "babero de silicona y sets de vajilla",
+     "variante": null,
+     "unidades": 1
+    },
+    "1091361318576": {
+     "veredicto": "mismo",
+     "que_es": "vaso de silicona con dos asas, una taza con dos tapas (sorbete y snack)",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1071122405551": {
+     "veredicto": "otro",
+     "que_es": "set de 9 piezas de vajilla de silicona con vaso de doble tapa",
+     "variante": null,
+     "unidades": 1
+    },
+    "1071432891753": {
+     "veredicto": "mismo",
+     "que_es": "vaso de silicona con dos asas y sorbete/snack, vendido suelto o en sets de 6 y 8 piezas",
+     "variante": 1,
+     "unidades": 1
+    },
+    "771608388710": {
+     "veredicto": "mismo",
+     "que_es": "vaso de silicona con asas, sorbete y tapa de snack extra (doble uso)",
+     "variante": 0,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_702543-MLA117834935279_092026-F.jpg": {
+   "busqueda": "vaso bebe sorbete silicona antiderrame",
+   "producto": "Vaso de silicona para bebé con dos asas y tapa con pico (entrenamiento), 120 ml, 1 unidad",
+   "titulo_ml": "Vaso Silicona C/ Tapa Asas 120ml Taza Entrenamiento Bebé",
+   "precio_ml": 19950,
+   "unidades_ml": 1,
+   "ofertas": {
+    "800653121687": {
+     "veredicto": "variante",
+     "que_es": "Vaso de silicona con dos asas, sin tapa visible",
+     "variante": null,
+     "unidades": 1
+    },
+    "896210703169": {
+     "veredicto": "mismo",
+     "que_es": "Vaso de silicona con asas y tapa con pico, con sorbete, con graduación",
+     "variante": 4,
+     "unidades": 1
+    },
+    "1073446061547": {
+     "veredicto": "mismo",
+     "que_es": "Vaso de silicona con asas, tapa con pico, sorbete o dos usos",
+     "variante": 8,
+     "unidades": 1
+    },
+    "703415400818": {
+     "veredicto": "variante",
+     "que_es": "Vaso de silicona con dos asas, sin tapa en la foto; hay versión con sorbete",
+     "variante": null,
+     "unidades": 1
+    },
+    "891872529109": {
+     "veredicto": "mismo",
+     "que_es": "Vaso de silicona con asas, graduado, con tapa con pico o sorbete",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1033703476587": {
+     "veredicto": "mismo",
+     "que_es": "Vaso de silicona con asas, tapa con pico y sorbete, de capacidad pequeña",
+     "variante": null,
+     "unidades": 1
+    },
+    "1098553424646": {
+     "veredicto": "variante",
+     "que_es": "Vaso de silicona con asas, tapa y sorbete",
+     "variante": null,
+     "unidades": 1
+    },
+    "1047253748952": {
+     "veredicto": "variante",
+     "que_es": "Vaso de silicona con asas, tapa roscada y sorbete, 180 ml",
+     "variante": null,
+     "unidades": 1
+    },
+    "1011752415793": {
+     "veredicto": "mismo",
+     "que_es": "Vaso de silicona con asas y tapa con pico blando, multiuso",
+     "variante": null,
+     "unidades": 1
+    },
+    "675454566258": {
+     "veredicto": "variante",
+     "que_es": "Vaso de silicona con asas, 150 ml, con o sin tapa y sorbete",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_937889-MLA81580596587_122024-F.jpg": {
+   "busqueda": "carburador universal chicleres regulables",
+   "producto": "Carburador para moto Yamaha YBR 125 (carburador completo, de accionamiento por cable/starter manual)",
+   "titulo_ml": "Carburador Yamaha Ybr 125 China  - Xp Motorepuestos",
+   "precio_ml": 74618,
+   "unidades_ml": 1,
+   "ofertas": {
+    "890298472299": {
+     "veredicto": "mismo",
+     "que_es": "Carburador para Yamaha YBR125 / TW200 / TW225, con variantes de una o dos líneas (cables)",
+     "variante": 0,
+     "unidades": 1
+    },
+    "871979485283": {
+     "veredicto": "otro",
+     "que_es": "Carburador PD26 / CVK de scooter y ATV, forma distinta",
+     "variante": null,
+     "unidades": 1
+    },
+    "990779530029": {
+     "veredicto": "variante",
+     "que_es": "Carburador EN125 para Suzuki/Haojue, con variantes de starter por cable o manual",
+     "variante": null,
+     "unidades": 1
+    },
+    "908327930602": {
+     "veredicto": "otro",
+     "que_es": "Carburador para ATV Yamaha YFM350/400 Grizzly",
+     "variante": null,
+     "unidades": 1
+    },
+    "960051175571": {
+     "veredicto": "otro",
+     "que_es": "Carburador para Suzuki DR200",
+     "variante": null,
+     "unidades": 1
+    },
+    "934078987768": {
+     "veredicto": "variante",
+     "que_es": "Carburador EN125 / GN125 para Suzuki, de forma similar al de la YBR",
+     "variante": null,
+     "unidades": 1
+    },
+    "844685464958": {
+     "veredicto": "otro",
+     "que_es": "Carburador para Suzuki DR-Z250",
+     "variante": null,
+     "unidades": 1
+    },
+    "859621419353": {
+     "veredicto": "otro",
+     "que_es": "Carburador para Bajaj Pulsar 180",
+     "variante": null,
+     "unidades": 1
+    },
+    "844060116095": {
+     "veredicto": "otro",
+     "que_es": "Carburador para ATV Suzuki Eiger 400",
+     "variante": null,
+     "unidades": 1
+    },
+    "1047298496994": {
+     "veredicto": "otro",
+     "que_es": "Carburador para Bombardier Max400 (ATV)",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_802540-MLA113713147228_072026-F.jpg": {
+   "busqueda": "carburador universal chicleres regulables",
+   "producto": "Kit de carburador PZ19 para cuatriciclo 50-110cc, con filtro de aire, juntas, abrazadera, filtro de nafta y codo",
+   "titulo_ml": "Kit Completo Carburador Pz19 Para Cuatriciclo 50110cc",
+   "precio_ml": 32999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1064640742023": {
+     "veredicto": "variante",
+     "que_es": "Carburador PZ22 de 22mm suelto, otro tamaño y sin kit",
+     "variante": null,
+     "unidades": 1
+    },
+    "1038855171261": {
+     "veredicto": "variante",
+     "que_es": "Carburador PZ19 suelto, sin kit de accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "1009110713818": {
+     "veredicto": "mismo",
+     "que_es": "Kit carburador PZ19 con filtro de aire, filtro de nafta, bujía y juntas",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1010527836979": {
+     "veredicto": "variante",
+     "que_es": "Carburador PZ19 suelto con cable de aire",
+     "variante": null,
+     "unidades": 1
+    },
+    "961834313845": {
+     "veredicto": "variante",
+     "que_es": "Carburador suelto para Bajaj Boxer, otro modelo",
+     "variante": null,
+     "unidades": 1
+    },
+    "678558921393": {
+     "veredicto": "mismo",
+     "que_es": "Kit carburador PZ19 con filtro de aire, juntas y codo",
+     "variante": null,
+     "unidades": 1
+    },
+    "684252629140": {
+     "veredicto": "variante",
+     "que_es": "Carburador TH90 suelto, manual o de cable",
+     "variante": null,
+     "unidades": 1
+    },
+    "1087590211498": {
+     "veredicto": "variante",
+     "que_es": "Carburador PZ19 suelto, fotos de varios ángulos",
+     "variante": null,
+     "unidades": 1
+    },
+    "971568557981": {
+     "veredicto": "variante",
+     "que_es": "Carburador PZ19 suelto con caja",
+     "variante": null,
+     "unidades": 1
+    },
+    "678782921154": {
+     "veredicto": "variante",
+     "que_es": "Carburador PZ19 suelto con cable de aire",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_610036-MLA113347357924_072026-F.jpg": {
+   "busqueda": "estacion energia portatil 300w",
+   "producto": "Estación de energía portátil Felicity Solar HOPE1000 (UPS / generador solar, 300W, 1kWh)",
+   "titulo_ml": "Generador Solar 300w Estacion Energia 1kwh Ups Portátil",
+   "precio_ml": 568905,
+   "unidades_ml": 1,
+   "ofertas": {
+    "696420979001": {
+     "veredicto": "otro",
+     "que_es": "Sujetalibros de metal, 2 piezas",
+     "variante": null,
+     "unidades": 1
+    },
+    "728500525279": {
+     "veredicto": "otro",
+     "que_es": "Calentador de agua eléctrico instantáneo para ducha/cocina",
+     "variante": null,
+     "unidades": 1
+    },
+    "974937175093": {
+     "veredicto": "otro",
+     "que_es": "Libros decorativos de utilería",
+     "variante": null,
+     "unidades": 1
+    },
+    "962769475588": {
+     "veredicto": "otro",
+     "que_es": "Cajetilla de cigarros con tapa deslizante",
+     "variante": null,
+     "unidades": 1
+    },
+    "1086651178175": {
+     "veredicto": "otro",
+     "que_es": "Cajas de cartón corrugado para envíos",
+     "variante": null,
+     "unidades": 1
+    },
+    "599820510394": {
+     "veredicto": "otro",
+     "que_es": "Libros decorativos de utilería",
+     "variante": null,
+     "unidades": 1
+    },
+    "1045242479240": {
+     "veredicto": "otro",
+     "que_es": "Gorras de béisbol y cajas/bolsas de embalaje",
+     "variante": null,
+     "unidades": 1
+    },
+    "1058265935742": {
+     "veredicto": "otro",
+     "que_es": "Libros decorativos de utilería",
+     "variante": null,
+     "unidades": 1
+    },
+    "816012156847": {
+     "veredicto": "otro",
+     "que_es": "Carcasa de disco duro USB3.0 con hub",
+     "variante": null,
+     "unidades": 1
+    },
+    "1052147869924": {
+     "veredicto": "otro",
+     "que_es": "Gorras de béisbol y cajas/bolsas de embalaje",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_747864-MLA110702792563_042026-F.jpg": {
+   "busqueda": "estacion energia portatil 300w",
+   "producto": "Estación de energía portátil Lusqtoff EPL300-8 de 300W (power station con batería) más panel solar plegable, vendida como kit",
+   "titulo_ml": "Estación De Energía Portátil Lusqtoff Epl300-8 300w + Panel",
+   "precio_ml": 1412699,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1063356559236": {
+     "veredicto": "variante",
+     "que_es": "Power station portátil de 1800W (AP1000), sin panel solar",
+     "variante": null,
+     "unidades": 1
+    },
+    "1061612818747": {
+     "veredicto": "variante",
+     "que_es": "Power station portátil de 1800W / 1024Wh, sin panel solar",
+     "variante": null,
+     "unidades": 1
+    },
+    "1066916280868": {
+     "veredicto": "variante",
+     "que_es": "Power station portátil de 2400W / 2048Wh, sin panel solar",
+     "variante": null,
+     "unidades": 1
+    },
+    "1083332355123": {
+     "veredicto": "variante",
+     "que_es": "Power station 1000 Pro Max de 1800W / 1024Wh, con opciones de panel solar",
+     "variante": null,
+     "unidades": 1
+    },
+    "1048043348837": {
+     "veredicto": "variante",
+     "que_es": "Power station portátil con varias potencias; hay versiones de 300W, sin panel solar",
+     "variante": null,
+     "unidades": 1
+    },
+    "1061453051144": {
+     "veredicto": "variante",
+     "que_es": "Power station portátil de 1800W (XP1000), sin panel solar",
+     "variante": null,
+     "unidades": 1
+    },
+    "1054401871646": {
+     "veredicto": "variante",
+     "que_es": "Power station portátil de 500W a 3500W, sin panel solar",
+     "variante": null,
+     "unidades": 1
+    },
+    "1044168480864": {
+     "veredicto": "variante",
+     "que_es": "Power station portátil de 2400W, sin panel solar",
+     "variante": null,
+     "unidades": 1
+    },
+    "723301183758": {
+     "veredicto": "variante",
+     "que_es": "Power station portátil de 800W a 1500W, sin panel solar",
+     "variante": null,
+     "unidades": 1
+    },
+    "1093227816115": {
+     "veredicto": "variante",
+     "que_es": "Power station portátil de 300W a 1500W, sin panel solar",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_807639-MLA113570033531_062026-F.jpg": {
+   "busqueda": "cortapelo inalambrico bateria reemplazable usb-c",
+   "producto": "Cortapelo/trimmer inalámbrico recargable USB-C para pelo y barba, cabezal T con 3 peines guía, cepillo y aceite (1 unidad)",
+   "titulo_ml": "Afeitadora Cortadora De Pelo Y Barba Inalámbrica Recargable USB-C Con Luz LED Trimmer De Precisión Exxtra Tech EX5 Negro",
+   "precio_ml": 19999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "663750723673": {
+     "veredicto": "variante",
+     "que_es": "Afeitadora eléctrica reciprocante (shaver) Kemei, varios modelos; la foto muestra un trimmer pero el título es de afeitadora",
+     "variante": null,
+     "unidades": 1
+    },
+    "926919800529": {
+     "veredicto": "mismo",
+     "que_es": "Cortapelo trimmer recargable USB con cabezal T y peines guía, mismo diseño que la foto",
+     "variante": 0,
+     "unidades": 1
+    },
+    "832096261437": {
+     "veredicto": "variante",
+     "que_es": "Set de cortapelos/afeitadoras eléctricas en varios kits (1, 2 o 3 piezas), foto de kit de máquinas distintas",
+     "variante": null,
+     "unidades": 1
+    },
+    "980461242003": {
+     "veredicto": "mismo",
+     "que_es": "Cortapelo trimmer Kemei KM-2299 recargable USB con 3 peines, cepillo y cable",
+     "variante": 4,
+     "unidades": 1
+    },
+    "981221213897": {
+     "veredicto": "variante",
+     "que_es": "Kit de cortapelos dorados con pantalla LED (máquina grande y chica), otro diseño",
+     "variante": null,
+     "unidades": 1
+    },
+    "892901453036": {
+     "veredicto": "mismo",
+     "que_es": "Cortapelo trimmer recargable USB, mismo diseño que la publicación",
+     "variante": 0,
+     "unidades": 1
+    },
+    "945982661341": {
+     "veredicto": "mismo",
+     "que_es": "Cortapelo trimmer Waikil recargable USB-C con cabezal T, 4 peines, aceite y cepillo",
+     "variante": 2,
+     "unidades": 1
+    },
+    "993778627835": {
+     "veredicto": "mismo",
+     "que_es": "Cortapelo trimmer cabezal T con 3 peines, cepillo, aceite y cable, de diseño similar",
+     "variante": 2,
+     "unidades": 1
+    },
+    "734548921620": {
+     "veredicto": "mismo",
+     "que_es": "Cortapelo trimmer Kemei KM-2299 recargable USB con 3 peines y cepillo",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1067811450431": {
+     "veredicto": "variante",
+     "que_es": "Trimmer eléctrico multifunción Sharp 6, negro, cabezal T; no se ven accesorios",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_726995-MLA112409030906_062026-F.jpg": {
+   "busqueda": "cortapelo inalambrico bateria reemplazable usb-c",
+   "producto": "Cortapelos/recortadora eléctrica inalámbrica recargable por USB, tipo T-blade, con 3 peines guía, aceite y cepillo (unidad única)",
+   "titulo_ml": "Afeitadora Cortadora De Pelo Barba Inalámbrica Recargable",
+   "precio_ml": 21249,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1080279906848": {
+     "veredicto": "mismo",
+     "que_es": "Cortapelos eléctrico Kemei KM-2299 recargable USB, tipo T-blade negro",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1023945387664": {
+     "veredicto": "variante",
+     "que_es": "Kit de dos máquinas (cortapelos y recortadora) con muchos accesorios y capa",
+     "variante": null,
+     "unidades": 1
+    },
+    "1079414955413": {
+     "veredicto": "mismo",
+     "que_es": "Cortapelos eléctrico Kemei KM-2299 recargable USB, tipo T-blade negro",
+     "variante": 0,
+     "unidades": 1
+    },
+    "682372279860": {
+     "veredicto": "variante",
+     "que_es": "Kit multifunción de cortapelos, recortador de nariz y afeitadora con bolso",
+     "variante": null,
+     "unidades": 1
+    },
+    "719745503637": {
+     "veredicto": "variante",
+     "que_es": "Kit 3 en 1 de cortapelos, recortador de nariz y afeitadora de láminas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1090979789891": {
+     "veredicto": "otro",
+     "que_es": "Máquina de afeitar manual de 3 hojas con cartuchos de repuesto",
+     "variante": null,
+     "unidades": 1
+    },
+    "1079754765391": {
+     "veredicto": "otro",
+     "que_es": "Cortaúñas para mascotas con luz LED",
+     "variante": null,
+     "unidades": 1
+    },
+    "1041007152919": {
+     "veredicto": "mismo",
+     "que_es": "Cortapelos eléctrico negro recargable de forma similar, tipo T-blade",
+     "variante": 0,
+     "unidades": 1
+    },
+    "940519059447": {
+     "veredicto": "variante",
+     "que_es": "Kit de varias máquinas de cortar pelo, afeitadora y recortador de nariz",
+     "variante": null,
+     "unidades": 1
+    },
+    "1038050854982": {
+     "veredicto": "variante",
+     "que_es": "Kit de cortapelos, recortadora y accesorios (variantes de 5 piezas)",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_651181-MLA118195869375_092026-F.jpg": {
+   "busqueda": "protector solar facial en polvo fps 50",
+   "producto": "Protector solar facial FPS50 en fluido, con ácido hialurónico, tubo de 50 g",
+   "titulo_ml": "Dermaglós Protector Solar Facial Fps50 Fluido Invisible",
+   "precio_ml": 28083,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1092415637307": {
+     "veredicto": "variante",
+     "que_es": "Protector solar mineral facial FPS30 con tinte (foto), título de limpiador facial; variantes mezcladas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1091130948490": {
+     "veredicto": "otro",
+     "que_es": "Línea de cuidado facial con peróxido de benzoílo (serum, limpiador, tónico, crema)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1073160638657": {
+     "veredicto": "otro",
+     "que_es": "Gotas dietéticas keto (suplemento)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1060263643051": {
+     "veredicto": "otro",
+     "que_es": "Gotas dietéticas keto (suplemento)",
+     "variante": null,
+     "unidades": 1
+    },
+    "745710944807": {
+     "veredicto": "otro",
+     "que_es": "Crema de arbutina / gel de niacinamida",
+     "variante": null,
+     "unidades": 1
+    },
+    "995272065684": {
+     "veredicto": "mismo",
+     "que_es": "Protectores solares KORMESIC en varios formatos; hay una variante FPS50 facial de 50 g",
+     "variante": 8,
+     "unidades": 1
+    },
+    "928342372437": {
+     "veredicto": "otro",
+     "que_es": "Sérum facial en gotero",
+     "variante": null,
+     "unidades": 1
+    },
+    "1039532881110": {
+     "veredicto": "otro",
+     "que_es": "Crema depilatoria",
+     "variante": null,
+     "unidades": 1
+    },
+    "927862345861": {
+     "veredicto": "otro",
+     "que_es": "Sérum facial de retinol / vitamina C",
+     "variante": null,
+     "unidades": 1
+    },
+    "903526524951": {
+     "veredicto": "otro",
+     "que_es": "Mascarilla capilar",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_938736-MLA99931422361_112025-F.jpg": {
+   "busqueda": "protector solar facial en polvo fps 50",
+   "producto": "Protector solar facial fluido con color FPS 50+, 50 ml, en frasco con bomba",
+   "titulo_ml": "Eximia Solaire Extreme Fps 50 Fluide Color Protector Solar",
+   "precio_ml": 36800,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1045035605005": {
+     "veredicto": "otro",
+     "que_es": "Sérum de vitamina C SADOER (línea de skincare, no es protector solar)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1014801377245": {
+     "veredicto": "otro",
+     "que_es": "Sérum y cremas de vitamina C SADOER (no es protector solar)",
+     "variante": null,
+     "unidades": 1
+    },
+    "819720796708": {
+     "veredicto": "otro",
+     "que_es": "Surtido de sérums y aceites de skincare (no es protector solar)",
+     "variante": null,
+     "unidades": 1
+    },
+    "987670700202": {
+     "veredicto": "otro",
+     "que_es": "Sérum y set de skincare de vitamina C SADOER (no es protector solar)",
+     "variante": null,
+     "unidades": 1
+    },
+    "992763702495": {
+     "veredicto": "otro",
+     "que_es": "Gel de ducha, limpiadores y cremas surtidas (no es protector solar)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1016085765791": {
+     "veredicto": "variante",
+     "que_es": "Protector solar SADOER vitamina C SPF50 en tubo; la lista incluye varios formatos (crema, spray, loción) en otros tamaños y texturas",
+     "variante": null,
+     "unidades": 1
+    },
+    "660926420844": {
+     "veredicto": "otro",
+     "que_es": "Desodorante en spray para calzado (no es protector solar)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1007474460860": {
+     "veredicto": "otro",
+     "que_es": "Limpiador facial SADOER (no es protector solar)",
+     "variante": null,
+     "unidades": 1
+    },
+    "811293471520": {
+     "veredicto": "variante",
+     "que_es": "Protector solar SPF60+ en crema/tubo, marca OEM, sin variantes ni tamaño claro; no se puede confirmar fluido con color de 50 ml",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046708537495": {
+     "veredicto": "otro",
+     "que_es": "Limpiador facial masculino y sérum de vitamina C surtidos (no es protector solar)",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_880908-MLA100091598929_122025-F.jpg": {
+   "busqueda": "set mechas multiuso concreto madera metal",
+   "producto": "Set de 5 brocas para concreto/mampostería con punta de widia (4x75, 5x85, 6x100, 8x120, 10x120 mm), kit de piezas distintas",
+   "titulo_ml": "Kit Set de Brocas Mechas de Widia Para Concreto 5 Piezas Total",
+   "precio_ml": 8800,
+   "unidades_ml": 1,
+   "ofertas": {
+    "858994208376": {
+     "veredicto": "mismo",
+     "que_es": "Brocas de punta de carburo de 4 filos para cerámica y concreto, en sets de varias piezas",
+     "variante": 3,
+     "unidades": 1
+    },
+    "903367965062": {
+     "veredicto": "mismo",
+     "que_es": "Brocas de mampostería/cerámica tipo triangular, sets de 5 piezas o sueltas",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1079153393435": {
+     "veredicto": "mismo",
+     "que_es": "Brocas triangulares para vidrio, concreto y cerámica, sueltas o en sets en bolsa",
+     "variante": 7,
+     "unidades": 1
+    },
+    "735464768528": {
+     "veredicto": "mismo",
+     "que_es": "Brocas triangulares de mampostería azules, sueltas o en sets",
+     "variante": 5,
+     "unidades": 1
+    },
+    "1003752566307": {
+     "veredicto": "mismo",
+     "que_es": "Brocas de 4 filos dentadas para cerámica y concreto, con punta dorada, sets de varias piezas",
+     "variante": 10,
+     "unidades": 1
+    },
+    "1045027337284": {
+     "veredicto": "otro",
+     "que_es": "Sets de brocas helicoidales para metal/madera (HSS titanio)",
+     "variante": null,
+     "unidades": 1
+    },
+    "852361172209": {
+     "veredicto": "otro",
+     "que_es": "Brocas helicoidales HSS para metal, sueltas o set de 10",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046411842718": {
+     "veredicto": "mismo",
+     "que_es": "Brocas triangulares rojas para vidrio, cerámica y concreto, sueltas o en sets",
+     "variante": 2,
+     "unidades": 1
+    },
+    "581639145311": {
+     "veredicto": "otro",
+     "que_es": "Sets de brocas helicoidales para metal (HSS cobalto)",
+     "variante": null,
+     "unidades": 1
+    },
+    "770651325944": {
+     "veredicto": "otro",
+     "que_es": "Brocas helicoidales de vástago hexagonal para metal",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_635717-MLA99960909367_112025-F.jpg": {
+   "busqueda": "set mechas multiuso concreto madera metal",
+   "producto": "Juego combinado de 16 brocas en estuche: 8 para concreto/metal y 8 para madera (2 a 10 mm)",
+   "titulo_ml": "Juego Mechas Combinadas Brocas 16pzas Harden 610289",
+   "precio_ml": 44200,
+   "unidades_ml": 1,
+   "ofertas": {
+    "887911344240": {
+     "veredicto": "otro",
+     "que_es": "Taladro manual de mano con minibrocas de 0.8-3 mm",
+     "variante": null,
+     "unidades": 1
+    },
+    "672917597015": {
+     "veredicto": "variante",
+     "que_es": "Brocas helicoidales HSS negras para metal, en brocas sueltas o sets de 5, 10 y 13 piezas",
+     "variante": null,
+     "unidades": 1
+    },
+    "549880878118": {
+     "veredicto": "variante",
+     "que_es": "Brocas M35 con cobalto para acero inoxidable, sets con puntas y extensión",
+     "variante": null,
+     "unidades": 1
+    },
+    "991208939685": {
+     "veredicto": "variante",
+     "que_es": "Brocas de mampostería/concreto, sueltas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1051742852656": {
+     "veredicto": "variante",
+     "que_es": "Brocas de madera de tres puntas, sueltas o sets de 5 y 8",
+     "variante": null,
+     "unidades": 1
+    },
+    "679565876279": {
+     "veredicto": "variante",
+     "que_es": "Brocas de mampostería/concreto, sueltas o en sets de 5 y 8",
+     "variante": null,
+     "unidades": 1
+    },
+    "1000049527634": {
+     "veredicto": "otro",
+     "que_es": "Brocas escalonadas (cono) y sets de perforación para acero inoxidable",
+     "variante": null,
+     "unidades": 1
+    },
+    "1084294543957": {
+     "veredicto": "variante",
+     "que_es": "Brocas de mampostería/concreto, sueltas o en sets de 5 y 8",
+     "variante": null,
+     "unidades": 1
+    },
+    "730418052456": {
+     "veredicto": "otro",
+     "que_es": "Brocas escalonadas (cono) y sets de perforación para acero inoxidable",
+     "variante": null,
+     "unidades": 1
+    },
+    "959275274449": {
+     "veredicto": "variante",
+     "que_es": "Brocas de mampostería/concreto, sueltas o set de 5 piezas",
      "variante": null,
      "unidades": 1
     }
