@@ -10,8 +10,8 @@ import textwrap
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-ITEMS = 3           # ítems por zona: los que entran legibles
-ANCHO = {"producto": 20, "alivia": 34, "crea": 34, "gains": 30, "pains": 30, "jobs": 21}
+ITEMS = 2           # ítems por zona: los que entran sin tocar los bordes
+ANCHO = {"producto": 20, "alivia": 38, "crea": 38, "gains": 22, "pains": 24, "jobs": 19}   # caracteres por renglón de cada zona
 
 
 def bloque(x, y, titulo, items, ancho, color):
@@ -49,9 +49,9 @@ def main(particion, pid, destino):
 {bloque(52, 86, "Productos y servicios", [p["producto"]], ANCHO["producto"], "#222")}
 {bloque(222, 86, "Creadores de ganancias", [p["como"].split(". ")[-1]], ANCHO["crea"], "#1a7f4b")}
 {bloque(222, 336, "Aliviadores de dolores", [p["como"].split(". ")[0] + "."], ANCHO["alivia"], "#b3261e")}
-{bloque(700, 150, "Ganancias", crea, ANCHO["gains"], "#1a7f4b")}
-{bloque(700, 345, "Dolores", alivia, ANCHO["pains"], "#b3261e")}
-{bloque(985, 230, "Trabajos del cliente", jobs[:2], ANCHO["jobs"], "#222")}
+{bloque(752, 150, "Ganancias", crea, ANCHO["gains"], "#1a7f4b")}
+{bloque(752, 345, "Dolores", alivia, ANCHO["pains"], "#b3261e")}
+{bloque(1000, 222, "Trabajos del cliente", jobs[:2], ANCHO["jobs"], "#222")}
 <text x="600" y="590" text-anchor="middle" font-size="12" fill="#555">{html.escape(pid)} · {s["personas_del_grupo"]} personas de {len(s["busquedas"])} búsquedas · formato: Value Proposition Canvas (Strategyzer; Osterwalder et al., 2014)</text>
 </svg>'''
     Path(destino).write_text(svg, encoding="utf-8")

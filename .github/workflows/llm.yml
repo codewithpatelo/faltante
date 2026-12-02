@@ -1,6 +1,6 @@
 # Corre en Actions los pasos del programa que necesitan claves o salir a internet: los secretos del
 # repo (DEEPSEEK_API_KEY, ANTROPHIC_API_KEY, APIFY_API_TOKEN) no salen de acá. Se dispara a mano.
-# Cada tarea deja su resultado como artefacto de la corrida (gh run download <id>); de ahí se trae a main.
+# Cada tarea deja su resultado en la rama resultados (una sola, se pisa); se trae a main y se borra.
 name: llm
 on:
   workflow_dispatch:
@@ -21,7 +21,7 @@ on:
         description: "Para proveedores: tope de productos (vacío, todos). Para imagen: URLs de fotos separadas por espacio"
         default: ""
 permissions:
-  contents: read
+  contents: write
 jobs:
   correr:
     runs-on: ubuntu-latest
@@ -97,19 +97,12 @@ jobs:
         run: |
           python data/evaluacion/test2/de_una.py ${{ inputs.particion }}
           git add -f data/serendipia/emprender_${{ inputs.particion }}_de_una.json data/evaluacion/test2/de_una_respuesta_${{ inputs.particion }}.json
-      - name: Lista de archivos de salida
+      - name: Dejar el resultado en la rama resultados (una sola, que cada corrida pisa y se borra al traerlo a main)
         if: inputs.tarea != 'imagen'
-        run: git diff --cached --name-only > salidas.txt && cat salidas.txt
-      - name: Dejar el resultado como artefacto de la corrida (se baja con gh run download; no crea ramas)
-        if: inputs.tarea != 'imagen'
-        uses: actions/upload-artifact@v4
-        with:
-          name: resultado
-          path: |
-            data/serendipia/
-            data/capturas/captura_1688_fotos_*
-            data/evaluacion/costo_apify.json
-            data/evaluacion/emparejar/muestra.json
-            data/evaluacion/mirofish/control.json
-            data/evaluacion/test2/
-            salidas.txt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --name-only -z > /tmp/salidas
+          git checkout --orphan resultados && git rm -rfq --cached . && xargs -0 git add -f < /tmp/salidas
+          git commit -m "${{ inputs.tarea }} ${{ inputs.particion }} (corrida ${{ github.run_id }})"
+          git push --force origin resultados
