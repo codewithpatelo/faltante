@@ -14,6 +14,9 @@ on:
       juez:
         description: "Modelo del juez de restricciones, de otro proveedor que el que propone, p. ej. claude-sonnet-5-5. Vacío: el mismo DeepSeek"
         default: ""
+      demanda_minima:
+        description: "Vacío: el piso del programa (3.000). 0 para el análisis de sensibilidad sin el piso de demanda"
+        default: ""
       archivos:
         description: "Para proveedores: tope de productos (vacío, todos). Para imagen: URLs de fotos separadas por espacio"
         default: ""
@@ -24,6 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       RAMA: resultados-${{ github.run_id }}
+      DEMANDA_MINIMA: ${{ inputs.demanda_minima }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

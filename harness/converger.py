@@ -28,6 +28,7 @@ como hipótesis y se ordena por ganancia esperada del primer lote ponderada por 
 from __future__ import annotations
 
 import json
+import os
 import math
 import statistics
 import sys
@@ -38,7 +39,8 @@ from harness.emprender import enunciado
 from harness.voces import RAIZ
 
 LIDERES = 10                    # Jungle Scout mira los 10 primeros de la búsqueda
-DEMANDA_MINIMA = 3000           # unidades vendidas entre los líderes (Jungle Scout: 3.000 por mes entre los 10 primeros).
+DEMANDA_MINIMA = int(os.environ.get("DEMANDA_MINIMA") or 3000)   # (la variable de entorno es solo para informar el resultado sin el piso)
+                                # unidades vendidas entre los líderes (Jungle Scout: 3.000 por mes entre los 10 primeros).
                                 # Mercado Libre muestra el acumulado de cada publicación, no el mes: es un piso más laxo, y se declara
 HHI_CONCENTRADO = 2500          # índice de Herfindahl-Hirschman de las ventas de los líderes: arriba de 2.500 el mercado está
                                 # altamente concentrado (guías de fusiones DOJ/FTC 2010; las de 2023 bajan a 1.800). Es el
