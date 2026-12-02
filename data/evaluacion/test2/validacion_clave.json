@@ -1,42 +1,142 @@
 {
  "H1": {
-  "brazo": "un_solo_prompt",
-  "id": "U001.P1"
+  "brazo": "programa",
+  "corrida": "escala_test_r3",
+  "id": "S038.P5"
  },
  "H2": {
   "brazo": "programa",
-  "id": "S027.P3"
+  "corrida": "escala_test",
+  "id": "S046.P5"
  },
  "H3": {
   "brazo": "programa",
-  "id": "S046.P5"
+  "corrida": "escala_test_r2",
+  "id": "S060.P4"
  },
  "H4": {
   "brazo": "programa",
-  "id": "S030.P5"
+  "corrida": "escala_test_r2",
+  "id": "S062.P1"
  },
  "H5": {
   "brazo": "programa",
-  "id": "S011.P2"
+  "corrida": "escala_test_r2",
+  "id": "S023.P1"
  },
  "H6": {
   "brazo": "programa",
-  "id": "S027.P5"
+  "corrida": "escala_test",
+  "id": "S002.P4"
  },
  "H7": {
   "brazo": "programa",
-  "id": "S017.P1"
+  "corrida": "escala_test",
+  "id": "S027.P3"
  },
  "H8": {
   "brazo": "programa",
-  "id": "S048.P2"
+  "corrida": "escala_test_r4",
+  "id": "S059.P5"
  },
  "H9": {
   "brazo": "programa",
-  "id": "S002.P4"
+  "corrida": "escala_test",
+  "id": "S046.P3"
  },
  "H10": {
   "brazo": "programa",
-  "id": "S046.P3"
+  "corrida": "escala_test_r4",
+  "id": "S041.P5"
+ },
+ "H11": {
+  "brazo": "programa",
+  "corrida": "escala_test",
+  "id": "S017.P1"
+ },
+ "H12": {
+  "brazo": "programa",
+  "corrida": "escala_test_r2",
+  "id": "S007.P2"
+ },
+ "H13": {
+  "brazo": "programa",
+  "corrida": "escala_test_r3",
+  "id": "S004.P4"
+ },
+ "H14": {
+  "brazo": "programa",
+  "corrida": "escala_test",
+  "id": "S048.P2"
+ },
+ "H15": {
+  "brazo": "un_solo_prompt",
+  "corrida": "escala_test_de_una_r11",
+  "id": "U004.P1"
+ },
+ "H16": {
+  "brazo": "programa",
+  "corrida": "escala_test",
+  "id": "S030.P5"
+ },
+ "H17": {
+  "brazo": "programa",
+  "corrida": "escala_test_r4",
+  "id": "S050.P1"
+ },
+ "H18": {
+  "brazo": "un_solo_prompt",
+  "corrida": "escala_test_de_una",
+  "id": "U001.P1"
+ },
+ "H19": {
+  "brazo": "un_solo_prompt",
+  "corrida": "escala_test_de_una_r6",
+  "id": "U003.P1"
+ },
+ "H20": {
+  "brazo": "programa",
+  "corrida": "escala_test",
+  "id": "S027.P5"
+ },
+ "H21": {
+  "brazo": "programa",
+  "corrida": "escala_test_r3",
+  "id": "S044.P3"
+ },
+ "H22": {
+  "brazo": "programa",
+  "corrida": "escala_test_r2",
+  "id": "S002.P5"
+ },
+ "H23": {
+  "brazo": "un_solo_prompt",
+  "corrida": "escala_test_de_una_r5",
+  "id": "U002.P1"
+ },
+ "H24": {
+  "brazo": "programa",
+  "corrida": "escala_test_r4",
+  "id": "S017.P4"
+ },
+ "H25": {
+  "brazo": "programa",
+  "corrida": "escala_test_r4",
+  "id": "S050.P3"
+ },
+ "H26": {
+  "brazo": "programa",
+  "corrida": "escala_test",
+  "id": "S011.P2"
+ },
+ "H27": {
+  "brazo": "programa",
+  "corrida": "escala_test_r4",
+  "id": "S023.P5"
+ },
+ "H28": {
+  "brazo": "programa",
+  "corrida": "escala_test_r2",
+  "id": "S048.P3"
  }
 }
