@@ -36,7 +36,7 @@ def main(particion, pid, destino):
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222">
 <rect width="1200" height="600" fill="#fff"/>
 <text x="40" y="34" font-size="17" font-weight="700">Mapa de valor</text>
-<text x="1160" y="34" font-size="17" font-weight="700" text-anchor="end">Perfil del cliente</text>
+<text x="1160" y="34" font-size="17" font-weight="700" text-anchor="end">Perfil del nicho</text>
 <rect x="40" y="60" width="500" height="500" fill="#fafafa" stroke="#222" stroke-width="2"/>
 <line x1="210" y1="60" x2="210" y2="560" stroke="#222" stroke-width="2"/>
 <line x1="210" y1="310" x2="540" y2="310" stroke="#222" stroke-width="2"/>
@@ -51,7 +51,7 @@ def main(particion, pid, destino):
 {bloque(222, 336, "Aliviadores de dolores", [p["como"].split(". ")[0] + "."], ANCHO["alivia"], "#b3261e")}
 {bloque(752, 150, "Ganancias", crea, ANCHO["gains"], "#1a7f4b")}
 {bloque(752, 345, "Dolores", alivia, ANCHO["pains"], "#b3261e")}
-{bloque(1000, 222, "Trabajos del cliente", jobs[:2], ANCHO["jobs"], "#222")}
+{bloque(1000, 222, "Trabajos del nicho", jobs[:2], ANCHO["jobs"], "#222")}
 <text x="600" y="590" text-anchor="middle" font-size="12" fill="#555">{html.escape(pid)} · {s["personas_del_grupo"]} personas de {len(s["busquedas"])} búsquedas · formato: Value Proposition Canvas (Strategyzer; Osterwalder et al., 2014)</text>
 </svg>'''
     Path(destino).write_text(svg, encoding="utf-8")

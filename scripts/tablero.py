@@ -53,9 +53,9 @@ def lienzo(s: dict, estados: dict) -> str:
   {mapa("alivia", "pains", "D", "Aliviadores de dolores", "pains")}
  </div>
  <div class="encaje" aria-hidden="true">⇄</div>
- <div class="perfil"><div class="rot">Perfil del cliente</div>
+ <div class="perfil"><div class="rot">Perfil del nicho</div>
   {perfil("gains", "G", "Ganancias")}
-  {perfil("jobs", "T", "Trabajos del cliente")}
+  {perfil("jobs", "T", "Trabajos del nicho")}
   {perfil("pains", "D", "Dolores")}
  </div>
 </div></article>'''

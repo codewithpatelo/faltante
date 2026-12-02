@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222">
 <rect width="1200" height="600" fill="#fff"/>
 <text x="40" y="34" font-size="17" font-weight="700">Mapa de valor</text>
-<text x="1160" y="34" font-size="17" font-weight="700" text-anchor="end">Perfil del cliente</text>
+<text x="1160" y="34" font-size="17" font-weight="700" text-anchor="end">Perfil del nicho</text>
 <rect x="40" y="60" width="500" height="500" fill="#fafafa" stroke="#222" stroke-width="2"/>
 <line x1="210" y1="60" x2="210" y2="560" stroke="#222" stroke-width="2"/>
 <line x1="210" y1="310" x2="540" y2="310" stroke="#222" stroke-width="2"/>
@@ -44,7 +44,7 @@
 <text x="752" y="443">• Lo que llega no es lo</text>
 <text x="762" y="460">que esperaban o no entra</text>
 <text x="762" y="477">en su auto</text>
-<text x="1000" y="222" font-weight="700" fill="#222">Trabajos del cliente</text>
+<text x="1000" y="222" font-weight="700" fill="#222">Trabajos del nicho</text>
 <text x="1000" y="247">• Que el motor y el</text>
 <text x="1010" y="264">carburador regulen</text>
 <text x="1010" y="281">y funcionen bien</text>
