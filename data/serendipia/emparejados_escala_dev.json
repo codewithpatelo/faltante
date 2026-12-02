@@ -2,16 +2,16 @@
  "version": "mismo_producto_2",
  "juez": "claude-sonnet-5-5",
  "costo": {
+  "tokens_entrada": 354195,
+  "tokens_salida": 26130,
+  "usd": 0.9697,
+  "segundos": 186.7
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 419438,
-  "tokens_salida": 610639,
-  "usd": 0.3473,
-  "segundos": 2454.7
  },
  "juez_de_competidores": "claude-haiku-5-5",
  "competidores": {
@@ -20126,6 +20126,2326 @@
     "1095622053261": {
      "veredicto": "otro",
      "que_es": "Cajas de madera para almacenaje",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_989100-MLA106540487450_022026-F.jpg": {
+   "busqueda": "clips tensor funda sofa ajustable",
+   "producto": "Sujetadores elásticos ajustables con clips metálicos para fundas de sofá/sábanas, set de 4 unidades, largo ajustable 25-160 cm",
+   "titulo_ml": "Sujetadores De Fundas De Sofá Disayu Ajustables 25-160 Cm Pa",
+   "precio_ml": 95998,
+   "ofertas": {
+    "803976651295": {
+     "veredicto": "variante",
+     "que_es": "Tira elástica con clips, vendida por unidad (1 pieza)",
+     "variante": null
+    },
+    "1006630394503": {
+     "veredicto": "mismo",
+     "que_es": "Tira elástica con clips, con adhesivo, vendida por unidad o en paquete de 4",
+     "variante": 13
+    },
+    "926641246384": {
+     "veredicto": "variante",
+     "que_es": "Sujetadores de sábana con clips, 1 unidad o sets de triángulo de 4 piezas",
+     "variante": null
+    },
+    "970682378989": {
+     "veredicto": "variante",
+     "que_es": "Tira elástica con clips, vendida por unidad (1 pieza)",
+     "variante": null
+    },
+    "1041536911336": {
+     "veredicto": "variante",
+     "que_es": "Sujetadores de sábana en triángulo/doble, 2 o 4 piezas, 65 cm",
+     "variante": null
+    },
+    "980485563755": {
+     "veredicto": "variante",
+     "que_es": "Sujetadores de sábana cortos o largos, 1, 2 o 4 piezas",
+     "variante": null
+    },
+    "1070680781962": {
+     "veredicto": "variante",
+     "que_es": "Tira elástica con clips, por unidad o en sets de clips de 3-4 puntas",
+     "variante": null
+    },
+    "1091381538699": {
+     "veredicto": "mismo",
+     "que_es": "Set de 4 tiras elásticas con clips, con adhesivo, ajustables",
+     "variante": 3
+    },
+    "1038469696777": {
+     "veredicto": "otro",
+     "que_es": "Sujetador de lona para toldo de triciclo, 4 tiras con clips",
+     "variante": null
+    },
+    "1034895110561": {
+     "veredicto": "mismo",
+     "que_es": "Tira elástica con clips, con adhesivo, por unidad o paquete de 4",
+     "variante": 11
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_971915-MLA112262481508_062026-F.jpg": {
+   "busqueda": "clips tensor funda sofa ajustable",
+   "producto": "Set de 4 sujetadores elásticos ajustables con clip metálico en cada extremo (2 clips por tira, 4 tiras) para fundas de sofá/sábanas",
+   "titulo_ml": "Sujetadores Ajustables Elásticos Para Fundas De Sofá X4",
+   "precio_ml": 145463,
+   "ofertas": {
+    "1005256555215": {
+     "veredicto": "variante",
+     "que_es": "Sujetadores de sábana con clips de 4 esquinas y triangulares, paquetes de distinta composición",
+     "variante": null
+    },
+    "714505919108": {
+     "veredicto": "mismo",
+     "que_es": "Sujetadores de sábana de 2 clips, 3 clips y 12 clips en distintos packs",
+     "variante": 3
+    },
+    "943803402362": {
+     "veredicto": "otro",
+     "que_es": "Correa de sujeción con hebilla para colchón/equipaje",
+     "variante": null
+    },
+    "899720018261": {
+     "veredicto": "variante",
+     "que_es": "Sujetador elástico de sábana con clip y almohadilla plástica, por unidad, varios largos",
+     "variante": null
+    },
+    "953544973965": {
+     "veredicto": "variante",
+     "que_es": "Sujetadores de sábana con clips, varias configuraciones y cantidades",
+     "variante": null
+    },
+    "908492437245": {
+     "veredicto": "variante",
+     "que_es": "Sujetadores de sábana de 2 clips, 4 clips, 3 clips y 12 clips con variantes en cantidad",
+     "variante": null
+    },
+    "622478029583": {
+     "veredicto": "mismo",
+     "que_es": "Sujetadores de sábana triangulares y de 2 clips, 4 tiras",
+     "variante": 1
+    },
+    "622134384897": {
+     "veredicto": "mismo",
+     "que_es": "Set de 4 sujetadores de sábana/sofá con clip, largos o cortos",
+     "variante": 9
+    },
+    "672143716417": {
+     "veredicto": "mismo",
+     "que_es": "Sujetadores de sábana de 2 clips, varios largos y cantidades",
+     "variante": 16
+    },
+    "841919283540": {
+     "veredicto": "mismo",
+     "que_es": "Sujetadores de sábana de 12 clips, 4 clips, 3 clips y 2 clips",
+     "variante": 7
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_852012-MLA113151971465_062026-F.jpg": {
+   "busqueda": "kit fijación funda sillón clips antideslizante",
+   "producto": "Set de 4 tiras elásticas negras con pinzas metálicas para sujetar la funda del sillón y evitar que se deslice (accesorio de fijación, no la funda). Prestación principal: 4 sujetadores elásticos con clip",
+   "titulo_ml": "Sujetadores Antideslizantes Para Funda De Sillón Negro X4 Ve",
+   "precio_ml": 59998,
+   "ofertas": {
+    "676530754214": {
+     "veredicto": "otro",
+     "que_es": "Funda elástica de cuero PU para almohadón de sillón (la funda en sí)",
+     "variante": null
+    },
+    "702530588677": {
+     "veredicto": "otro",
+     "que_es": "Funda elástica antideslizante para almohadón de sillón, tela a cuadros",
+     "variante": null
+    },
+    "1039152754245": {
+     "veredicto": "otro",
+     "que_es": "Funda de cuero para almohadón de sillón (funda completa)",
+     "variante": null
+    },
+    "1066628389850": {
+     "veredicto": "otro",
+     "que_es": "Funda elástica de tela tecnológica para almohadón de sillón",
+     "variante": null
+    },
+    "651572477395": {
+     "veredicto": "otro",
+     "que_es": "Funda de cuero impermeable para almohadón de sillón",
+     "variante": null
+    },
+    "872959680033": {
+     "veredicto": "otro",
+     "que_es": "Parches autoadhesivos con estrellas para reparar cuero",
+     "variante": null
+    },
+    "908889776801": {
+     "veredicto": "otro",
+     "que_es": "Funda de cuero impermeable para almohadón de sillón",
+     "variante": null
+    },
+    "980876337067": {
+     "veredicto": "otro",
+     "que_es": "Funda de felpa de cordero para almohadón de sillón",
+     "variante": null
+    },
+    "654739686916": {
+     "veredicto": "otro",
+     "que_es": "Funda elástica de color liso para almohadón de sillón y cojines",
+     "variante": null
+    },
+    "809146671751": {
+     "veredicto": "otro",
+     "que_es": "Funda de cuero PU impermeable para almohadón de sillón",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_768054-MLA112018213450_062026-F.jpg": {
+   "busqueda": "kit fijación funda sillón clips antideslizante",
+   "producto": "Set de 4 sujetadores elásticos ajustables negros con clips metálicos, para fundas de sillón y sábanas de cama (4 piezas)",
+   "titulo_ml": "Sujetadores Ajustables Para Fundas De Sillón Y Cama Negro Li",
+   "precio_ml": 52998,
+   "ofertas": {
+    "1090391728139": {
+     "veredicto": "variante",
+     "que_es": "tira elástica con clips para lona de triciclo, 1 pieza suelta",
+     "variante": null
+    },
+    "1010358070377": {
+     "veredicto": "variante",
+     "que_es": "fijador elástico con clips para cortina de triciclo, 1 pieza (la foto muestra 4)",
+     "variante": null
+    },
+    "995530682539": {
+     "veredicto": "mismo",
+     "que_es": "tiras elásticas con clips para lona de triciclo, en packs de 1, 2 o 4",
+     "variante": 4
+    },
+    "841987161567": {
+     "veredicto": "variante",
+     "que_es": "tira elástica con clips, 1 pieza suelta, para manta cortaviento de moto eléctrica",
+     "variante": null
+    },
+    "977955311327": {
+     "veredicto": "variante",
+     "que_es": "tira elástica ajustable con clips, 1 pieza suelta",
+     "variante": null
+    },
+    "1094144165694": {
+     "veredicto": "variante",
+     "que_es": "clips/tiras para manta cortaviento, en pares",
+     "variante": null
+    },
+    "847143532830": {
+     "veredicto": "variante",
+     "que_es": "tira elástica con clips para manta cortaviento, 1 pieza suelta",
+     "variante": null
+    },
+    "983404696600": {
+     "veredicto": "variante",
+     "que_es": "tiras elásticas negras con clips, la foto muestra 4 piezas, pero la variante es de 1 pieza",
+     "variante": null
+    },
+    "846250143843": {
+     "veredicto": "variante",
+     "que_es": "2 tiras elásticas ajustables con clips",
+     "variante": null
+    },
+    "874475357485": {
+     "veredicto": "variante",
+     "que_es": "sujetadores elásticos con clips para sábanas, 1 o 2 piezas",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_796542-MLA114421442646_082026-F.jpg": {
+   "busqueda": "manta de juegos bebe acolchada lavable",
+   "producto": "Gimnasio de actividades para bebé: manta con arco de juguetes colgantes y piano musical con luz y sonido (pedal/teclado), tipo baby gym con piano",
+   "titulo_ml": "Gimnasio Para Bebe Manta De Actividades Alfombra Didactica Con Piano Musical Luz Y Sonido Juguete Estimulacion Temprana Juegos Didacticos Recien Nacido",
+   "precio_ml": 27239,
+   "ofertas": {
+    "846843261598": {
+     "veredicto": "mismo",
+     "que_es": "gimnasio de bebé con piano musical, luces y arco con colgantes (modelos grandes con manta completa)",
+     "variante": 0
+    },
+    "709046687006": {
+     "veredicto": "mismo",
+     "que_es": "gimnasio de bebé con piano de pedal y manta, arco con colgantes",
+     "variante": 2
+    },
+    "635907545177": {
+     "veredicto": "mismo",
+     "que_es": "gimnasio de bebé con piano de pedal, manta y arco con colgantes (versión liviana)",
+     "variante": 0
+    },
+    "677137255296": {
+     "veredicto": "mismo",
+     "que_es": "gimnasio de bebé con piano de pedal, manta y arco con colgantes",
+     "variante": 12
+    },
+    "839004901735": {
+     "veredicto": "mismo",
+     "que_es": "gimnasio de bebé con piano de pedal, manta y arco con colgantes",
+     "variante": 1
+    },
+    "662740030161": {
+     "veredicto": "mismo",
+     "que_es": "gimnasio de bebé con piano, luces y música, manta y arco; variantes con andador 2 en 1 y cercado",
+     "variante": 4
+    },
+    "602266766758": {
+     "veredicto": "mismo",
+     "que_es": "gimnasio de bebé con piano de pedal, manta y arco con colgantes",
+     "variante": 3
+    },
+    "523283072907": {
+     "veredicto": "mismo",
+     "que_es": "gimnasio de bebé con piano de pedal, manta y arco; algunas variantes son solo la manta con piano",
+     "variante": 3
+    },
+    "651413535263": {
+     "veredicto": "mismo",
+     "que_es": "gimnasio de bebé con piano de pedal, manta y arco con colgantes",
+     "variante": 2
+    },
+    "578705235407": {
+     "veredicto": "variante",
+     "que_es": "gimnasio de bebé con piano, proyección de historias y espejo, manta y arco con colgantes",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_923297-MLA120019400410_112026-F.jpg": {
+   "busqueda": "manta de juegos bebe acolchada lavable",
+   "producto": "Playmat redondo acolchado de tela con estampa de animales de safari, que sirve de manta de juego y se cierra como bolso para guardar juguetes",
+   "titulo_ml": "Playmat, Manta Acolchonada / Bolso /play Mat/ Manta De Juego",
+   "precio_ml": 81605,
+   "ofertas": {
+    "967615193709": {
+     "veredicto": "otro",
+     "que_es": "Manta envolvente/arrullo de algodón para recién nacido, 90x90cm",
+     "variante": null
+    },
+    "902767132552": {
+     "veredicto": "otro",
+     "que_es": "Almohada de pendiente para bebé, de algodón",
+     "variante": null
+    },
+    "1025879840376": {
+     "veredicto": "variante",
+     "que_es": "Manta de bebé con puntitos (minky) y estampa de animales",
+     "variante": null
+    },
+    "923737199251": {
+     "veredicto": "otro",
+     "que_es": "Mameluco/pijama de verano para recién nacido",
+     "variante": null
+    },
+    "955444720821": {
+     "veredicto": "otro",
+     "que_es": "Gorro quirúrgico/de enfermera de algodón",
+     "variante": null
+    },
+    "827729508352": {
+     "veredicto": "otro",
+     "que_es": "Babero con mangas para bebé",
+     "variante": null
+    },
+    "1077417139762": {
+     "veredicto": "otro",
+     "que_es": "Saco de dormir acolchado para bebé",
+     "variante": null
+    },
+    "973385433729": {
+     "veredicto": "otro",
+     "que_es": "Chaleco reversible de algodón para bebé",
+     "variante": null
+    },
+    "618367511366": {
+     "veredicto": "otro",
+     "que_es": "Gorro quirúrgico de algodón",
+     "variante": null
+    },
+    "1046374881978": {
+     "veredicto": "otro",
+     "que_es": "Almohada de silicona para modelar la cabeza del bebé",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_643675-MLA84325788524_052025-F.jpg": {
+   "busqueda": "primer facial matificante control brillo",
+   "producto": "Primer en barra (stick) para maquillaje que minimiza poros y matifica; una unidad tipo Blur Stick",
+   "titulo_ml": "Primer En Barra Para Maquillaje Minimiza Poros Y Matifica Tono Del Primer",
+   "precio_ml": 4940,
+   "ofertas": {
+    "1056236956359": {
+     "veredicto": "otro",
+     "que_es": "Perfume en spray para cabello y cuerpo 90ml",
+     "variante": null
+    },
+    "913678981446": {
+     "veredicto": "otro",
+     "que_es": "Esmalte de uñas al agua despegable",
+     "variante": null
+    },
+    "762203426111": {
+     "veredicto": "otro",
+     "que_es": "Set de esmaltes de uñas al agua",
+     "variante": null
+    },
+    "935944055894": {
+     "veredicto": "otro",
+     "que_es": "Esmalte de uñas al agua despegable",
+     "variante": null
+    },
+    "1083837272151": {
+     "veredicto": "otro",
+     "que_es": "Esmalte de uñas al agua despegable",
+     "variante": null
+    },
+    "989213614557": {
+     "veredicto": "otro",
+     "que_es": "Esmalte de uñas al agua despegable",
+     "variante": null
+    },
+    "1011306997904": {
+     "veredicto": "otro",
+     "que_es": "Base de maquillaje líquida en tubo con SPF",
+     "variante": null
+    },
+    "1081351488392": {
+     "veredicto": "mismo",
+     "que_es": "Primer en barra Blur Booster 7g, tono marfil",
+     "variante": 0
+    },
+    "1078218503015": {
+     "veredicto": "mismo",
+     "que_es": "Primer en barra Blur Booster 7g, tono oscuro",
+     "variante": 0
+    },
+    "1078217803065": {
+     "veredicto": "mismo",
+     "que_es": "Primer en barra Blur Booster 7g, tono oscuro",
+     "variante": 0
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_612624-MLA104778117494_012026-F.jpg": {
+   "busqueda": "primer facial matificante control brillo",
+   "producto": "Primer facial matificante de arroz Palladio, tubo de 20 g, acabado mate (maquillaje, prebase)",
+   "titulo_ml": "Palladio Primer Arroz Matificante Nude 20g Acabado Mate Antiacné",
+   "precio_ml": 38495,
+   "ofertas": {
+    "1014582638311": {
+     "veredicto": "otro",
+     "que_es": "crema depilatoria 100g",
+     "variante": null
+    },
+    "1027822730921": {
+     "veredicto": "otro",
+     "que_es": "crema de manos aroma manzana 75g",
+     "variante": null
+    },
+    "597697727773": {
+     "veredicto": "otro",
+     "que_es": "crema/spray depilatorio",
+     "variante": null
+    },
+    "998153924938": {
+     "veredicto": "otro",
+     "que_es": "crema de manos 75g",
+     "variante": null
+    },
+    "1046219270873": {
+     "veredicto": "otro",
+     "que_es": "crema de manos 75g",
+     "variante": null
+    },
+    "1082236919461": {
+     "veredicto": "otro",
+     "que_es": "crema de manos, crema corporal y spray de ropa de la marca Baojimi",
+     "variante": null
+    },
+    "943457224456": {
+     "veredicto": "mismo",
+     "que_es": "primer facial (prebase de maquillaje) BOBV 30g, hidratante, poros invisibles",
+     "variante": 0
+    },
+    "968396600757": {
+     "veredicto": "mismo",
+     "que_es": "primer facial (prebase de maquillaje) BOBV 30g, hidratante, poros invisibles",
+     "variante": 0
+    },
+    "1085513460453": {
+     "veredicto": "otro",
+     "que_es": "crema de manos 75g en tubo de aluminio",
+     "variante": null
+    },
+    "1048967353894": {
+     "veredicto": "mismo",
+     "que_es": "primer facial BOBV 30g, hidratante, ilumina y unifica el tono",
+     "variante": 0
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_843726-MLA95959253731_102025-F.jpg": {
+   "busqueda": "kit cable acero perrillos guardacabo tensor",
+   "producto": "Kit tensor para cable de acero en acero inoxidable: tubo con tornillo allen tensor, tuerca y llave allen (dos unidades), para cable de acero",
+   "titulo_ml": "Kit Tensor Para Cable De Acero",
+   "precio_ml": 13821,
+   "ofertas": {
+    "719999105775": {
+     "veredicto": "otro",
+     "que_es": "soporte para tarjeta gráfica de PC, telescópico y magnético",
+     "variante": null
+    },
+    "986220963515": {
+     "veredicto": "otro",
+     "que_es": "soporte telescópico para tarjeta gráfica de PC",
+     "variante": null
+    },
+    "868146531081": {
+     "veredicto": "otro",
+     "que_es": "soporte para tarjeta gráfica de PC, varios tamaños",
+     "variante": null
+    },
+    "725092184194": {
+     "veredicto": "variante",
+     "que_es": "conector/tensor de acero inoxidable para cable de acero con tornillo allen (varios modelos y diámetros)",
+     "variante": null
+    },
+    "984032060679": {
+     "veredicto": "otro",
+     "que_es": "tornillo de hombro allen de acero inoxidable",
+     "variante": null
+    },
+    "798094853568": {
+     "veredicto": "variante",
+     "que_es": "conector tensor de acero inoxidable para cable de acero y barandas, con tornillo allen o de cabeza",
+     "variante": null
+    },
+    "993092242749": {
+     "veredicto": "otro",
+     "que_es": "tornillo de expansión largo de acero inoxidable",
+     "variante": null
+    },
+    "992911927024": {
+     "veredicto": "variante",
+     "que_es": "terminal tensor para cable de acero (tipos A-E, vendido por unidad, algunos con tuerca ciega)",
+     "variante": null
+    },
+    "893751216831": {
+     "veredicto": "variante",
+     "que_es": "tensor/conector para cable de acero con extremo de tuerca ciega, ojal o doble extremo",
+     "variante": null
+    },
+    "993511258861": {
+     "veredicto": "variante",
+     "que_es": "terminal tensor para cable de acero (tipos A-E, vendido por unidad, algunos con tuerca ciega)",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_831243-MLA99584675094_122025-F.jpg": {
+   "busqueda": "kit cable acero perrillos guardacabo tensor",
+   "producto": "Tensor articulado de acero inoxidable para cable de acero de 3 a 8 mm, con rosca para madera en un extremo y terminal para el cable en el otro",
+   "titulo_ml": "Tensor Articulado para Cable de Acero Inoxidable 3 a 8 mm",
+   "precio_ml": 36604,
+   "ofertas": {
+    "835632152002": {
+     "veredicto": "otro",
+     "que_es": "Barra de pared con ganchos para utensilios de cocina",
+     "variante": null
+    },
+    "859246437471": {
+     "veredicto": "otro",
+     "que_es": "Casquillo o terminal de bloqueo para cable de acero (sujetacables)",
+     "variante": null
+    },
+    "904056123416": {
+     "veredicto": "otro",
+     "que_es": "Conectores para tubo de acero inoxidable (codos, tés, uniones)",
+     "variante": null
+    },
+    "1054166564008": {
+     "veredicto": "otro",
+     "que_es": "Pasador con mango, tornillo ajustable moleteado a medida",
+     "variante": null
+    },
+    "990629800886": {
+     "veredicto": "otro",
+     "que_es": "Soportes separadores con tornillo para letras luminosas publicitarias",
+     "variante": null
+    },
+    "1023623934284": {
+     "veredicto": "otro",
+     "que_es": "Conectores para tubo de acero inoxidable (codos, tés, uniones)",
+     "variante": null
+    },
+    "952298615952": {
+     "veredicto": "otro",
+     "que_es": "Extensor para palanca de joystick de arcade",
+     "variante": null
+    },
+    "907114317074": {
+     "veredicto": "otro",
+     "que_es": "Extensor de desviador delantero de bicicleta de ruta",
+     "variante": null
+    },
+    "1085831437966": {
+     "veredicto": "otro",
+     "que_es": "Tornillo con mango y pasador moleteado a medida",
+     "variante": null
+    },
+    "973065946376": {
+     "veredicto": "otro",
+     "que_es": "Barra de extensión para pulidora o amoladora angular",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_969041-MLU78118700607_082024-F.jpg": {
+   "busqueda": "escuadra refuerzo mueble antivuelco kit",
+   "producto": "Soporte de ángulo/escuadra de tres caras con alas, chapa galvanizada plateada, 3 agujeros de fijación más uno central, pack de 2 unidades",
+   "titulo_ml": "Soporte Angulo Escuadra Zincada Con Alas Pack 2uni Plateado",
+   "precio_ml": 4242,
+   "ofertas": {
+    "1068766473418": {
+     "veredicto": "variante",
+     "que_es": "Escuadra triangular de tres caras en negro, blanco o marrón, pintada, de acero laminado en frío",
+     "variante": null
+    },
+    "1003838061422": {
+     "veredicto": "otro",
+     "que_es": "Soporte triangular galvanizado para paneles solares, con dos agujeros y forma distinta",
+     "variante": null
+    },
+    "735259458719": {
+     "veredicto": "variante",
+     "que_es": "Escuadra triangular de tres caras en varios colores y tamaños, con tornillos aparte",
+     "variante": null
+    },
+    "841852932663": {
+     "veredicto": "variante",
+     "que_es": "Escuadra multiuso de tres caras para muebles, pintada o cepillada, con o sin tornillos",
+     "variante": null
+    },
+    "1089115463960": {
+     "veredicto": "otro",
+     "que_es": "Esquinero triangular de metal para cajas de madera",
+     "variante": null
+    },
+    "897231841888": {
+     "veredicto": "variante",
+     "que_es": "Escuadra triangular de tres caras en colores, de acero laminado en frío, con tornillos",
+     "variante": null
+    },
+    "1097026920369": {
+     "veredicto": "otro",
+     "que_es": "Conector triangular galvanizado para soporte solar",
+     "variante": null
+    },
+    "1079940082109": {
+     "veredicto": "otro",
+     "que_es": "Conector triangular galvanizado o de zinc-aluminio-magnesio para paneles solares",
+     "variante": null
+    },
+    "729392351125": {
+     "veredicto": "mismo",
+     "que_es": "Escuadra multiuso de tres caras con alas y agujero central, en zinc blanco o galvanizado, vendida por caja",
+     "variante": 6
+    },
+    "956123966825": {
+     "veredicto": "otro",
+     "que_es": "Esquinero de tres caras para cajas de embalaje, forma de pirámide",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_882257-MLA100172481364_122025-F.jpg": {
+   "busqueda": "escuadra refuerzo mueble antivuelco kit",
+   "producto": "Set de 2 kits de conectores/escuadras plásticas (cruz, T/L en ángulo y unión recta) más 4 piezas, para ensamblar muebles de MDF de 18mm",
+   "titulo_ml": "Set X2kit Escuadras Carpintero Ensamblado Muebles 18mm Mdf",
+   "precio_ml": 24000,
+   "ofertas": {
+    "1090388447612": {
+     "veredicto": "variante",
+     "que_es": "Clips plásticos transparentes de ranura (cruz, L, T, recta) para acrílico/vidrio de 2 a 12mm, se venden sueltos",
+     "variante": null
+    },
+    "771634468934": {
+     "veredicto": "variante",
+     "que_es": "Clips plásticos de ranura para vidrio/madera (cruz, L, T, recta), 2 a 12mm, sueltos",
+     "variante": null
+    },
+    "1012724889774": {
+     "veredicto": "variante",
+     "que_es": "Clips plásticos transparentes de ranura (cruz, L, T, recta) para vidrio/acrílico, sueltos",
+     "variante": null
+    },
+    "670292952278": {
+     "veredicto": "variante",
+     "que_es": "Clips plásticos transparentes de ranura en cruz, L, T y recta, sueltos",
+     "variante": null
+    },
+    "961130077935": {
+     "veredicto": "otro",
+     "que_es": "Abrazaderas de aluminio para vidrio, sin relación con conectores de MDF",
+     "variante": null
+    },
+    "991508132927": {
+     "veredicto": "otro",
+     "que_es": "Adaptador de fibra óptica SC",
+     "variante": null
+    },
+    "644097409621": {
+     "veredicto": "variante",
+     "que_es": "Clips plásticos de ranura en cruz, T, L y recta, 2 a 12mm, sueltos",
+     "variante": null
+    },
+    "1091063763171": {
+     "veredicto": "otro",
+     "que_es": "Guía/plantilla en T para taladrar posiciones en tablas de 18mm, herramienta de carpintería",
+     "variante": null
+    },
+    "832304560912": {
+     "veredicto": "otro",
+     "que_es": "Cubierta cortarco para interruptor automático",
+     "variante": null
+    },
+    "890517119808": {
+     "veredicto": "otro",
+     "que_es": "Funda protectora para riel DIN",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_676685-MLA45719627551_042021-F.jpg": {
+   "busqueda": "base antideslizante alfombra recortable",
+   "producto": "Malla antideslizante blanca para debajo de alfombra, en medida grande (120x180 cm, para alfombras de 120x170 a 150x200)",
+   "titulo_ml": "Antideslizante Para Alfombra 120x180 P/alf 120x170 A 150x200",
+   "precio_ml": 14999,
+   "ofertas": {
+    "727593303488": {
+     "veredicto": "otro",
+     "que_es": "tela de malla de algodón con cuadros, tela para bolsas de red",
+     "variante": null
+    },
+    "859486596354": {
+     "veredicto": "otro",
+     "que_es": "felpudo de baño absorbente con flecos, 43x61 a 50x121 cm",
+     "variante": null
+    },
+    "713735298625": {
+     "veredicto": "otro",
+     "que_es": "camino de mesa de lentejuelas para fiestas",
+     "variante": null
+    },
+    "1086296155132": {
+     "veredicto": "otro",
+     "que_es": "tela de red de algodón en rombos para bolsas",
+     "variante": null
+    },
+    "670124503737": {
+     "veredicto": "otro",
+     "que_es": "bolsas de red de algodón con cordón para compras",
+     "variante": null
+    },
+    "1033758487263": {
+     "veredicto": "otro",
+     "que_es": "tela de encaje bordado con florcitas para ropa de mujer",
+     "variante": null
+    },
+    "915073421061": {
+     "veredicto": "otro",
+     "que_es": "red de algodón tejida, tela para bolsas de red",
+     "variante": null
+    },
+    "603817397028": {
+     "veredicto": "otro",
+     "que_es": "bolsas de red de algodón con cordón para verduras",
+     "variante": null
+    },
+    "1080271374547": {
+     "veredicto": "otro",
+     "que_es": "tela de malla de algodón por metro, parecida a la base antideslizante, pero para ropa y manualidades",
+     "variante": null
+    },
+    "985865373544": {
+     "veredicto": "otro",
+     "que_es": "tela de encaje con malla para ropa de mujer",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_989716-MLA95826934661_102025-F.jpg": {
+   "busqueda": "base antideslizante alfombra recortable",
+   "producto": "Malla antideslizante de PVC/látex en rollo, color crema, de 1,80 m x 0,50 m (una pieza)",
+   "titulo_ml": "Antideslizante Alfombra En Rollo Ancho 1,80 Mts X 0,50 Mts",
+   "precio_ml": 7832,
+   "ofertas": {
+    "898943119930": {
+     "veredicto": "variante",
+     "que_es": "Malla antideslizante en rollo, varios tamaños (la medida 180*50 no figura)",
+     "variante": null
+    },
+    "939227484022": {
+     "veredicto": "variante",
+     "que_es": "Malla antideslizante en rollo, tamaños de 120 a 180 x 200 cm o 30x30 (sin 180x50)",
+     "variante": null
+    },
+    "971296056986": {
+     "veredicto": "variante",
+     "que_es": "Malla antideslizante en rollo, varios tamaños (sin 180x50)",
+     "variante": null
+    },
+    "899802445383": {
+     "veredicto": "variante",
+     "que_es": "Malla antideslizante de látex en rollo, varios tamaños (sin 180x50)",
+     "variante": null
+    },
+    "986080060422": {
+     "veredicto": "variante",
+     "que_es": "Malla antideslizante en rollo, varios tamaños (sin 180x50)",
+     "variante": null
+    },
+    "673919556472": {
+     "veredicto": "variante",
+     "que_es": "Malla antideslizante PVC en rollo, varios tamaños (sin 180x50)",
+     "variante": null
+    },
+    "854369663135": {
+     "veredicto": "variante",
+     "que_es": "Rollo industrial de malla antideslizante para estantes de supermercado, 5 a 50 m de largo",
+     "variante": null
+    },
+    "929013542929": {
+     "veredicto": "variante",
+     "que_es": "Malla antideslizante en rollo, tamaños de 120 a 180 x 200 cm o 30x30 (sin 180x50)",
+     "variante": null
+    },
+    "1047515254811": {
+     "veredicto": "variante",
+     "que_es": "Malla antideslizante en rollo, tamaños de 70 a 240 x 200 cm (sin 180x50)",
+     "variante": null
+    },
+    "1017452395780": {
+     "veredicto": "otro",
+     "que_es": "Alfombra de baño absorbente de algodón (con una opción de malla antideslizante pequeña)",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_851881-MLA114757304119_072026-F.jpg": {
+   "busqueda": "peluche reforzado ojos bordados bebe",
+   "producto": "Pelota de fútbol de peluche con sonajero para bebés, 16 cm de diámetro",
+   "titulo_ml": "Peluche Con Sonajero Para Bebes Pelota De Futbol 16 Cm.",
+   "precio_ml": 13500,
+   "ofertas": {
+    "1060800060601": {
+     "veredicto": "variante",
+     "que_es": "pelota de fútbol de peluche de 22 o 28 cm, sin sonajero visible",
+     "variante": null
+    },
+    "1074378478651": {
+     "veredicto": "otro",
+     "que_es": "pelota de fútbol flocada silenciosa, tamaño 5, de uso deportivo",
+     "variante": null
+    },
+    "1085918729025": {
+     "veredicto": "variante",
+     "que_es": "pelota de fútbol de peluche de 20 a 30 cm, sin sonajero indicado",
+     "variante": null
+    },
+    "745371931618": {
+     "veredicto": "variante",
+     "que_es": "almohada de peluche con forma de pelota, varios deportes y tamaños desde 18 cm",
+     "variante": null
+    },
+    "1050872221718": {
+     "veredicto": "variante",
+     "que_es": "pelotita de peluche de 8 cm tipo bolsita de arena",
+     "variante": null
+    },
+    "787651390224": {
+     "veredicto": "variante",
+     "que_es": "pelota de fútbol de peluche de 22 a 80 cm, sin sonajero",
+     "variante": null
+    },
+    "1071223953044": {
+     "veredicto": "mismo",
+     "que_es": "pelota de tela de colores con sonajero (cascabel) para bebés, diámetro de 13 a 18,5 cm",
+     "variante": 1
+    },
+    "865921612936": {
+     "veredicto": "variante",
+     "que_es": "pelotas de peluche decorativas de varios deportes, de 20 a 45 cm",
+     "variante": null
+    },
+    "1098116328686": {
+     "veredicto": "otro",
+     "que_es": "pelota de fútbol silenciosa de tela de buceo, tamaño 4 o 5, de uso deportivo",
+     "variante": null
+    },
+    "941774920592": {
+     "veredicto": "variante",
+     "que_es": "pelota de fútbol de peluche de 20 a 30 cm, sin sonajero indicado",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_863150-MLA110263952329_042026-F.jpg": {
+   "busqueda": "peluche reforzado ojos bordados bebe",
+   "producto": "Peluche de foca blanca, 25 cm, una pieza",
+   "titulo_ml": "Foca De Peluche Hipoalergénica Woody Toys 25 Cm Blanca Mediana",
+   "precio_ml": 17000,
+   "ofertas": {
+    "898759566032": {
+     "veredicto": "mismo",
+     "que_es": "Peluches de animales marinos; la variante 3 es la foca blanca de 28 cm",
+     "variante": 3
+    },
+    "1156092076": {
+     "veredicto": "otro",
+     "que_es": "Títere de mano de foca (muñeco de mano de 22 cm, surtido de animales)",
+     "variante": null
+    },
+    "988152568890": {
+     "veredicto": "mismo",
+     "que_es": "Peluches de animales marinos; la variante 1 es la foca de 28 cm",
+     "variante": 1
+    },
+    "916715920274": {
+     "veredicto": "otro",
+     "que_es": "Peluche pequeño perfumado de otros animales (18 cm), sin foca",
+     "variante": null
+    },
+    "1068135554890": {
+     "veredicto": "variante",
+     "que_es": "Peluches marinos surtidos; foca de 24 cm o 44 cm, pero la foto es de otra foca",
+     "variante": null
+    },
+    "992253709546": {
+     "veredicto": "mismo",
+     "que_es": "Peluche de foca blanca de 22 cm",
+     "variante": 0
+    },
+    "858102126417": {
+     "veredicto": "mismo",
+     "que_es": "Peluche de foca/lobo marino en blanco, gris o rosa en 25, 30 y 40 cm; la blanca de 25 cm coincide",
+     "variante": 2
+    },
+    "923355855985": {
+     "veredicto": "variante",
+     "que_es": "Peluches de verano surtidos (coco, limón, animales marinos); foca de 32 o 38 cm",
+     "variante": null
+    },
+    "966108639613": {
+     "veredicto": "variante",
+     "que_es": "Peluches y colgantes marinos surtidos; foca de 50 cm o 12 cm, sin foca blanca de 25 cm",
+     "variante": null
+    },
+    "937923113026": {
+     "veredicto": "mismo",
+     "que_es": "Peluche de foca blanca de 22 cm",
+     "variante": 0
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_982403-MLA117479314507_092026-F.jpg": {
+   "busqueda": "fresa copiadora de llaves carburo",
+   "producto": "Fresa/cortador de repuesto de 95 grados para máquina copiadora de llaves multipunto (vástago cilíndrico con punta abrasiva); es una pieza suelta de repuesto",
+   "titulo_ml": "Fresa Repuesto Maquina Copiadora Llave Multipunto 95 Grados",
+   "precio_ml": 19996,
+   "ofertas": {
+    "571578734399": {
+     "veredicto": "otro",
+     "que_es": "cincel de aleación para martillo eléctrico, punta o plana, vástago cuadrado",
+     "variante": null
+    },
+    "521148691031": {
+     "veredicto": "otro",
+     "que_es": "sacabocados cuadrado para perforar cuero",
+     "variante": null
+    },
+    "617039951265": {
+     "veredicto": "otro",
+     "que_es": "pasadores cilíndricos de acero inoxidable",
+     "variante": null
+    },
+    "931009610885": {
+     "veredicto": "otro",
+     "que_es": "puntas de lima/rectificado para agrandar agujeros en cuentas, con vástago",
+     "variante": null
+    },
+    "1016886460347": {
+     "veredicto": "otro",
+     "que_es": "piezas torneadas de precisión a medida (servicio de fabricación personalizada)",
+     "variante": null
+    },
+    "1009130669829": {
+     "veredicto": "otro",
+     "que_es": "pasadores cilíndricos de rosca interna para moldes",
+     "variante": null
+    },
+    "607424571346": {
+     "veredicto": "otro",
+     "que_es": "sacabocados rectangular para cuero",
+     "variante": null
+    },
+    "984153264066": {
+     "veredicto": "otro",
+     "que_es": "hojas de cuchilla para tallado de semillas/huesos",
+     "variante": null
+    },
+    "792881146268": {
+     "veredicto": "otro",
+     "que_es": "cinceles/punzones de textura para joyería",
+     "variante": null
+    },
+    "680377688283": {
+     "veredicto": "variante",
+     "que_es": "juego de fresas y brocas de repuesto para máquinas duplicadoras de llaves 339C/368A, con fresa angular de 105° y accesorios",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_658710-MLA118334934545_092026-F.jpg": {
+   "busqueda": "fresa copiadora de llaves carburo",
+   "producto": "Kit de 4 fresas/brocas de acero rápido recubiertas de titanio para máquina de copiar llaves (una con resorte, una en V, una guía, una plana), tipo Multlock",
+   "titulo_ml": "Kit Fresas Para Copiar Llaves Tipo Multlock Cerrajeria",
+   "precio_ml": 129996,
+   "ofertas": {
+    "991661479783": {
+     "veredicto": "mismo",
+     "que_es": "Juego de 4 fresas doradas para máquina de copiar llaves vertical, una con resorte",
+     "variante": 0
+    },
+    "1049364111879": {
+     "veredicto": "otro",
+     "que_es": "Terminal de cobre y aluminio para disyuntor",
+     "variante": null
+    },
+    "823406029758": {
+     "veredicto": "otro",
+     "que_es": "Brocas escalonadas dentadas de titanio para taladro",
+     "variante": null
+    },
+    "669810427713": {
+     "veredicto": "otro",
+     "que_es": "Broca de centrado (punteadora) de titanio",
+     "variante": null
+    },
+    "580087410575": {
+     "veredicto": "variante",
+     "que_es": "Fresa plana suelta de 105° para máquina de copiar llaves",
+     "variante": null
+    },
+    "636016517014": {
+     "veredicto": "variante",
+     "que_es": "Fresas, guías y repuestos sueltos para máquina de copiar llaves (una pieza por variante)",
+     "variante": null
+    },
+    "858774747760": {
+     "veredicto": "otro",
+     "que_es": "Juego de avellanadores/biseladores de 6 piezas con vástago hexagonal",
+     "variante": null
+    },
+    "844004356259": {
+     "veredicto": "otro",
+     "que_es": "Brocas para quitar puntos de soldadura",
+     "variante": null
+    },
+    "596136926945": {
+     "veredicto": "variante",
+     "que_es": "Fresas de titanio sueltas de distintos diámetros para máquina de copiar llaves",
+     "variante": null
+    },
+    "916127539901": {
+     "veredicto": "otro",
+     "que_es": "Juego de brocas para quitar puntos de soldadura",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_719559-MLA109271679931_032026-F.jpg": {
+   "busqueda": "clips grapas plastico cubre carter",
+   "producto": "Clips/grampas plásticos de empuje (push-pin) negros para paragolpes/cubre cárter Honda, pack de 10 unidades",
+   "titulo_ml": "Grampas Honda Paragolpes Cubre Carter Clip X10",
+   "precio_ml": 18999,
+   "ofertas": {
+    "1077073009987": {
+     "veredicto": "variante",
+     "que_es": "clip plástico Honda K01 (20mm), venta por unidad con muchos modelos de clip",
+     "variante": null
+    },
+    "1009176796187": {
+     "veredicto": "variante",
+     "que_es": "clip de paragolpes para Subaru, unidad suelta",
+     "variante": null
+    },
+    "1046164046259": {
+     "veredicto": "variante",
+     "que_es": "clip plástico tipo Honda 20x18mm, varios números de modelo, por unidad",
+     "variante": null
+    },
+    "901142493082": {
+     "veredicto": "variante",
+     "que_es": "clip plástico push-pin tipo Honda 20x18mm para Ford, por unidad",
+     "variante": null
+    },
+    "931597298633": {
+     "veredicto": "variante",
+     "que_es": "clip Honda para paragolpes, unidad suelta",
+     "variante": null
+    },
+    "920712389281": {
+     "veredicto": "mismo",
+     "que_es": "clips plásticos Honda en bolsa, varios modelos y cantidades (foto 10PCS)",
+     "variante": 17
+    },
+    "959081671328": {
+     "veredicto": "variante",
+     "que_es": "clip de paragolpes Subaru, unidad suelta, tamaño mayor",
+     "variante": null
+    },
+    "898007649399": {
+     "veredicto": "variante",
+     "que_es": "clip Honda/Acura para paragolpes, por unidad",
+     "variante": null
+    },
+    "931597298654": {
+     "veredicto": "variante",
+     "que_es": "clip de paragolpes Honda (Civic, Accord, etc.), unidad suelta",
+     "variante": null
+    },
+    "848972100306": {
+     "veredicto": "variante",
+     "que_es": "clip plástico push-pin universal, por unidad, 19.8x17mm",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_672421-MLA51790314814_102022-F.jpg": {
+   "busqueda": "clips grapas plastico cubre carter",
+   "producto": "Kit de tornillos y tuercas de fijación del cubrecárter del Ford Ka 2016 (juego de unos 10 tornillos y tuercas, original Ford BH6A-9A564-AA)",
+   "titulo_ml": "Kit Tornillo Fijacion Chapon Cubre Carter Ford Ka 2016/ Orig",
+   "precio_ml": 32925,
+   "ofertas": {
+    "688063417569": {
+     "veredicto": "otro",
+     "que_es": "ventosas planas SMC con rosca (ZPT), componente neumático",
+     "variante": null
+    },
+    "1024567616345": {
+     "veredicto": "otro",
+     "que_es": "sensor de presión de riel Ford (4C3Z-9F838-A)",
+     "variante": null
+    },
+    "996723981935": {
+     "veredicto": "otro",
+     "que_es": "tornillos de ojo cerrado (ojal) de hierro zincado, por unidad, distintas medidas",
+     "variante": null
+    },
+    "566767041992": {
+     "veredicto": "otro",
+     "que_es": "bolsas antiestáticas con cierre para componentes electrónicos",
+     "variante": null
+    },
+    "1056920786805": {
+     "veredicto": "otro",
+     "que_es": "bolsas antiestáticas con cierre para componentes electrónicos",
+     "variante": null
+    },
+    "752145530790": {
+     "veredicto": "otro",
+     "que_es": "botones metálicos de ajuste de cintura para jeans, sin costura",
+     "variante": null
+    },
+    "653524715291": {
+     "veredicto": "otro",
+     "que_es": "ventosas planas SMC con rosca (ZPT), componente neumático",
+     "variante": null
+    },
+    "628227276165": {
+     "veredicto": "otro",
+     "que_es": "conectores neumáticos SMC serie KQ2",
+     "variante": null
+    },
+    "920928701068": {
+     "veredicto": "otro",
+     "que_es": "sensor de oxígeno Ford (8F9Z-9F472-H)",
+     "variante": null
+    },
+    "717866948844": {
+     "veredicto": "otro",
+     "que_es": "rodamiento de eje de transmisión delantero Ford",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_947622-MLA88211742339_072025-F.jpg": {
+   "busqueda": "funda apoyabrazos sillón elástica par",
+   "producto": "Cubre apoyabrazos/manta para sillón de 100 x 70 cm (tela blanca tipo pillow/sherpa que cubre el brazo del sofá)",
+   "titulo_ml": "Pillow Cubre Apoyabrazos Sillón  100 X 70 Cm Tusor",
+   "precio_ml": 19999,
+   "ofertas": {
+    "741030706054": {
+     "veredicto": "otro",
+     "que_es": "alfombra/tapete de PP tejido para exterior y camping",
+     "variante": null
+    },
+    "998325021937": {
+     "veredicto": "otro",
+     "que_es": "reloj de pared adhesivo con números",
+     "variante": null
+    },
+    "1059195657844": {
+     "veredicto": "otro",
+     "que_es": "alfombrilla TPE para silla de computadora/insonorizante",
+     "variante": null
+    },
+    "1071122615006": {
+     "veredicto": "otro",
+     "que_es": "plantillas navideñas de copos de nieve para pintar",
+     "variante": null
+    },
+    "760071216291": {
+     "veredicto": "otro",
+     "que_es": "set de marcos de fotos de madera",
+     "variante": null
+    },
+    "923451048605": {
+     "veredicto": "otro",
+     "que_es": "paños de repuesto para trapeador a vapor Black&Decker",
+     "variante": null
+    },
+    "1041276683562": {
+     "veredicto": "otro",
+     "que_es": "estantes/hamaca de pared para gatos",
+     "variante": null
+    },
+    "970072132379": {
+     "veredicto": "otro",
+     "que_es": "reloj de pared adhesivo con números",
+     "variante": null
+    },
+    "1045422414630": {
+     "veredicto": "otro",
+     "que_es": "pintura epoxi autonivelante para pisos",
+     "variante": null
+    },
+    "805939254266": {
+     "veredicto": "otro",
+     "que_es": "marcos de fotos de madera",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_826468-MLA88211602835_072025-F.jpg": {
+   "busqueda": "funda apoyabrazos sillón elástica par",
+   "producto": "Par de cubre apoyabrazos de tela para sillón/sofá, 65 x 70 cm, 2 piezas",
+   "titulo_ml": "Dos Pillows Cubre Apoyabrazos Sillón  65 X 70 Cm Tusor",
+   "precio_ml": 45999,
+   "ofertas": {
+    "1015231966552": {
+     "veredicto": "variante",
+     "que_es": "par de fundas elásticas para apoyabrazos de sofá, un par, sin tamaño indicado",
+     "variante": null
+    },
+    "998604169021": {
+     "veredicto": "otro",
+     "que_es": "bandeja de apoyabrazos con bolsillo lateral",
+     "variante": null
+    },
+    "1044289927281": {
+     "veredicto": "otro",
+     "que_es": "alfombra",
+     "variante": null
+    },
+    "718948245695": {
+     "veredicto": "otro",
+     "que_es": "lámpara de pie en arco LED",
+     "variante": null
+    },
+    "1049332481698": {
+     "veredicto": "variante",
+     "que_es": "par de fundas elásticas para apoyabrazos de sofá, un par, sin tamaño indicado",
+     "variante": null
+    },
+    "796527255031": {
+     "veredicto": "mismo",
+     "que_es": "fundas elásticas para apoyabrazos, en tamaños y cantidades (1 o 2); talle alargado 65-70 cm en pack de dos",
+     "variante": 14
+    },
+    "1048877727314": {
+     "veredicto": "otro",
+     "que_es": "bandeja de apoyabrazos con bolsillo lateral",
+     "variante": null
+    },
+    "1054489485137": {
+     "veredicto": "otro",
+     "que_es": "sofá con almohadones",
+     "variante": null
+    },
+    "1063527944483": {
+     "veredicto": "otro",
+     "que_es": "alfombra",
+     "variante": null
+    },
+    "1061410526361": {
+     "veredicto": "otro",
+     "que_es": "lámpara de pie LED",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_761746-MLA113978700019_062026-F.jpg": {
+   "busqueda": "cabezal ducha con filtro manguera acero",
+   "producto": "Cabezal de ducha con filtro de 20 etapas (anti-sarro, anti-cloro), cromado, con el filtro integrado detrás del cabezal",
+   "titulo_ml": "Cabezal De Ducha Numa V2 Con Filtro 20 Etapas Sarro Arsénico Cromado Pulido",
+   "precio_ml": 94990,
+   "ofertas": {
+    "668642405429": {
+     "veredicto": "otro",
+     "que_es": "Estabilizador de disco de vinilo (peso para tocadiscos)",
+     "variante": null
+    },
+    "712929185443": {
+     "veredicto": "otro",
+     "que_es": "Cable y conectores magnéticos de carga para celular",
+     "variante": null
+    },
+    "940661597829": {
+     "veredicto": "mismo",
+     "que_es": "Cabezal de ducha presurizado con filtro de 25 capas, cromado, filtro cilíndrico integrado",
+     "variante": 0
+    },
+    "1015319592456": {
+     "veredicto": "otro",
+     "que_es": "Adaptador y cable magnético de carga",
+     "variante": null
+    },
+    "1069834534383": {
+     "veredicto": "otro",
+     "que_es": "Pie regulable de acero inoxidable para muebles",
+     "variante": null
+    },
+    "1044565428232": {
+     "veredicto": "variante",
+     "que_es": "Sets de ducha (cabezales, tubos, soportes, kits con filtro), foto de un cabezal con filtro integrado",
+     "variante": null
+    },
+    "1086385298946": {
+     "veredicto": "otro",
+     "que_es": "Tirador de cristal para cajones y muebles",
+     "variante": null
+    },
+    "931285217880": {
+     "veredicto": "variante",
+     "que_es": "Sets de ducha (cabezales, soportes, kits con filtro), foto de un cabezal con filtro integrado",
+     "variante": null
+    },
+    "856384446441": {
+     "veredicto": "variante",
+     "que_es": "Cabezal de ducha presurizado con filtro de 15 capas, cromado, con filtro integrado",
+     "variante": null
+    },
+    "626450845149": {
+     "veredicto": "otro",
+     "que_es": "Estabilizador de disco de vinilo para tocadiscos",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_757036-MLA74664461638_022024-F.jpg": {
+   "busqueda": "cabezal ducha con filtro manguera acero",
+   "producto": "Filtro purificador de ducha cromado de 6 etapas con conectores de 1/2, con cartucho filtrante",
+   "titulo_ml": "Filtro Purificador De Ducha Cromado 6 Etapas Conectores 1/2",
+   "precio_ml": 39900,
+   "ofertas": {
+    "681587481207": {
+     "veredicto": "otro",
+     "que_es": "válvula de flotador de acero inoxidable para tanque de agua",
+     "variante": null
+    },
+    "684628674365": {
+     "veredicto": "otro",
+     "que_es": "válvula de flotador de acero inoxidable para tanque de agua",
+     "variante": null
+    },
+    "990917860424": {
+     "veredicto": "otro",
+     "que_es": "válvula de flotador de acero inoxidable para tanque de agua",
+     "variante": null
+    },
+    "970278490446": {
+     "veredicto": "otro",
+     "que_es": "válvula de flotador de acero inoxidable para tanque de agua",
+     "variante": null
+    },
+    "574369464101": {
+     "veredicto": "otro",
+     "que_es": "válvula de flotador de plástico para tanque de agua",
+     "variante": null
+    },
+    "42861707839": {
+     "veredicto": "variante",
+     "que_es": "filtro de ducha cromado para eliminar cloro, sin variantes listadas, etapas no indicadas",
+     "variante": null
+    },
+    "675069226751": {
+     "veredicto": "variante",
+     "que_es": "filtro de ducha cromado con cartucho, variantes de 10 a 20 etapas, sin opción de 6 etapas",
+     "variante": null
+    },
+    "1040635088569": {
+     "veredicto": "otro",
+     "que_es": "válvula de flotador de acero inoxidable para tanque de agua",
+     "variante": null
+    },
+    "696650087873": {
+     "veredicto": "otro",
+     "que_es": "afeitadora eléctrica portátil",
+     "variante": null
+    },
+    "1084998765850": {
+     "veredicto": "otro",
+     "que_es": "válvula de flotador de acero inoxidable para tanque de agua",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_851581-MLA103224524224_012026-F.jpg": {
+   "busqueda": "adaptador rosca mancuernas convertidor discos",
+   "producto": "Par de barras roscadas para mancuernas (con tuercas/seguros en estrella) y adaptador conversor para discos; prestación principal: barra de mancuerna para colocar discos",
+   "titulo_ml": "Mancuernas + Adaptador Conversor Barra Para Discos Gimnasio",
+   "precio_ml": 14850,
+   "ofertas": {
+    "888535549065": {
+     "veredicto": "otro",
+     "que_es": "tubo de goma interno de desagüe para lavarropas",
+     "variante": null
+    },
+    "847187608260": {
+     "veredicto": "otro",
+     "que_es": "puños de goma para manubrio de bicicleta",
+     "variante": null
+    },
+    "1055665370006": {
+     "veredicto": "otro",
+     "que_es": "fundas de goma guardapolvo de horquilla de moto con abrazaderas",
+     "variante": null
+    },
+    "1000926756502": {
+     "veredicto": "otro",
+     "que_es": "fundas guardapolvo de amortiguador delantero de moto CG125",
+     "variante": null
+    },
+    "755365145840": {
+     "veredicto": "otro",
+     "que_es": "fundas guardapolvo de amortiguador de moto GS125",
+     "variante": null
+    },
+    "888122574469": {
+     "veredicto": "otro",
+     "que_es": "tubo de goma interno para lavarropas",
+     "variante": null
+    },
+    "1041478823835": {
+     "veredicto": "otro",
+     "que_es": "fundas guardapolvo de horquilla de moto",
+     "variante": null
+    },
+    "1036395887715": {
+     "veredicto": "otro",
+     "que_es": "fundas largas guardapolvo de horquilla de moto",
+     "variante": null
+    },
+    "595443158012": {
+     "veredicto": "otro",
+     "que_es": "fundas guardapolvo de amortiguador de moto GS125",
+     "variante": null
+    },
+    "1067280876070": {
+     "veredicto": "otro",
+     "que_es": "fundas guardapolvo de amortiguador de moto",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_811896-MLA96517706247_102025-F.jpg": {
+   "busqueda": "adaptador rosca mancuernas convertidor discos",
+   "producto": "Par de barras roscadas para mancuernas (2 barras negras con tuercas estrella) para discos de agujero estándar; se venden en pareja, sin discos, largo aprox. 35-45 cm",
+   "titulo_ml": "Mancuernas + Adaptador Conversor Barra Para Discos-",
+   "precio_ml": 17747,
+   "ofertas": {
+    "632849031670": {
+     "veredicto": "variante",
+     "que_es": "Barras de mancuerna sueltas (se piden por unidad) y tuercas, repuestos de varios largos",
+     "variante": null
+    },
+    "979314205138": {
+     "veredicto": "mismo",
+     "que_es": "Barras de mancuerna, en pares (x2) o sueltas, cromadas y de plástico, varios largos",
+     "variante": 9
+    },
+    "694127135194": {
+     "veredicto": "mismo",
+     "que_es": "Par de barras de mancuerna de plástico negro con tuercas, varios largos",
+     "variante": 0
+    },
+    "587863830032": {
+     "veredicto": "otro",
+     "que_es": "Ejes y palancas de liberación rápida para bicicleta",
+     "variante": null
+    },
+    "709069918128": {
+     "veredicto": "otro",
+     "que_es": "Ejes de bicicleta y accesorios (rodamientos, grasa)",
+     "variante": null
+    },
+    "1056385016048": {
+     "veredicto": "otro",
+     "que_es": "Ejes y palancas de liberación rápida para bicicleta",
+     "variante": null
+    },
+    "963536093875": {
+     "veredicto": "otro",
+     "que_es": "Ejes de bicicleta y accesorios (rodamientos, grasa)",
+     "variante": null
+    },
+    "719124871763": {
+     "veredicto": "otro",
+     "que_es": "Eje hueco y palanca de liberación rápida para bicicleta",
+     "variante": null
+    },
+    "677105998927": {
+     "veredicto": "otro",
+     "que_es": "Varilla roscada de encofrado para construcción",
+     "variante": null
+    },
+    "825151004166": {
+     "veredicto": "variante",
+     "que_es": "Barra maciza de mancuerna vendida por unidad, cromada o con mango engomado",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_769607-MLA105481741541_012026-F.jpg": {
+   "busqueda": "polvo suelto traslucido matificante spf",
+   "producto": "Polvo suelto translúcido fijador de maquillaje (loose powder) en pote con tapa negra, una unidad",
+   "titulo_ml": "Polvo Volatil Traslucido Fijador Matte Tei Loose Powder",
+   "precio_ml": 9500,
+   "ofertas": {
+    "1043017311474": {
+     "veredicto": "variante",
+     "que_es": "Set de maquillaje de 4 piezas Hanru (base, primer, corrector, polvo suelto)",
+     "variante": null
+    },
+    "640687361092": {
+     "veredicto": "variante",
+     "que_es": "Set de 4 piezas Hanru con base líquida, primer y polvo suelto",
+     "variante": null
+    },
+    "641459523169": {
+     "veredicto": "variante",
+     "que_es": "Set de 4 piezas Hanru con primer y polvo suelto",
+     "variante": null
+    },
+    "596608233180": {
+     "veredicto": "mismo",
+     "que_es": "Polvo suelto fijador 15g en pote con tapa negra, marca Xingxiangmei",
+     "variante": 0
+    },
+    "1029209219420": {
+     "veredicto": "mismo",
+     "que_es": "Polvo suelto fijador M2A para hombre con borla, también BB crema en las variantes",
+     "variante": 1
+    },
+    "990265433644": {
+     "veredicto": "variante",
+     "que_es": "Set de maquillaje de 4 piezas Hanru con polvo suelto",
+     "variante": null
+    },
+    "558040046487": {
+     "veredicto": "mismo",
+     "que_es": "Oferta mixta de polvos sueltos, polvos compactos y crema base de varias marcas",
+     "variante": 10
+    },
+    "912756327730": {
+     "veredicto": "otro",
+     "que_es": "Polvo compacto horneado BOB",
+     "variante": null
+    },
+    "1052487139918": {
+     "veredicto": "variante",
+     "que_es": "Set de maquillaje de 4 piezas Hanru con polvo suelto",
+     "variante": null
+    },
+    "1086363235189": {
+     "veredicto": "variante",
+     "que_es": "Polvo suelto/compacto KATO en varios formatos, con pinceles y blush en algunas variantes",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_724552-MLA79447960158_102024-F.jpg": {
+   "busqueda": "polvo suelto traslucido matificante spf",
+   "producto": "Polvo traslúcido suelto (loose powder) de maquillaje Tei Feels, en frasco con tamiz, tapa y esponjita/puff; es un cosmético de fijación matificante",
+   "titulo_ml": "Polvo Traslucido Finalizador Tei",
+   "precio_ml": 6956,
+   "ofertas": {
+    "1028641005771": {
+     "veredicto": "otro",
+     "que_es": "huevos masturbadores masculinos (producto sexual)",
+     "variante": null
+    },
+    "733419994621": {
+     "veredicto": "otro",
+     "que_es": "jabonera de pared para baño",
+     "variante": null
+    },
+    "581185713547": {
+     "veredicto": "otro",
+     "que_es": "caja de congelación celular con enfriamiento programado para laboratorio",
+     "variante": null
+    },
+    "875435622570": {
+     "veredicto": "otro",
+     "que_es": "toalla de baño desechable comprimida y otros artículos de viaje desechables",
+     "variante": null
+    },
+    "1051744032955": {
+     "veredicto": "otro",
+     "que_es": "papel desechable para mezclar base de maquillaje, con espátula",
+     "variante": null
+    },
+    "1036280669327": {
+     "veredicto": "otro",
+     "que_es": "almohadillas de silicona antideslizantes con adhesivo 3M",
+     "variante": null
+    },
+    "841060148672": {
+     "veredicto": "otro",
+     "que_es": "polvo dental blanqueador con probióticos en pote",
+     "variante": null
+    },
+    "676869515923": {
+     "veredicto": "otro",
+     "que_es": "pote vacío para polvo suelto con tamiz, envase cosmético de 10g (sin producto)",
+     "variante": null
+    },
+    "640326711558": {
+     "veredicto": "otro",
+     "que_es": "tapas y cubiertas de plástico para cajas eléctricas y tubos",
+     "variante": null
+    },
+    "661752276242": {
+     "veredicto": "otro",
+     "que_es": "filtros de algodón para respirador 3M contra polvo",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_914912-MLA88800806900_082025-F.jpg": {
+   "busqueda": "linterna led recargable magnetica flexible",
+   "producto": "Linterna de trabajo LED COB recargable, barra larga rígida (no plegable) con base magnética giratoria, unidad única",
+   "titulo_ml": "Linterna Led Recargable Portatil Iman Giratoria Inspeccion",
+   "precio_ml": 25123,
+   "ofertas": {
+    "746581709506": {
+     "veredicto": "mismo",
+     "que_es": "Luz de trabajo COB barra larga USB con imán, regulable",
+     "variante": 0
+    },
+    "952818341196": {
+     "veredicto": "mismo",
+     "que_es": "Luz de trabajo COB barra larga con imán, varios modelos (821, W51, W52, packs)",
+     "variante": 2
+    },
+    "570069832945": {
+     "veredicto": "mismo",
+     "que_es": "Luz de trabajo COB barra larga con imán USB, S580",
+     "variante": 0
+    },
+    "888915057084": {
+     "veredicto": "variante",
+     "que_es": "Luz de trabajo COB plegable con imán (W51/W52)",
+     "variante": null
+    },
+    "871406976226": {
+     "veredicto": "otro",
+     "que_es": "Barra larga con luz ultravioleta, misma forma",
+     "variante": null
+    },
+    "691117392853": {
+     "veredicto": "mismo",
+     "que_es": "Luz de trabajo COB barra larga con imán, modelo 821 y plegables",
+     "variante": 3
+    },
+    "1045602400591": {
+     "veredicto": "mismo",
+     "que_es": "Luz de trabajo COB con imán, muchos modelos (JW821 de barra larga, otros plegables)",
+     "variante": 20
+    },
+    "565902244225": {
+     "veredicto": "mismo",
+     "que_es": "Luz de trabajo COB recargable, barra larga (distintas baterías) y plegables",
+     "variante": 8
+    },
+    "853809265141": {
+     "veredicto": "mismo",
+     "que_es": "Luz de trabajo COB barra larga con imán, modelo 821 y otros",
+     "variante": 0
+    },
+    "947068726925": {
+     "veredicto": "mismo",
+     "que_es": "Luz de trabajo COB con imán, modelos varios (JW821 barra larga)",
+     "variante": 36
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_803702-MLA99988693421_112025-F.jpg": {
+   "busqueda": "linterna led recargable magnetica flexible",
+   "producto": "Linterna frontal de silicona con banda COB, recargable por USB, una sola unidad, luz blanca, con sensor de gesto (la foto muestra una tira amarilla de luz y un LED frontal)",
+   "titulo_ml": "Linterna A Led Manos Libres Flexible Autonoma Bateria Tbcin Linterna Negro Luz Blanco frío",
+   "precio_ml": 22380,
+   "ofertas": {
+    "969288851817": {
+     "veredicto": "mismo",
+     "que_es": "Linterna frontal COB de silicona, recargable por USB, con sensor de gesto; la variante de una tira de luz blanca es la que coincide",
+     "variante": 0
+    },
+    "1077679806344": {
+     "veredicto": "mismo",
+     "que_es": "Linterna frontal COB de silicona con sensor de gesto, recargable por USB; la variante de una tira de luz blanca con sensor es la que coincide",
+     "variante": 3
+    },
+    "1072402513632": {
+     "veredicto": "variante",
+     "que_es": "Linterna frontal COB de silicona con sensor de gesto, batería de 1200 mAh; la foto muestra un set de 2 unidades con cables y ganchos",
+     "variante": null
+    },
+    "891247301196": {
+     "veredicto": "mismo",
+     "que_es": "Linterna frontal recargable con sensor de gesto; la foto muestra un set de 2 con accesorios y las variantes son muy diversas (con bolsa, con ganchos, en pack de 2)",
+     "variante": 10
+    },
+    "1084930136531": {
+     "veredicto": "mismo",
+     "que_es": "Linterna frontal COB de silicona con sensor de gesto, recargable por USB; la variante de una tira de luz blanca con sensor es la que coincide",
+     "variante": 3
+    },
+    "1039877827565": {
+     "veredicto": "mismo",
+     "que_es": "Linterna frontal COB con sensor de gesto, batería de 1200 mAh; la variante de una tira de luz blanca con sensor es la que coincide",
+     "variante": 2
+    },
+    "1040873168923": {
+     "veredicto": "mismo",
+     "que_es": "Linterna frontal COB con sensor, modelo 689; la variante de luz blanca 689-1 (una tira) es la que coincide",
+     "variante": 1
+    },
+    "1044456428450": {
+     "veredicto": "mismo",
+     "que_es": "Linterna frontal COB con sensor de gesto, recargable por USB; la variante W689-1 con sensor y una tira de luz blanca es la que coincide",
+     "variante": 2
+    },
+    "989846763806": {
+     "veredicto": "mismo",
+     "que_es": "Linterna frontal COB con sensor de gesto, recargable; la variante de una tira de luz blanca con sensor es la que coincide",
+     "variante": 4
+    },
+    "852845000024": {
+     "veredicto": "variante",
+     "que_es": "Oferta con muchos modelos de linterna frontal distintos (láser de 30 W, varios modelos y baterías); la foto muestra una linterna COB con sensor, pero la lista mezcla productos diferentes",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_917029-MLA78275555285_082024-F.jpg": {
+   "busqueda": "kit tuercas remachables tornillos cubre carter",
+   "producto": "Tornillo de repuesto con cabeza/perno cónico, arandela grande y tuerca, para el chapón cubre cárter (perno con pin y arandela de unos 30 mm, rosca corta), vendido como unidad",
+   "titulo_ml": "Tornillo De Repuesto Chapon Cubre Carter + Arandela Y Tuerca",
+   "precio_ml": 3174,
+   "ofertas": {
+    "677979546151": {
+     "veredicto": "otro",
+     "que_es": "Caballete de mesa de madera para pintura (el tornillo de la foto es solo un detalle)",
+     "variante": null
+    },
+    "942930945050": {
+     "veredicto": "otro",
+     "que_es": "Remaches/tornillos de libro de cuentas de latón para cuero y bolsos",
+     "variante": null
+    },
+    "936853825964": {
+     "veredicto": "variante",
+     "que_es": "Tornillo con arandela para base de ventilador industrial (M10/M12)",
+     "variante": null
+    },
+    "914543489128": {
+     "veredicto": "variante",
+     "que_es": "Tornillo con arandela para base de ventilador industrial (M10/M12), por sets",
+     "variante": null
+    },
+    "1049323429526": {
+     "veredicto": "mismo",
+     "que_es": "Perno de pilar de cerradura de puerta con pin, arandela y tuerca (VW Santana/Jetta)",
+     "variante": null
+    },
+    "914535709906": {
+     "veredicto": "variante",
+     "que_es": "Tornillo con arandela para base de ventilador industrial (M10/M12)",
+     "variante": null
+    },
+    "993767116625": {
+     "veredicto": "otro",
+     "que_es": "Regulador de presión de combustible Mercedes",
+     "variante": null
+    },
+    "998948884898": {
+     "veredicto": "otro",
+     "que_es": "Remaches dobles de hierro para bolsos y cinturones",
+     "variante": null
+    },
+    "1007895500433": {
+     "veredicto": "otro",
+     "que_es": "Tornillos y clips en U M6 para cubierta de motor/chasis de auto",
+     "variante": null
+    },
+    "1027746405219": {
+     "veredicto": "mismo",
+     "que_es": "Perno de pilar de cerradura de puerta con pin, arandela y tuerca (VW Santana/Jetta)",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_742809-MLA72686565652_112023-F.jpg": {
+   "busqueda": "kit tuercas remachables tornillos cubre carter",
+   "producto": "Kit de 2 soportes metálicos negros en forma de Z/S con bulonería (tornillos y tuercas) para fijar el cubre cárter (chapón) de VW Gol Trend/Fox",
+   "titulo_ml": "Kit Buloneria Y Soportes Chapon Cubre Carter Gol Trend/fox",
+   "precio_ml": 44000,
+   "ofertas": {
+    "1053659421268": {
+     "veredicto": "otro",
+     "que_es": "Tirador de aluminio para puerta corrediza",
+     "variante": null
+    },
+    "1050648926655": {
+     "veredicto": "otro",
+     "que_es": "Tirador de aluminio para puerta corrediza o mueble",
+     "variante": null
+    },
+    "691115335225": {
+     "veredicto": "otro",
+     "que_es": "Tirador de aluminio para puerta de granero",
+     "variante": null
+    },
+    "837700682513": {
+     "veredicto": "otro",
+     "que_es": "Gancho en V para cadena de lluvia en canalón",
+     "variante": null
+    },
+    "600221841641": {
+     "veredicto": "otro",
+     "que_es": "Puente de conexión con cierres rápidos para fijar luces de escenario, con tuercas doradas",
+     "variante": null
+    },
+    "720212963383": {
+     "veredicto": "otro",
+     "que_es": "Soporte en U de acero para travesaño de cama, herraje de mueble",
+     "variante": null
+    },
+    "1002401862380": {
+     "veredicto": "otro",
+     "que_es": "Escuadra triangular de acero para estantes",
+     "variante": null
+    },
+    "1077188918374": {
+     "veredicto": "otro",
+     "que_es": "Soporte en U de acero para colgar parlantes o gabinete en la pared",
+     "variante": null
+    },
+    "1060015304607": {
+     "veredicto": "otro",
+     "que_es": "Tirador de aluminio para puerta corrediza o ropero",
+     "variante": null
+    },
+    "1030303909592": {
+     "veredicto": "otro",
+     "que_es": "Tirador de aluminio para puerta corrediza o cajón",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_807680-MLA89007287994_082025-F.jpg": {
+   "busqueda": "cubiertos silicona bebe cuchara tenedor",
+   "producto": "Set de cuchara y tenedor de silicona flexible para bebé (2 piezas, uno de cada)",
+   "titulo_ml": "Set Cuchara Tenedor De Silicona Flexible Bebe Alimentación",
+   "precio_ml": 9490,
+   "ofertas": {
+    "1057156635681": {
+     "veredicto": "mismo",
+     "que_es": "Set de platos, baberos y cubiertos de silicona; incluye la opción tenedor+cuchara",
+     "variante": 7
+    },
+    "668629518248": {
+     "veredicto": "variante",
+     "que_es": "Cuchara o tenedor sueltos de silicona o mango de madera, se venden por separado",
+     "variante": null
+    },
+    "726401744311": {
+     "veredicto": "mismo",
+     "que_es": "Tazón caracol y tenedor+cuchara de silicona; incluye el set de mango largo",
+     "variante": 1
+    },
+    "965270286913": {
+     "veredicto": "mismo",
+     "que_es": "Set de cuchara y tenedor de silicona de mango largo",
+     "variante": 5
+    },
+    "977895620234": {
+     "veredicto": "mismo",
+     "que_es": "Set de vajilla infantil; incluye cuchara y tenedor sueltos (sin plato)",
+     "variante": null
+    },
+    "1044388267666": {
+     "veredicto": "mismo",
+     "que_es": "Platos, baberos, vasos, pajitas y cubiertos; incluye tenedor y cuchara de silicona largo",
+     "variante": 31
+    },
+    "719053233057": {
+     "veredicto": "mismo",
+     "que_es": "Set de cuchara y tenedor de silicona para bebé",
+     "variante": 4
+    },
+    "940776733119": {
+     "veredicto": "mismo",
+     "que_es": "Cuchara y tenedor de silicona; se venden sueltos o en set",
+     "variante": 28
+    },
+    "1062259842301": {
+     "veredicto": "mismo",
+     "que_es": "Plato de silicona con divisiones; incluye el set tenedor+cuchara",
+     "variante": 4
+    },
+    "957498103844": {
+     "veredicto": "mismo",
+     "que_es": "Cuchara y tenedor de silicona, solos o con plato y babero",
+     "variante": 11
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_954582-MLA117445872914_102026-F.jpg": {
+   "busqueda": "cubiertos silicona bebe cuchara tenedor",
+   "producto": "Set de alimentación para bebé de silicona de 6 piezas (babero, plato hondo, plato playo, mordedor, cuchara y tenedor); la prestación principal es el set completo",
+   "titulo_ml": "Set De Alimentación De Bebé Gadnic 100 Por Ciento Silicona De Calidad Alimentaria Incluye Plato Hondo Playo Babero Mordedor Cuchara Y Tenedor Apto Frío Y Calor Rango De -30 A 220 Grados Celsius",
+   "precio_ml": 18667,
+   "ofertas": {
+    "950306559006": {
+     "veredicto": "otro",
+     "que_es": "Babero de silicona grande para adultos o personas mayores, pieza suelta",
+     "variante": null
+    },
+    "958512827788": {
+     "veredicto": "variante",
+     "que_es": "Babero de silicona para bebé, pieza suelta",
+     "variante": null
+    },
+    "859291902517": {
+     "veredicto": "otro",
+     "que_es": "Babero de silicona para adultos o personas mayores, pieza suelta",
+     "variante": null
+    },
+    "619353116781": {
+     "veredicto": "variante",
+     "que_es": "Babero de silicona para bebé con estampados, pieza suelta",
+     "variante": null
+    },
+    "1016160022802": {
+     "veredicto": "variante",
+     "que_es": "Babero de silicona para niños con bolsillo, pieza suelta",
+     "variante": null
+    },
+    "905795249270": {
+     "veredicto": "otro",
+     "que_es": "Babero de silicona para adultos o personas mayores, tallas media y grande",
+     "variante": null
+    },
+    "993120190321": {
+     "veredicto": "otro",
+     "que_es": "Babero de silicona para adultos o personas mayores, pieza suelta",
+     "variante": null
+    },
+    "1014091284045": {
+     "veredicto": "variante",
+     "que_es": "Babero de silicona para niños con bolsillo, pieza suelta",
+     "variante": null
+    },
+    "1061660516003": {
+     "veredicto": "variante",
+     "que_es": "Babero de silicona para bebé, pieza suelta o pack de 2, con caja de almacenamiento",
+     "variante": null
+    },
+    "666266031936": {
+     "veredicto": "variante",
+     "que_es": "Babero de silicona para bebé, pieza suelta, o caja de almacenamiento",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_868906-MLA82337556887_022025-F.jpg": {
+   "busqueda": "sensor movimiento solar sirena exterior",
+   "producto": "Sensor de movimiento infrarrojo (PIR) solar con sirena y luz, inalámbrico, con WiFi Tuya y 433MHz, carcasa blanca con base roja",
+   "titulo_ml": "Sensor de Movimiento Inalámbrico Tuya Solar Wifi y 433MHz Alarma Blanco",
+   "precio_ml": 59140,
+   "ofertas": {
+    "981567054743": {
+     "veredicto": "mismo",
+     "que_es": "Alarma solar con sensor infrarrojo y voz, misma carcasa; la variante CT80WH es la versión Tuya WiFi",
+     "variante": 8
+    },
+    "732295745409": {
+     "veredicto": "variante",
+     "que_es": "Kit de alarma inteligente WiFi/4G Tuya con accesorios; la foto muestra el sensor solar pero se vende como sistema/central",
+     "variante": null
+    },
+    "1054682923872": {
+     "veredicto": "mismo",
+     "que_es": "Alarma solar con sensor infrarrojo y voz, misma carcasa; la variante CT80WH es la versión Tuya WiFi",
+     "variante": 8
+    },
+    "634327373461": {
+     "veredicto": "mismo",
+     "que_es": "Alarma solar con sensor infrarrojo, voz y control remoto; la variante CT80WH es la versión WiFi en línea",
+     "variante": 7
+    },
+    "1049936275310": {
+     "veredicto": "mismo",
+     "que_es": "Alarma solar con sensor infrarrojo y voz, misma carcasa; la variante CT80WH es la versión Tuya WiFi",
+     "variante": 5
+    },
+    "982216693934": {
+     "veredicto": "mismo",
+     "que_es": "Alarma solar con sensor infrarrojo y voz, misma carcasa; la variante CT80WH es la versión Tuya WiFi",
+     "variante": 8
+    },
+    "583216650044": {
+     "veredicto": "otro",
+     "que_es": "Luz de alarma solar con sensor, de otra forma (carcasa naranja), sin WiFi Tuya",
+     "variante": null
+    },
+    "820888306014": {
+     "veredicto": "otro",
+     "que_es": "Repelente ultrasónico de animales, producto distinto",
+     "variante": null
+    },
+    "732342265439": {
+     "veredicto": "variante",
+     "que_es": "Kit de alarma inteligente WiFi/GSM Tuya con accesorios; la foto muestra el sensor solar pero se vende como sistema/central",
+     "variante": null
+    },
+    "1056445121045": {
+     "veredicto": "variante",
+     "que_es": "Alarma solar con sensor infrarrojo y voz, misma carcasa; la variante CT80WR es la versión WiFi con control remoto y enchufe DC",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_927320-MLA122300583347_112026-F.jpg": {
+   "busqueda": "sensor movimiento solar sirena exterior",
+   "producto": "Alarma solar exterior con sensor de movimiento infrarrojo, sirena/luz roja, WiFi y control remoto incluido",
+   "titulo_ml": "Alarma Inalambrica Solar Exterior Wifi Sensor De Movimiento",
+   "precio_ml": 82460,
+   "ofertas": {
+    "831988232348": {
+     "veredicto": "mismo",
+     "que_es": "Alarma solar con sensor infrarrojo y sirena (serie CT80), varias versiones; hay una WiFi con control remoto",
+     "variante": 11
+    },
+    "1053261743263": {
+     "veredicto": "mismo",
+     "que_es": "Alarma solar de voz con sensor (serie CT80), varias versiones; hay una WiFi con control remoto",
+     "variante": 8
+    },
+    "966575800817": {
+     "veredicto": "variante",
+     "que_es": "Alarma solar infrarroja con control remoto, versión independiente, sin WiFi indicado",
+     "variante": null
+    },
+    "976849159661": {
+     "veredicto": "mismo",
+     "que_es": "Alarma solar con sensor y sirena (serie CT80), varias versiones; hay una WiFi con control remoto",
+     "variante": 7
+    },
+    "598146998936": {
+     "veredicto": "variante",
+     "que_es": "Alarma solar exterior CT80, versiones con y sin control; la versión WiFi no aparece",
+     "variante": null
+    },
+    "1076484667094": {
+     "veredicto": "otro",
+     "que_es": "Ahuyentador solar de animales con luz de alarma, otra serie (N911), sin versión WiFi claramente igual",
+     "variante": null
+    },
+    "1079108587279": {
+     "veredicto": "mismo",
+     "que_es": "Alarma solar infrarroja con control remoto; hay una versión WiFi Tuya con control infrarrojo",
+     "variante": 2
+    },
+    "976879186656": {
+     "veredicto": "mismo",
+     "que_es": "Alarma solar con sensor y sirena (serie CT80), varias versiones; hay una WiFi con control remoto",
+     "variante": 8
+    },
+    "991891085191": {
+     "veredicto": "variante",
+     "que_es": "Alarma solar con sensor de movimiento, versión de voz o independiente, sin WiFi indicado",
+     "variante": null
+    },
+    "897642073588": {
+     "veredicto": "variante",
+     "que_es": "Alarma solar infrarroja con control remoto, antimascotas, sin WiFi indicado",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_642190-MLA50713071615_072022-F.jpg": {
+   "busqueda": "estacionamiento juguete autos metal escala grande",
+   "producto": "Garaje de juguete Cars de 4 niveles con rampa en espiral, pista con señales y 3 autos de juguete; manual, sin motor",
+   "titulo_ml": "Cars Parking Garage Estacionamiento 4 Niveles 3 Autos Ditoys",
+   "precio_ml": 45149,
+   "ofertas": {
+    "1087197418245": {
+     "veredicto": "variante",
+     "que_es": "Set de construcción con grúa y estacionamiento de muchos niveles, 124 piezas, tema obras",
+     "variante": null
+    },
+    "693913195241": {
+     "veredicto": "variante",
+     "que_es": "Estacionamiento de pista con ascensor de cuatro niveles y rampa, set de 106 piezas con variantes de 64 a 170 piezas",
+     "variante": null
+    },
+    "593951109351": {
+     "veredicto": "variante",
+     "que_es": "Estacionamiento eléctrico con ascensor automático de 3 a 9 pisos, a batería o recargable",
+     "variante": null
+    },
+    "989010371173": {
+     "veredicto": "variante",
+     "que_es": "Edificio de estacionamiento de 3 a 9 pisos con autos de aleación, caja de color",
+     "variante": null
+    },
+    "864444518106": {
+     "veredicto": "variante",
+     "que_es": "Estacionamiento de pista con dinosaurios o carros, 48 a 178 piezas, de 2 a 3 niveles",
+     "variante": null
+    },
+    "849379110781": {
+     "veredicto": "variante",
+     "que_es": "Estacionamiento con pista y autos, de 2 a 4 pisos, con opciones de 3 a 12 autos",
+     "variante": null
+    },
+    "774517141990": {
+     "veredicto": "variante",
+     "que_es": "Estacionamiento de varios pisos con elevador manual, autos y avión, caja de comercio electrónico",
+     "variante": null
+    },
+    "1024820901722": {
+     "veredicto": "variante",
+     "que_es": "Estacionamiento de pista con grúa y vehículos de obra, tema construcción",
+     "variante": null
+    },
+    "1006967249097": {
+     "veredicto": "variante",
+     "que_es": "Estacionamientos de juguete de policía o construcción, de 2 a 4 pisos, en caja de regalo o maletín",
+     "variante": null
+    },
+    "832829847693": {
+     "veredicto": "otro",
+     "que_es": "Estacionamiento en forma de neumático con pista y autos",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_678390-MLA99387760072_112025-F.jpg": {
+   "busqueda": "estacionamiento juguete autos metal escala grande",
+   "producto": "Hot Wheels City: set de juguete de estacionamiento vertical de varios pisos con rampa y autos Hot Wheels, versión manual (sin motor), con 1 auto incluido",
+   "titulo_ml": "Hot Wheels City Estacionamiento De Vehículos Con Auto HDR28",
+   "precio_ml": 46490,
+   "ofertas": {
+    "868885297764": {
+     "veredicto": "variante",
+     "que_es": "Sets de pistas con autos de 1688: estacionamiento de 3 a 6 pisos, autopista, dinosaurios y otras pistas, con 4 a 16 autos",
+     "variante": null
+    },
+    "858766576654": {
+     "veredicto": "variante",
+     "que_es": "Estacionamiento de pistas con ascensor, de la marca genérica, con autos aleatorios; la foto muestra una torre de pisos con autos y mapa",
+     "variante": null
+    },
+    "846410675596": {
+     "veredicto": "variante",
+     "que_es": "Estacionamiento con ascensor y catapulta, de la marca Yume; la foto muestra un set grande con 8 autos",
+     "variante": null
+    },
+    "1008148596451": {
+     "veredicto": "otro",
+     "que_es": "Cochera pequeña azul que se pliega, con 2 autos y una rampa; es un lanzador más que un edificio de pisos",
+     "variante": null
+    },
+    "1095995366479": {
+     "veredicto": "variante",
+     "que_es": "Estacionamiento con ascensor de Yume en varias versiones (de 2 a 4 pisos, de ciudad, con 2 a 8 autos)",
+     "variante": null
+    },
+    "1035997567004": {
+     "veredicto": "variante",
+     "que_es": "Estacionamiento con pista de policía y ascensor eléctrico, set grande y caro",
+     "variante": null
+    },
+    "942392759992": {
+     "veredicto": "variante",
+     "que_es": "Estacionamiento de 6 pisos eléctrico, con 12 a 30 autos, pista de carreras y gasolinera",
+     "variante": null
+    },
+    "862485579501": {
+     "veredicto": "variante",
+     "que_es": "Surtido de juguetes de pistas y lanzadores con autos, de varios modelos y pisos",
+     "variante": null
+    },
+    "990036610200": {
+     "veredicto": "variante",
+     "que_es": "Estacionamiento con ascensor de Yume en varias versiones; la foto muestra una caja con 8 autos de aleación",
+     "variante": null
+    },
+    "997578687820": {
+     "veredicto": "variante",
+     "que_es": "Estacionamientos de pistas de 3 a 4 pisos con 2 a 14 autos de aleación, de la serie de ciudad",
+     "variante": null
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_781239-MLA111109331517_052026-F.jpg": {
+   "busqueda": "maquina duplicadora de llaves 180w",
+   "producto": "Duplicadora de llaves eléctrica horizontal (máquina de copiar llaves planas/Yale y de auto) con lámpara flexible, motor y dos mordazas",
+   "titulo_ml": "Duplicadora Copiadora De Llaves Yale Autos Cruz Automatica",
+   "precio_ml": 322999,
+   "ofertas": {
+    "850769124687": {
+     "veredicto": "mismo",
+     "que_es": "Duplicadora de llaves eléctrica horizontal modelo 292 con lámpara; variantes solo por enchufe y voltaje",
+     "variante": 0
+    },
+    "39031729128": {
+     "veredicto": "variante",
+     "que_es": "Duplicadora de llaves horizontal eléctrica y manual (dos usos) TH-2A, con manivela",
+     "variante": null
+    },
+    "707585478099": {
+     "veredicto": "mismo",
+     "que_es": "Duplicadora de llaves horizontal TH-292 con lámpara flexible, eléctrica, misma máquina de la foto",
+     "variante": 1
+    },
+    "730161631580": {
+     "veredicto": "otro",
+     "que_es": "Prensa hidráulica para pasadores de orugas de excavadora",
+     "variante": null
+    },
+    "912787233256": {
+     "veredicto": "variante",
+     "que_es": "Duplicadora de llaves horizontal RH-2 con lámpara, eléctrica, modelo más simple con manivela",
+     "variante": null
+    },
+    "1088583364494": {
+     "veredicto": "variante",
+     "que_es": "Máquina de corte de metal/ranurado 110V, la foto parece una duplicadora pero el título habla de cortadora",
+     "variante": null
+    },
+    "1056279374600": {
+     "veredicto": "variante",
+     "que_es": "Duplicadora de llaves horizontal RH-2 manual y eléctrica de doble uso",
+     "variante": null
+    },
+    "1046826302522": {
+     "veredicto": "otro",
+     "que_es": "Prensa hidráulica para pasadores de orugas de excavadora",
+     "variante": null
+    },
+    "864488116425": {
+     "veredicto": "otro",
+     "que_es": "Lámpara flexible de trabajo para máquinas (accesorio)",
+     "variante": null
+    },
+    "616621317729": {
+     "veredicto": "mismo",
+     "que_es": "Duplicadora de llaves horizontal automática multifunción, eléctrica, variantes por voltaje",
+     "variante": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_921175-MLA32585625152_102019-F.jpg": {
+   "busqueda": "maquina duplicadora de llaves 180w",
+   "producto": "Duplicadora de llaves vertical (key cutting machine) modelo 368A, eléctrica, de corte multipunto con dos mordazas, 220V",
+   "titulo_ml": "Duplicadora Copiadora Llaves Multipunto Computada Mapa 368a",
+   "precio_ml": 304094,
+   "ofertas": {
+    "554638646518": {
+     "veredicto": "mismo",
+     "que_es": "Duplicadora de llaves vertical 368, misma máquina; solo cambia el voltaje",
+     "variante": 0
+    },
+    "524422559003": {
+     "veredicto": "mismo",
+     "que_es": "Duplicadora de llaves vertical DF368A / MKD368 Defu",
+     "variante": null
+    },
+    "538604537331": {
+     "veredicto": "mismo",
+     "que_es": "Duplicadora de llaves vertical 368A manual/eléctrica, varias versiones de enchufe y accesorios",
+     "variante": 5
+    },
+    "616859482088": {
+     "veredicto": "mismo",
+     "que_es": "Duplicadora de llaves vertical, misma máquina; cambia el voltaje",
+     "variante": 1
+    },
+    "1070661223847": {
+     "veredicto": "mismo",
+     "que_es": "Duplicadora de llaves vertical 368, misma máquina; solo cambia el voltaje",
+     "variante": 0
+    },
+    "1071562465148": {
+     "veredicto": "mismo",
+     "que_es": "Duplicadora de llaves 368A, versión 220V sin batería (la variante listada)",
+     "variante": 0
+    },
+    "1092196717619": {
+     "veredicto": "otro",
+     "que_es": "Repuestos para la duplicadora de llaves (motor, poleas, correas)",
+     "variante": null
+    },
+    "1067250721996": {
+     "veredicto": "mismo",
+     "que_es": "Duplicadora de llaves vertical multifunción, misma máquina; cambia el voltaje",
+     "variante": 1
+    },
+    "1100876063100": {
+     "veredicto": "mismo",
+     "que_es": "Duplicadora de llaves vertical industrial, misma máquina",
+     "variante": 0
+    },
+    "1048008816453": {
+     "veredicto": "mismo",
+     "que_es": "Duplicadora de llaves 368A Jinfa vertical, 220V",
      "variante": null
     }
    }
