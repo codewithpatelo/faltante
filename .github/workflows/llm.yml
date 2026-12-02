@@ -89,6 +89,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # rama huérfana con solo los archivos de la corrida: si main cambió el workflow mientras corría,
           # una rama basada en main aparece "tocando" el workflow y GitHub rechaza el push
-          git stash push --staged -- . && git checkout --orphan "$RAMA" && git rm -rfq --cached . && git stash pop
+          # (con stash fallaba cuando el archivo de salida ya estaba en main: al volver chocaba con el del árbol)
+          git diff --cached --name-only -z > /tmp/salidas
+          git checkout --orphan "$RAMA" && git rm -rfq --cached . && xargs -0 git add -f < /tmp/salidas
           git commit -m "${{ inputs.tarea }} ${{ inputs.particion }} (corrida ${{ github.run_id }})"
           git push origin "$RAMA"
