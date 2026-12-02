@@ -24,8 +24,10 @@ nuevo (lienzo, 1688, chequeos de importador) se iteró solo en dev y nunca corri
 1. Hipótesis (productos que pasan los seis chequeos, reseñas incluidas) cada 100 productos
    propuestos, programa contra baseline. Las reseñas se leen de los 5 primeros líderes de cada
    producto que llega al final, en los dos brazos.
-2. Hipótesis válidas según Patricio, a ciegas y con los dos brazos mezclados: ¿la publicación de
-   Mercado Libre y la oferta de 1688 son el mismo producto, y son lo propuesto? En dev, 1 de 3 lo era.
+2. Hipótesis válidas según Patricio y Darío, cada uno por separado, a ciegas y con los dos brazos
+   mezclados: ¿la publicación de Mercado Libre y la oferta de 1688 son el mismo producto, y son lo
+   propuesto? Vale la que los dos marcan que sí; se informa también el acuerdo entre ellos. En dev,
+   1 de 3 lo era.
 3. Dónde muere cada producto (chequeo y motivo), por brazo.
 4. Costo en USD y tiempo.
 
@@ -36,9 +38,12 @@ nuevo (lienzo, 1688, chequeos de importador) se iteró solo en dev y nunca corri
 así la prueba casi no tiene potencia, y una diferencia chica no será significativa. La demanda del
 problema suma los líderes de todos los productos del grupo; el baseline propone de a un producto,
 así que ese chequeo le es algo más exigente. Los jueces acuerdan con una persona en 9 de 11 y 10 de
-15 casos: por eso la medida 2 es humana.
+15 casos: por eso la medida 2 es humana y se hace al final, con las hipótesis de los dos brazos.
 
 **Enmienda (2/12, antes de ver ningún resultado).** La primera versión del prompt del baseline le
 listaba los seis criterios del programa; Patricio marcó que eso no es un prompt de una sola pasada
 como el que sugirió la cátedra. Se canceló esa corrida sin mirarla y el prompt quedó en input y
 output, sin criterios.
+
+**Enmienda (2/12, antes de ver ningún resultado).** La medida 2 la hacen Patricio y Darío, no
+Patricio solo.
