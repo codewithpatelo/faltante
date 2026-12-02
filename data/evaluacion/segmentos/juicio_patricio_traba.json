@@ -1,0 +1,103 @@
+{
+ "que": "Juicio a ciegas de Patricio (1/12/2026) sobre 12 segmentos de la corrida 46774052168 (dev): 6 que T aceptó (traba del problema) y 6 que descartó (traba de la compra), mezclados (semilla 1201). Pregunta: ¿es un grupo identificable que vive el mismo problema con una traba que un producto podría resolver? Opciones: sí / genérico / traba de compra / incoherente.",
+ "fuente": "rama resultados-46774052168, divergente_escala_dev_api.json (campo grupos)",
+ "casos": [
+  {
+   "orden": 1,
+   "id": "S018",
+   "traba_segun_T": "problema",
+   "personas": 77,
+   "frase": "Personas que limpian el auto y distintas superficies de la casa: paredes, pisos, tapizados, sillones, ventanas, rieles, marcos y rincones; usan los equipos tanto para el auto como para tareas domésticas. | quieren resolver Dejar limpias y profundamente las superficies y rincones que usan a diario, en menos tiempo, sin tener que repasar ni dañar lo que limpian. | hacen Lo intentan con aspiradoras de mano para el auto y rincones, e hidrolavadoras para lavar el auto, paredes, pisos o la pileta; también las usan en sillones, ventanas, rieles y marcos. | sufren Las máquinas son chicas o poco potentes, se llenan rápido, tardan en cargar o tienen manguera corta y les falta movilidad; no llegan a rincones o suciedad pesada y obligan a repasar, mover la máquina o temer dañar la pintura.",
+   "respuesta": "sí"
+  },
+  {
+   "orden": 2,
+   "id": "S034",
+   "traba_segun_T": "compra",
+   "personas": 53,
+   "frase": "Personas que compran artículos decorativos, textiles, pinturas, muebles, accesorios y organizadores eligiendo tonos a partir de fotos, muestrarios o sets surtidos, para combinar colores en su casa o en trabajos manuales. | quieren resolver Que el color que eligen o reciben sea el que esperaban y coincida con lo que vieron, necesitan o imaginaban. | hacen Eligen por foto, muestrario o set surtido; piden un color específico o intentan combinar tonos entre sí. | sufren El color real varía respecto de la foto o muestra: llega otro tono, es más claro u oscuro, no está disponible el que buscan, el surtido no lo incluye o trae colores repetidos.",
+   "respuesta": "sí"
+  },
+  {
+   "orden": 3,
+   "id": "S004",
+   "traba_segun_T": "compra",
+   "personas": 115,
+   "frase": "personas que compran online productos de uso personal y doméstico donde la marca y el rendimiento importan (planchas de pelo, cremas y sueros, hidrolavadoras, masajeadores, almohadas, fundas para almohadones), muchas veces reponiendo algo que ya conocían o comparando contra lo que vieron en las opiniones de otros compradores. | quieren resolver saber antes de pagar —y confirmar al recibir— que el producto es original y va a rendir lo que promete por el precio que pagaron, sin quedar expuestos a una imitación, a un producto vencido o usado, o a algo que no les hace efecto. | hacen comparan publicaciones y opiniones, buscan el modelo o la marca que ya conocen para ir a lo seguro, eligen por relación precio-calidad, preguntan por vencimiento y garantía, y muchas veces compran igual con recaudo, con la idea de devolverlo si no resulta. | sufren no tienen cómo verificar la autenticidad ni el rendimiento antes de comprar, y cuando el producto llega fallado, usado, con envase distinto al que conocían o sin efecto visible, se quedan sin garantía ni respuesta del vendedor y tienen que pelear el cambio o el reembolso.",
+   "respuesta": "sí"
+  },
+  {
+   "orden": 4,
+   "id": "S040",
+   "traba_segun_T": "compra",
+   "personas": 47,
+   "frase": "personas que compran por internet cosas que tienen que encajar con algo que ya tienen o entrar en un espacio acotado: moldes de torta y de muffins (y los pirotines que van adentro) para su horno, discos y barras de mancuerna, tuppers para guardar, el pote de un comedero, el balde de una mopa, cajas y pouches para llevar equipo, cartucheras para la mochila de un chico, candados para un portón o puerta | quieren resolver saber antes de comprar si el producto va a tener la medida justa y va a encajar con lo que ya tienen o con el lugar donde lo van a usar, en vez de enterarse cuando llega | hacen preguntan medidas y compatibilidad en las preguntas del aviso, buscan el número o la capacidad en la descripción, comparan con lo que ya tienen en casa, eligen el tamaño más grande que aparece y a veces compran igual para probar | sufren las publicaciones no dan las medidas exactas ni la compatibilidad (diámetro de cada cavidad, cuántos discos entran, largo del disco, litros del balde, alto interno de la caja), así que reciben algo más chico o más grande de lo que necesitaban, los discos no encajan por milímetros, el molde no entra en el horno o tienen que devolverlo",
+   "respuesta": "sí"
+  },
+  {
+   "orden": 5,
+   "id": "S066",
+   "traba_segun_T": "compra",
+   "personas": 23,
+   "frase": "personas que compran para otro: para un novio, un suegro o el día del padre, para sobrinos, para una homenajeada, o simplemente para alguien a quien quieren dar una sorpresa; eligen online, mirando fotos y precio, y muchas veces con presupuesto acotado | quieren resolver entregar un regalo que llegue bien presentado y que ande bien, sin haber podido verlo ni probarlo antes porque no pueden abrir lo que van a regalar | hacen compran a distancia eligiendo por la foto de la publicación, dejan el producto cerrado hasta el momento de entregarlo, a veces compran varias unidades o eligen lo que parece más vistoso para reducir el riesgo, y confían en que la caja y el contenido estén como se muestran | sufren al no poder abrirlo, se enteran recién en la entrega de que la caja vino dañada, sin envolver o directamente en una bolsita, de que faltan piezas o de que las costuras y terminaciones son flojas; ahí ya es tarde para cambiarlo y quedan expuestos frente a quien recibe el regalo",
+   "respuesta": "sí"
+  },
+  {
+   "orden": 6,
+   "id": "S022",
+   "traba_segun_T": "problema",
+   "personas": 69,
+   "frase": "personas que se cuidan la cara a diario, muchas con piel grasa o mixta, usan hidratante y protección antes del maquillaje y compran rutinas o productos faciales de distintas marcas | quieren resolver mantener la piel hidratada y protegida durante el día sin que se vea o se sienta brillosa, grasosa o pegajosa, y poder reaplicar o maquillarse sin que se arruine el acabado | hacen prueban hidratantes, protectores y rutinas de varias marcas; ajustan la cantidad, esperan a que se absorba, buscan versiones ligeras o matificantes y leen reseñas para elegir | sufren los productos que las hidratan o protegen les dejan residuo graso, brillo, sensación pegajosa, pelotitas o resequedad; al reaplicar o maquillarse empeora, y no logran un acabado limpio sin perder cuidado",
+   "respuesta": "sí"
+  },
+  {
+   "orden": 7,
+   "id": "S017",
+   "traba_segun_T": "problema",
+   "personas": 79,
+   "frase": "Personas que conviven con perros y compran productos para pasearlos, alimentarlos, cortarles las uñas o limpiar lo que dejan; sus perros varían de chicos a grandes, algunos tiran, muerden o no se dejan manipular. | quieren resolver Atender las necesidades cotidianas de su perro según su tamaño, fuerza o comportamiento sin que la solución falle o ponga en riesgo al animal. | hacen Prueban correas extensibles, cortaúñas, comederos automáticos y otros productos para mascotas, buscando el que se adapte a su perro. | sufren Lo que consiguen suele ser de tamaño estándar: les queda chico para perros grandes o demasiado pesado/grande para perros chicos, o no resiste tirones/mordidas; también hay perros que no se dejan usar y terminan sin poder resolverlo.",
+   "respuesta": "sí"
+  },
+  {
+   "orden": 8,
+   "id": "S011",
+   "traba_segun_T": "compra",
+   "personas": 94,
+   "frase": "Personas que ya tienen un equipo en uso —el balde de la mopa, la rejilla del baño, un kit de mancuernas, el soporte del auto, el arnés del perro, la hidrolavadora, la pistola de silicona, la aspiradora— y salen a comprar la pieza suelta: el repuesto de microfibra, la barra que falta, la manguera, el accesorio patillero, la bolsa de vacío. | quieren resolver Completar, reponer o ampliar algo que ya tienen sin volver a comprar el producto entero, y que la pieza nueva entre y funcione igual que la original. | hacen Buscan el repuesto o accesorio suelto por marca y modelo, comparan fotos y medidas con lo que ya tienen en casa, preguntan si viene completo (si incluye el palo, la rejilla, el batidor, la barra) y a veces dudan entre comprar la pieza o el kit entero por las dudas. | sufren No pueden saber antes de comprar si la pieza va a encajar en lo que ya tienen: el repuesto no es igual al original, no aclara para qué modelo sirve o falta justo la parte que necesitaban, así que adivinan, compran de más o se quedan con algo que no les sirve.",
+   "respuesta": "sí"
+  },
+  {
+   "orden": 9,
+   "id": "S044",
+   "traba_segun_T": "problema",
+   "personas": 42,
+   "frase": "Personas que necesitan saber la temperatura de algo concreto —una persona, un ambiente de la casa— y desconfían del número que les da el aparato con el que lo miden. | quieren resolver Saber cuál es la temperatura real y poder confiar en esa medición. | hacen Compran medidores para tomar la temperatura y comparan o ponen a prueba lo que marcan. | sufren Lo que miden no es exacto: el aparato tiene error o mide con tanta velocidad que queda la duda de si ese número es la temperatura real, y no hay manera de verificarlo.",
+   "respuesta": "incoherente"
+  },
+  {
+   "orden": 10,
+   "id": "S028",
+   "traba_segun_T": "compra",
+   "personas": 63,
+   "frase": "Personas que compran accesorios que tienen que encajar en su auto (parasol de parabrisas, soporte de celular) y que tienen un vehículo puntual o varios muy distintos entre sí: autos chicos (Fiat 500, 207, Gol), medianos (Cronos, Bora, Corolla), SUV (Duster, Kicks, HRV, Corolla Cross), camionetas y utilitarios (Sprinter, Boxer, Jumper, Toro), con rejillas redondas o verticales y torpedos de distintas formas. | quieren resolver Comprar un accesorio que entre y se fije en su auto tal como viene, sin tener que adivinar el talle ni adaptarlo después. | hacen Preguntan en la publicación si sirve para su modelo, comparan medidas y fotos del producto con su auto, compran y prueban; cuando no encaja lo fuerzan, lo atan con el elástico, lo recortan, lo liman o lo devuelven. | sufren La información del producto no permite saber si va a encajar en su versión exacta (parabrisas amplio o chico, rejilla redonda o vertical, torpedo curvo, chasis sin agujeros) y al recibirlo queda grande, queda chico, no agarra o no tiene dónde sujetarse.",
+   "respuesta": "sí"
+  },
+  {
+   "orden": 11,
+   "id": "S067",
+   "traba_segun_T": "problema",
+   "personas": 23,
+   "frase": "adultos que compran para niños pequeños que usan mucho lo que reciben; en este grupo aparecen sobre todo compras de pistas/lanzadores y peluches para hijos o para regalar | quieren resolver que el niño pueda jugar y entretenerse sin que el objeto se rompa, se trabe o se vuelva peligroso | hacen compran distintas opciones para regalar o usar en casa, eligen por diversión o precio y esperan que aguanten el uso intenso | sufren plásticos frágiles, piezas chicas, terminaciones filosas o mecanismos que se traban o se salen; el objeto se rompe o no sirve al primer uso intenso",
+   "respuesta": "sí"
+  },
+  {
+   "orden": 12,
+   "id": "S007",
+   "traba_segun_T": "problema",
+   "personas": 106,
+   "frase": "Hombres que se arreglan solos en casa: se afeitan o se recortan la barba, el cuerpo y hasta la cabeza, y varios además les cortan el pelo a sus hijos o a su pareja; valoran la rapidez y que el resultado quede parejo, casi de peluquería o de gillette, sin depender de un tercero. | quieren resolver Dejar el vello y la barba parejos y al ras sin irritarse ni cortarse, y poder repetirlo en casa todas las semanas sin que el resultado se degrade. | hacen Se afeitan o recortan ellos mismos varias veces por semana con máquinas eléctricas; para el ras total o el bigote vuelven a la gillette o la navaja, prueban cabezales y peines distintos, cambian repuestos y a veces hacen una pasada previa o usan crema para evitar males mayores. | sufren La máquina no llega al acabado que buscan: no corta al ras (queda sombra o se nota al tacto), tironea del pelo, pierde fuerza o se calienta a los 20 minutos, y al pasar por zonas delicadas (cuello, axilas, zonas íntimas, cabeza) irrita o corta; encima el filo y los peines se gastan, los repuestos son caros y no siempre están los que más usan, así que el resultado se degrada justo cuando ya le tomaron la mano.",
+   "respuesta": "sí"
+  }
+ ],
+ "resultado": "Aceptados por T: 5 de 6 válidos (S044, incoherente). Descartados por T por traba de compra: 6 de 6 válidos según Patricio; ninguno marcado como traba de compra. T acuerda con la persona en 5 de 12; la regla tonta 'siempre problema', en 11 de 12: T no le gana y descarta segmentos buenos."
+}
