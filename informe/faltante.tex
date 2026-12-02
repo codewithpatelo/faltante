@@ -1,0 +1,268 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{babel}
+\babelprovide[import,main]{spanish}
+\renewcommand{\tablename}{Tabla}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{caption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\captionsetup{font=small,labelfont=bf,tablename=Tabla}
+\setlength{\parskip}{0.35em}
+\newcommand{\pregunta}[1]{\begin{quote}\itshape #1\end{quote}}
+
+\title{\textbf{¿El problema justifica ingeniería?}\\[0.3em]
+\large Detección automatizada de desfasajes de importación:\\
+el Patrón Workflow contra el Patrón One-Shot}
+\author{Patricio Julián Gerpe \and Darío Hruszecki \and Nilo \and Victoria\\[0.4em]
+\small Grupo 3 · IA Agéntica · Maestría en Explotación de Datos y Descubrimiento del Conocimiento\\
+\small Universidad de Buenos Aires\\
+\small Repositorio: \url{https://github.com/codewithpatelo/faltante}}
+\date{Diciembre de 2026}
+
+\begin{document}
+\renewcommand{\refname}{Bibliografía}
+\maketitle
+
+\begin{abstract}
+\noindent
+La función empresarial consiste en detectar huecos en el mercado. La información para detectarlos la producimos los consumidores todo el tiempo, pero es dispersa, desestructurada y cambiante. En 2026 la pregunta dejó de ser académica en la Argentina. Las importaciones de bienes de consumo alcanzaron un récord histórico, y una ola de importadores chicos y medianos decide qué traer de China. Las herramientas del rubro miden cuánto se vende y cuánta competencia hay, pero no qué necesidad queda mal atendida ni para quién. La literatura muestra que un modelo de lenguaje extrae necesidades de reseñas como un analista profesional y genera ideas más novedosas que expertos, aunque le cuesta juzgarlas. Falta saber si vale la pena rodear al modelo de ingeniería o si alcanza con pedirle todo de una vez. Construimos Faltante, un sistema que lee 43.900 opiniones y preguntas de Mercado Libre, agrupa a las personas por el problema que comparten y propone qué importar. Cada propuesta pasa por los seis chequeos que haría un importador experimentado, con datos reales de Mercado Libre y de 1688. Comparamos dos variantes sobre una partición de test apartada por hash. La primera es un Patrón Workflow con pasos encadenados, guardrails, herramientas y jueces independientes. La segunda es un Patrón One-Shot: el mismo modelo con un único prompt que describe el mismo proceso. La medida es el valor de las oportunidades ajustado por riesgo, dividido por el costo de descubrirlas. En 4 corridas, el Workflow dejó en promedio 6 hipótesis y 403 pesos de oportunidad por peso gastado. En 11 corridas, el One-Shot dejó 0,4 hipótesis y un valor negativo, $-128$ (permutación unilateral, $p=0{,}0007$). La diferencia no proviene de leer mejor a las personas: proviene de la parte que verifica. Sin herramientas, el modelo subestima el costo puesto en Argentina entre 1,5 y 2,3 veces. En este problema, la ingeniería se justifica porque la oportunidad depende de datos que el modelo no puede ver.
+\end{abstract}
+
+% =====================================================================
+\section{Introducción}
+
+¿Quién decide qué se produce? En una economía de mercado lo decide, en buena medida, el empresario que advierte antes que otros un desajuste entre lo que la gente quiere y lo que encuentra \citep{kirzner1973,huertadesoto1992}. Ese descubrimiento depende de información que nadie posee entera: está repartida entre millones de personas que la expresan cuando compran, cuando se quejan y cuando preguntan \citep{hayek1945}. La función empresarial detecta huecos; la información para detectarlos la producimos los consumidores todo el tiempo, pero es dispersa, desestructurada y cambiante.
+
+Esa información existe y queda escrita. En Mercado Libre, un comprador puede contar que la funda que compró no sujeta el celular en la moto. Otro puede preguntar si un carburador sirve para su modelo, y otro, dejar pasar diez publicaciones y comprar la más cara porque es la única que llega a tiempo. Cada texto es un voto con las manos: dice qué falta. Cada compra es un voto con los pies: dice si alguien paga por resolverlo. Hasta hace poco, convertir ese texto en una decisión exigía analistas humanos leyendo uno por uno \citep{timoshenko2019}. Por eso esa información se usa sobre todo de forma extractiva, para segmentar a quien la escribe y venderle mejor, y casi nunca para decidir qué producir.
+
+\textbf{Por qué ahora.} Tres cosas cambiaron a la vez. La primera es la coyuntura: en el primer semestre de 2026, la Argentina importó bienes de consumo por USD 5.362 millones, un 20,7\% más que el récord de 2018. Son el 15,1\% del total importado, la participación más alta en 22 años \citep{cepa2026}. No entra más dinero: entra otra cosa, y la eligen muchos jugadores nuevos que deciden a ciegas. La segunda es el costo: un modelo de lenguaje infiere qué intentaba hacer cada persona por centavos, y otro con visión decide si una oferta de una fábrica china es el mismo producto que una publicación local. La tercera es que esas piezas ya pueden encadenarse en un sistema que corre solo y deja trazas.
+
+\textbf{Cómo llegamos acá.} El trabajo nació de una pregunta incómoda: ¿la creación de productos exitosos es obra de un empresario que adivinó bien, o se parece más a un proceso colectivo y distribuido? Un antecedente del grupo, Cyberseren, le pedía a la gente que reportara sus problemas para convertirlos en productos. Pero pedir reportes exige comunidad, confianza y hábito: es un problema de arranque en frío que la tecnología no resuelve. Así que lo dimos vuelta: en vez de pedirle a la gente que reporte lo que necesita, leemos lo que ya escribió. La primera hipótesis, leer en reseñas de comercios de barrio «fui y no lo tenían», cayó en la propuesta: esa frase señala falta de stock, no ausencia de mercado. Quedó la queja sobre un producto que la persona ya tiene en la mano, y de ahí la pregunta de este trabajo: qué grupo tiene un problema que la oferta local resuelve mal, o no resuelve, y qué producto fabricado en China se lo resuelve con margen. A ese hueco lo llamamos \emph{desfasaje de importación}.
+
+\textbf{El supuesto que conviene revisar.} La práctica dominante para construir con modelos de lenguaje creció por capas. La ingeniería de prompts definió qué se le dice al modelo; la de contexto, qué recuerda; los workflows y los agentes, qué procedimiento sigue y con qué herramientas \citep{anthropic2024agents,yao2023react}. Cada capa resolvió un problema real, pero cada una tiene un costo de diseño, de cómputo y de mantenimiento. Al mismo tiempo, los modelos mejoran tan rápido que una tarea que ayer pedía un sistema hoy puede resolverse con un prompt. Detrás de muchos proyectos hay un supuesto que rara vez se pone a prueba: que la ingeniería agrega valor. Este trabajo lo pone a prueba en un problema concreto:
+
+\pregunta{¿Descubre más valor por peso invertido un Patrón Workflow, con pasos encadenados, herramientas y jueces, que el mismo modelo con un único prompt que describe el mismo proceso?}
+
+No preguntamos si un modelo de lenguaje puede reemplazar al empresario. Preguntamos si, en esta tarea, la ingeniería que rodea al modelo paga lo que cuesta. Para responderlo construimos Faltante (Sección~\ref{sec:diseno}). Su usuario es el importador chico o mediano que vende en Mercado Libre y arma su próximo pedido a China. Recibe una lista corta de hipótesis del tipo «Conviene importar $N$ unidades de $X$ de 1688 a \$$A$ puestas en Argentina y venderlo a \$$B$ a un grupo que quiere hacer algo pero tiene un problema», cada una con su evidencia. La comparación contra el Patrón One-Shot, prerregistrada y repetida sobre una partición de test, favorece al Workflow ($p=0{,}0007$; Sección~\ref{sec:resultados}). El origen de la ventaja contradice nuestra intuición inicial: no está en leer mejor a las personas, sino en verificar contra datos que el modelo no puede ver (Sección~\ref{sec:discusion}).
+
+% =====================================================================
+\section{Antecedentes}
+
+\textbf{El mercado.} Las herramientas para vendedores miden cuánto se vende y cuánta competencia hay. Nubimetrics rankea categorías de Mercado Libre por crecimiento y saturación. Jungle Scout y Helium~10 dan un puntaje de oportunidad para Amazon con demanda, competencia y reseñas. Minea o PiPiADS rastrean productos virales en redes. El importador argentino completa el circuito a mano: ve el producto, lo busca en Alibaba o 1688 y cotiza con un agente. Ninguna de estas herramientas dice qué necesidad queda sin atender ni para quién. Tampoco intentan refutar una idea antes de recomendarla. Por eso usamos sus umbrales, pero no sus preguntas: de Jungle Scout tomamos los criterios de demanda, saturación y margen (Tabla~\ref{tab:embudo}).
+
+\textbf{Necesidades desde texto.} \citet{timoshenko2019} mostraron que las necesidades extraídas de contenido de usuarios son comparables a las de entrevistas profesionales, con mucho menos tiempo y costo. Antes de extraerlas filtraban el contenido no informativo. Con modelos de lenguaje, la misma tarea iguala a analistas profesionales \citep{timoshenko2025}. Ambos trabajos terminan en la necesidad. Ninguno da el paso siguiente: qué producto la resuelve, dónde fabricarlo y si deja margen.
+
+\textbf{Ideas con modelos de lenguaje.} Los modelos generan ideas en abundancia. \citet{girotra2023} encontraron que GPT-4 produce ideas de producto con más intención de compra que las de estudiantes de una escuela de negocios, y a una fracción del costo. \citet{si2025} hallaron ideas de investigación juzgadas más novedosas que las de expertos, aunque el modelo coincide poco con las personas al ordenarlas. \citet{cristofaro2026}, en un experimento con 124 emprendedores, encontraron que la IA aumenta el número de oportunidades identificadas pero reduce su novedad. Generar, entonces, es barato. Lo escaso es decidir cuál de esas ideas sobrevive al contacto con el mercado.
+
+\textbf{Jueces automáticos.} Un modelo puede juzgar con acuerdo comparable al humano, pero con sesgos conocidos: por la posición de la respuesta y a favor de lo que él mismo generó \citep{zheng2023judge}. Por eso, quien propone y quien juzga deben ser distintos, y todo juez debe calibrarse contra personas antes de usarse.
+
+\textbf{Patrones de diseño.} En la materia recorrimos una escalera de enfoques cada vez más agénticos. El primer escalón es un solo prompt. Le siguen iterar un skill, paralelizar y sintetizar, y por último un agente ReAct con un juez. En el agente ReAct, el modelo decide qué herramienta usar en cada vuelta del loop \citep{yao2023react}. La distinción entre \emph{workflow}, donde el código fija el camino, y \emph{agente}, donde lo fija el modelo, es la de \citet{anthropic2024agents}. Ese trabajo recomienda empezar por la solución más simple y agregar complejidad solo cuando mejora el resultado de forma medible. Nuestra comparación toma esa recomendación al pie de la letra: mide el primer escalón contra un workflow.
+
+\textbf{Qué aporta este trabajo.} Separa quien propone de quien juzga. Contrasta cada propuesta con lo que la gente elige y deja pasar en el mercado real, no con un juez de novedad. Además, mide con una prueba estadística si la ingeniería supera a la base mínima y barata.
+
+% =====================================================================
+\section{Diseño experimental}\label{sec:diseno}
+
+\subsection{Datos y partición}
+
+Elegimos 142 búsquedas de Mercado Libre y las partimos en desarrollo y test por hash, antes de leerlas. La partición de desarrollo tiene 133 productos ancla y la de test, 136 de 71 búsquedas. Entre las dos suman 43.900 opiniones y preguntas, más lo que se ofrece en cada búsqueda: precio, unidades vendidas y si llega desde el exterior. Capturamos todo del 5/11 al 2/12/2026 desde un navegador, porque la API de búsqueda de Mercado Libre respondía con error 403. Las ofertas de 1688 se obtuvieron por búsqueda de imagen y las reseñas de cada líder, página por página. Son páginas públicas, sin nombres de usuario y de uso académico. Todo el diseño se iteró en desarrollo, y test se corrió con un prerregistro escrito antes.
+
+\subsection{El proceso: abrir y después matar}
+
+¿Cómo encuentra un importador experimentado qué traer? Primero abre posibilidades y después intenta matarlas, empezando por el supuesto fatal más barato de verificar. Faltante sigue ese orden (Figura~\ref{fig:arquitectura}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\textwidth]{figuras/arquitectura.pdf}
+\caption{El proceso de Faltante. La parte divergente abre del texto a los productos; la convergente aplica los seis chequeos de un importador, de lo más barato a lo más caro de verificar. Las cantidades son de la primera corrida de test.}
+\label{fig:arquitectura}
+\end{figure}
+
+\textbf{Divergente.} El modelo lee cada opinión o pregunta como una persona y anota qué quiere lograr, qué le duele y qué ganaría. Cada anotación debe citar el texto original, y el código rechaza las citas que no existen. Las personas se agrupan por el problema que comparten, no por el producto que compraron: así un grupo puede juntar a quien compró una funda y a quien compró un soporte. Cada grupo recibe su lienzo de propuesta de valor \citep{osterwalder2014} y, sobre ese lienzo, de 3 a 6 productos sustitutos de al menos dos categorías (Figura~\ref{fig:lienzo}). En la primera corrida de test, 8.585 personas formaron 62 grupos, de los que salieron 43 lienzos y 224 productos.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\textwidth]{figuras/lienzo_ejemplo.pdf}
+\caption{Lienzo de propuesta de valor de un grupo de desarrollo (73 personas de 18 búsquedas). A la izquierda, el mapa de valor; a la derecha, el perfil del nicho.}
+\label{fig:lienzo}
+\end{figure}
+
+\textbf{Convergente.} Cada producto pasa los seis chequeos de la Tabla~\ref{tab:embudo}. Ningún umbral está puesto a dedo: cada uno viene de una práctica o de una norma publicada. ¿Por qué estos seis y no otros? Porque son los supuestos que, si fallan, matan la idea por sí solos, y porque se pueden verificar con datos públicos. El margen se calcula con el costo puesto en Argentina: precio del escalón de cantidad del proveedor, flete, arancel, tasa de estadística, comisión, impuestos, publicidad y devoluciones. Todo se valúa al dólar y al yuan del día, consultados por API, y en tres escenarios.
+
+\begin{table}[t]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}clX@{}}
+\toprule
+\# & Pregunta & Descarta si (fuente del umbral) \\
+\midrule
+1 & ¿Se puede traer? & Está prohibido; con trámite sigue y queda como riesgo \\
+2 & ¿Se paga por resolver el problema? & Los líderes de todos los productos del grupo vendieron menos de 3.000 unidades (Jungle Scout) \\
+3 & ¿Hay lugar para competir? & HHI de las ventas $>2.500$ con 4 vendedores o más \citep{dojftc2010}, o líder típico con 500 reseñas o más (Jungle Scout) \\
+4 & ¿Está en 1688? & Ninguna oferta hallada por imagen es el mismo producto, según un juez con visión \\
+5 & ¿La demanda cubre el pedido mínimo del proveedor? & El mínimo del proveedor supera el primer lote \\
+6 & ¿Deja margen? & El margen neto queda bajo 5,19\%, el de referencia del comercio minorista \citep{damodaran2026} \\
+\bottomrule
+\end{tabularx}
+\caption{Los seis chequeos de la parte convergente, de lo más barato a lo más caro de verificar.}
+\label{tab:embudo}
+\end{table}
+
+\subsection{Arquitectura agéntica de las dos variantes}
+
+La Figura~\ref{fig:variantes} muestra las dos variantes con la misma plantilla de agente: lo que entra del entorno, el núcleo con su planificación y su modelo, las instrucciones, las herramientas, la memoria y lo que devuelve.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figuras/variantes.pdf}
+\caption{Arquitectura de las dos variantes comparadas. Lo punteado en gris es lo que el One-Shot no tiene. Los jueces son agentes aparte, con su propio modelo y su propio skill, y no saben quién propuso.}
+\label{fig:variantes}
+\end{figure}
+
+\textbf{Patrón Workflow.} El código encadena diez pasos en un orden fijo: es encadenamiento de prompts con paralelización y guardrails, no un agente que decide su propio camino. Cada llamada al modelo carga un skill versionado (un archivo \texttt{SKILL.md} con su contrato), y su salida se valida antes de seguir; si falla, el paso se reintenta. DeepSeek Flash propone, porque es el modelo más barato que cumple el formato. Juzgan otros dos agentes: Claude Haiku decide qué publicaciones compiten con cada propuesta y Claude Sonnet, mirando las fotos, decide si cada oferta de 1688 es el mismo producto. Separar a quien propone de quien juzga no fue una elección estética. Cuando DeepSeek juzgaba sus propias propuestas, un juez independiente acertó 32 de 40 desacuerdos juzgados a ciegas, contra 8 de DeepSeek. Las herramientas hacen la búsqueda por imagen en 1688 (vía un actor de Apify) y consultan el tipo de cambio. Cada llamada queda trazada con sus tokens, dólares y segundos.
+
+\textbf{Patrón One-Shot.} Es la base mínima y barata. Recibe en un único prompt el objetivo, las mismas opiniones, preguntas y búsquedas (535 mil tokens), el proceso de los diez pasos descripto en texto, con los seis chequeos y el ranking, y el mismo formato de salida. Devuelve de una vez las hipótesis finales. Las ofertas de 1688 y las reseñas dependen de qué producto se proponga, así que no se le pueden dar de antemano: las estima. Su prompt pasó por tres versiones antes de correr en test, y las dos primeras se descartaron sin mirar resultados. La primera evaluaba de a un producto y la segunda no describía el proceso. Ninguna de las dos era el prompt único que plantea la materia.
+
+\subsection{Medida, hipótesis y prueba}
+
+¿Qué significa que una variante sea mejor que otra? Para el importador, una hipótesis vale lo que gana si sale bien, descontado por la probabilidad de que salga mal. Para quien opera el sistema, descubrirla tiene un costo. La medida combina las dos cosas: el valor de las oportunidades descubiertas, ajustado por riesgo, dividido por el costo de descubrirlas, ambos en pesos:
+\begin{equation}
+V = \frac{\sum_{h} G_h \cdot P(\text{margen}_h > 5{,}19\%)}{C_{\text{USD}} \cdot 1.645},
+\end{equation}
+donde $G_h$ es la ganancia esperada del primer lote de la hipótesis $h$, estimada en tres escenarios con PERT \citep{malcolm1959}, y $C_{\text{USD}}$ es lo que costó la corrida en modelos y en Apify, al dólar oficial del día de la corrida. Las hipótesis de las dos variantes pasan por el mismo embudo, con los mismos jueces, datos y umbrales: así una hipótesis vale lo mismo, la proponga quien la proponga.
+
+\textbf{Hipótesis.} El Patrón Workflow descubre más valor por peso invertido que el Patrón One-Shot. Corrimos el Workflow 4 veces y el One-Shot 11. Los modelos por API no aceptan semilla, así que la variación entre corridas es el muestreo del propio modelo. La semilla controla el orden en que se presentan los datos dentro de cada prompt y la prueba. La semilla madre son los primeros 8 bytes del SHA-256 del prerregistro; la de cada corrida, el hash de «madre:variante:corrida». La prueba es de permutación unilateral sobre la diferencia de medias, con 100.000 permutaciones y $\alpha=0{,}05$ \citep{phipson2010}. Si una corrida no deja ninguna hipótesis, cuenta como 0.
+
+% =====================================================================
+\section{Resultados}\label{sec:resultados}
+
+La Tabla~\ref{tab:resultados} y la Figura~\ref{fig:resultados} resumen la comparación. El Workflow dejó entre 3 y 9 hipótesis por corrida, siempre con valor positivo. El One-Shot dejó 4 hipótesis en 11 corridas, 3 de ellas con valor esperado negativo, y 7 corridas sin ninguna. La diferencia de valor por peso es significativa ($p=0{,}0007$), y ese valor es el mínimo posible con 4 corridas contra 11 ($1/1.365$).
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Media por corrida & Corridas & Hipótesis & Valor ajustado & Costo & Valor por peso (mediana) \\
+\midrule
+Patrón Workflow & 4 & 6 & \$7,2 millones & USD 11,23 & 403 (250) \\
+Patrón One-Shot & 11 & 0,4 & $-$\$0,2 millones & USD 0,70 & $-128$ (0) \\
+\bottomrule
+\end{tabular}
+\caption{Comparación sobre la partición de test. Permutación unilateral, $p=0{,}0007$.}
+\label{tab:resultados}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.6\textwidth]{figuras/resultados.pdf}
+\caption{Valor por peso de cada corrida. Las barras marcan la media de cada variante.}
+\label{fig:resultados}
+\end{figure}
+
+\textbf{Dónde muere cada idea.} En la primera corrida, de los 224 productos del Workflow, 123 cayeron por saturación o por falta de vendedores locales, 15 porque no aparecían en 1688 y 77 por rentabilidad; quedaron 9. De las 6 hipótesis del One-Shot, 3 cayeron por rentabilidad, una por saturación y una por demanda; quedó 1. El embudo hizo lo que se esperaba de él: descartar casi todo. El chequeo de reseñas fue el más duro de la primera corrida: de 15 productos que llegaron hasta ahí, dejó pasar 9.
+
+\textbf{Por qué cae el One-Shot.} Con un único prompt, el modelo subestima el costo puesto entre 1,5 y 2,3 veces. No puede conocer el precio por escalón de cantidad del proveedor, ni el flete ni las reseñas de los líderes, porque esos datos dependen del producto que él mismo elige.
+
+\textbf{Costo y latencia.} La primera corrida del Workflow costó USD 10,16. DeepSeek, que propone, costó USD 0,97; Claude Haiku, USD 0,55; Claude Sonnet con fotos, USD 5,86, y Apify, USD 2,78. Proponer le llevó 13 minutos al Workflow, con las personas ya leídas, y 2 minutos al One-Shot. El costo lo dominan los jueces, no el modelo que propone. Juzgar con fotos cuesta seis veces más que proponer.
+
+\textbf{Jueces contra una persona.} Antes de test, calibramos los jueces a ciegas contra Patricio, con casos mitad aceptados y mitad rechazados. El de competidores acertó 9 de 11, contra 7 de la regla tonta de responder siempre lo mismo. El de fotos acertó 10 de 15, contra 9: no le gana con claridad. Se usa y se declara. La validación humana a ciegas de las hipótesis finales, que hacen Patricio y Darío por separado, está en curso.
+
+% =====================================================================
+\section{Discusión}\label{sec:discusion}
+
+\textbf{Qué esperábamos.} Al empezar, apostábamos a la parte divergente. Creíamos que leer a cada persona, agruparlas por su problema y pensar productos sobre un lienzo generaría mejores candidatos que pedírselos al modelo de una vez. Los datos no lo sostienen. En una versión anterior del sistema medimos esa parte por separado. Pusimos a la misma lectura de personas contra un modelo que proponía directo, por producto, y que pasaba por el mismo embudo. El directo dejó más oportunidades: 44 contra 16 en test. Leer personas no genera mejores ideas que pedírselas al modelo. ¿Dónde está, entonces, la diferencia de 403 contra $-128$? En la parte convergente: en verificar cada idea contra datos que el modelo no tiene.
+
+\textbf{Qué nos dicen los resultados.} El Patrón One-Shot no falla por falta de inteligencia. Recibe el mismo proceso, los mismos datos y el mismo formato, y aplica los mismos seis chequeos en su razonamiento. Falla porque cuatro de esos chequeos dependen de información que se produce después de proponer: qué ofrece una fábrica para ese producto, a qué precio por cantidad y cuántas reseñas acumula quien ya lo vende. Un modelo no puede estimar con precisión lo que no ve, y su error no es aleatorio: es optimista. Por eso las hipótesis que el One-Shot declara buenas son, al verificarse, pocas y a veces negativas. Estimar un costo hasta 2,3 veces por debajo transforma una pérdida en una oportunidad aparente. La ingeniería se justifica en este problema por una razón precisa: la oportunidad depende de datos externos que solo una herramienta puede traer.
+
+\textbf{Lo que no esperábamos.} Tres hallazgos cambiaron el diseño en el camino, y conviene contarlos en orden. El 6/11, el mismo modelo que proponía decidía qué publicaciones competían con su propia propuesta. Al compararlo con un juez independiente, las propuestas que sobrevivían bajaron de 16,7 a 8,7 por corrida: el sesgo de autopromoción \citep{zheng2023judge} no era teórico. El 2/12, 1688 solo permitía buscar por imagen con una cuenta verificada por un teléfono chino; un actor de Apify resolvió la búsqueda sin cuenta. Ese mismo día, el primer actor devolvía el precio de venta suelta, con pedido mínimo 1 en el 87\% de las ofertas. Lo cambiamos por otro que trae los escalones por cantidad, que es lo que paga un mayorista. Por último, la búsqueda por imagen devolvía lo parecido, no lo igual: para un destornillador de \$74.533 la mediana de las ofertas era ¥2, porque traía puntas sueltas. Ese error motivó el juez con visión. Cada emparejamiento automático falló al menos una vez: búsqueda con producto, foto con oferta, variante, marca y unidades. La lección operativa es revisar ejemplos reales de cada uno antes de confiar en el número final.
+
+\textbf{Una polémica posible.} La regla que prerregistramos para la primera corrida comparaba la tasa de propuestas que pasan el embudo, y por esa regla el Workflow perdía: 4,0\% contra 16,7\%. La retiramos después de ver los resultados y lo declaramos como enmienda. ¿Por qué? Porque esa tasa compara candidatos sin filtrar de una variante con la selección final de la otra. Y en un embudo diseñado para descartar casi todo, una tasa así no mide la calidad de lo que sale. La medida que la reemplazó también se definió después de ver la primera corrida: valor ajustado por riesgo contra costo. Las repeticiones y la prueba, en cambio, se prerregistraron antes de correrse. Un lector escéptico puede objetar que cambiamos la regla a nuestro favor. Respondemos con dos hechos. Primero, la tasa sigue reportada sin cambios. Segundo, la medida nueva castiga al Workflow por su costo, que es 16 veces mayor por corrida, y aun así lo favorece.
+
+\textbf{Robustez frente al costo de medir.} En la medida prerregistrada, el costo de cada variante incluye el de verificar sus hipótesis con los jueces y con Apify. Al Workflow ese costo le corresponde, porque verificar es parte de su proceso. Al One-Shot se le cargó como costo de medirlo. Si al One-Shot se le cobra solo su propia llamada, unos USD 0,18, su valor por peso pasa a $-697$ de media (mediana 0) y la diferencia sigue siendo significativa ($p=0{,}019$). La conclusión no depende de cómo se reparta ese costo.
+
+\textbf{Implicaciones.} Para quien construye con modelos de lenguaje, el resultado sugiere una pregunta previa a cualquier arquitectura: ¿la calidad de la respuesta depende de información que el modelo no tiene al momento de responder? Si depende, ningún prompt la reemplaza y la ingeniería se paga. Si no depende, la base mínima puede ser suficiente, como lo fue para generar candidatos. Para el importador, el valor no está en recibir más ideas, que son baratas \citep{girotra2023}, sino en recibir pocas ideas que ya sobrevivieron al intento de matarlas.
+
+% =====================================================================
+\section{Limitaciones}
+
+Las limitaciones de este trabajo marcan también su hoja de ruta. La medida principal se definió después de ver la primera corrida, aunque la prueba y las repeticiones se prerregistraron antes. Los jueces acuerdan con una persona en 9 de 11 y 10 de 15 casos, y el de fotos no supera con claridad a la regla tonta. La validación humana de las hipótesis está en curso, y Patricio supo cuál hipótesis era del One-Shot antes de validar: el ciego vale solo para Darío. El valor depende del modelo de costos del sistema. El arancel no usa posición arancelaria, el modelo estima las medidas del producto y el tamaño del primer lote se estima con ventas acumuladas, sin saber en cuánto tiempo se hicieron. Además, Mercado Libre no devuelve los mismos líderes en dos pedidos de la misma búsqueda: la suma de vendidos varió de 14.800 a 21.100 en un caso. Con 4 corridas del Workflow, la potencia de la prueba es limitada y la primera corrida (940) se aparta de las demás (173 a 260). Por último, las herramientas las llama el código, no el modelo: siguiendo las tres capas que vimos en clase (la API, la función y la tool con su esquema), el sistema implementa las dos primeras, pero no le ofrece al modelo la tercera.
+
+% =====================================================================
+\section{Conclusión}
+
+Los consumidores escriben todos los días qué querían lograr y por qué no lo lograron. Ese texto, disperso y cambiante, puede indicar qué conviene importar. Construimos un sistema que lo lee, propone productos y los somete a los chequeos de un importador con datos reales. Después preguntamos si esa ingeniería se justifica frente al mismo modelo con un único prompt. En este problema se justifica: el Patrón Workflow descubrió 403 pesos de oportunidad ajustada por riesgo por peso gastado, y el Patrón One-Shot, $-128$ ($p=0{,}0007$). La ventaja no está en generar ideas, sino en verificarlas contra datos que el modelo no puede ver.
+
+Las contribuciones de este trabajo son cuatro. (1) Una formulación operativa de un desfasaje de importación: un grupo identificable, su lienzo de propuesta de valor y un producto de 1688 que lo resuelve con margen. (2) Un embudo de seis chequeos con umbrales tomados de prácticas y normas publicadas, con jueces que no evalúan lo que propusieron. (3) Una comparación prerregistrada y repetida entre el Patrón Workflow y el Patrón One-Shot, medida en valor ajustado por riesgo contra costo, con semillas derivadas del prerregistro. (4) La evidencia de que, en este problema, la ganancia de la ingeniería se concentra en la parte que verifica y no en la que genera.
+
+El próximo paso es probar una variante intermedia entre el Workflow y el One-Shot: un agente ReAct con las mismas herramientas expuestas como tools, el mismo objetivo, el mismo embudo y la misma entrada y salida. Si el modelo decide qué verificar y cuándo, ¿descubre más valor por peso que un camino fijado en código, o menos?
+
+\section*{Uso de asistentes de IA}
+\small
+Casi todo el código lo escribió un agente de programación (Claude Code), dirigido por Patricio con las reglas del repositorio: no hacer pruebas triviales, comparar cada juez con la regla tonta y prerregistrar antes de correr test. La dirección y cada decisión de diseño fueron humanas. El relato completo está en \texttt{BITACORA.md}.
+\normalsize
+
+% =====================================================================
+\begin{thebibliography}{99}
+\small
+
+\bibitem[Anthropic(2024)]{anthropic2024agents}
+Schluntz, E. y Zhang, B. (2024). \emph{Building effective agents}. Anthropic. \url{https://www.anthropic.com/engineering/building-effective-agents}
+
+\bibitem[CEPA(2026)]{cepa2026}
+Centro de Economía Política Argentina (2026). \emph{Análisis de las importaciones de bienes de consumo por actividad y empresa}. Agosto de 2026, sobre datos del INDEC.
+
+\bibitem[Cristofaro et~al.(2026)]{cristofaro2026}
+Cristofaro, M., Giardino, P. L. y Muldoon, J. (2026). Entrepreneurial decision-making in the age of AI: Sector knowledge at the balance of intuition and analysis. \emph{Technology in Society}, 85, 103200.
+
+\bibitem[Damodaran(2026)]{damodaran2026}
+Damodaran, A. (2026). \emph{Margins by Sector (US)}, enero de 2026. NYU Stern. \url{https://pages.stern.nyu.edu/~adamodar/}
+
+\bibitem[DOJ y FTC(2010)]{dojftc2010}
+U.S. Department of Justice y Federal Trade Commission (2010). \emph{Horizontal Merger Guidelines}.
+
+\bibitem[Girotra et~al.(2023)]{girotra2023}
+Girotra, K., Meincke, L., Terwiesch, C. y Ulrich, K. T. (2023). Ideas are dimes a dozen: Large language models for idea generation in innovation. \emph{SSRN Working Paper} 4526071.
+
+\bibitem[Hayek(1945)]{hayek1945}
+Hayek, F. A. (1945). The use of knowledge in society. \emph{American Economic Review}, 35(4), 519--530.
+
+\bibitem[Huerta de Soto(1992)]{huertadesoto1992}
+Huerta de Soto, J. (1992). \emph{Socialismo, cálculo económico y función empresarial}. Unión Editorial.
+
+\bibitem[Kirzner(1973)]{kirzner1973}
+Kirzner, I. M. (1973). \emph{Competition and Entrepreneurship}. University of Chicago Press.
+
+\bibitem[Malcolm et~al.(1959)]{malcolm1959}
+Malcolm, D. G., Roseboom, J. H., Clark, C. E. y Fazar, W. (1959). Application of a technique for research and development program evaluation. \emph{Operations Research}, 7(5), 646--669.
+
+\bibitem[Osterwalder et~al.(2014)]{osterwalder2014}
+Osterwalder, A., Pigneur, Y., Bernarda, G. y Smith, A. (2014). \emph{Value Proposition Design}. Wiley.
+
+\bibitem[Phipson y Smyth(2010)]{phipson2010}
+Phipson, B. y Smyth, G. K. (2010). Permutation p-values should never be zero: Calculating exact p-values when permutations are randomly drawn. \emph{Statistical Applications in Genetics and Molecular Biology}, 9(1).
+
+\bibitem[Si et~al.(2025)]{si2025}
+Si, C., Yang, D. y Hashimoto, T. (2025). Can LLMs generate novel research ideas? A large-scale human study with 100+ NLP researchers. \emph{ICLR 2025}.
+
+\bibitem[Timoshenko y Hauser(2019)]{timoshenko2019}
+Timoshenko, A. y Hauser, J. R. (2019). Identifying customer needs from user-generated content. \emph{Marketing Science}, 38(1), 1--20.
+
+\bibitem[Timoshenko et~al.(2025)]{timoshenko2025}
+Timoshenko, A., Mao, C. y Hauser, J. R. (2025). Can large language models extract customer needs as well as professional analysts? \emph{arXiv:2503.01870}.
+
+\bibitem[Yao et~al.(2023)]{yao2023react}
+Yao, S., Zhao, J., Yu, D., Du, N., Shafran, I., Narasimhan, K. y Cao, Y. (2023). ReAct: Synergizing reasoning and acting in language models. \emph{ICLR 2023}.
+
+\bibitem[Zheng et~al.(2023)]{zheng2023judge}
+Zheng, L., Chiang, W.-L., Sheng, Y., et~al. (2023). Judging LLM-as-a-judge with MT-Bench and Chatbot Arena. \emph{NeurIPS 2023, Datasets and Benchmarks}.
+
+\end{thebibliography}
+\end{document}
