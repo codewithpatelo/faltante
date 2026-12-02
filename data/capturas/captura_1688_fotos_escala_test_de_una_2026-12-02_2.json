@@ -1,0 +1,1450 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1645,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T14:00:00.000Z"
+ },
+ "costo_usd": 0,
+ "pedidos": 1,
+ "errores": [],
+ "busquedas": {
+  "bolsa juguetes baño sopapa": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "1041311502397",
+     "titulo": "儿童浴室卡通网格挂袋洗澡玩具悬挂收纳袋浴缸澡堂杂物整理 网 袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01cUkWYo2MIkYh0a6uK_!!2219568879805-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+     "parecido": 0.514,
+     "precio_cny": 3.04,
+     "precio_max_cny": 3.2,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.04
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉色兔子",
+       "precio_cny": 3.04,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色小熊",
+       "precio_cny": 3.04,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色鲨鱼",
+       "precio_cny": 3.04,
+       "peso_kg": 0.045,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.045,
+     "vendidos": 499,
+     "recompra": 46,
+     "proveedor": "东阳市森澜贸易有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1032151443349",
+     "titulo": "卡通浴室收纳袋挂袋洗澡玩具宝宝戏水玩具收纳袋内衣内裤收纳网兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01z2pPYn1xfm4QNPJJp_!!2222172986471-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+     "parecido": 0.626,
+     "precio_cny": 3.4,
+     "precio_max_cny": 5.8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.4
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蓝色企鹅收纳袋",
+       "precio_cny": 5.8,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色蜜蜂收纳袋",
+       "precio_cny": 5,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色鲨鱼收纳袋",
+       "precio_cny": 5.4,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色螃蟹收纳袋",
+       "precio_cny": 5.4,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡通小熊收纳袋",
+       "precio_cny": 4.8,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "彩虹收纳袋",
+       "precio_cny": 4.2,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色青蛙收纳袋",
+       "precio_cny": 5.4,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色鸭子收纳袋",
+       "precio_cny": 4.8,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色鲨鱼收纳袋",
+       "precio_cny": 3.4,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色恐龙收纳袋",
+       "precio_cny": 5.4,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色鸭子收纳袋",
+       "precio_cny": 4.8,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色小马收纳袋",
+       "precio_cny": 5,
+       "peso_kg": 0.05,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 5019,
+     "recompra": 55,
+     "proveedor": "广州贝森特玩具商行(个人独资)",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "958739516003",
+     "titulo": "儿童洗澡玩具收纳网袋玩具兜防水沥干卡通萌鸭宝宝浴室带吸盘挂袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN012Tkz5l1hvJbfqCEno_!!2207269064339-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+     "parecido": 0.514,
+     "precio_cny": 2.35,
+     "precio_max_cny": 2.35,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.35
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉色兔子",
+       "precio_cny": 2.35,
+       "peso_kg": 0.037,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色小熊",
+       "precio_cny": 2.35,
+       "peso_kg": 0.037,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色鲨鱼",
+       "precio_cny": 2.35,
+       "peso_kg": 0.037,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.037,
+     "vendidos": 27088,
+     "recompra": 60,
+     "proveedor": "义乌市金杰家居用品有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "925871588867",
+     "titulo": "袜子内衣收纳挂袋门后衣柜卧室网兜挂式布艺宿舍衣柜侧面侧边网袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Y7u4831Fk2d7jJkIm_!!2219369490524-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+     "parecido": 0.897,
+     "precio_cny": 1.21,
+     "precio_max_cny": 8.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.21
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "棕色",
+       "precio_cny": 1.24,
+       "peso_kg": 0.035,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色",
+       "precio_cny": 1.24,
+       "peso_kg": 0.035,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色+棕色【送挂钩】",
+       "precio_cny": 2.76,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色2个装【送挂钩】",
+       "precio_cny": 2.76,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色5个装",
+       "precio_cny": 7.82,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "随机色1个",
+       "precio_cny": 1.21,
+       "peso_kg": 0.035,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色【送挂钩】",
+       "precio_cny": 1.33,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色2个装【送挂钩】",
+       "precio_cny": 2.76,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色【送挂钩】",
+       "precio_cny": 1.33,
+       "peso_kg": 0.05,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.25,
+     "vendidos": 111984,
+     "recompra": 50,
+     "proveedor": "义乌市财幸电子商务商行(个体工商户)",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1044417869857",
+     "titulo": "一件起批萌鸭儿童玩具收纳网厨房收纳袋宝宝浴室吸盘挂袋厂家直销",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01CrxL0r2CXGxcQE58c_!!2222310198483-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+     "parecido": 0.722,
+     "precio_cny": 4.8,
+     "precio_max_cny": 5.4,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "可爱鸭子【2个吸盘】",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄鸭浴室玩具收纳袋【2个吸盘】",
+       "precio_cny": 4.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白鸭浴室玩具收纳袋【2个吸盘】",
+       "precio_cny": 4.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿恐龙浴室玩具收纳袋【2个吸盘】",
+       "precio_cny": 5.4,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 179,
+     "recompra": 59,
+     "proveedor": "汕头市澄海区简悦玩具厂（个体工商户）",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1064905463816",
+     "titulo": "儿童洗澡玩具收纳网袋玩具兜防水沥干卡通萌鸭宝宝浴室带吸盘挂袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ADLpen1a92cpFXs07_!!2218044123286-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+     "parecido": 0.538,
+     "precio_cny": 2,
+     "precio_max_cny": 2,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小熊",
+       "precio_cny": 2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "兔子",
+       "precio_cny": 2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "鲨鱼",
+       "precio_cny": 2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 4548,
+     "recompra": 64,
+     "proveedor": "义乌市青舟供应链有限公司",
+     "antiguedad": 3,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1049297195214",
+     "titulo": "内衣袜子收纳袋家用衣柜门后悬挂式收纳挂袋多格分类储物收纳网兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01NbJH9L1NIZqz08GV5_!!967881547-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+     "parecido": 0.865,
+     "precio_cny": 5.2,
+     "precio_max_cny": 22.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "双层-黄色小熊",
+       "precio_cny": 7.5,
+       "peso_kg": 0.138,
+       "vendidos": null
+      },
+      {
+       "nombre": "单层-蓝色小猫",
+       "precio_cny": 5.2,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "三层-黄色小熊",
+       "precio_cny": 8.3,
+       "peso_kg": 0.166,
+       "vendidos": null
+      },
+      {
+       "nombre": "单层小狗+双层小猫",
+       "precio_cny": 12.7,
+       "peso_kg": 0.226,
+       "vendidos": null
+      },
+      {
+       "nombre": "双层小猫+双层小狗+双层小熊",
+       "precio_cny": 22.5,
+       "peso_kg": 0.264,
+       "vendidos": null
+      },
+      {
+       "nombre": "三层小猫+单层小狗",
+       "precio_cny": 13.5,
+       "peso_kg": 0.254,
+       "vendidos": null
+      },
+      {
+       "nombre": "三层-粉色小狗",
+       "precio_cny": 8.3,
+       "peso_kg": 0.166,
+       "vendidos": null
+      },
+      {
+       "nombre": "三层小猫+双层小狗",
+       "precio_cny": 15.8,
+       "peso_kg": 0.304,
+       "vendidos": null
+      },
+      {
+       "nombre": "单层-黄色小熊",
+       "precio_cny": 5.2,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "双层-蓝色小猫",
+       "precio_cny": 7.5,
+       "peso_kg": 0.138,
+       "vendidos": null
+      },
+      {
+       "nombre": "三层-蓝色小猫",
+       "precio_cny": 8.3,
+       "peso_kg": 0.166,
+       "vendidos": null
+      },
+      {
+       "nombre": "单层小猫+双层小狗",
+       "precio_cny": 12.7,
+       "peso_kg": 0.226,
+       "vendidos": null
+      },
+      {
+       "nombre": "三层小狗+双层小猫",
+       "precio_cny": 15.8,
+       "peso_kg": 0.304,
+       "vendidos": null
+      },
+      {
+       "nombre": "双层-粉色小狗",
+       "precio_cny": 7.5,
+       "peso_kg": 0.138,
+       "vendidos": null
+      },
+      {
+       "nombre": "单层小猫+三层小狗",
+       "precio_cny": 13.5,
+       "peso_kg": 0.254,
+       "vendidos": null
+      },
+      {
+       "nombre": "单层-粉色小狗",
+       "precio_cny": 5.2,
+       "peso_kg": 0.088,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.304,
+     "vendidos": 408,
+     "recompra": 46,
+     "proveedor": "黄岩院桥宏达日用品厂",
+     "antiguedad": 18,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "733077249673",
+     "titulo": "儿童洗澡玩具收纳网袋玩具兜防水沥干卡通萌鸭宝宝浴室带吸盘挂袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01nrkWaE1o2XL0D1fnG_!!2208671085167-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+     "parecido": 0.514,
+     "precio_cny": 2.35,
+     "precio_max_cny": 2.35,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.35
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小熊",
+       "precio_cny": 2.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "兔子",
+       "precio_cny": 2.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "鲨鱼",
+       "precio_cny": 2.35,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.09,
+     "vendidos": 386697,
+     "recompra": 55,
+     "proveedor": "金华市朴玥日用品有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1066845843342",
+     "titulo": "洗澡吹泡泡小黄鸭花洒水温计儿童游泳戏水小船1-2岁宝宝洗澡玩具",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01QNAbsr1Ml8wLBzaf4_!!2220075081474-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+     "parecido": 0.852,
+     "precio_cny": 3,
+     "precio_max_cny": 15.9,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "KE102【洗澡熊】戏水小船",
+       "precio_cny": 6.2,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "QH-4880奶龙游泳公仔",
+       "precio_cny": 3.96,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "18008戏水萌鸭水车【红色】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "QC24戏水青蛙【青色】",
+       "precio_cny": 3.49,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "QC24戏水青蛙【绿色】",
+       "precio_cny": 3.49,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "KE103【洗澡兔】戏水小船",
+       "precio_cny": 6.2,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "J9620小黄鸭水温计",
+       "precio_cny": 15.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1781D可爱游泳乌龟（红色）",
+       "precio_cny": 3,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1761鲨鱼吹泡泡",
+       "precio_cny": 7.8,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "JY0322【3只装】太空吸盘转转乐",
+       "precio_cny": 14.9,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1781D可爱游泳乌龟（绿色）",
+       "precio_cny": 3,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "8366-5【白兔】浴室玩具收纳袋",
+       "precio_cny": 5.9,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "8366-4【萌鸭】浴室玩具收纳袋",
+       "precio_cny": 5.6,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1783小猪飞鱼",
+       "precio_cny": 6.9,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1764手摇小象螃蟹吹泡泡",
+       "precio_cny": 14.8,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1781D可爱游泳乌龟（蓝色）",
+       "precio_cny": 3,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1763手摇小象鲨鱼吹泡泡",
+       "precio_cny": 14.8,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "9914萌小鸭花洒【1只装】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "18008戏水萌鸭水车【绿色】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "KE104【洗澡鸭】戏水小船",
+       "precio_cny": 6.2,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "QC24戏水青蛙【粉色】",
+       "precio_cny": 3.49,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1762螃蟹吹泡泡",
+       "precio_cny": 7.8,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "Q03钓鱼网捞5件套",
+       "precio_cny": 15.9,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "JY0321【3只装】鸭子吸盘转转乐",
+       "precio_cny": 14.9,
+       "peso_kg": 0.27,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.4,
+     "vendidos": 515,
+     "recompra": 53,
+     "proveedor": "汕头市宇京玩具有限公司",
+     "antiguedad": 2,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1060392697800",
+     "titulo": "洗澡玩具男女孩浴室玩水卡通喷水鸭子游泳乌龟小青蛙儿童戏水玩具",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01fMCvJi1U2GyL4d2A0_!!2200656842459-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+     "parecido": 0.852,
+     "precio_cny": 3,
+     "precio_max_cny": 15.9,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "KE102【洗澡熊】戏水小船",
+       "precio_cny": 6.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "JY0322【3件套】太空吸盘转转乐",
+       "precio_cny": 14.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "18008戏水萌鸭水车【红色】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "QC24戏水青蛙【青色】",
+       "precio_cny": 3.49,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "QC24戏水青蛙【绿色】",
+       "precio_cny": 3.49,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "KE103【洗澡兔】戏水小船",
+       "precio_cny": 6.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "J9620小黄鸭水温计",
+       "precio_cny": 15.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1761鲨鱼吹泡泡",
+       "precio_cny": 7.8,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1781D可爱游泳乌龟（绿色）",
+       "precio_cny": 3,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "8366-5【白兔】浴室玩具收纳袋",
+       "precio_cny": 5.9,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "8366-4【萌鸭】浴室玩具收纳袋",
+       "precio_cny": 5.6,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1783小猪飞鱼",
+       "precio_cny": 6.9,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1764手摇小象螃蟹吹泡泡",
+       "precio_cny": 14.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1781D可爱游泳乌龟（蓝色）",
+       "precio_cny": 3,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1763手摇小象鲨鱼吹泡泡",
+       "precio_cny": 14.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "JY0321【3件套】鸭子吸盘转转乐",
+       "precio_cny": 14.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "9914萌小鸭花洒【1只装】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "18008戏水萌鸭水车【绿色】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "KE104【洗澡鸭】戏水小船",
+       "precio_cny": 6.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "QC24戏水青蛙【粉色】",
+       "precio_cny": 3.49,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "YB1762螃蟹吹泡泡",
+       "precio_cny": 7.8,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "Q03钓鱼网捞5件套",
+       "precio_cny": 15.9,
+       "peso_kg": 0.4,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.4,
+     "vendidos": 295,
+     "recompra": 58,
+     "proveedor": "宿迁市星漫玩具有限公司",
+     "antiguedad": 8,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "615721129177",
+     "titulo": "浴室收纳袋洗澡玩具杂物收纳袋儿童浴室戏水吸盘便携纱网收纳挂袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01H5mzt21b4Hkl4QBU0_!!3192363411-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+     "parecido": 0.275,
+     "precio_cny": 4.3,
+     "precio_max_cny": 4.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.5
+      },
+      {
+       "desde": 500,
+       "precio_cny": 4.4
+      },
+      {
+       "desde": 1200,
+       "precio_cny": 4.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "老虎（带吸盘） / 约40*32CM",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蛙（带吸盘） / 约40*32CM",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "熊猫（带吸盘） / 约40*32CM",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄鸭（带吸盘） / 约40*32CM",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.04,
+     "vendidos": 200606,
+     "recompra": 72,
+     "proveedor": "义乌市酷适日用品有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1052750907513",
+     "titulo": "新款卡通浴室卧室带儿童浴室杂物收纳挂袋简约可爱透气洗浴品挂袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01QHOuEI21V1FNIg3gt_!!2222171146989-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+     "parecido": 0.275,
+     "precio_cny": 3.2,
+     "precio_max_cny": 4,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4
+      },
+      {
+       "desde": 5,
+       "precio_cny": 3.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小青蛙",
+       "precio_cny": 4,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "小黄鸭",
+       "precio_cny": 4,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "小老虎",
+       "precio_cny": 4,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫",
+       "precio_cny": 4,
+       "peso_kg": 0.04,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.04,
+     "vendidos": 168,
+     "recompra": 44,
+     "proveedor": "武汉市正凯腾宇环境服务有限责任公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "727163867026",
+     "titulo": "儿童浴室卡通杂物收纳挂袋洗澡戏水玩具收纳网袋浴室带吸盘挂袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01YkxQgy1ZSRUcNGS4f_!!3935043193-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+     "parecido": 0.275,
+     "precio_cny": 4.09,
+     "precio_max_cny": 4.2,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.2
+      },
+      {
+       "desde": 600,
+       "precio_cny": 4.18
+      },
+      {
+       "desde": 1200,
+       "precio_cny": 4.09
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "大青蛙带吸盘 / 35*48cm",
+       "precio_cny": 4.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大黄鸭带吸盘 / 35*48cm",
+       "precio_cny": 4.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "老虎带吸盘 / 35*48cm",
+       "precio_cny": 4.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫带吸盘 / 35*48cm",
+       "precio_cny": 4.2,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.08,
+     "vendidos": 205555,
+     "recompra": 62,
+     "proveedor": "义乌市新胜日用品厂",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "923560533514",
+     "titulo": "儿童浴室卡通杂物收纳挂袋洗澡戏水玩具收纳网袋浴室带吸盘挂袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01uG2hxR1nCmlwvqd56_!!2215993845054-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+     "parecido": 0.275,
+     "precio_cny": 4.5,
+     "precio_max_cny": 4.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "鸭子",
+       "precio_cny": 4.5,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蛙",
+       "precio_cny": 4.5,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "老虎",
+       "precio_cny": 4.5,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "熊猫",
+       "precio_cny": 4.5,
+       "peso_kg": 0.04,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.04,
+     "vendidos": 124,
+     "recompra": 63,
+     "proveedor": "义乌市甄喜日用品有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "694016550292",
+     "titulo": "新款卡通浴室卧室带儿童浴室杂物收纳挂袋简约可爱透气洗浴品挂袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN013IFccC1aHHSIQ99vn_!!2058223304-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+     "parecido": 0.275,
+     "precio_cny": 4.8,
+     "precio_max_cny": 5.2,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 5.2
+      },
+      {
+       "desde": 200,
+       "precio_cny": 5
+      },
+      {
+       "desde": 1000,
+       "precio_cny": 4.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小老虎（带吸盘） / 产品尺寸35*50cm，OPP袋尺寸23*25cm",
+       "precio_cny": 5.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小青蛙（带吸盘） / 产品尺寸35*50cm，OPP袋尺寸23*25cm",
+       "precio_cny": 5.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫（带吸盘） / 产品尺寸35*50cm，OPP袋尺寸23*25cm",
+       "precio_cny": 5.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小黄鸭（带吸盘） / 产品尺寸35*50cm，OPP袋尺寸23*25cm",
+       "precio_cny": 5.2,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.036,
+     "vendidos": 252770,
+     "recompra": 53,
+     "proveedor": "义乌市斯波瑞家居用品有限公司",
+     "antiguedad": 13,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "624040796401",
+     "titulo": "源头工厂亚马逊小孩戏水玩具储物挂篮宝宝洗浴用品收纳袋卡通萌趣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN018j41Hx2JIL322yJgQ_!!2203473929398-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+     "parecido": 0.275,
+     "precio_cny": 4.5,
+     "precio_max_cny": 5,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 5
+      },
+      {
+       "desde": 200,
+       "precio_cny": 4.7
+      },
+      {
+       "desde": 1000,
+       "precio_cny": 4.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小青蛙",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小黄鸭",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小老虎",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.04,
+     "vendidos": 53246,
+     "recompra": 64,
+     "proveedor": "义乌市美旋日用品有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "624274429169",
+     "titulo": "儿童卡通黄鸭子青蛙洗澡戏水玩具收纳袋浴室吸盘收纳挂袋储物挂篮",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01rFBsKe1hvJImX6aQt_!!2207269064339-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+     "parecido": 0.346,
+     "precio_cny": 4.5,
+     "precio_max_cny": 4.5,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小老虎 / 约40*32CM",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小黄鸭 / 约40*32CM",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫 / 约40*32CM",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小青蛙 / 约40*32CM",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.035,
+     "vendidos": 28494,
+     "recompra": 60,
+     "proveedor": "义乌市金杰家居用品有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1035592109771",
+     "titulo": "新款卡通浴室卧室带儿童浴室杂物收纳挂袋简约可爱透气洗浴品挂袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01uG2hxR1nCmlwvqd56_!!2215993845054-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+     "parecido": 0.275,
+     "precio_cny": 4.5,
+     "precio_max_cny": 4.5,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "鸭子",
+       "precio_cny": 4.5,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蛙",
+       "precio_cny": 4.5,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "老虎",
+       "precio_cny": 4.5,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "熊猫",
+       "precio_cny": 4.5,
+       "peso_kg": 0.04,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.04,
+     "vendidos": 17,
+     "recompra": 63,
+     "proveedor": "义乌市甄喜日用品有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1058518259716",
+     "titulo": "清仓处理亚马逊小孩戏水玩具储物挂篮宝宝洗浴用品收纳袋卡通萌趣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01GAtV3I2EiNoUR6qzg_!!2201565598778-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+     "parecido": 0.275,
+     "precio_cny": 2.5,
+     "precio_max_cny": 2.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小黄鸭 / 约40*32CM",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫 / 约40*32CM",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 64,
+     "recompra": 53,
+     "proveedor": "金华风迈电子商务有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "591802625243",
+     "titulo": "跨境儿童戏水玩具收纳袋宝宝洗澡悬挂鸭子收纳网袋浴室带吸盘挂袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01AK72lK1vw8t3GnnRd_!!3192686236-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+     "parecido": 0.662,
+     "precio_cny": 6.8,
+     "precio_max_cny": 7.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 7.5
+      },
+      {
+       "desde": 30,
+       "precio_cny": 7.2
+      },
+      {
+       "desde": 100,
+       "precio_cny": 6.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "青蛙收纳袋 / 35.5*9.5*43cm",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "老虎收纳袋 / 35.5*9.5*43cm",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鸭收纳袋 / 35.5*9.5*43cm",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙收纳袋 / 35.5*9.5*43cm",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.06,
+     "vendidos": 39346,
+     "recompra": 58,
+     "proveedor": "苏州星瑞贝儿贸易有限公司",
+     "antiguedad": 10,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}
