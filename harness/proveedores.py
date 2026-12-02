@@ -12,6 +12,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import urllib.error
 import urllib.request
 
 ACTOR = "memo23~1688-image-search-scraper"
@@ -25,8 +26,11 @@ def buscar(imagenes: list[str], detalle: bool = True, por_imagen: int = OFERTAS_
     pedido = urllib.request.Request(
         f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items?timeout={ESPERA_S}", data=cuerpo,
         headers={"Content-Type": "application/json", "Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"})
-    with urllib.request.urlopen(pedido, timeout=ESPERA_S + 20) as r:
-        return json.loads(r.read())
+    try:
+        with urllib.request.urlopen(pedido, timeout=ESPERA_S + 20) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"Apify respondió {e.code}: {e.read().decode()[:400]} (APIFY_TOKEN de {len(os.environ['APIFY_TOKEN'])} caracteres)")
 
 
 if __name__ == "__main__" and sys.argv[1] == "probar":
