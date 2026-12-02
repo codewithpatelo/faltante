@@ -54,7 +54,8 @@ def gastado() -> dict:
     for c in corridas:
         por_dia[c["startedAt"][:10]] = round(por_dia.get(c["startedAt"][:10], 0) + (c.get("usageTotalUsd") or 0), 4)
     return {"fuente": "API de Apify, usageTotalUsd de cada corrida de la cuenta", "corridas": len(corridas),
-            "usd": round(sum(por_dia.values()), 4), "usd_por_dia": dict(sorted(por_dia.items()))}
+            "usd": round(sum(por_dia.values()), 4), "usd_por_dia": dict(sorted(por_dia.items())),
+            "detalle": sorted([c["startedAt"], round(c.get("usageTotalUsd") or 0, 4)] for c in corridas)}
 
 
 def buscar(imagenes: list[str], detalle: bool = True, por_imagen: int = OFERTAS_POR_IMAGEN) -> list[dict]:
