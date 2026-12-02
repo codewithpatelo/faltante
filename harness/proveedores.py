@@ -2,7 +2,7 @@
 mismo producto en 1688 (precio, vendidos, pedido mínimo). Es lo que hace el importador a mano.
 
 1688 exige una cuenta con teléfono chino para buscar por imagen; se usa el actor de Apify
-memo23/1688-image-search-scraper, que no necesita cuenta de 1688. Token en APIFY_TOKEN.
+laptime/1688-scraper, que no necesita cuenta de 1688. Token en APIFY_TOKEN.
 
 Se buscan solo los productos que ya pasaron restricciones, demanda y saturación (harness/converger.py):
 es el chequeo más caro y no se gasta en lo descartado. De cada producto, la foto de sus líderes en
@@ -17,7 +17,6 @@ from __future__ import annotations
 import datetime
 import json
 import os
-import re
 import sys
 import urllib.error
 import urllib.request
@@ -25,17 +24,18 @@ from concurrent.futures import ThreadPoolExecutor
 
 from harness.voces import RAIZ
 
-ACTOR = "memo23~1688-image-search-scraper"
+ACTOR = "laptime~1688-scraper"            # busca por foto y abre cada oferta: escalones por cantidad, variantes y peso, sin cuenta de 1688
 IMAGENES_POR_PRODUCTO = 2       # las fotos de los dos líderes: una sola puede ser un combo o una foto de ambiente
 OFERTAS_POR_IMAGEN = 10         # las primeras del resultado: 1688 ordena por parecido con la foto
 IMAGENES_POR_LLAMADA = 6        # una llamada sincrónica de Apify corta a los 300 s
 EN_PARALELO = 4
+VARIANTES_QUE_GUARDA = 40       # una oferta puede tener cientos (color por modelo); con 40 alcanza para ubicar la de la foto
 ESPERA_S = 280
 
 
 def buscar(imagenes: list[str], detalle: bool = True, por_imagen: int = OFERTAS_POR_IMAGEN) -> list[dict]:
     """Ofertas de 1688 parecidas a cada imagen; cada fila trae sourceImageUrl."""
-    cuerpo = json.dumps({"imageUrls": imagenes, "maxResultsPerImage": por_imagen, "scrapeDetails": detalle}).encode()
+    cuerpo = json.dumps({"imageUrls": imagenes, "maxResults": por_imagen, "includeDetails": detalle, "excludeAds": True}).encode()
     pedido = urllib.request.Request(
         f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items?timeout={ESPERA_S}", data=cuerpo,
         headers={"Content-Type": "application/json", "Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"})
@@ -46,20 +46,18 @@ def buscar(imagenes: list[str], detalle: bool = True, por_imagen: int = OFERTAS_
         raise RuntimeError(f"Apify respondió {e.code}: {e.read().decode()[:400]} (APIFY_TOKEN de {len(os.environ['APIFY_TOKEN'])} caracteres)")
 
 
-def vendidos(texto) -> int:
-    """'1100+', '<10', '2.3万+' -> unidades (万 = 10.000)."""
-    m = re.search(r"([\d.]+)\s*(万)?", str(texto or ""))
-    return int(float(m.group(1)) * (10000 if m.group(2) else 1)) if m else 0
-
-
 def oferta(f: dict) -> dict:
-    """`precio_cny` es el "desde" de la oferta (su variante más barata) y `precio_max_cny` la más cara: el actor
-    no dice cuál variante es la de la foto, así que el costo se calcula con el rango."""
-    precios = [e.get("unitPrice") for e in f.get("tierPricing") or [] if e.get("unitPrice")] or [f.get("priceValue")]
-    return {"id": f.get("offerId"), "titulo": f.get("title"), "precio_cny": f.get("priceValue"), "precio_max_cny": max(precios),
-            "pedido_minimo": f.get("moq"), "vendidos": vendidos(f.get("soldCount")), "recompra": f.get("offerRepurchaseRate"),
-            "imagen": f.get("image"), "imagen_ml": f.get("sourceImageUrl"), "proveedor": f.get("supplierName"),
-            "antiguedad": f.get("supplierYears"), "fabrica": f.get("bizType") == "生产加工", "por_unidad": "一件代发" in json.dumps(f, ensure_ascii=False)}
+    """Lo que el convergente usa de una oferta. `escalones`: precio por cantidad (el mayorista es el último);
+    `variantes`: cada una con su nombre, precio y peso, porque el "desde" de la oferta es la más barata."""
+    return {"id": f.get("offerId"), "titulo": f.get("title"), "imagen": f.get("imageUrl"), "imagen_ml": f.get("searchImageUrl"),
+            "parecido": f.get("similarityScore"), "precio_cny": f.get("priceMin") or f.get("price"), "precio_max_cny": f.get("priceMax"),
+            "pedido_minimo": f.get("minOrderQuantity"), "unidad": f.get("unit"),
+            "escalones": [{"desde": e.get("minQuantity"), "precio_cny": e.get("price")} for e in f.get("quantityPrices") or []],
+            "variantes": [{"nombre": " / ".join(map(str, v.get("specs") or [])), "precio_cny": v.get("promotionPrice") or v.get("price"),
+                           "peso_kg": v.get("weightKg"), "vendidos": v.get("unitsSold")} for v in f.get("skus") or []][:VARIANTES_QUE_GUARDA],
+            "peso_kg": f.get("unitWeightKg"), "vendidos": f.get("soldCount") or 0, "recompra": f.get("repurchaseRate"),
+            "proveedor": f.get("supplierName"), "antiguedad": f.get("supplierYears"), "tipo": f.get("supplierBusinessType"),
+            "superfabrica": f.get("isSuperFactory"), "por_unidad": f.get("supportsDropshipping"), "anuncio": f.get("isAd")}
 
 
 def cambios() -> dict:
@@ -105,8 +103,8 @@ def capturar(particion: str, tope: int | None = None) -> dict:
     with ThreadPoolExecutor(EN_PARALELO) as pool:
         for filas in pool.map(uno, lotes):
             for f in filas:
-                if not f.get("isAd") and f.get("priceValue") and f.get("sourceImageUrl") in de:
-                    busquedas[de[f["sourceImageUrl"]]]["ofertas"].append(oferta(f))
+                if (f.get("priceMin") or f.get("price")) and f.get("searchImageUrl") in de:
+                    busquedas[de[f["searchImageUrl"]]]["ofertas"].append(oferta(f))
     busquedas = {b: c for b, c in busquedas.items() if c["ofertas"]}        # sin ofertas no se guarda: se reintenta
     fecha = datetime.date.today().isoformat()
     salida = {"fecha": fecha, "fuente": f"búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify {ACTOR})",
@@ -125,7 +123,9 @@ def capturar(particion: str, tope: int | None = None) -> dict:
 
 if __name__ == "__main__":
     if sys.argv[1] == "probar":
-        for f in buscar(sys.argv[2:], por_imagen=5):
+        filas = buscar(sys.argv[2:], por_imagen=5)
+        print(len(filas), "ofertas; campos con dato en la primera:", sorted(k for k, v in (filas[0] if filas else {}).items() if v not in (None, [], "")))
+        for f in filas:
             print(json.dumps(oferta(f), ensure_ascii=False))
     else:
         capturar(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else None)
