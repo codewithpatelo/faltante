@@ -1,0 +1,253 @@
+{
+ "version": "mismo_producto_3",
+ "version_competidores": "competidores_con_marca_1",
+ "juez": "claude-sonnet-5-5",
+ "juez_de_competidores": "claude-haiku-5-5",
+ "costo": {
+  "tokens_entrada": 25931,
+  "tokens_salida": 1414,
+  "usd": 0.066,
+  "segundos": 8.8
+ },
+ "costo_competidores": {
+  "tokens_entrada": 8164,
+  "tokens_salida": 9282,
+  "usd": 0.0055,
+  "segundos": 36.1
+ },
+ "competidores": {
+  "U001.P1": {
+   "Pintorcito Babero Manga Larga Impermeable": null,
+   "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años": null,
+   "Pintorcito Babero Impermeable Blw Manga Larga Ajustable": null,
+   "Pintorcito Manga Largas Impermeable": null,
+   "Babero Manga Larga, Pintorcito Impermeable 3 Talles": null,
+   "Pintorcito Babero Manga Largas Impermeable Con Broche": null,
+   "Babero Pintorcito Manga Larga Impermeable Con Bolsillo": null,
+   "Babero Pintorcito Impermeable Manga Larga Varios Colores": null,
+   "Pintorcito, Babero Bebe Manga Larga 3 Talles": null,
+   "Babero Impermeable Pintorcito Manga Larga": null,
+   "Pintorcito Babero Manga Larga - Varias Estampas": null,
+   "Babero Pintorcito Impermeable Manga Larga Con Bolsillo 05": null,
+   "Babero Pintorcito Impermeable Manga Larga Con Bolsillo 751": null,
+   "Pack X 2 Pintorcito Babero Manga Larga Impermeable": null,
+   "Babero Pintorcito Manga Larga Impermeable Wish": null,
+   "Babero Pintorcito Impermeable Manga Larga - Envios Rapidos": null,
+   "Babero De Silicona Liso Con Bolsillo C Regulable Bebe": null,
+   "Babero Silicona Baby Cuello Ajustable": null,
+   "Pintorcito Babero Impermeable Blw Manga Larga": null,
+   "Pintorcito Babero Manga Larga Impermeable Abrojo": null,
+   "Pintorcito Babero Manga Corta Impermeable": null,
+   "Pack X 2 Babero Impermeable Niños Pintorcito Manga Larga 22": null,
+   "Babero Babetal Con Mangas Y Bolsillos Tipo Pintorcito Pvc": null,
+   "Babero Pintorcito Semi Impermeable Manga Larga +12 Meses": null,
+   "Pintorcito Babero Impermeable Con Bolsillo Manga Larga T12m": null,
+   "Pintorcito Delantal Babero Blw Impermeable Manga Larga": null,
+   "Babero Pintorcito Manga Larga Impermeable 12-24 Meses Wish Modelo 5": null,
+   "Babero Pintorcito Manga Larga Impermeable 12-24 Meses Wish Modelo 3": null,
+   "Babero Pintorcito Manga Larga Impermeable 12-24 Meses Wish Modelo 10": null
+  },
+  "U002.P1": {
+   "Funda Protectora Auto Camioneta Mascotas Perro Impermeable": null,
+   "Funda Asiento Auto Cubre Tapizado Para Perros Mascotas Impermeable Premium Tipo Hamaca Con Ventana De Malla Transpirable Cierres Laterales Bolsillos Organizadores Y Base Antideslizante Universal": null,
+   "Cubre Asiento Mascota Impermeable Auto Camioneta Protector": null,
+   "Funda Para Auto Cubreasiento Protector Perros Gatos Ventana Bolsillos Impermeable Dakota Color Negro": null,
+   "Pet Cover Cubre Asiento Auto Phoenix Premium Para Mascotas": null,
+   "Funda Protectora Auto Camioneta Mascota Impermeable Cinturon": null,
+   "Funda Para Auto Cubre Asiento Impermeable Mascotas Perros": null,
+   "Funda Impermeable Protectora De Autos Para Mascotas Gadnic Antideslizante con Cinturon de Seguridad": null,
+   "Funda Cubre Asiento Auto Reforzada Impermeable Mascota Waggs": null,
+   "Cubre Asiento P Auto Impermeable Para Mascotas Perros E.full": null,
+   "Cubre Asiento para Perros y Gatos Jazak Negro Impermeable con Ventana y Bolsillos": null,
+   "Funda Cubre Asiento Auto Para Perros Lavable E Impermeable": null,
+   "Funda Cubre Asiento De Auto Para Mascotas Impermeable": null,
+   "Funda Gadnic Protectora Auto Perros Lavable Impermeable": null,
+   "Cubre Asiento Auto Mascotas Perro Impermeable Reforzado": null,
+   "Funda Protector Impermeable Auto Camioneta Mascotas Perros": null,
+   "Cubre Asiento para Auto y Camioneta MTL Impermeable de Oxford Negro para Mascotas": null,
+   "Funda Cubre Asiento Auto Perros Impermeable Universal Grande": null,
+   "Funda Para Auto Mascota Premium Cubre Tapizado Impermeable": null,
+   "Funda Protectora Auto Camioneta Impermeable Mascotas Perro": null,
+   "Funda Protector Asiento Auto Mascota Perro Impermeable 4x4": null,
+   "Funda Cubre Asiento Protector Auto Impermeable Mascota Perro": null,
+   "Funda Cubre Asiento Impermeable Auto Perro Mascotas Roketo": null,
+   "Funda Cubre Asiento Trasero Auto Mascota C/ Malla Central": null,
+   "Funda Impermeable Asiento Auto Para Perros Mascotas": null,
+   "Funda Protectora Auto Cubre Tapizado Asiento Antideslizante": null,
+   "Funda Cubre Asiento Para Perros Auto Impermeable Mascotas": null,
+   "Funda Cubre Asiento Auto Mascota Base Rígida Reforzada": null,
+   "Funda Cubre Asiento Trasero Auto Mascotas + Cinturon Seg X2": null
+  },
+  "U003.P1": {
+   "Vaso Silicona Medidor Preparar Resina 100ml + 4 Pipetas 3ml Color Transparente": null,
+   "Jarrito Medidor Para Resina Epoxi Chico 100 Ml No Se Pega": null,
+   "Jarrita Vaso Medidor Para Resina Silicona + 3 Pipetas Plásti": null,
+   "Molde Vaso Medidor Silicona X 100ml": null,
+   "Vaso Medidor de Silicona Servifibras de 100 mL con Pico Vertedor para Resina": null,
+   "Molde Vaso Medidor Silicona 100ml Ideal Resina Cera Mezclas": null,
+   "Vaso Silicona Medidor Tutu's Cakes 100ml Con Pico Vertedor Blanco BPA Free": null,
+   "Jarra Medidora 100ml Vaso Medidor Silicona Resina Acrilico Transparente": null,
+   "Vaso Silicona Medidor Preparar Resina 100ml + 3 Pipetas": null,
+   "Vaso Medidor Silicona Resina 100 Ml": null,
+   "Mini Taza Medidora De Silicona Con Pico Vertedor 6,5cm Herramienta - Reutilizable Y Fácil De Limpiar": null,
+   "Vaso Vasito Medidor 100 Ml+ Revolvedor Todo Silicona Resina": null,
+   "Molde De Silicona Jarra Medidora 100 Ml": null,
+   "Jarrita Medidora De Silicona 100ml": null,
+   "Vaso Medidor De Silicona 100ml": null,
+   "Vaso Medidor Jarra De Silicona Oxo Apto Microondas 500 Ml Color Transparente": "OXO",
+   "Vaso De Silicona Medidor Con Pico Y Medidas 100ml Plegable Color Blanco": null,
+   "Vaso Medidor de Silicona Servifibras de 350 mL, para Resina y Parafina": null,
+   "Jarrita Vaso Molde Silicona Medidor Resina Epoxi Cera": null,
+   "Jarrita Vaso Medidor Para Resina Silicona +3 Pipetas Plastic": null,
+   "Vaso Silicona Plegable Tutu´s Cakes 500ml Medidor Resina Cemento Blanco": null,
+   "Vaso Medidor 1370 Ml Silicona Resina Poliuretano Pintura Transparente": null,
+   "Set X5 Tazas Vaso Silicona Dosificador Vertidor Para Resina": null,
+   "Vaso Silicona Medidor Plegable 250ml Resina Cemento": null,
+   "Vaso Silicona Medidor Preparar Resina 100ml + 4 Pipetas 3ml": null,
+   "Jarra Medidora Silicona 100ml+2 Pipetas Silicona Resina Full": null,
+   "Jarra De Silicona  Para Resina,etc": null,
+   "Set X 3 Vasos Medidores OXO Silicona Flexible Apto Microondas": "OXO"
+  }
+ },
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg": {
+   "busqueda": "pintorcito babero manga larga impermeable",
+   "producto": "Babero con mangas largas impermeable para bebé, tipo pintorcito, con bolsillo frontal y estampa de flamencos (una unidad)",
+   "titulo_ml": "Pintorcito Babero Manga Larga Impermeable",
+   "precio_ml": 8720,
+   "unidades_ml": 1,
+   "ofertas": {
+    "569685523999": {
+     "veredicto": "mismo",
+     "que_es": "Babero con mangas impermeable para bebé, estampa de flamencos, talles 90/100",
+     "variante": 1,
+     "unidades": 1
+    },
+    "845768815960": {
+     "veredicto": "mismo",
+     "que_es": "Babero con mangas impermeable con bolsillo, estampa de flamencos, talles 90/100",
+     "variante": 7,
+     "unidades": 1
+    },
+    "961078075853": {
+     "veredicto": "mismo",
+     "que_es": "Babero con mangas impermeable para bebé, talles M/L, estampa de cerezas en la foto",
+     "variante": null,
+     "unidades": 1
+    },
+    "868104146718": {
+     "veredicto": "mismo",
+     "que_es": "Babero con mangas impermeable para bebé, estampa de flamencos, talles 90/100",
+     "variante": 6,
+     "unidades": 1
+    },
+    "961075583751": {
+     "veredicto": "mismo",
+     "que_es": "Babero con mangas impermeable para bebé, estampa de flamencos, talles M/L",
+     "variante": 2,
+     "unidades": 1
+    },
+    "868893326683": {
+     "veredicto": "mismo",
+     "que_es": "Babero con mangas impermeable para bebé, estampa de flamencos, talles 90/100",
+     "variante": 5,
+     "unidades": 1
+    },
+    "969933513496": {
+     "veredicto": "variante",
+     "que_es": "Babero con mangas impermeable, más grueso, algunas variantes sin mangas, talles 90-110",
+     "variante": null,
+     "unidades": 1
+    },
+    "969982520623": {
+     "veredicto": "mismo",
+     "que_es": "Babero con mangas largas impermeable fino para guardería, talles 90-110",
+     "variante": null,
+     "unidades": 1
+    },
+    "584337796321": {
+     "veredicto": "mismo",
+     "que_es": "Babero con mangas impermeable de poliéster, estampas variadas, talles S/M",
+     "variante": null,
+     "unidades": 1
+    },
+    "856037112640": {
+     "veredicto": "variante",
+     "que_es": "Babero con mangas largas con bolsillo extra grande y cuello, talles 90-130",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg": {
+   "busqueda": "pintorcito babero manga larga impermeable",
+   "producto": "Babero tipo camisa (cobertor) de manga larga impermeable con bolsillo, para niños de 1 a 4 años; 1 unidad",
+   "titulo_ml": "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años",
+   "precio_ml": 14999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "959891163026": {
+     "veredicto": "mismo",
+     "que_es": "babero cobertor impermeable de manga larga con bolsillo, estampa de zanahorias; hay variantes sin manga",
+     "variante": 15,
+     "unidades": 1
+    },
+    "971157389153": {
+     "veredicto": "mismo",
+     "que_es": "babero cobertor impermeable de manga larga con bolsillo, estampa de zanahorias",
+     "variante": 13,
+     "unidades": 1
+    },
+    "1070561634339": {
+     "veredicto": "mismo",
+     "que_es": "babero cobertor impermeable de manga larga con bolsillo, estampas infantiles",
+     "variante": 5,
+     "unidades": 1
+    },
+    "1085390114678": {
+     "veredicto": "mismo",
+     "que_es": "babero cobertor impermeable de manga larga con bolsillo plegable",
+     "variante": 10,
+     "unidades": 1
+    },
+    "1029792811096": {
+     "veredicto": "variante",
+     "que_es": "babero cobertor sin mangas, de verano",
+     "variante": null,
+     "unidades": 1
+    },
+    "970137847207": {
+     "veredicto": "variante",
+     "que_es": "cobertor de silla alta con babero y manga larga, talle único, cubre la mesa",
+     "variante": null,
+     "unidades": 1
+    },
+    "1002754533112": {
+     "veredicto": "mismo",
+     "que_es": "babero cobertor impermeable de manga larga con bolsillo",
+     "variante": 2,
+     "unidades": 1
+    },
+    "972440672652": {
+     "veredicto": "mismo",
+     "que_es": "babero cobertor impermeable de manga larga con bolsillo",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1073789830641": {
+     "veredicto": "mismo",
+     "que_es": "babero cobertor impermeable de manga larga con bolsillo",
+     "variante": 23,
+     "unidades": 1
+    },
+    "969977428719": {
+     "veredicto": "mismo",
+     "que_es": "babero cobertor impermeable de manga larga con bolsillo",
+     "variante": 0,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.0715
+}

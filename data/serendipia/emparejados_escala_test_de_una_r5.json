@@ -1,0 +1,284 @@
+{
+ "version": "mismo_producto_3",
+ "version_competidores": "competidores_con_marca_1",
+ "juez": "claude-sonnet-5-5",
+ "juez_de_competidores": "claude-haiku-5-5",
+ "costo": {
+  "tokens_entrada": 23922,
+  "tokens_salida": 2313,
+  "usd": 0.071,
+  "segundos": 14.6
+ },
+ "costo_competidores": {
+  "tokens_entrada": 11448,
+  "tokens_salida": 11723,
+  "usd": 0.007,
+  "segundos": 45.2
+ },
+ "competidores": {
+  "U001.P1": {
+   "Kit x5 Bandas Elasticas Gadnic Fitness Isométricas Niveles De Resistencia Fuerza Movilidad Elongación Rehabilitación": null,
+   "Kit X5 Bandas Elasticas Resistencia Entrenamiento Gym Alpina": null,
+   "Kit 5 Bandas Elasticas Resistencia Dominadas Asistencia Gym 1 Color Por Resistencia": null,
+   "Kit x5 Bandas Elasticas Isometricas Gadnic Caucho Libre Latex 5 Resistencias Extra Liviana Fitness Pilates Tonificacion Fortalecimiento": null,
+   "Pack de 5 Bandas Elásticas DUKO para Dominadas y Ejercicio con Resistencia Baja, Media y Alta": null,
+   "Hygge Kit Bandas Elasticas Latex 5 Intensidades 30cm Ejercicio Completo Casa Gimnasio Rehabilitacion Entrenamiento Fuerza Resistencia Yoga Pilates Crossfit Fitness Tonificacion Piernas Brazos Gluteos": null,
+   "Kit 5 Bandas Elásticas Dominadas Resistencia Profesional": null,
+   "Kit 5 Bandas Elasticas De Resistencia Con Manijas Fitness Tushka | Ejercicio En Casa, Musculación, Crossfit, Yoga, Pilates, Reforzadas Con Ganchos, Ancla Para Puerta, Manijas Y Bolsa": null,
+   "Set Bandas Elásticas Ligas X5 Resistencias Ejercicio Elasticos Tushka | Resistencia Alta Entrenamiento Funcional Fitness Calistenia, Crossfit, Piernas, Glúteos, Espalda": null,
+   "Hygge Kit Bandas Elasticas Latex 3 Intensidades 30cm Profesional Accesorio Fitness Yoga Pilates Crossfit Entrenamiento Funcional Casa Gimnasio Rehabilitacion Resistencia Musculacion Tonificacion Cuerp": null,
+   "Kit X3 Bandas Elasticas Piernas Ejercicio Resistencia Gym Verde/rosa/violeta": null,
+   "Pack de Bandas Elásticas de Resistencia Fibra Fitness Thera Band, Set de 3 para Tonificar": "Thera Band",
+   "Kit X5 Bandas Elásticas Resistencia Entrenamiento Gym": null,
+   "Kit Bandas Elasticas Resistencia Entrenamiento Funcional Gym": null,
+   "Set Bandas Elasticas De Resistencia": null,
+   "Kit X 4 Bandas Elasticas Dominadas Entrenamiento Gimnasios Deporar - Tension Leve a Alta": null,
+   "Kit Bandas Elasticas X5 Resistencias Entrenamiento Funcional Fitness": null,
+   "Set X5 Bandas Elásticas Gadnic Isométricas 5 Resistencias": null,
+   "Set 4 Bandas Resistencia Crossfit Latex Entrenamiento Gym": null,
+   "Bandas Elasticas Gym Entrenamiento Resistencia Dominadas": null,
+   "Duko Kit 3 Bandas Elásticas Planas Yoga Pilates Resistencia Alta Media Baja 2m": null,
+   "Kit Fitness X5 Bandas Elásticas De Resistencia Set Ejercicio": null,
+   "Kit 5 Bandas Elasticas Teeky Entrenamiento Resistencia Funcional Gym": null,
+   "Kit X3 Bandas Elásticas Resistentes Piernas Gluteos Gimnasio": null,
+   "Kit 5 Bandas Elásticas Gadnic Metro 1.2m Resistencia": null,
+   "Kit 5 Bandas De Resistencia Elasticas Gym Entrenamiento": null,
+   "Bandas Elásticas Dominadas XAVRIDO Kit 11 Niveles Resistencia, 2080mm, con Bolsa y Anclaje para Puerta, Fitness, Calistenia, Gym, Entrenamiento y Ejercicio en Casa": null,
+   "Kit Fitness X5 Bandas Elásticas De Resistencia Con Bolso": null,
+   "Bandas Elásticas De Resistencia Con Pedal, Barra Horizontal Y 2 Manijas Desmontables De Forma D; Ejercitador Lila Con Apoyos Para Ambos Pies Y Cordones Para Ejercicios De Tracción": null,
+   "Kit X3 Bandas Elasticas Piernas Ejercicio Resistencia Gym": null
+  },
+  "U002.P1": {
+   "Pintorcito Babero Impermeable Blw Manga Larga Ajustable": null,
+   "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años": null,
+   "Babero Manga Larga, Pintorcito Impermeable 3 Talles": null,
+   "Pintorcito Babero Manga Larga Impermeable": null,
+   "Pintorcito Manga Largas Impermeable": null,
+   "Pintorcito Babero Manga Largas Impermeable Con Broche": null,
+   "Babero Bebe Silicona Impermeable Bolsillo Melti Belluno Baby Rainbow": null,
+   "Babero Pintorcito Manga Larga Impermeable Con Bolsillo": null,
+   "Babero Impermeable Pintorcito Manga Larga": null,
+   "Babero Pintorcito Impermeable Manga Larga Varios Colores": null,
+   "Pintorcito, Babero Bebe Manga Larga 3 Talles": null,
+   "Babero Bebe Silicona Impermeable Bolsillo Melti Belluno Baby Ship": null,
+   "Babero Silicona Impermeable Baby Pops con Bolsillo y Estampado Corazón": null,
+   "Babero Pintorcito Impermeable Manga Larga Con Bolsillo 05": null,
+   "Babero Pintorcito Impermeable Manga Larga Con Bolsillo 751": null,
+   "Pack X 2 Pintorcito Babero Manga Larga Impermeable": null,
+   "Babero Pintorcito Impermeable Manga Larga - Envios Rapidos": null,
+   "Babero Pintorcito Impermeable Manga Larga": null,
+   "Babero Pintorcito Manga Larga Impermeable Wish": null,
+   "Pintorcito Babero Impermeable Blw Manga Larga": null,
+   "Pack X 2 Babero Impermeable Niños Pintorcito Manga Larga 22": null,
+   "Pintorcito Bebé Impermeable Manga Larga Babero Blw Semillita": null,
+   "Babero Pintorcito Manga Larga  Impermeable": null,
+   "3 Pack Pintorcito Babero Manga Larga Impermeable 1-3 Año": null,
+   "3 Piezas Impermeables Bebé Baberos Larga Manga Unisex": null,
+   "Babero Pintorcito Manga Larga Impermeable 12-24 Meses Wish Modelo 5": null,
+   "Pintorcito Con Mangas Babero Shurita Color Verde Green": null
+  },
+  "U003.P1": {
+   "Funda Protectora Auto Camioneta Mascotas Perro Impermeable": null,
+   "Funda Cubre Asiento Auto Mascota Perro Impermeable Universal": null,
+   "Cubre Asiento Mascota Impermeable Auto Camioneta Protector": null,
+   "Funda Impermeable Protectora De Autos Para Mascotas Gadnic Antideslizante con Cinturon de Seguridad": null,
+   "Funda Protectora Auto Camioneta Mascota Impermeable Cinturon": null,
+   "Funda Para Auto Cubreasiento Protector Perros Gatos Ventana Bolsillos Impermeable Dakota Color Negro": null,
+   "Funda Cubre Asiento Auto Mascota Perro Ventana + Cinturones": null,
+   "Funda Cubre Asiento Auto Para Perros Lavable E Impermeable": null,
+   "Cubre Asiento para Perros y Gatos Jazak Negro Impermeable con Ventana y Bolsillos": null,
+   "Cubre Asiento P Auto Impermeable Para Mascotas Perros E.full": null,
+   "Funda Cubre Asiento Impermeable Auto Perro Mascotas Roketo": null,
+   "Cubre Asiento Auto Mascotas Perro Impermeable Reforzado": null,
+   "Funda Cubre Asiento Protector Auto Impermeable Mascota Perro": null,
+   "Funda Protectora Auto Camioneta Impermeable Mascotas Perro": null,
+   "Funda Impermeable Asiento Auto Para Perros Mascotas": null,
+   "Funda Protector Impermeable Auto Camioneta Mascotas Perros": null,
+   "Funda Cubre Asiento Auto Perros Impermeable Universal Grande": null,
+   "Funda Mascota Perro Cubre Asiento Auto + Cinturón + Bowl": null,
+   "Funda Protector Asiento Auto Mascota Perro Impermeable 4x4": null,
+   "Funda Cubre Asiento Auto Para Perros Impermeable Universal": null,
+   "Funda Para Asiento Trasero De Auto Mascota Perro Impermeable": null,
+   "Funda Protector Asiento Auto Perro Mascotas Impermeable 360°": null,
+   "Cubre Asiento Trasero Auto Impermeable + Correa + Bowl Perro": null,
+   "Funda Cubre Asiento Para Perros Auto Impermeable Mascotas": null,
+   "Funda Full Cubre Asientos Impermeable Con Agujeros": null,
+   "Funda Cubre Asiento Auto Para Perros Universal Impermeable": null,
+   "Cubre Asiento Auto Protector Coche Perros Resistente Al Agua": null,
+   "Funda Protectora Auto Camioneta Impermeable Mascota Cinturon": null
+  },
+  "U004.P1": {
+   "Rascador Para Gato Sin Fin Cartón Y Madera Premium Rascat Dimensiones 50 X 10 X 18 Cm": null,
+   "Rascador Gato Carton Corrugado Duradero Ecologico Practico Protege Muebles Mientras Mascota Se Divierte Cuida Sus Garras Facil Usar Guardar": null,
+   "Rascador Para Gatos Cartón Corrugado Ecológico Personalizado Color Marrón": null,
+   "Rascador Gato Hélice Cartón Y Madera Premium Rascat": null,
+   "Rascador Cartón Corrugado Rascat Ondas Para Gato Marrón 50x10x18 cm": null,
+   "Rascador Para Gato Rascat Cubo Cucha Cartón Madera 38x38x37 cm": null,
+   "Rascador Para Gato Pesa Cartón Y Madera Premium Rascat Dimensiones 44 X 14 X 18 Cm": null,
+   "Rascador Gato Cartón Madera Rascat Libro 41.5x37x7.5cm": null,
+   "Rascador Para Gatos - Tapete Piso": null,
+   "Rascador Cama Gatos Carton Corrugado Resistente Grande": null,
+   "Rascador Carton Juguete Gatos Plegable Pelota Interactivo": null,
+   "Rascador Gato Divan Cartón Y Madera Rascat": null,
+   "Rascador Gato Cartón Corrugado Con Pelota Rascat Luxury 50x20cm Marrón": null,
+   "Rascador Casa Para Gato Antiestres Con Juguete Radi": null,
+   "Rascador para Gato Rampa Doble Cartón Madera Rascat Marrón Oscuro": null,
+   "Rascador Plano Para Piso Rascat Boomerang Cartón Corrugado 50x28cm": null,
+   "Rascador Cartón P/ Gato Grande Base De Madera Doble Posición": null,
+   "Rascador para Gatos de Cartón Corrugado y Madera con Casa Antiestrés y Juguete de RADI PET": null,
+   "Rascador Para Gato Cartón Corrugado Con Ondas": null,
+   "Rascador Alfombra Cartón Corrugado Gato Pino Pack Hélice Piso": null,
+   "Rascador Terrapet Cartón 60 Cm Para Gatos": null,
+   "Rascador De Cartón Corrugado Nido Para Gatos De 40 Con Marrón Claro": null,
+   "Rascador Para Gato Cartón Corrugado Nube Con Pelota Rascat Con Juguete": null,
+   "Rascador De Carton Para Gatos Diseños Y Tamaños Bandeja": null,
+   "Rascador Gato Juguetes Cartón Corrugado Desgaste Con Pelota": null,
+   "Rascador Para Gatos Carton Corrugado Juguete Radi Pet": null,
+   "Rascador De Cartón Acordeón Para Gato Reciclable 18 Cm Marrón": null,
+   "Rascador Para Gato Sin Fin De Cartón Corrugado Ergonómico Marrón Claro Premium XL": null,
+   "Rascador para Gatos Pethome Cartón Cat Scratcher Board 48x24x3.5 cm Piso": null,
+   "Rascador Gatos Carton Corrugado Bandeja Catre Xl Ovalada": null
+  }
+ },
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg": {
+   "busqueda": "funda asiento trasero auto impermeable",
+   "producto": "Funda protectora impermeable de asiento trasero de auto para mascotas (hamaca con correas), una pieza",
+   "titulo_ml": "Funda Protectora Auto Camioneta Mascotas Perro Impermeable",
+   "precio_ml": 18399,
+   "unidades_ml": 1,
+   "ofertas": {
+    "878207678823": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, negra, impermeable",
+     "variante": 0,
+     "unidades": 1
+    },
+    "651072639216": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, acolchada, muchos modelos",
+     "variante": 12,
+     "unidades": 1
+    },
+    "1085150564031": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, tela oxford acolchada",
+     "variante": 6,
+     "unidades": 1
+    },
+    "1050452411880": {
+     "veredicto": "variante",
+     "que_es": "funda para baúl/maletero y asientos de auto para mascotas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1048629919095": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, negra, impermeable",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1032419796971": {
+     "veredicto": "variante",
+     "que_es": "funda para baúl de auto para mascotas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1084786805084": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, negra, impermeable",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1090351583350": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, negra, impermeable",
+     "variante": 0,
+     "unidades": 1
+    },
+    "880223514400": {
+     "veredicto": "variante",
+     "que_es": "funda para baúl de auto para mascotas con borde naranja",
+     "variante": null,
+     "unidades": 1
+    },
+    "1068033115823": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, negra, impermeable",
+     "variante": 1,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_696571-MLA119025014241_102026-F.jpg": {
+   "busqueda": "funda asiento auto perro impermeable",
+   "producto": "Funda cubre asiento trasero de auto para mascotas, impermeable, tipo hamaca con laterales, bolsillo y cierre central (tamaño universal asiento trasero completo)",
+   "titulo_ml": "Funda Cubre Asiento Auto Mascota Perro Impermeable Universal",
+   "precio_ml": 42004,
+   "unidades_ml": 1,
+   "ofertas": {
+    "651072639216": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, muchos modelos (hamaca con laterales, bolsillo, malla)",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1074336066039": {
+     "veredicto": "mismo",
+     "que_es": "funda para mascotas en varios formatos (asiento delantero, trasero, con base rígida, vallas)",
+     "variante": 9,
+     "unidades": 1
+    },
+    "862483338735": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas con bolsillo, 137x147cm",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1085150564031": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, hamaca con malla y bolsillo",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1095326453206": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, varios modelos con cierre y bolsillo",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1085154396023": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, cuatro lados con malla y bolsillo",
+     "variante": 2,
+     "unidades": 1
+    },
+    "969366366209": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, varios modelos (con base rígida, envolvente)",
+     "variante": 4,
+     "unidades": 1
+    },
+    "1080414535860": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas con huella de pata, 147*137cm",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1033121675877": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, varios modelos",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1080413759715": {
+     "veredicto": "mismo",
+     "que_es": "funda de asiento trasero para mascotas, naranja o negra con bolsillo",
+     "variante": 1,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.078
+}

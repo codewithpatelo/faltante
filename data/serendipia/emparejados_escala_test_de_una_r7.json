@@ -1,0 +1,277 @@
+{
+ "version": "mismo_producto_3",
+ "version_competidores": "competidores_con_marca_1",
+ "juez": "claude-sonnet-5-5",
+ "juez_de_competidores": "claude-haiku-5-5",
+ "costo": {
+  "tokens_entrada": 30231,
+  "tokens_salida": 1998,
+  "usd": 0.0804,
+  "segundos": 12.9
+ },
+ "costo_competidores": {
+  "tokens_entrada": 11810,
+  "tokens_salida": 14236,
+  "usd": 0.0083,
+  "segundos": 54.2
+ },
+ "competidores": {
+  "U001.P1": {
+   "Filtro Bebedero Gato Catit Pixi Repuesto Triple Acción x3 Unidades": "Catit",
+   "Repuesto Catit Filtros X5u. Triple Accion Bebedero Gatos Color Blanco": "Catit",
+   "Filtro Repuesto Catit Flower Fountain Bebedero Gato Blanco 2 Unidades": "Catit",
+   "Filtro De Repuesto Para Fuente De Agua Aurelia X4 Unidades Blanco": null,
+   "Repuesto Filtro Bebedero Mascotas Gadnic PETBEB01 PETBEB02 Pack 4 Filtros Carbon Activado Resina Iónica Para Fuentes 1.6 a 2.5 L": null,
+   "Filtro Repuesto Pet Fountain 4 Unidades Para Fuente Agua Gato": null,
+   "Repuesto Filtro Bebedero Fuente Gatos Perros Mascotas Blanco": null,
+   "Filtro X4 Unidades Repuesto Fuente De Agua Gato Bebedero": null,
+   "Filtro Repuesto Fuente Pixi Catit Caja X 3u. Agua Fresca": "Catit",
+   "Filtro Repuesto Fuente Flower Fountain X 5 Ud Catit": "Catit",
+   "Filtro Repuesto Redondo X4 Fuente Agua Bebedero Gato Perro": null,
+   "Filtros De Repuesto Gadnic Para Bebedero Mascotas Petbeb04": null,
+   "Filtro Bebedero Niza Repuesto X4 Mod 2.4 Litros": null,
+   "Filtro Repuesto Fuente Pixi Catit 3 Pack/caja X3un Total 9un": "Catit",
+   "Filtro X4 Unidades Repuesto Fuente De Agua Gato Bebedero Blanco": null,
+   "Filtros X4 Repuesto Para Fuente Agua Bebedero Gatos Redondo": null,
+   "Filtros X12 Repuesto Redondo Fuente Agua Bebedero Gato Perro": null,
+   "Filtros X8 Repuesto Para Fuente Agua Bebedero Gatos Gadnic": null,
+   "Filtro Repuesto Fuente Flower Fountain X5unid Catit Gatos": "Catit",
+   "Filtros Repuesto Para Fuente Agua Bebedero Gatos X4": null,
+   "Filtro Repuesto X8 Bebedero Fuente Agua Gatos Redondo": null,
+   "6x Repuesto Filtro Bebedero Gadnic Fuente Agua Petbeb04 Gato": null,
+   "Filtros Repuesto Redondo Fuente Agua Bebedero Gatos Perro X8": null,
+   "Filtro Esponja Repuesto X4 Bebedero Fuente Agua Para Gatos": null
+  },
+  "U002.P1": {
+   "Soga Crossfit Gadnic Aluminio Speed Rope Ruleman Dual Cable Acero Ajustable Alta Velocidad": null,
+   "Soga De Salto Speed Rope Acero Funcional Boxeo Saltar Color Negro Gadnic": null,
+   "Speed Rope Soga Para Saltar De Crossfit Acero Recubierto": null,
+   "Soga de Salto Crossfit Speed Rope Cable de Acero Ajustable Army Color Rojo Sin Rulemanes": null,
+   "Speed Rope Soga Para Saltar De Acero Fitnesas Funcional Gym Color Negro/Naranja": null,
+   "Soga Cuerda Salto Saltar 3 Mt Gym Crossfit Cardio Regulable": null,
+   "Soga De Saltar Crossfit Speed Rope Acero Cuerda Salto El Rey": null,
+   "Soga Cuerda Salto Saltar 280 Cm Gym Crossfit Boxeo Reforzada Negro Veoquiero": null,
+   "Soga De Saltar Speed Rope Cuerda De Pvc Acero SPICAFIT SOG-00 Gym Boxeo Color Plateado": null,
+   "Soga De Saltar Speed Rope Cuerda De Pvc Acero SPICAFIT SOG-00 Gym Boxeo Color Negro": null,
+   "Speed Rope Soga De Salto Con 2 Rulemanes Mango Aluminio Color Negro": null,
+   "Soga Speed Rope Saltar De Crossfit Mango De Aluminio Gym Color Negro": null,
+   "Cuerda Speed Rope Gerszu 2.4m Acero Negra para Saltos Crossfit Boxeo": null,
+   "Soga Crossfit Speed Rope Cable Acero Ajustable Reforzada Veoquiero": null,
+   "Soga Salto Crossfit Speed Rope Aluminio Ruleman Saltar Jump Color Rojo": null,
+   "Soga Speed Rope Crossfit Aluminio Cable Acero C Rulemanes": null,
+   "Speed Rope Gerszu Cable Cross Verde Acero 2.4m Para Crossfit Boxeo": null,
+   "Soga Speed Rope Saltar De Crossfit Mango De Aluminio Gym Color Azul": null,
+   "Soga Para Saltar Funcional Speed Rope Cable De Acero Eco Color Verde": null,
+   "Soga Salto Crossfit Speed Rope Aluminio Ruleman Saltar Jump Color Negro": null,
+   "Soga Para Saltar Funcional Speed Rope Cable De Acero Eco Color Azul": null,
+   "Soga Para Saltar Salto Crossfit Get Fit Boxeo Speed Rope": null,
+   "Soga De Saltar Cable De Acero Speed Rope Regulable Drb": null,
+   "X2 Soga Cuerda Saltar 3mt Crossfit Cardio Boxeo Regulable": null,
+   "Soga Crossfit Set X2 Speed Rope Cable Acero Ajustable Reforzada Veoquiero": null,
+   "Speed Rope Ultra Rápida Pro Cable Acero Para Crossfit Gym": null
+  },
+  "U003.P1": {
+   "Kit x5 Bandas Elasticas Gadnic Fitness Isométricas Niveles De Resistencia Fuerza Movilidad Elongación Rehabilitación": null,
+   "Kit X5 Bandas Elasticas Resistencia Entrenamiento Gym Alpina": null,
+   "Kit x5 Bandas Elasticas Isometricas Gadnic Caucho Libre Latex 5 Resistencias Extra Liviana Fitness Pilates Tonificacion Fortalecimiento": null,
+   "Pack de 5 Bandas Elásticas DUKO para Dominadas y Ejercicio con Resistencia Baja, Media y Alta": null,
+   "Set Bandas Elásticas Ligas X5 Resistencias Ejercicio Elasticos Tushka | Resistencia Alta Entrenamiento Funcional Fitness Calistenia, Crossfit, Piernas, Glúteos, Espalda": null,
+   "Kit 5 Bandas Elasticas De Resistencia Con Manijas Fitness Tushka | Ejercicio En Casa, Musculación, Crossfit, Yoga, Pilates, Reforzadas Con Ganchos, Ancla Para Puerta, Manijas Y Bolsa": null,
+   "Hygge Kit Bandas Elasticas Latex 5 Intensidades 30cm Ejercicio Completo Casa Gimnasio Rehabilitacion Entrenamiento Fuerza Resistencia Yoga Pilates Crossfit Fitness Tonificacion Piernas Brazos Gluteos": null,
+   "Set Kit Funcional Entrenamiento Bandas 5 Resistencias Manija": null,
+   "Hygge Kit Bandas Elasticas Latex 3 Intensidades 30cm Profesional Accesorio Fitness Yoga Pilates Crossfit Entrenamiento Funcional Casa Gimnasio Rehabilitacion Resistencia Musculacion Tonificacion Cuerp": null,
+   "Kit X5 Bandas De Resistencia Mtl Gomas Elásticas Entrenamiento Fuerza Fitness Pilates Crossfit Yoga Calistenia Rehabilitación Diferentes Niveles Tensión Ultraligeras Con Bolsa Transporte": null,
+   "Kit X5 Bandas Elásticas Resistencia Entrenamiento Gym": null,
+   "Kit Bandas Elasticas Resistencia Entrenamiento Funcional Gym": null,
+   "Bandas Elásticas Set X3 De Resistencia Ejercicio Gym Fitness Veoquiero": null,
+   "Kit Bandas Elasticas X5 Resistencias Entrenamiento Funcional Fitness": null,
+   "Kit X 4 Bandas Elasticas Dominadas Entrenamiento Gimnasios Deporar - Tension Leve a Alta": null,
+   "Juego De 4 Bandas De Resistencia Gadnic Elasticas Para Ejercicio Entrenamiento Fitness Tonificacion Fortalecimiento Muscular Estiramiento": null,
+   "Set X5 Bandas Elásticas Gadnic Isométricas 5 Resistencias": null,
+   "Set 5 Bandas De Resistencia Circulares Alma Bikes Elite Aura Fucsia": null,
+   "Kit 5 Bandas Elasticas Teeky Entrenamiento Resistencia Funcional Gym": null,
+   "Kit 5 Bandas De Resistencia Elasticas Gym Entrenamiento Ejercicios Dominadas Fitness Elastico Gimnasia Con Bolsa De Guardado Balance Life": null,
+   "Kit 5 Bandas Elasticas Isometricas Ejercicio Entrenamiento Circulares Resistencia Fitness Yoga Pilates Gluteos Piernas": null,
+   "Kit Entrenamiento Bandas De Resistencia Funcional Fitnes Gym": null,
+   "Kit 5 Bandas De Resistencia Elasticas Gym Entrenamiento": null,
+   "Bandas Elásticas Dominadas XAVRIDO Kit 11 Niveles Resistencia, 2080mm, con Bolsa y Anclaje para Puerta, Fitness, Calistenia, Gym, Entrenamiento y Ejercicio en Casa": null,
+   "Pack de Bandas Elásticas para Dominadas Jumping Jack Sport con 5 Intensidades": null,
+   "Kit 5 Bandas Elásticas Entrenamiento Fitness + Acc + Bolso": null,
+   "Set X 5 Bandas Elásticas Kit De Entrenamiento Con Manijas": null,
+   "Kit Bandas Elásticas Resistencia Tecnotips Ejercicio y Entrenamiento Calistenia Crossfit funcional": null,
+   "Bandas Elasticas Dominadas Entrenamiento": null,
+   "Kit 5 Bandas Elasticas de Resistencia Entrenamiento Dominadas Fitness Proline": null
+  },
+  "U004.P1": {
+   "Pack X 2 Pintorcito Babero Manga Larga Impermeable": null,
+   "Pintorcito Babero Manga Larga Impermeable": null,
+   "Pintorcito Babero Impermeable Blw Manga Larga Ajustable": null,
+   "Babero Pintorcito Manga Larga Impermeable Plástico": null,
+   "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años": null,
+   "Babero Manga Larga, Pintorcito Impermeable 3 Talles": null,
+   "Pintorcito Manga Largas Impermeable": null,
+   "Pintorcito Babero Manga Largas Impermeable Con Broche": null,
+   "Babero Bebe Silicona Impermeable Bolsillo Melti Belluno Baby Rainbow": null,
+   "Babero Pintorcito Manga Larga Impermeable Con Bolsillo": null,
+   "Babero Silicona Impermeable Baby Pops Bolsillo Selva Microondas": null,
+   "Babero Impermeable Pintorcito Manga Larga": null,
+   "Pintorcito, Babero Bebe Manga Larga 3 Talles": null,
+   "Babero Pintorcito Impermeable Manga Larga Varios Colores": null,
+   "Babero Bebe Silicona Impermeable Bolsillo Melti Belluno Baby Ship": null,
+   "Babero Silicona Impermeable Baby Pops con Bolsillo y Estampado Corazón": null,
+   "Babero Bebe Silicona Impermeable Bolsillo Melti Belluno Baby Whale": null,
+   "Babero Pintorcito Impermeable Manga Larga Con Bolsillo 05": null,
+   "Babero Pintorcito Impermeable Manga Larga Con Bolsillo 751": null,
+   "Babero Pintorcito Impermeable Manga Larga - Envios Rapidos": null,
+   "Babero Pintorcito Impermeable Manga Larga": null,
+   "Babero Pintorcito Manga Larga Impermeable Wish": null,
+   "Delantal Impermeable Bebe Pintorcito Manga Larga Ajustable": null,
+   "Pack X 2 Babero Impermeable Niños Pintorcito Manga Larga 22": null,
+   "Pintorcito Bebé Impermeable Manga Larga Babero Blw Semillita": null,
+   "Pintorcito Delantal Babero Blw Impermeable Manga Larga": null,
+   "Pack 2 Babero Bebe Impermeable Pintorcito Manga Larga Niño": null,
+   "Pintorcito Bebé Delantal Impermeable Manga Larga Bluey": null
+  }
+ },
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg": {
+   "busqueda": "kit bandas elasticas resistencia entrenamiento",
+   "producto": "Kit de 5 bandas elásticas de resistencia (loop) de distintos niveles, con bolsa de transporte, para fitness y rehabilitación",
+   "titulo_ml": "Kit x5 Bandas Elasticas Gadnic Fitness Isométricas Niveles De Resistencia Fuerza Movilidad Elongación Rehabilitación",
+   "precio_ml": 10057,
+   "unidades_ml": 1,
+   "ofertas": {
+    "870387817097": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela para guardar power bank y cables",
+     "variante": null,
+     "unidades": 1
+    },
+    "1034631360807": {
+     "veredicto": "otro",
+     "que_es": "bolsa antipolvo de algodón para carteras con logo de marca",
+     "variante": null,
+     "unidades": 1
+    },
+    "1045422414775": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela con cordón para bolsos y zapatos",
+     "variante": null,
+     "unidades": 1
+    },
+    "757463636910": {
+     "veredicto": "otro",
+     "que_es": "bolsa de almacenamiento para ancla de barco",
+     "variante": null,
+     "unidades": 1
+    },
+    "773617494088": {
+     "veredicto": "otro",
+     "que_es": "bolsa de friselina con cordón, personalizable",
+     "variante": null,
+     "unidades": 1
+    },
+    "1025266733443": {
+     "veredicto": "otro",
+     "que_es": "bolsa impermeable de tela Oxford con cordón",
+     "variante": null,
+     "unidades": 1
+    },
+    "851184020254": {
+     "veredicto": "otro",
+     "que_es": "mochila de cordón de tela Oxford para deporte",
+     "variante": null,
+     "unidades": 1
+    },
+    "958633506863": {
+     "veredicto": "otro",
+     "que_es": "bolsitas de satén con cordón para joyería",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046984594454": {
+     "veredicto": "otro",
+     "que_es": "bolsa de terciopelo para power bank y auriculares",
+     "variante": null,
+     "unidades": 1
+    },
+    "776658517127": {
+     "veredicto": "otro",
+     "que_es": "bolsa de tela con cordón para joyas y regalos, con logo de marca",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg": {
+   "busqueda": "kit bandas elasticas resistencia entrenamiento",
+   "producto": "Kit de 5 bandas elásticas de resistencia (power bands) de distintas resistencias y colores (negro, violeta, verde, rojo, amarillo) para entrenamiento",
+   "titulo_ml": "Kit X5 Bandas Elasticas Resistencia Entrenamiento Gym Alpina",
+   "precio_ml": 32753,
+   "unidades_ml": 1,
+   "ofertas": {
+    "810896356013": {
+     "veredicto": "variante",
+     "que_es": "Bandas elásticas de resistencia vendidas sueltas, una por color y nivel",
+     "variante": null,
+     "unidades": 1
+    },
+    "639674117864": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia 2080mm vendidas sueltas, con accesorios de puerta",
+     "variante": null,
+     "unidades": 1
+    },
+    "1053796682458": {
+     "veredicto": "mismo",
+     "que_es": "Bandas de resistencia sueltas o en sets de 3 a 5, con bolsa y accesorios",
+     "variante": 6,
+     "unidades": 1
+    },
+    "651798850638": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia 2080 sueltas, más accesorios",
+     "variante": null,
+     "unidades": 1
+    },
+    "734850080643": {
+     "veredicto": "mismo",
+     "que_es": "Bandas de resistencia sueltas o en sets de 4 a 5 colores, con accesorios",
+     "variante": 18,
+     "unidades": 1
+    },
+    "1063200600835": {
+     "veredicto": "mismo",
+     "que_es": "Bandas de resistencia TPE sueltas o en sets de 4 o 5 piezas",
+     "variante": 21,
+     "unidades": 1
+    },
+    "935101167009": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia TPE vendidas sueltas, más bolsa y manijas",
+     "variante": null,
+     "unidades": 1
+    },
+    "643809711953": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia vendidas sueltas por tamaño",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046246615168": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia vendidas sueltas por color y kg",
+     "variante": null,
+     "unidades": 1
+    },
+    "43398880972": {
+     "veredicto": "variante",
+     "que_es": "Bandas de resistencia de látex o TPE vendidas sueltas, más bolsa",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.0887
+}

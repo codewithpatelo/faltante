@@ -1,0 +1,79 @@
+{
+ "version": "mismo_producto_3",
+ "version_competidores": "competidores_con_marca_1",
+ "juez": "claude-sonnet-5-5",
+ "juez_de_competidores": "claude-haiku-5-5",
+ "costo": {
+  "tokens_entrada": 0,
+  "tokens_salida": 0,
+  "usd": 0.0,
+  "segundos": 0
+ },
+ "costo_competidores": {
+  "tokens_entrada": 8198,
+  "tokens_salida": 17359,
+  "usd": 0.0095,
+  "segundos": 70.3
+ },
+ "competidores": {
+  "U001.P1": {
+   "Filtro Repuesto Pet Fountain 4 Unidades Para Fuente Agua Gato": null,
+   "Filtro Repuesto Redondo X4 Fuente Agua Bebedero Gato Perro": null,
+   "Repuesto Filtros Fuente Flor Bebedero Gatos Carbon X 8 Nuevo": null,
+   "Repuesto Bomba Motor Fuente Agua Para Gatos Perros Usb  Luz": null,
+   "Combo Fuente Bebedero Mascota 2 Filtros Bomba Motor Repuesto": null,
+   "Filtro Para Fuente Bebedero Agua Mascotas Led Usb Dispenser": null,
+   "Filtros X4 Repuesto Para Fuente Agua Bebedero Gatos Redondo": null,
+   "Repuesto Bomba De Agua Silenciosa Para Bebedero Gato Mascota": null,
+   "Bomba Catit Para Fuente Agua Pixi Gato Usb Luz 2.5 Lts": "Catit",
+   "Bomba De Agua Smart 5v Usb Fuente Para Bebedero Mascotas": null,
+   "Filtro Para Bebedero  Gatos 6 Unidades": null,
+   "Filtro para Bebedero Pet&go con Carbón Activado, Pack de 4 Unidades": null
+  },
+  "U002.P1": {
+   "Adaptador Rosca Hembra Tubo Co2 A Regulador Atal Argon Nitro": null,
+   "Adaptador Rosca Macho Tubo Argon Atal A Regulador Co2": null,
+   "Adaptador Niple Rosca 1/2 M A 21.8 H Tubo Co2": null,
+   "Adaptador Niple Rosca 1/2 H A 21.8 M Tubo Co2": null,
+   "Acople Niple Adaptador Rosca 1/2 A 21.8 Tubos De Co2": null,
+   "Acople Niple Adaptador Rosca 21.8 A 1/2 Tubos De Co2": null,
+   "Adaptador Niple Rosca Macho Drago A Regulador Co2": null,
+   "Niple Adaptador Drago Para Regulador De CO2 Con Rosca 21.8 Para Cerveza Artesanal Conexión Cápsula De CO2 A Regulador": null,
+   "Adaptador Niple Rosca Macho Valvula Co2 21.8 A Drago Cerveza": null,
+   "Acople Niple Adaptador Rosca 1/2 A Drago Co2": null,
+   "Adaptador regulador para cilindros de CO2 y matafuegos. Conexión hembra de 21,8 mm y macho de 1/2\", ideal para adaptar reguladores, válvulas y accesorios según la instalación.": null,
+   "Adaptador Hembra ½ Macho 21,8 Co2 Matafuego Regulador": null
+  },
+  "U003.P1": {
+   "Pintorcito Babero Impermeable Blw Manga Larga Ajustable": null,
+   "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años": null,
+   "Babero Manga Larga, Pintorcito Impermeable 3 Talles": null,
+   "Pintorcito Babero Manga Larga Impermeable": null,
+   "Pintorcito Manga Largas Impermeable": null,
+   "Pintorcito Babero Manga Largas Impermeable Con Broche": null,
+   "Babero Bebe Silicona Impermeable Bolsillo Melti Belluno Baby Rainbow": null,
+   "Babero Pintorcito Manga Larga Impermeable Con Bolsillo": null,
+   "Babero Impermeable Pintorcito Manga Larga": null,
+   "Babero Pintorcito Impermeable Manga Larga Varios Colores": null,
+   "Pintorcito, Babero Bebe Manga Larga 3 Talles": null,
+   "Babero Bebe Silicona Impermeable Bolsillo Melti Belluno Baby Ship": null,
+   "Babero Silicona Impermeable Baby Pops con Bolsillo y Estampado Corazón": null,
+   "Babero Pintorcito Impermeable Manga Larga Con Bolsillo 05": null,
+   "Babero Pintorcito Impermeable Manga Larga Con Bolsillo 751": null,
+   "Pack X 2 Pintorcito Babero Manga Larga Impermeable": null,
+   "Babero Pintorcito Impermeable Manga Larga - Envios Rapidos": null,
+   "Babero Pintorcito Impermeable Manga Larga": null,
+   "Babero Pintorcito Manga Larga Impermeable Wish": null,
+   "Pintorcito Babero Impermeable Blw Manga Larga": null,
+   "Pack X 2 Babero Impermeable Niños Pintorcito Manga Larga 22": null,
+   "Pintorcito Bebé Impermeable Manga Larga Babero Blw Semillita": null,
+   "Babero Pintorcito Manga Larga  Impermeable": null,
+   "3 Pack Pintorcito Babero Manga Larga Impermeable 1-3 Año": null,
+   "3 Piezas Impermeables Bebé Baberos Larga Manga Unisex": null,
+   "Babero Pintorcito Manga Larga Impermeable 12-24 Meses Wish Modelo 5": null,
+   "Pintorcito Con Mangas Babero Shurita Color Verde Green": null
+  }
+ },
+ "fotos": {},
+ "costo_acumulado_usd": 0.0095
+}
