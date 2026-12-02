@@ -1,0 +1,41 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "casos": [
+  {
+   "n": 1,
+   "respuesta": "B",
+   "probabilidad": 68,
+   "correcta": "B"
+  },
+  {
+   "n": 2,
+   "respuesta": "B",
+   "probabilidad": 58,
+   "correcta": "B"
+  },
+  {
+   "n": 3,
+   "respuesta": "A",
+   "probabilidad": 62,
+   "correcta": "B"
+  },
+  {
+   "n": 4,
+   "respuesta": "B",
+   "probabilidad": 58,
+   "correcta": "B"
+  },
+  {
+   "n": 5,
+   "respuesta": "A",
+   "probabilidad": 55,
+   "correcta": "A"
+  },
+  {
+   "n": 6,
+   "respuesta": "A",
+   "probabilidad": 58,
+   "correcta": "B"
+  }
+ ]
+}
