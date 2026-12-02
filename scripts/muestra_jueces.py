@@ -78,5 +78,6 @@ def muestra(particion: str) -> dict:
 if __name__ == "__main__":
     particion = sys.argv[1] if len(sys.argv) > 1 else "escala_dev"
     m = muestra(particion)
+    (RAIZ / "data/evaluacion/emparejar").mkdir(parents=True, exist_ok=True)
     (RAIZ / "data/evaluacion/emparejar/muestra.json").write_text(json.dumps(m, ensure_ascii=False), encoding="utf-8")
     print(f"{len(m['pares'])} pares de fotos y {len(m['competencia'])} casos de competencia")
