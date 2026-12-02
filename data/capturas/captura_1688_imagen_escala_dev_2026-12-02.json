@@ -1,0 +1,1168 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify memo23~1688-image-search-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1645,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T11:00:00.000Z"
+ },
+ "pedidos": 20,
+ "errores": [
+  "Apify respondió 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: HL8v7iCDdQOP1p8Om, status: TIMED-OUT).\"\n  }\n} (APIFY_TOKEN de 46 caracteres)"
+ ],
+ "busquedas": {
+  "destornillador electrico recargable puntas": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_620847-MLA99566753322_122025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_736126-MLA122658760277_112026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "707603805433",
+     "titulo": "跨境热销68合一小型精密电动螺丝刀充电式家用便携电动起子工具",
+     "precio_cny": 55,
+     "pedido_minimo": 1,
+     "vendidos": 5500,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tyVFMi1TC3eA6huEB_!!2998132345-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_620847-MLA99566753322_122025-F.jpg",
+     "proveedor": "深圳市福田区金成通手机配件批发行",
+     "antiguedad": "11",
+     "fabrica": false
+    },
+    {
+     "id": "962412819404",
+     "titulo": "螺丝刀套装手机笔记本电脑专业万能维修拆机工具腕表眼镜螺丝刀",
+     "precio_cny": 1.95,
+     "pedido_minimo": 1,
+     "vendidos": 60000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01OilNv020hYPTN7MYc_!!2220435616881-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_620847-MLA99566753322_122025-F.jpg",
+     "proveedor": "义乌市智集日用百货有限公司",
+     "antiguedad": "2",
+     "fabrica": false
+    },
+    {
+     "id": "1059976711853",
+     "titulo": "拆机起子多功能玩具异型维修工具螺丝刀套装手机小电脑笔记本家用",
+     "precio_cny": 1.02,
+     "pedido_minimo": 1,
+     "vendidos": 3200,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01FQosBK23PBRCYBqtU_!!2222653887247-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_620847-MLA99566753322_122025-F.jpg",
+     "proveedor": "义乌市闪洁电子商务商行(个体工商户)",
+     "antiguedad": "1",
+     "fabrica": false
+    },
+    {
+     "id": "689927399533",
+     "titulo": "包邮一件代发螺丝刀套装热销棘轮多功能起子电脑手机维修工具家用",
+     "precio_cny": 2,
+     "pedido_minimo": 1,
+     "vendidos": 20000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN012fbF9e1hYruVviBb3_!!2527254290-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_620847-MLA99566753322_122025-F.jpg",
+     "proveedor": "汕头市澄海区卓群五金塑料制品厂",
+     "antiguedad": "12",
+     "fabrica": true
+    },
+    {
+     "id": "1035668475017",
+     "titulo": "24合一精密磁性螺丝批 S2批头多用组套手机维修拆机螺丝刀工具套",
+     "precio_cny": 2.1,
+     "pedido_minimo": 1,
+     "vendidos": 2100,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN0154bo1X1fSLNEMzi3B_!!2222144594005-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_620847-MLA99566753322_122025-F.jpg",
+     "proveedor": "潮州市凤泉湖高新区鑫源鹏五金厂(个体工商户)",
+     "antiguedad": "1",
+     "fabrica": false
+    },
+    {
+     "id": "983210891079",
+     "titulo": "跨境新品72in1电动螺丝刀套装家用充电式小型电起子",
+     "precio_cny": 94,
+     "pedido_minimo": 1,
+     "vendidos": 1700,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01hZFj8B1ou7uEBVhr0_!!2219689155284-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_620847-MLA99566753322_122025-F.jpg",
+     "proveedor": "汕头市澄海区极速乐驰玩具厂（个体工商户）",
+     "antiguedad": "2",
+     "fabrica": false
+    },
+    {
+     "id": "926006667530",
+     "titulo": "68合一小型精密电动螺丝刀电动起子机多功能充电五金维修工具套装",
+     "precio_cny": 64.35,
+     "pedido_minimo": 1,
+     "vendidos": 700,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01DUpn4F1VE0n8MgbbN_!!964462620-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_620847-MLA99566753322_122025-F.jpg",
+     "proveedor": "佛山市新宗田五金工具有限公司",
+     "antiguedad": "17",
+     "fabrica": true
+    },
+    {
+     "id": "966401596579",
+     "titulo": "24合一精密磁性螺丝批维修 多用组套手机维修拆机螺丝刀工具套装",
+     "precio_cny": 0.38,
+     "pedido_minimo": 1,
+     "vendidos": 80000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01h0EenT1la1fIQD8B8_!!2218978274834-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_620847-MLA99566753322_122025-F.jpg",
+     "proveedor": "汕头市澄海区众贝五金商行（个体工商户）",
+     "antiguedad": "3",
+     "fabrica": false
+    }
+   ]
+  },
+  "calibre digital pie de rey 150mm": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_920540-MLA114428756076_082026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_950104-MLA119368782405_102026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "946053472078",
+     "titulo": "厂家批发机械游标卡尺四用卡尺不锈钢工业级深度测量卡尺",
+     "precio_cny": 5.85,
+     "pedido_minimo": 1,
+     "vendidos": 10000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01d8VGrq1gHdfYYtAGB_!!2219869094117-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_920540-MLA114428756076_082026-F.jpg",
+     "proveedor": "义乌市逸虎日用品有限公司",
+     "antiguedad": "2",
+     "fabrica": false
+    },
+    {
+     "id": "922808684200",
+     "titulo": "游标卡尺代发一体式工业级高精度不锈钢内径深度文玩数显碳钢卡尺",
+     "precio_cny": 7.3,
+     "pedido_minimo": 1,
+     "vendidos": 40000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01gJH48b27obnKbtaUi_!!2219589167844-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_920540-MLA114428756076_082026-F.jpg",
+     "proveedor": "虞城县驭刃五金工具厂(个体工商户)",
+     "antiguedad": "2",
+     "fabrica": false
+    },
+    {
+     "id": "942514212717",
+     "titulo": "游标卡尺高精度工业级量具数显家用150/200小型深度测量卡尺300mm",
+     "precio_cny": 5.2,
+     "pedido_minimo": 1,
+     "vendidos": 1500,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Nwqym71XQ2O6uZQ48_!!2219870362917-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_920540-MLA114428756076_082026-F.jpg",
+     "proveedor": "义乌市淘喜日用品有限公司",
+     "antiguedad": "2",
+     "fabrica": false
+    },
+    {
+     "id": "597432676544",
+     "titulo": "山东临沂厂家游标卡尺0-150mm促销款高碳钢文玩内径外径测量卡尺",
+     "precio_cny": 7.6,
+     "pedido_minimo": 1,
+     "vendidos": 6300,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/20719891581_1794245744.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_920540-MLA114428756076_082026-F.jpg",
+     "proveedor": "临沂富辰五金工具有限公司",
+     "antiguedad": "8",
+     "fabrica": true
+    },
+    {
+     "id": "1069516512058",
+     "titulo": "数显卡尺高精度文玩测量电子小型塑料翡翠珠宝专用游标卡尺",
+     "precio_cny": 6.24,
+     "pedido_minimo": 1,
+     "vendidos": 50,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01xWE6zM24fxZBo3Yzo_!!2219052347419-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_920540-MLA114428756076_082026-F.jpg",
+     "proveedor": "义乌市战单日用品商行",
+     "antiguedad": "1",
+     "fabrica": false
+    },
+    {
+     "id": "723896202062",
+     "titulo": "得力工具数显卡尺电子高精度工业级LCD显示游标卡尺DL91150",
+     "precio_cny": 16.5,
+     "pedido_minimo": 1,
+     "vendidos": 100,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01pupNIB1zrnQICEMNb_!!2215273476768-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_920540-MLA114428756076_082026-F.jpg",
+     "proveedor": "Deli/得力品牌旗舰店",
+     "antiguedad": "4",
+     "fabrica": false
+    },
+    {
+     "id": "1092948804095",
+     "titulo": "高精度不锈钢游标卡尺150mm工业级游标卡尺开放机械测量尺直销",
+     "precio_cny": 9.1,
+     "pedido_minimo": 1,
+     "vendidos": 30,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ZIFMJThZGsH1chua_!!2220891165854-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_920540-MLA114428756076_082026-F.jpg",
+     "proveedor": "义乌市铸罡五金工具有限公司",
+     "antiguedad": "2",
+     "fabrica": false
+    }
+   ]
+  },
+  "nivel laser autonivelante verde": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_797856-MLA115302367616_082026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_863886-MLA114373547388_082026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "1069409767565",
+     "titulo": "德力西电气自动调平12线激光水平仪室内装修找平吊顶铺砖水平仪",
+     "precio_cny": 96.9,
+     "pedido_minimo": 1,
+     "vendidos": 100,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01P1HXTJ1wcjr7mqLx5_!!2222724636329-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_797856-MLA115302367616_082026-F.jpg",
+     "proveedor": "南通劲锐电子科技有限公司",
+     "antiguedad": "1",
+     "fabrica": false
+    },
+    {
+     "id": "895808645611",
+     "titulo": "新高精度16线绿光水平仪激光红外线自动调平贴墙仪自动调平投线仪",
+     "precio_cny": 103,
+     "pedido_minimo": 1,
+     "vendidos": 300,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01v9vCwr8APwJ1chua_!!944472221-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_797856-MLA115302367616_082026-F.jpg",
+     "proveedor": "缙云县伟创电子有限公司",
+     "antiguedad": "22",
+     "fabrica": true
+    },
+    {
+     "id": "928521032776",
+     "titulo": "跨境20V得伟款12线绿光水平仪16线高精激光红外线贴地仪贴墙仪器",
+     "precio_cny": 135,
+     "pedido_minimo": 1,
+     "vendidos": 200,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN010NgZep1pjQEFznE6P_!!2217546595396-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_797856-MLA115302367616_082026-F.jpg",
+     "proveedor": "南通市利锐德机电工具有限公司",
+     "antiguedad": "3",
+     "fabrica": true
+    },
+    {
+     "id": "915240736400",
+     "titulo": "跨境20V得伟款12线绿光水平仪16线高精激光红外线贴地仪贴墙仪器",
+     "precio_cny": 20,
+     "pedido_minimo": 2,
+     "vendidos": 2200,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN0146Rswi1N2XtxcAnB2_!!2219637971512-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_797856-MLA115302367616_082026-F.jpg",
+     "proveedor": "南通市萤火虫电动工具有限公司",
+     "antiguedad": "2",
+     "fabrica": true
+    },
+    {
+     "id": "1070196599347",
+     "titulo": "新款红外线激光水平仪高精度12线16线户外强光绿光自动找平投线仪",
+     "precio_cny": 4,
+     "pedido_minimo": 1,
+     "vendidos": 10,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01elpQy77zh5B24uCu_!!6000000002863-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_797856-MLA115302367616_082026-F.jpg",
+     "proveedor": "缙云县亿泰工贸有限公司",
+     "antiguedad": "4",
+     "fabrica": true
+    },
+    {
+     "id": "978394844537",
+     "titulo": "12线红外线水平仪高精度自动调平激光标线仪绿光强光贴墙贴地仪16",
+     "precio_cny": 68.5,
+     "pedido_minimo": 1,
+     "vendidos": 100,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Ya85k51tueR1qzYCu_!!2218000665962-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_797856-MLA115302367616_082026-F.jpg",
+     "proveedor": "武进高新区汉嘶特电子仪器厂",
+     "antiguedad": "3",
+     "fabrica": true
+    },
+    {
+     "id": "975748568036",
+     "titulo": "16线绿光水平仪红外线激光标线仪贴墙贴地仪室内外强光高精度投线",
+     "precio_cny": 71.8,
+     "pedido_minimo": 1,
+     "vendidos": 40,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN012AycM21tueQw6WUMY_!!2218000665962-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_863886-MLA114373547388_082026-F.jpg",
+     "proveedor": "武进高新区汉嘶特电子仪器厂",
+     "antiguedad": "3",
+     "fabrica": true
+    },
+    {
+     "id": "729982873179",
+     "titulo": "贴墙仪上墙支架挂架水平仪贴墙架强磁铁高精度投线仪贴墙支架",
+     "precio_cny": 18,
+     "pedido_minimo": 1,
+     "vendidos": 10,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01zf39v81oSduSLyXiU_!!2214925565224-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_863886-MLA114373547388_082026-F.jpg",
+     "proveedor": "金华一笔一划电子商务有限公司",
+     "antiguedad": "5",
+     "fabrica": true
+    },
+    {
+     "id": "729728826930",
+     "titulo": "包胶2线激光水平仪 强光细线迷你小型便携式绿光平水仪 投线仪",
+     "precio_cny": 9,
+     "pedido_minimo": 1,
+     "vendidos": 80,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01HDTyMT1ZotBfjnNRZ_!!4026163242-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_863886-MLA114373547388_082026-F.jpg",
+     "proveedor": "金华南棠进出口有限公司",
+     "antiguedad": "9",
+     "fabrica": true
+    },
+    {
+     "id": "980893021259",
+     "titulo": "赛匠水平仪上下微调带磁L支架360度旋转激光贴墙仪挂墙悬挂器配件",
+     "precio_cny": 21.06,
+     "pedido_minimo": 1,
+     "vendidos": 7400,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01xQnjfe1KP2Y4oj0of_!!3439471155-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_863886-MLA114373547388_082026-F.jpg",
+     "proveedor": "上海赛匠实业有限公司",
+     "antiguedad": "10",
+     "fabrica": false
+    },
+    {
+     "id": "1013795950561",
+     "titulo": "新款2线绿光平水仪投线仪强光细线自动打线迷你激光水平仪批发",
+     "precio_cny": 9,
+     "pedido_minimo": 1,
+     "vendidos": 300,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01jkb5nf1ImHRJdFsgE_!!2215703490935-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_863886-MLA114373547388_082026-F.jpg",
+     "proveedor": "金华希捷工具有限公司",
+     "antiguedad": "4",
+     "fabrica": true
+    },
+    {
+     "id": "716773612346",
+     "titulo": "跨境2线投线仪激光水平仪强光水平仪户外专用自动调平激光水平仪",
+     "precio_cny": 3.68,
+     "pedido_minimo": 1,
+     "vendidos": 3900,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01QkvHTQ1oSdu3qJn6r_!!2214925565224-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_863886-MLA114373547388_082026-F.jpg",
+     "proveedor": "金华一笔一划电子商务有限公司",
+     "antiguedad": "5",
+     "fabrica": true
+    },
+    {
+     "id": "676510706146",
+     "titulo": "激光水平仪小型迷你强光细线自动打线高精度绿光投线仪",
+     "precio_cny": 1.5,
+     "pedido_minimo": 1,
+     "vendidos": 500,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01dOTO7u1Zostv0bslR_!!4026163242-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_863886-MLA114373547388_082026-F.jpg",
+     "proveedor": "金华南棠进出口有限公司",
+     "antiguedad": "9",
+     "fabrica": true
+    }
+   ]
+  },
+  "cinta metrica 8 metros freno 25mm": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_734952-MLA99938277589_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_819022-MLA99992388457_112025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "856306486082",
+     "titulo": "攀爬架PVC水管立体三通四通管件32自制DIY家庭蹦床架子网红健身架",
+     "precio_cny": 0.2,
+     "pedido_minimo": 1,
+     "vendidos": 20000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01dAsXRX1rQIsgVqrE4_!!2216369365625-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_734952-MLA99938277589_112025-F.jpg",
+     "proveedor": "宿迁市晨东电子商务有限公司",
+     "antiguedad": "4",
+     "fabrica": false
+    },
+    {
+     "id": "649229522224",
+     "titulo": "得力办公文具全系列即时零售闪电仓企业采购清单报价下单专用",
+     "precio_cny": 0.39,
+     "pedido_minimo": 1,
+     "vendidos": 260000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016qaFHF29ynwc449ds_!!2964518137-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_734952-MLA99938277589_112025-F.jpg",
+     "proveedor": "湖南宇梵商贸有限公司",
+     "antiguedad": "11",
+     "fabrica": false
+    },
+    {
+     "id": "785758928453",
+     "titulo": "开拓5米钢卷尺皮尺100m加厚抗摔3米10米防水钢卷尺工程测量包邮",
+     "precio_cny": 1.8,
+     "pedido_minimo": 1,
+     "vendidos": 20000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01JXiYIh27WkIDQ5a9v_!!981077805-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_734952-MLA99938277589_112025-F.jpg",
+     "proveedor": "义乌市开拓五金有限公司",
+     "antiguedad": "9",
+     "fabrica": true
+    },
+    {
+     "id": "999976198350",
+     "titulo": "得力钢卷尺工程尺家用尺子3米/5米/7.5米/10米绘图测量工具高精度",
+     "precio_cny": 3.83,
+     "pedido_minimo": 1,
+     "vendidos": 3000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01eFht2u1YzanNldieM_!!2220860573130-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_734952-MLA99938277589_112025-F.jpg",
+     "proveedor": "Deli/得力文具授权店",
+     "antiguedad": "2",
+     "fabrica": false
+    },
+    {
+     "id": "946969079183",
+     "titulo": "得力8203钢卷尺 5m米卷尺木工水电工自动收缩卷尺文具办公用品",
+     "precio_cny": 7.79,
+     "pedido_minimo": 1,
+     "vendidos": 3100,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01oMKKso1J01H3zAaJi_!!2207232760965-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_734952-MLA99938277589_112025-F.jpg",
+     "proveedor": "Deli/得力品牌专营店",
+     "antiguedad": "7",
+     "fabrica": false
+    },
+    {
+     "id": "651344530234",
+     "titulo": "得力工具钢卷尺米尺2m-10m多规格制图绘图工程测量计算工具现货",
+     "precio_cny": 4.17,
+     "pedido_minimo": 1,
+     "vendidos": 1200,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01E3SnYV1d0kE0rcoCC_!!1613113674-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_734952-MLA99938277589_112025-F.jpg",
+     "proveedor": "烟台市福山区百货文化用品有限公司",
+     "antiguedad": "11",
+     "fabrica": false
+    },
+    {
+     "id": "769064660700",
+     "titulo": "宏迪卷尺绝小款正品69批发5米钢卷尺3米8米10米盒尺木工测量拉尺",
+     "precio_cny": 5.44,
+     "pedido_minimo": 1,
+     "vendidos": 1800,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN018kWMXI1R6RbgVBFhx_!!3947422062-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_734952-MLA99938277589_112025-F.jpg",
+     "proveedor": "虞城县鑫刀工具有限公司",
+     "antiguedad": "3",
+     "fabrica": false
+    }
+   ]
+  },
+  "vaso entrenador bebe con sorbete repuesto": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_862002-MLA99986232473_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_878981-MLA99419537978_112025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "753605102211",
+     "titulo": "狗狗嘴套宠物鸭嘴套硅胶狗嘴套防咬防叫防乱吃误食遛狗口罩狗嘴罩",
+     "precio_cny": 1.58,
+     "pedido_minimo": 1,
+     "vendidos": 140000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN012aK6qW1FMDqePeCRU_!!2216964050472-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_862002-MLA99986232473_112025-F.jpg",
+     "proveedor": "东莞市拓萌宠物用品有限公司",
+     "antiguedad": "4",
+     "fabrica": true
+    },
+    {
+     "id": "809470917127",
+     "titulo": "外贸家用喷雾式去味器微波炉去油污妈妈烤箱去异味清洁器除味家居",
+     "precio_cny": 1.9,
+     "pedido_minimo": 1,
+     "vendidos": 20000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01zSf93u1n3cvMPuZO5_!!2217607615034-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_862002-MLA99986232473_112025-F.jpg",
+     "proveedor": "义乌市亨泰日用品厂（个体工商户）",
+     "antiguedad": "3",
+     "fabrica": true
+    },
+    {
+     "id": "548342748907",
+     "titulo": "青蛙王子源头工厂电热蚊香液3液+1器套装批发防蚊液驱蚊水避蚊液",
+     "precio_cny": 4.35,
+     "pedido_minimo": 2,
+     "vendidos": 100000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01F9Cwa31pIrM6WLIgg_!!2759945338-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_862002-MLA99986232473_112025-F.jpg",
+     "proveedor": "青蛙王子(中国)日化有限公司",
+     "antiguedad": "11",
+     "fabrica": true
+    },
+    {
+     "id": "822191158716",
+     "titulo": "自然原生宽口防胀气婴儿奶瓶防摔PP奶瓶",
+     "precio_cny": 30,
+     "pedido_minimo": 1,
+     "vendidos": 200,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01iEZGBi2GHw0NE1qKc_!!2216734838991-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_862002-MLA99986232473_112025-F.jpg",
+     "proveedor": "广东英达城市服务有限公司",
+     "antiguedad": "4",
+     "fabrica": false
+    },
+    {
+     "id": "1076942202453",
+     "titulo": "外贸家用喷雾式去味器微波炉去油污妈妈烤箱去异味清洁器除味家居",
+     "precio_cny": 1.71,
+     "pedido_minimo": 2,
+     "vendidos": 70,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01rLiIyjWvjmB1chua_!!2219009335689-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_862002-MLA99986232473_112025-F.jpg",
+     "proveedor": "义乌市宏萌日用品厂(个体工商户)",
+     "antiguedad": "2",
+     "fabrica": true
+    },
+    {
+     "id": "1042354222115",
+     "titulo": "得力X80河马削笔机儿童可爱自进笔细杆铅笔手动削笔器手摇卷笔机",
+     "precio_cny": 5.6,
+     "pedido_minimo": 1,
+     "vendidos": 2600,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01J8dFXm1kEfdWsiY1g_!!3658854652-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_862002-MLA99986232473_112025-F.jpg",
+     "proveedor": "山东一文批电子商务有限公司",
+     "antiguedad": "9",
+     "fabrica": false
+    },
+    {
+     "id": "1056255179122",
+     "titulo": "得力削笔器铅笔刨新品转笔刀盒削笔机学生用品自动进铅卷笔刀批发",
+     "precio_cny": 5.6,
+     "pedido_minimo": 2,
+     "vendidos": 3800,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01KZb5Y41Eby5PLdFro_!!2217836010371-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_862002-MLA99986232473_112025-F.jpg",
+     "proveedor": "宿迁得励达文具商贸有限公司",
+     "antiguedad": "5",
+     "fabrica": false
+    },
+    {
+     "id": "1040696501797",
+     "titulo": "批发得力削笔机学生用品自动进铅卷笔刀削笔器铅笔刨新品转笔刀",
+     "precio_cny": 5.67,
+     "pedido_minimo": 1,
+     "vendidos": 1700,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01KZb5Y41Eby5PLdFro_!!2217836010371-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_862002-MLA99986232473_112025-F.jpg",
+     "proveedor": "东营墨点科技有限公司",
+     "antiguedad": "3",
+     "fabrica": false
+    }
+   ]
+  },
+  "manta de juegos bebe acolchada lavable": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_613075-MLA118561941997_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_623194-MLA113060762198_072026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "911904719846",
+     "titulo": "跨境外贸全棉六层纱布毛巾被夏季薄款儿童婴儿盖毯礼品纱布夏凉被",
+     "precio_cny": 20.8,
+     "pedido_minimo": 1,
+     "vendidos": 400,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01cu1wLz1gDW5TWnETp_!!2219077884108-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_623194-MLA113060762198_072026-F.jpg",
+     "proveedor": "南通宸亿潮纺织品有限公司",
+     "antiguedad": "2",
+     "fabrica": true
+    },
+    {
+     "id": "819175898208",
+     "titulo": "新款纯棉加绒加厚柔软婴儿哺乳枕 手臂枕 喂奶枕 母婴用品",
+     "precio_cny": 7.9,
+     "pedido_minimo": 1,
+     "vendidos": 9000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01oifIB71LjTpBoItKl_!!2216665831335-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_623194-MLA113060762198_072026-F.jpg",
+     "proveedor": "牟平区尖货贸易商行",
+     "antiguedad": "4",
+     "fabrica": false
+    },
+    {
+     "id": "1060295420380",
+     "titulo": "婴儿哺乳手臂枕垫突出抱宝宝抱睡枕头防枕骨胳膊抱娃哄睡喂奶神器",
+     "precio_cny": 8.5,
+     "pedido_minimo": 1,
+     "vendidos": 10,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01zuZnyk2N0GCLsRjOo_!!2222351889900-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_623194-MLA113060762198_072026-F.jpg",
+     "proveedor": "舒城县半枝芒百货商行(个体工商户)",
+     "antiguedad": "1",
+     "fabrica": true
+    },
+    {
+     "id": "934485898643",
+     "titulo": "哺乳枕袖纯棉加绒加厚柔软舒适神器安抚枕婴儿喂奶手臂枕穿戴方便",
+     "precio_cny": 7.5,
+     "pedido_minimo": 1,
+     "vendidos": 10,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN018odqgb22puqvyBXZ9_!!2217897127170-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_623194-MLA113060762198_072026-F.jpg",
+     "proveedor": "舒城县半枝芒百货商行(个体工商户)",
+     "antiguedad": "3",
+     "fabrica": true
+    },
+    {
+     "id": "1047719149349",
+     "titulo": "跨境纯棉加绒加厚柔软舒适婴儿哺乳枕 手臂枕 喂奶神器枕母婴用品",
+     "precio_cny": 10,
+     "pedido_minimo": 1,
+     "vendidos": 100,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01IXocFv25R8LNgMwdh_!!2215629167522-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_623194-MLA113060762198_072026-F.jpg",
+     "proveedor": "义乌市思雅母婴用品厂",
+     "antiguedad": "4",
+     "fabrica": true
+    },
+    {
+     "id": "926335145422",
+     "titulo": "新款A类全棉六层纱毛巾被全棉纱布午睡毯单双人盖被实体直播跨境",
+     "precio_cny": 29,
+     "pedido_minimo": 1,
+     "vendidos": 800,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01q5QecQ1cvFXKKza7d_!!2214145503662-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_623194-MLA113060762198_072026-F.jpg",
+     "proveedor": "南通优锦轩纺织品有限公司",
+     "antiguedad": "5",
+     "fabrica": true
+    },
+    {
+     "id": "570751123797",
+     "titulo": "可折叠购物袋印广告LOGO超市大号包便携可收纳环保袋手提袋子现货",
+     "precio_cny": 2.2,
+     "pedido_minimo": 1,
+     "vendidos": 180000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01g24LgY1ctPTVWImAc_!!2886043658-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_623194-MLA113060762198_072026-F.jpg",
+     "proveedor": "新沐（义乌市）制袋有限公司",
+     "antiguedad": "11",
+     "fabrica": true
+    },
+    {
+     "id": "835737868146",
+     "titulo": "跨境亚马逊可折叠大号脏衣篮条纹脏衣布艺收纳家用大容量洗衣篮",
+     "precio_cny": 7.6,
+     "pedido_minimo": 1,
+     "vendidos": 80000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01mVbgM2266oHZ4ZVEc_!!2201677527613-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_623194-MLA113060762198_072026-F.jpg",
+     "proveedor": "临沭县欣瑞纺织品加工有限公司",
+     "antiguedad": "8",
+     "fabrica": true
+    }
+   ]
+  },
+  "cartuchera escolar gran capacidad 3 compartimentos": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_869559-MLA111613146586_062026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_806445-MLA103882660605_012026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "1080395419657",
+     "titulo": "证件包家庭大容量加厚多功能收纳包防水户口本护照文件整理收纳袋",
+     "precio_cny": 7.6,
+     "pedido_minimo": 1,
+     "vendidos": 20000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN010jqQh00B9dI1chua_!!2214019610399-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_806445-MLA103882660605_012026-F.jpg",
+     "proveedor": "义乌市华磊箱包有限公司",
+     "antiguedad": "5",
+     "fabrica": true
+    },
+    {
+     "id": "794897012203",
+     "titulo": "2025跨境新款笔袋烧饼包简约高颜值ins风文具袋大容量小众文具袋",
+     "precio_cny": 6.5,
+     "pedido_minimo": 2,
+     "vendidos": 50000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Hn19pI290nrngZ604_!!2217850908006-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_806445-MLA103882660605_012026-F.jpg",
+     "proveedor": "义乌市致辰文化用品有限公司",
+     "antiguedad": "3",
+     "fabrica": true
+    },
+    {
+     "id": "684013124061",
+     "titulo": "证件收纳包多功能资料文件合同盒家用房产证户口本多层大容量卡包",
+     "precio_cny": 8.2,
+     "pedido_minimo": 1,
+     "vendidos": 120000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01WvNdiA1ZBV6N1yyXN_!!2206798623156-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_806445-MLA103882660605_012026-F.jpg",
+     "proveedor": "义乌市浩美箱包有限公司",
+     "antiguedad": "9",
+     "fabrica": true
+    },
+    {
+     "id": "1091478800227",
+     "titulo": "证件收纳包大容量家用证书护照卡包文件夹档案整理可跨境代发",
+     "precio_cny": 9.1,
+     "pedido_minimo": 1,
+     "vendidos": 100,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01PsZdZuPd1PF3thOC_!!2223141260654-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_806445-MLA103882660605_012026-F.jpg",
+     "proveedor": "义乌市行至箱包有限公司",
+     "antiguedad": "1",
+     "fabrica": false
+    },
+    {
+     "id": "624822102575",
+     "titulo": "证件包大容量家用证件收纳包证书文件收纳袋档案整理袋护照包批发",
+     "precio_cny": 7,
+     "pedido_minimo": 1,
+     "vendidos": 4900,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01kd7CKd1ujU2O5cBnJ_!!945436073-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_806445-MLA103882660605_012026-F.jpg",
+     "proveedor": "义乌市恒纳箱包有限公司",
+     "antiguedad": "16",
+     "fabrica": true
+    },
+    {
+     "id": "1060186212323",
+     "titulo": "新款大容量证件包家用商务收纳包 PU 防盗文件收纳包跨境带密码锁",
+     "precio_cny": 6.5,
+     "pedido_minimo": 1,
+     "vendidos": 100,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01GwHDPg26ZCx4nSnbV_!!2220905717675-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_806445-MLA103882660605_012026-F.jpg",
+     "proveedor": "金华市盾旅箱包有限公司",
+     "antiguedad": "2",
+     "fabrica": false
+    }
+   ]
+  },
+  "adaptador universal silicona desagüe rejilla": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_956133-MLA115051831444_082026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_868522-MLA117381017985_092026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "654936352696",
+     "titulo": "飞碟式按压水槽地漏盖洗手盆塞子洗碗池漏水塞卫生间下水道防臭盖",
+     "precio_cny": 0.2,
+     "pedido_minimo": 2,
+     "vendidos": 70000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01YEU2nI1TvOxZo6Lbx_!!2212498762444-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_868522-MLA117381017985_092026-F.jpg",
+     "proveedor": "义乌市繁欣家居用品有限公司",
+     "antiguedad": "6",
+     "fabrica": true
+    },
+    {
+     "id": "1096130072295",
+     "titulo": "厨房按压式防臭封闭硅胶飞碟地漏 浴室弹跳防堵塞塑料水槽过滤芯",
+     "precio_cny": 0.15,
+     "pedido_minimo": 2,
+     "vendidos": 400,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016ixlid1KpbZ50LcbV_!!2222222021213-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_868522-MLA117381017985_092026-F.jpg",
+     "proveedor": "义乌市星爪日用品有限公司",
+     "antiguedad": "1",
+     "fabrica": true
+    },
+    {
+     "id": "1075852337173",
+     "titulo": "洗脸盆水池漏塞下水道管水槽按压式飞碟地漏防臭盖卫生间密封塞子",
+     "precio_cny": 0.07,
+     "pedido_minimo": 2,
+     "vendidos": 10000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01KagyvfN237L1f6Ck_!!2222142895339-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_868522-MLA117381017985_092026-F.jpg",
+     "proveedor": "义乌市八缸日用品有限公司",
+     "antiguedad": "1",
+     "fabrica": false
+    },
+    {
+     "id": "1096515138024",
+     "titulo": "厨房水池塞子卫生间水槽下水道防臭器按压式地漏盖堵漏水洗手盆塞",
+     "precio_cny": 0.15,
+     "pedido_minimo": 1,
+     "vendidos": 40,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ce1bcy5A4PC1chua_!!2220906034232-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_868522-MLA117381017985_092026-F.jpg",
+     "proveedor": "义乌市萌夯日用品有限公司",
+     "antiguedad": "2",
+     "fabrica": true
+    },
+    {
+     "id": "1055451725336",
+     "titulo": "防臭圆形地漏按压式防臭过滤网卡通可爱硅胶飞碟弹跳厨房浴室通",
+     "precio_cny": 0.29,
+     "pedido_minimo": 1,
+     "vendidos": 10,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01BRZMzr2H1HNmAbXbT_!!2222512569090-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_868522-MLA117381017985_092026-F.jpg",
+     "proveedor": "义乌市质果电子商务商行(个体工商户)",
+     "antiguedad": "1",
+     "fabrica": false
+    },
+    {
+     "id": "982400458006",
+     "titulo": "厨房按压式防臭封闭硅胶飞碟地漏 浴室弹跳防堵塞塑料水槽过滤芯",
+     "precio_cny": 0.07,
+     "pedido_minimo": 2,
+     "vendidos": 30000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01pHFs1F1mHXIrOsE54_!!2220506474929-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_868522-MLA117381017985_092026-F.jpg",
+     "proveedor": "义乌市鸿禾日用品厂（个体工商户）",
+     "antiguedad": "2",
+     "fabrica": false
+    },
+    {
+     "id": "1058275364821",
+     "titulo": "防臭圆形地漏按压式防臭过滤网 卡通可爱硅胶飞碟 弹跳厨房浴室通",
+     "precio_cny": 0.25,
+     "pedido_minimo": 1,
+     "vendidos": 1100,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01eYexKd1IEqYLqboU2_!!2222512340862-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_868522-MLA117381017985_092026-F.jpg",
+     "proveedor": "义乌市质向日用品有限公司",
+     "antiguedad": "1",
+     "fabrica": false
+    },
+    {
+     "id": "1044352577525",
+     "titulo": "厨房水池塞子卫生间水槽下水道防臭器按压式地漏盖洗手盆塞堵漏水",
+     "precio_cny": 0.15,
+     "pedido_minimo": 1,
+     "vendidos": 7200,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01qozyX922jVIqUzgNP_!!2217721217156-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_868522-MLA117381017985_092026-F.jpg",
+     "proveedor": "义乌市拓欣日用百货有限公司",
+     "antiguedad": "3",
+     "fabrica": true
+    }
+   ]
+  },
+  "juego puntas adaptadores taladro 33 piezas": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_987984-MLA110462443258_052026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_780663-MLA99992422611_112025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "990685442357",
+     "titulo": "爆款246件 230件多功能合金钢麻花钻头木工金属电钻头开孔器套装",
+     "precio_cny": 69,
+     "pedido_minimo": 1,
+     "vendidos": 1100,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Zqi1m220vIJfuC1Uu_!!1001856911-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_780663-MLA99992422611_112025-F.jpg",
+     "proveedor": "扬州市江威工具有限公司",
+     "antiguedad": "19",
+     "fabrica": true
+    },
+    {
+     "id": "1011418948407",
+     "titulo": "家用hss高速钢麻花钻塑盒套装直柄加长高硬度M35含钴麻花钻头大全",
+     "precio_cny": 3.4,
+     "pedido_minimo": 1,
+     "vendidos": 2400,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ZW1A8h2DOOsyWj4GF_!!2221467088599-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_780663-MLA99992422611_112025-F.jpg",
+     "proveedor": "义乌市昀间贸易有限公司",
+     "antiguedad": "1",
+     "fabrica": true
+    },
+    {
+     "id": "1086289714314",
+     "titulo": "本色S2批头72齿棘轮扳手汽修机修家用维修套筒工具组套五金工具箱",
+     "precio_cny": 28,
+     "pedido_minimo": 1,
+     "vendidos": 100,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01vBfr1T0AEPD2XrKe_!!2220261274349-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_780663-MLA99992422611_112025-F.jpg",
+     "proveedor": "绍兴锦柏五金工具有限公司",
+     "antiguedad": "2",
+     "fabrica": true
+    },
+    {
+     "id": "1056913925336",
+     "titulo": "216件工具套装维修工具46件五金工具大全手动套筒全套",
+     "precio_cny": 10,
+     "pedido_minimo": 1,
+     "vendidos": 20000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01TzEcl81QaO6kNqnQN_!!2222429001992-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_780663-MLA99992422611_112025-F.jpg",
+     "proveedor": "金华市金东区一拓五金工具厂(个体工商户)",
+     "antiguedad": "1",
+     "fabrica": true
+    },
+    {
+     "id": "946422141544",
+     "titulo": "跨境46件套筒扳手螺丝刀套件家用汽修工具棘轮扳手151-216厂家批",
+     "precio_cny": 10.2,
+     "pedido_minimo": 1,
+     "vendidos": 2500,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01u7pzsF1yOAI3thOC_!!2220165180934-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_780663-MLA99992422611_112025-F.jpg",
+     "proveedor": "义乌市一拓五金工具有限公司",
+     "antiguedad": "2",
+     "fabrica": true
+    },
+    {
+     "id": "946780361723",
+     "titulo": "40件套星批组套内六角扳手套装花键花型十二梅花批头汽修维修工具",
+     "precio_cny": 30,
+     "pedido_minimo": 1,
+     "vendidos": 90,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01YdNsSI1DalLw37Lsv_!!2217297110233-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_987984-MLA110462443258_052026-F.jpg",
+     "proveedor": "河东区易正五金工具商行(个体工商户)",
+     "antiguedad": "3",
+     "fabrica": true
+    },
+    {
+     "id": "1059622685135",
+     "titulo": "40件星批组套内六角扳手套装组合十二型梅花批头汽修工具组套批头",
+     "precio_cny": 16.5,
+     "pedido_minimo": 1,
+     "vendidos": 6700,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01th6g0o1Vf2CvVrT6a_!!2218834482679-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_987984-MLA110462443258_052026-F.jpg",
+     "proveedor": "余姚市艾林五金工具厂",
+     "antiguedad": "3",
+     "fabrica": true
+    }
+   ]
+  },
+  "cepillo alisador inalámbrico recargable anti frizz": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_880337-MLA121102022046_122026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_964359-MLA122899884297_122026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "1073127312156",
+     "titulo": "现货直发梳新款直发器懒人直发卷发棒无线充电梳卷直两用跨境爆款",
+     "precio_cny": 19.9,
+     "pedido_minimo": 1,
+     "vendidos": 3500,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01EkKVMY1vrZ3zCUE0l_!!2222811456226-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_964359-MLA122899884297_122026-F.jpg",
+     "proveedor": "平阳县淙禾电子商务商行(个体工商户)",
+     "antiguedad": "1",
+     "fabrica": false
+    }
+   ]
+  },
+  "alargue corto enchufe giratorio 360": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_605310-MLA107602670337_022026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_702467-MLA76827777134_062024-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "618477662199",
+     "titulo": "澳规澳标8字尾 SAA澳大利亚阿根廷二插八尾音响台灯适配器电源线",
+     "precio_cny": 1.6,
+     "pedido_minimo": 2,
+     "vendidos": 10000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/15906104332_1375491646.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_605310-MLA107602670337_022026-F.jpg",
+     "proveedor": "深圳市龙岗区腾盛来贸易批发部",
+     "antiguedad": "8",
+     "fabrica": true
+    },
+    {
+     "id": "671179353131",
+     "titulo": "澳规八字尾电源线SAA澳标阿根廷二插8字尾台灯投影仪充电器适配线",
+     "precio_cny": 1.7,
+     "pedido_minimo": 1,
+     "vendidos": 800,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01CTpkGL1H93XA7Puh5_!!2213249870714-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_605310-MLA107602670337_022026-F.jpg",
+     "proveedor": "揭西县棉湖民权电源线厂",
+     "antiguedad": "5",
+     "fabrica": true
+    },
+    {
+     "id": "817659168385",
+     "titulo": "10A转15A澳标新西兰插头线电动车充电枪器延长转接线澳大利亚250V",
+     "precio_cny": 18,
+     "pedido_minimo": 1,
+     "vendidos": 4300,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN014b1sHi1gZVCIfrh6t_!!6000000004156-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_605310-MLA107602670337_022026-F.jpg",
+     "proveedor": "四川横妙电气设备制造有限公司",
+     "antiguedad": "6",
+     "fabrica": true
+    },
+    {
+     "id": "925281530082",
+     "titulo": "1.2米澳规八字尾电源线澳标阿根廷二插8字尾投影仪台灯音响适配器",
+     "precio_cny": 1.6,
+     "pedido_minimo": 1,
+     "vendidos": 50,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01em6cJC1gWkoDXwoxE_!!2219725694150-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_605310-MLA107602670337_022026-F.jpg",
+     "proveedor": "揭西县棉湖镇燕达胜电子商务商行",
+     "antiguedad": "2",
+     "fabrica": false
+    },
+    {
+     "id": "929551714924",
+     "titulo": "16A欧标转国标EU PLUG TO GBT插头线电动车充电枪器转接线230V",
+     "precio_cny": 18,
+     "pedido_minimo": 1,
+     "vendidos": 80,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01c90qsZ27813MVzlxF_!!6000000007751-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_605310-MLA107602670337_022026-F.jpg",
+     "proveedor": "四川横妙电气设备制造有限公司",
+     "antiguedad": "6",
+     "fabrica": true
+    },
+    {
+     "id": "1068981716010",
+     "titulo": "澳大利亚电源线I型插头2芯SAA RCM认证7.5A-15A 250V",
+     "precio_cny": 3.8,
+     "pedido_minimo": 1,
+     "vendidos": 10,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01yQu1sB1czN6umJBK3_!!2222749973671-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_605310-MLA107602670337_022026-F.jpg",
+     "proveedor": "无锡雷风恒电气科技有限公司",
+     "antiguedad": "1",
+     "fabrica": false
+    }
+   ]
+  },
+  "afeitadora láminas titanio luz recargable": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_834044-MLA99958243545_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_737409-MLA99505396744_112025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "1047596740734",
+     "titulo": "跨境新款油头增白器理发器便携式液晶数显剃须刀三刀网剃光头神器",
+     "precio_cny": 42,
+     "pedido_minimo": 1,
+     "vendidos": 100,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01sBnxQY1uBb8PlzQM0_!!2212719815999-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_834044-MLA99958243545_112025-F.jpg",
+     "proveedor": "义乌市丽科家用电器有限公司",
+     "antiguedad": "6",
+     "fabrica": false
+    },
+    {
+     "id": "858937776299",
+     "titulo": "适用BabylissPRO剃须刀理发器配件摆头芭丝丽丝增白器导向块",
+     "precio_cny": 5.6,
+     "pedido_minimo": 1,
+     "vendidos": 400,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01kTJqhJ1eSyBaQY3c0_!!2215609963871-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_834044-MLA99958243545_112025-F.jpg",
+     "proveedor": "深圳市凯恩威科技有限公司",
+     "antiguedad": "4",
+     "fabrica": true
+    },
+    {
+     "id": "1055050347833",
+     "titulo": "正品科美配件KM-1102KM-3382专用刀片刀网刀头剃须刀原装原厂配件",
+     "precio_cny": 5,
+     "pedido_minimo": 1,
+     "vendidos": 20000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01I2SrFmzPFzE2XrKe_!!2222470159099-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_834044-MLA99958243545_112025-F.jpg",
+     "proveedor": "东莞市东城一站选电子商务商行(个体工商户)",
+     "antiguedad": "1",
+     "fabrica": false
+    },
+    {
+     "id": "874648390993",
+     "titulo": "适用BaByliss芭比丽丝剃须刀替换配件 增白器刀头刀网 光头机刀网",
+     "precio_cny": 8.8,
+     "pedido_minimo": 3,
+     "vendidos": 700,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01QEYt0e2IXASWW8E9O_!!2208071879295-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_834044-MLA99958243545_112025-F.jpg",
+     "proveedor": "深圳市嘉锐美科技有限公司",
+     "antiguedad": "7",
+     "fabrica": true
+    },
+    {
+     "id": "1039547163725",
+     "titulo": "适用芭比丽丝增白器Babyliss PRO FXRF2G  FXRFONE刀头刀网配件",
+     "precio_cny": 25.5,
+     "pedido_minimo": 1,
+     "vendidos": 600,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01UmfskF2LfMUnrTWCc_!!2220648989719-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_834044-MLA99958243545_112025-F.jpg",
+     "proveedor": "温州鸿途电器有限公司",
+     "antiguedad": "2",
+     "fabrica": true
+    },
+    {
+     "id": "929918440632",
+     "titulo": "适用芭比丽丝增白器刀网Babyliss剃须刀配件　PRO刀网+刀头现货",
+     "precio_cny": 24,
+     "pedido_minimo": 1,
+     "vendidos": 6200,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01GA49zW1bS6e60hNPF_!!2219528123463-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_834044-MLA99958243545_112025-F.jpg",
+     "proveedor": "广州一站购电子商务商行(个人独资)",
+     "antiguedad": "2",
+     "fabrica": true
+    },
+    {
+     "id": "988023117400",
+     "titulo": "适用芭比丽丝增白器Babyliss PRO FXRF2G  FXRFONE刀头刀网配件",
+     "precio_cny": 26,
+     "pedido_minimo": 1,
+     "vendidos": 50000,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01kJ3Op91zvvEgn6Mye_!!2220878526777-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_834044-MLA99958243545_112025-F.jpg",
+     "proveedor": "广州开市客五金商行（个人独资）",
+     "antiguedad": "2",
+     "fabrica": false
+    },
+    {
+     "id": "1036756594021",
+     "titulo": "复式男士电动剃须刀usb充电剃光头胡须理发器金属刮胡刀厂家直供",
+     "precio_cny": 55,
+     "pedido_minimo": 1,
+     "vendidos": 30,
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Vya8Pi2BOjxjGnOvi_!!2222172368329-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_834044-MLA99958243545_112025-F.jpg",
+     "proveedor": "温州嘉润电器有限公司",
+     "antiguedad": "1",
+     "fabrica": false
+    }
+   ]
+  }
+ }
+}
