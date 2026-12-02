@@ -95,6 +95,7 @@ def juzgar(juez, caso: dict, traza: list) -> dict | None:
                         for o in d["ofertas"]}}
 
 
+MODELO_DE_COMPETIDORES = "claude-haiku-5-5"   # leer 30 títulos y decir cuáles compiten no necesita visión: 20 veces más barato
 MAX_PUBLICACIONES = 30              # las que más vendieron de la búsqueda: entre ellas están los líderes
 
 
@@ -126,12 +127,14 @@ def emparejar(juez, particion: str) -> dict:
     previo = json.loads(destino.read_text(encoding="utf-8")) if destino.exists() else {}
     previo = previo if previo.get("version") == VERSION else {}
     fotos, traza = dict(previo.get("fotos", {})), []
-    compiten = competidores(juez, particion, previo.get("competidores", {}), traza)
+    lector, traza_c = Claude(MODELO_DE_COMPETIDORES), []
+    compiten = competidores(lector, particion, previo.get("competidores", {}), traza_c)
     casos = [c for c in pares(C.capturas("captura_ml_*.json"), C.capturas_1688()) if c["foto"] not in fotos]
     for caso, juicio in zip(casos, en_paralelo(lambda c: juzgar(juez, c, traza), casos)):
         if juicio:
             fotos[caso["foto"]] = {"busqueda": caso["busqueda"], **juicio}
-    salida = {"version": VERSION, "juez": juez.modelo, "costo": costo(traza, juez.modelo), "competidores": compiten, "fotos": fotos}
+    salida = {"version": VERSION, "juez": juez.modelo, "costo": costo(traza, juez.modelo), "costo_competidores": costo(traza_c, lector.modelo),
+              "juez_de_competidores": lector.modelo, "competidores": compiten, "fotos": fotos}
     destino.write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
     v = [o["veredicto"] for f in fotos.values() for o in f["ofertas"].values()]
     print(f"{len(compiten)} productos con sus competidores; {len(fotos)} fotos juzgadas ({len(casos)} nuevas): "

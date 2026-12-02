@@ -2,10 +2,10 @@
  "version": "mismo_producto_2",
  "juez": "claude-sonnet-5-5",
  "costo": {
-  "tokens_entrada": 223311,
-  "tokens_salida": 171826,
-  "usd": 2.1649,
-  "segundos": 1057.0
+  "tokens_entrada": 0,
+  "tokens_salida": 0,
+  "usd": 0.0,
+  "segundos": 0
  },
  "competidores": {
   "S001.P1": [
