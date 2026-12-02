@@ -1,0 +1,248 @@
+{
+ "version": "de_una_3",
+ "particion": "escala_test_de_una_r7",
+ "corrida": 7,
+ "semilla": 472391208966318921,
+ "quien": "deepseek-flash",
+ "costo": {
+  "tokens_entrada": 534763,
+  "tokens_salida": 21615,
+  "usd": 0.1864,
+  "segundos": 128.6
+ },
+ "hipotesis_entregadas": 4,
+ "segmentos": [
+  {
+   "id": "U001",
+   "comparten": true,
+   "personas_del_grupo": null,
+   "grupo": "Dueños de gatos de interior (y de perros chicos) que ya compraron una fuente bebedero automática de 2 a 3 litros",
+   "quiere": "que el gato tome agua corriente y filtrada todos los días, sin tener que volver a comprar otra fuente",
+   "problema": "el filtro es un consumible de medida específica que no llega: el vendedor oficial no lo vende suelto (seis preguntas en la publicación lo piden y las respuestas derivan al service), no hay stock, y el único que lo publica cobra $18.900 por 4 unidades",
+   "lienzo_del_modelo": {
+    "trabajos": [
+     "cambiar el filtro cada 3 o 4 semanas",
+     "desarmar y lavar la fuente y la bomba",
+     "controlar que el gato tome agua (prevención de cistitis)"
+    ],
+    "dolores": [
+     "no sé qué medida de filtro lleva mi fuente",
+     "el vendedor no me vende el repuesto y me manda al service",
+     "$18.900 por 4 filtros es casi un cuarto de lo que salió la fuente",
+     "la esponja original se deshace y terminé poniendo esponja vegetal de cocina",
+     "se junta pelo y sarro en la bomba"
+    ],
+    "ganancias": [
+     "un pack grande que rinde el año entero",
+     "precio por filtro 70% más bajo que el único competidor",
+     "compatibilidad con los modelos más vendidos (Gadnic, Pethome, genéricos 2,4-2,5 L)",
+     "no improvisar más con esponjas de cocina"
+    ]
+   },
+   "lo_que_estimo": {
+    "unidades_del_primer_lote": 500,
+    "precio_en_ml_ars": 13999,
+    "costo_puesto_ars": 2410,
+    "ganancia_esperada_del_lote_ars": 2420000,
+    "riesgos": [
+     "el comprador no sabe qué modelo tiene: hace falta tabla de medidas y foto del filtro al lado de una regla",
+     "los genéricos pueden no encajar en Catit Pixi o en fuentes con filtro redondo",
+     "un solo competidor con +500 ventas puede bajar a $9.000 cuando vea la publicación",
+     "55 kg de carga exigen consolidar con otro producto para no pagar flete aéreo"
+    ],
+    "hipotesis": "Conviene importar 500 packs de 8 filtros de repuesto para fuentes de agua de mascotas de 1688 a $2.410 puestos en Argentina y venderlos a $13.999 en Mercado Libre a dueños de gatos que quieren mantener el agua filtrada pero no consiguen el consumible."
+   },
+   "productos": [
+    {
+     "id": "U001.P1",
+     "producto": "Pack de 8 filtros de carbón activado + esponja de malla para fuentes de agua de mascotas de 2 a 3 L (diámetro 4,5 a 5,5 cm), con anillo de refuerzo",
+     "como": "Alivia el dolor de no conseguir el consumible y el del precio; crea la ganancia de tener stock para el año y un filtro que no se deshace. Convierte la compra única de la fuente en una recompra recurrente cada mes.",
+     "busqueda_ml": "filtro repuesto bebedero fuente gato",
+     "busqueda_1688": "宠物饮水机滤芯 活性炭 过滤棉",
+     "largo_cm": 20,
+     "ancho_cm": 15,
+     "alto_cm": 6,
+     "restriccion": {
+      "regimen": "libre",
+      "organismo": null,
+      "por_que": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "U002",
+   "comparten": true,
+   "personas_del_grupo": null,
+   "grupo": "Personas que entrenan crossfit, boxeo o cardio en casa, en el patio o en la vereda, con equipo propio",
+   "quiere": "saltar rápido y hacer saltos dobles sin que la soga se pele, se enrosque o se le salgan los topes",
+   "problema": "las sogas de menos de $20.000 traen cable fino que se pela contra el cemento en el primer día, topes a presión que se caen a los tres días, reguladores que se aflojan y hacen salir volando la soga, y un cable que se enrosca y arruina el ritmo",
+   "lienzo_del_modelo": {
+    "trabajos": [
+     "calentar 10 minutos antes de cada sesión",
+     "practicar double unders",
+     "regular el largo a su altura y cortar el sobrante",
+     "guardarla en el bolso del gym"
+    ],
+    "dolores": [
+     "el cable se pela y se corta la primera vez que salto en la vereda",
+     "se salen los topes de las puntas y el cable lastima",
+     "los tornillos del regulador se aflojan y la soga vuela",
+     "se enrosca y no hay forma de mantener la velocidad"
+    ],
+    "ganancias": [
+     "cable de acero más grueso, forrado, que aguanta piso duro",
+     "topes roscados que no se salen",
+     "rulemanes que giran sin trabar",
+     "cable de repuesto en la caja"
+    ]
+   },
+   "lo_que_estimo": {
+    "unidades_del_primer_lote": 400,
+    "precio_en_ml_ars": 17999,
+    "costo_puesto_ars": 5825,
+    "ganancia_esperada_del_lote_ars": 1830000,
+    "riesgos": [
+     "categoría con más de quince vendedores y dos líderes de +10.000 y +5.000 ventas: guerra de precio permanente",
+     "el cable de repuesto suma costo y peso sin sumar ticket",
+     "quien espera una soga de boxeo profesional la devuelve"
+    ],
+    "hipotesis": "Conviene importar 400 unidades de soga speed rope con cable de 2,4 mm forrado y topes roscados de 1688 a $5.825 puestas en Argentina y venderlas a $17.999 en Mercado Libre a quienes entrenan en casa y se cansaron de que la soga se pele o se desarme."
+   },
+   "productos": [
+    {
+     "id": "U002.P1",
+     "producto": "Soga speed rope de 3 m con cable de acero de 2,4 mm forrado en PVC, mangos de aluminio anodizado con rulemanes sellados, topes roscados y cable de repuesto incluido",
+     "como": "Alivia el dolor del cable que se pela y de los topes que se salen; crea la ganancia de una soga que gira rápido y dura, con repuesto para seguir usando el mismo mango.",
+     "busqueda_ml": "soga speed rope crossfit cable acero",
+     "busqueda_1688": "钢丝跳绳 竞速 轴承 可调 长度",
+     "largo_cm": 20,
+     "ancho_cm": 15,
+     "alto_cm": 5,
+     "restriccion": {
+      "regimen": "libre",
+      "organismo": null,
+      "por_que": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "U003",
+   "comparten": true,
+   "personas_del_grupo": null,
+   "grupo": "Personas que armaron su gym en casa o entrenan boxeo y calistenia, y ya compraron un kit de bandas elásticas",
+   "quiere": "progresar en fuerza y tonificar en el living con un kit que ofrezca resistencias distintas y aguante el uso",
+   "problema": "el kit anuncia cinco resistencias pero trae cinco bandas idénticas, los agarres se descosen a los pocos usos y las tobilleras se abren justo en el tirón",
+   "lienzo_del_modelo": {
+    "trabajos": [
+     "entrenar tres veces por semana en el living",
+     "reemplazar las poleas del gym",
+     "trabajar piernas con tobilleras",
+     "guardar todo en una mochila"
+    ],
+    "dolores": [
+     "no existe diferencia de tensión entre las bandas, no puedo progresar",
+     "tengo que combinar tres bandas juntas para sentir resistencia",
+     "los agarres se descosen a los cinco usos",
+     "la tobillera se abre al tirar y se sale del pie",
+     "no hay equivalencia real en kilos"
+    ],
+    "ganancias": [
+     "cinco resistencias reales escalonadas",
+     "manijas con costura en X y mosquetón metálico",
+     "tobillera con doble velcro y anillo cosido",
+     "tabla de equivalencia en kilos por color"
+    ]
+   },
+   "lo_que_estimo": {
+    "unidades_del_primer_lote": 300,
+    "precio_en_ml_ars": 24999,
+    "costo_puesto_ars": 10400,
+    "ganancia_esperada_del_lote_ars": 1540000,
+    "riesgos": [
+     "látex natural: reclamos por alergia y por olor",
+     "800 g por kit encarece el flete aéreo; conviene consolidar por mar",
+     "el líder vende a $21.749 con +10.000 operaciones",
+     "verificar muestra física: hay proveedores que mandan un solo tubo cortado en cinco"
+    ],
+    "hipotesis": "Conviene importar 300 kits de bandas de látex con cinco resistencias reales y manijas reforzadas de 1688 a $10.400 puestos en Argentina y venderlos a $24.999 en Mercado Libre a quienes entrenan en casa y descubrieron que su kit actual trae cinco bandas iguales."
+   },
+   "productos": [
+    {
+     "id": "U003.P1",
+     "producto": "Kit de 5 bandas tubulares de látex natural con resistencias reales escalonadas por espesor (5/10/15/20/25 lb), 2 manijas con costura reforzada en X, 2 tobilleras con doble velcro y anillo cosido, mosquetones metálicos, anclaje de puerta y bolsa",
+     "como": "Alivia el dolor de las bandas todas iguales y de los agarres que se descosen; crea la ganancia de poder progresar con cinco tensiones distintas y de un kit que se banca el uso diario.",
+     "busqueda_ml": "kit bandas elasticas resistencia entrenamiento",
+     "busqueda_1688": "乳胶管弹力带套装 门扣 手柄 脚踝扣",
+     "largo_cm": 25,
+     "ancho_cm": 18,
+     "alto_cm": 8,
+     "restriccion": {
+      "regimen": "libre",
+      "organismo": null,
+      "por_que": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "U004",
+   "comparten": true,
+   "personas_del_grupo": null,
+   "grupo": "Padres de bebés de 6 a 18 meses en alimentación complementaria, que dejan comer solos al bebé",
+   "quiere": "dejar que el bebé explore la comida sin cambiarle el body ni lavar el piso tres veces por día",
+   "problema": "todos los pintorcitos que se venden dicen impermeables pero son poliéster con un laminado fino: el agua, la sopa y la fruta se traspasan y mojan la ropa de abajo",
+   "lienzo_del_modelo": {
+    "trabajos": [
+     "dar de comer tres veces por día",
+     "lavar y secar el babero entre comidas",
+     "tener dos o tres en rotación"
+    ],
+    "dolores": [
+     "se traspasa el líquido y queda húmeda la ropa",
+     "la tela se ablanda con los lavados y deja de repeler",
+     "el abrojo del cuello se despega",
+     "el cuello es enorme y no ajusta al bebé de 6 meses"
+    ],
+    "ganancias": [
+     "barrera real de PU laminado, no poliéster recubierto",
+     "bolsillo que retiene el sólido",
+     "puños elásticos blandos",
+     "se limpia con un trapo y seca en minutos",
+     "talle regulable hasta los dos años"
+    ]
+   },
+   "lo_que_estimo": {
+    "unidades_del_primer_lote": 500,
+    "precio_en_ml_ars": 11900,
+    "costo_puesto_ars": 2940,
+    "ganancia_esperada_del_lote_ars": 1330000,
+    "riesgos": [
+     "el comprador decide por la foto: hay que publicar un video echando agua sobre el babero",
+     "competencia con packs de $8.451 y con el líder de $17.900 por dos",
+     "el laminado PU puede despegarse a los 30 lavados",
+     "confirmar gramaje del laminado con el proveedor antes de cerrar el lote"
+    ],
+    "hipotesis": "Conviene importar 500 pintorcitos de PU laminado realmente impermeable de 1688 a $2.940 puestos en Argentina y venderlos a $11.900 en Mercado Libre a padres en alimentación complementaria que quieren que el bebé coma solo pero se cansaron de que el líquido traspase."
+   },
+   "productos": [
+    {
+     "id": "U004.P1",
+     "producto": "Pintorcito de PU laminado 100% impermeable (no poliéster recubierto), manga larga, puños elásticos suaves, bolsillo delantero rígido y cuello con doble abrojo regulable",
+     "como": "Alivia el dolor de la ropa mojada y del cuello que no ajusta; crea la ganancia de un babero que realmente frena el líquido y se limpia en el momento.",
+     "busqueda_ml": "babero manga larga impermeable bebe",
+     "busqueda_1688": "婴儿罩衣 防水 反穿 长袖 PU",
+     "largo_cm": 30,
+     "ancho_cm": 22,
+     "alto_cm": 3,
+     "restriccion": {
+      "regimen": "libre",
+      "organismo": null,
+      "por_que": null
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "version": "de_una_3",
+ "particion": "escala_test_de_una_r10",
+ "corrida": 10,
+ "semilla": 14573878527380466059,
+ "quien": "deepseek-flash",
+ "costo": {
+  "tokens_entrada": 534763,
+  "tokens_salida": 15080,
+  "usd": 0.1785,
+  "segundos": 92.7
+ },
+ "hipotesis_entregadas": 0,
+ "segmentos": []
+}

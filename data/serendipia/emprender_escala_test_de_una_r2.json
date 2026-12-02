@@ -1,0 +1,262 @@
+{
+ "version": "de_una_3",
+ "particion": "escala_test_de_una_r2",
+ "corrida": 2,
+ "semilla": 12658714738683705112,
+ "quien": "deepseek-flash",
+ "costo": {
+  "tokens_entrada": 534763,
+  "tokens_salida": 20872,
+  "usd": 0.1855,
+  "segundos": 201.4
+ },
+ "hipotesis_entregadas": 4,
+ "segmentos": [
+  {
+   "id": "U001",
+   "comparten": true,
+   "personas_del_grupo": null,
+   "grupo": "Cafeteros caseros de 25 a 45 años que recién pasaron de café molido a grano y muelen todos los días para moka, prensa francesa o V60",
+   "quiere": "moler el grano en casa con el grosor exacto que pide su cafetera, sin gastar lo que sale un Timemore",
+   "problema": "los molinillos manuales económicos no tienen un ajuste repetible (se regula a ojo, se desajusta al desarmarlos para limpiar), largan granos disparados y no llegan a molienda fina",
+   "lienzo_del_modelo": {
+    "trabajos": [
+     "preparar el café de la mañana con grano fresco",
+     "cambiar el grosor de molienda según el método: moka, prensa, filtro",
+     "desarmar y limpiar el molinillo sin perder la calibración",
+     "llevarlo al trabajo o de viaje"
+    ],
+    "dolores": [
+     "no hay indicador de molienda: pruebo y erro",
+     "se desajusta después de unos días de uso y hay que volver a buscar el punto a ojo",
+     "muele desparejo: quedan pedazos grandes y finos juntos",
+     "algunos granos salen disparados porque no tiene tapa",
+     "no alcanza el punto fino para espresso",
+     "los modelos con ajuste externo numerado cuestan entre 140 y 230 mil pesos"
+    ],
+    "ganancias": [
+     "molienda repetible click a click",
+     "muelas de acero que no se desgastan como las de cerámica o plástico",
+     "vuelve al mismo punto después de limpiarlo",
+     "base estable que no raya la mesada ni se mueve mientras muele",
+     "capacidad de 25 g, justo para dos tazas"
+    ]
+   },
+   "lo_que_estimo": {
+    "unidades_del_primer_lote": 300,
+    "precio_en_ml_ars": 69900,
+    "costo_puesto_ars": 30800,
+    "ganancia_esperada_del_lote_ars": 6400000,
+    "riesgos": [
+     "la calidad de las muelas cambia mucho entre proveedores de 1688 y es el corazón del producto",
+     "si el molido no llega a espresso hay devoluciones y reputación quemada en la primera tanda",
+     "Timemore y Waggs ya tienen marca instalada en la búsqueda y 1000 vendidos de respaldo",
+     "el flete aéreo de un lote chico pesa 18% del costo puesto",
+     "conviene pedir muestra física y medir molienda antes de cerrar el lote"
+    ],
+    "hipotesis": "Conviene importar 300 unidades de un molinillo de café manual con ajuste externo numerado y muelas cónicas de acero de 1688 a $30.800 puestas en Argentina y venderlo a $69.900 en Mercado Libre a cafeteros caseros que quieren moler en casa con el grosor justo pero los molinillos económicos se regulan a ojo y se desajustan."
+   },
+   "productos": [
+    {
+     "id": "U001.P1",
+     "producto": "Molinillo de café manual con ajuste externo numerado por clicks, muelas cónicas de acero inoxidable, 25 g de capacidad, cuerpo de aluminio con base antideslizante y manivela plegable",
+     "como": "Alivia el dolor central que repiten las reseñas de los molinillos de $19.399: 'el ajuste es a ojo', 'se desajustan las tuercas', 'es difícil encontrar el punto de molido ya que no hay nada que lo indique'. Con rueda externa numerada el usuario deja de adivinar y puede volver a la misma molienda después de lavar el equipo. Le da las ganancias que hoy solo consigue pagando un Timemore C3S de $141.297 (+1000 vendidos) o un C2 de $229.999 (+1000): precisión sin precio de importador premium. En la misma búsqueda conviven molinillos eléctricos de cuchilla ($24.291, +10.000 vendidos) que muelen desparejo pero cuestan la mitad y molinillos manuales de $64.010 a $141.297: el hueco de precio está entre 55 y 75 mil pesos.",
+     "busqueda_ml": "molinillo cafe manual muelas acero",
+     "busqueda_1688": "手摇磨豆机 外调 不锈钢磨芯",
+     "largo_cm": 19,
+     "ancho_cm": 6,
+     "alto_cm": 6,
+     "restriccion": {
+      "regimen": "libre",
+      "organismo": null,
+      "por_que": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "U002",
+   "comparten": true,
+   "personas_del_grupo": null,
+   "grupo": "Personas de 25 a 45 años que entrenan fuerza en casa o en el gimnasio con rutinas de YouTube y gente en rehabilitación de hombro o rodilla que necesita resistencias progresivas",
+   "quiere": "reemplazar las poleas del gimnasio con un kit que entre en un bolso y les permita subir la carga a medida que progresan",
+   "problema": "los kits baratos traen cinco bandas que en la práctica tiran todas igual, el anclaje de puerta se suelta en medio del ejercicio y las tobilleras con velcro se abren al primer tirón",
+   "lienzo_del_modelo": {
+    "trabajos": [
+     "entrenar tres veces por semana en el living",
+     "progresar en carga sin comprar mancuernas",
+     "hacer los ejercicios que le dio el kinesiólogo",
+     "guardar y trasladar todo en un bolso"
+    ],
+    "dolores": [
+     "las cinco bandas tiran igual, no hay forma de progresar",
+     "no se sabe cuántos kilos equivale cada color",
+     "el anclaje de puerta no es eficaz y se sale a mitad del ejercicio",
+     "las tobilleras con abrojo se desprenden cuando se tensa",
+     "los agarres se descosen a los pocos usos",
+     "los mosquetones son chicos y se abren"
+    ],
+    "ganancias": [
+     "resistencias realmente escalonadas y marcadas en kilos",
+     "anclaje de puerta con correa de nailon y mosquetón de acero",
+     "tobilleras con doble velcro que aguantan el tirón",
+     "bolso que ordena las cinco bandas y los agarres",
+     "guía con ejercicios y tabla de equivalencia en kg"
+    ]
+   },
+   "lo_que_estimo": {
+    "unidades_del_primer_lote": 600,
+    "precio_en_ml_ars": 26900,
+    "costo_puesto_ars": 13100,
+    "ganancia_esperada_del_lote_ars": 2790000,
+    "riesgos": [
+     "el líder ya está en $21.749 con más de 10.000 vendidos: hay que sostener precio y no ir a guerra de descuentos",
+     "el látex de baja calidad se corta y genera devoluciones y reclamos por accidente",
+     "hay que exigir al proveedor un test de tracción por banda antes de embarcar",
+     "producto liviano y de bajo ticket: la ganancia depende del volumen de rotación mensual"
+    ],
+    "hipotesis": "Conviene importar 600 unidades de un set de 5 bandas elásticas de látex con resistencias calibradas y anclaje de puerta reforzado de 1688 a $13.100 puestas en Argentina y venderlo a $26.900 en Mercado Libre a personas que entrenan fuerza en casa y quieren progresar en carga pero los kits económicos traen todas las bandas con la misma tensión y el anclaje se les sale."
+   },
+   "productos": [
+    {
+     "id": "U002.P1",
+     "producto": "Set de 5 bandas tubulares de látex natural con resistencias reales escalonadas (5/10/15/20/25 kg), anclaje de puerta de nailon con mosquetón de acero, 2 tobilleras con doble velcro y bolso de transporte",
+     "como": "Ataca el reclamo textual del líder de la búsqueda: 'Ninguna banda tiene intensidad diferente. Son todas iguales' y 'en realidad lo que tenés que hacer para simular más peso es usar de a más bandas'. Con resistencias calibradas y marcadas el usuario ve el progreso y no necesita comprar dos kits. Suma el resto de los dolores que aparecen en las reseñas del mismo producto: anclaje de puerta ineficaz, tobilleras que se abren, mosquetones chicos y agarres que se descosen a los cinco usos. La demanda está repartida entre kits de $5.963, $18.420, $21.749 (+10.000 vendidos), $32.799 y $43.553: hay lugar para un kit de gama media con especificación clara de carga.",
+     "busqueda_ml": "bandas elasticas resistencia kit",
+     "busqueda_1688": "乳胶弹力带套装 健身 阻力分级",
+     "largo_cm": 28,
+     "ancho_cm": 15,
+     "alto_cm": 8,
+     "restriccion": {
+      "regimen": "libre",
+      "organismo": null,
+      "por_que": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "U003",
+   "comparten": true,
+   "personas_del_grupo": null,
+   "grupo": "Electricistas instaladores y técnicos de mantenimiento que diagnostican tableros en viviendas y comercios, y verifican puestas a tierra y diferenciales",
+   "quiere": "medir la corriente de fuga en miliamperes para saber por qué salta el disyuntor diferencial y cobrar el diagnóstico sin cambiar piezas a ciegas",
+   "problema": "las pinzas amperométricas accesibles no tienen escala de mA ni mordaza fina para entrar en un tablero, y la única que sí mide fuga cuesta $179.464 y es de un solo vendedor",
+   "lienzo_del_modelo": {
+    "trabajos": [
+     "diagnosticar por qué salta el diferencial de una casa",
+     "verificar puesta a tierra en una instalación nueva",
+     "revisar tableros de comercios y oficinas",
+     "buscar fugas en cañerías eléctricas con humedad"
+    ],
+    "dolores": [
+     "con una pinza de 200 A no se ven los 5 o 10 mA de fuga que disparan el diferencial",
+     "la pinza de fuga cuesta $179.464, cuatro veces lo que una pinza común",
+     "las mordazas grandes no entran en tableros apretados",
+     "sin medición cambia el diferencial a ciegas y el problema vuelve a la semana",
+     "los kits baratos mezclan continuidad con una pinza que no mide fuga"
+    ],
+    "ganancias": [
+     "resolución de 0,1 mA para ver la fuga real",
+     "mordaza fina de 40 mm que entra en tableros",
+     "True RMS y retención de dato en pantalla",
+     "estuche y certificado de calibración para presentar al cliente",
+     "precio de herramienta de uso diario, no de instrumento de laboratorio"
+    ]
+   },
+   "lo_que_estimo": {
+    "unidades_del_primer_lote": 300,
+    "precio_en_ml_ars": 62900,
+    "costo_puesto_ars": 31600,
+    "ganancia_esperada_del_lote_ars": 4500000,
+    "riesgos": [
+     "demanda comprobada baja: el único modelo de fuga visible tiene +500 vendidos, hay que validar elasticidad de precio",
+     "si el instrumento no mide mA reales el producto es un fraude técnico y vuelve todo el lote",
+     "exigir informe de calibración del proveedor y verificar contra un patrón antes de publicar",
+     "el comprador profesional es exigente y castiga con reseñas cualquier desvío de exactitud",
+     "instrumento de medición: conviene no prometer exactitud sin certificado"
+    ],
+    "hipotesis": "Conviene importar 300 unidades de una pinza amperométrica de fuga con resolución 0,1 mA y mordaza de 40 mm de 1688 a $31.600 puestas en Argentina y venderla a $62.900 en Mercado Libre a electricistas instaladores que quieren diagnosticar por qué salta un diferencial pero las pinzas accesibles no tienen escala de mA y la única que mide fuga cuesta $179.464."
+   },
+   "productos": [
+    {
+     "id": "U003.P1",
+     "producto": "Pinza amperométrica de corriente de fuga (leakage clamp) con resolución de 0,1 mA, rango 0-200 A AC, mordaza de 40 mm, True RMS y función de retención de dato",
+     "como": "Convierte en accesible la única función que resuelve el problema: el líder del kit más vendido de la categoría lo admite en sus propias reseñas ('la pinza no mide fuga de corriente'), y la alternativa real es una CEM DT-9810 a $179.464 con +500 vendidos. Al bajar la fuga a un instrumento de ~$60.000 el electricista deja de cambiar diferenciales por prueba y error y puede mostrarle al cliente una lectura. El mercado está repartido entre pinzas de $19.000, $35.500, $68.900 (UT204+, +5000 vendidos) y $179.464: ninguna cubre el rango de mA salvo la más cara.",
+     "busqueda_ml": "pinza amperometrica corriente de fuga",
+     "busqueda_1688": "钳形漏电流表 毫安 真有效值",
+     "largo_cm": 22,
+     "ancho_cm": 9,
+     "alto_cm": 4,
+     "restriccion": {
+      "regimen": "libre",
+      "organismo": null,
+      "por_que": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "U004",
+   "comparten": true,
+   "personas_del_grupo": null,
+   "grupo": "Padres y madres de bebés de 6 a 24 meses que empezaron alimentación complementaria, dejan que el bebé coma solo con las manos y muchas veces lo mandan al jardín maternal",
+   "quiere": "que el bebé coma solo sin terminar con el body empapado ni manchado, y no lavar tres prendas por comida",
+   "problema": "los pintorcitos que se venden como impermeables son de tela plastificada que traspasa los líquidos, el cuello es tan ancho que la comida entra justo por ahí y el talle único les queda enorme a los 6 meses",
+   "lienzo_del_modelo": {
+    "trabajos": [
+     "dar de comer a un bebé que agarra la comida con las manos",
+     "mandarlo al jardín con la ropa limpia",
+     "rotar baberos entre lavados y secados",
+     "que el bebé tenga los brazos libres para explorar"
+    ],
+    "dolores": [
+     "los líquidos traspasan y mojan el body igual",
+     "el cuello enorme deja pasar la comida y se ensucia la parte de arriba",
+     "el babero le queda gigante a los 6 meses y le tapa las manos",
+     "se mancha con salsa y no sale",
+     "el abrojo se gasta y deja de cerrar",
+     "no tapa la espalda y al girarse se ensucia"
+    ],
+    "ganancias": [
+     "PU realmente impermeable que se enjuaga y seca en minutos",
+     "cuello ajustable en tres posiciones para que no entre comida",
+     "bolsillo recolector rígido que atrapa lo que cae",
+     "puños elásticos suaves que no marcan",
+     "talle que acompaña de los 6 a los 24 meses"
+    ]
+   },
+   "lo_que_estimo": {
+    "unidades_del_primer_lote": 600,
+    "precio_en_ml_ars": 16900,
+    "costo_puesto_ars": 7900,
+    "ganancia_esperada_del_lote_ars": 1590000,
+    "riesgos": [
+     "ticket bajo: el envío se come una porción grande del margen y obliga a vender en pack",
+     "arancel textil alto (35% más tasa de estadística) sobre un producto de poco valor unitario",
+     "el PU puede agrietarse con lavados y hay que exigir muestra con test de flexión",
+     "el líder vende dos por $17.900, hay que sostener precio sin entrar en descuentos",
+     "requiere volumen de rotación mensual para que valga el primer lote"
+    ],
+    "hipotesis": "Conviene importar 600 packs de dos pintorcitos de PU impermeable con cuello ajustable de 1688 a $7.900 el pack puestos en Argentina y venderlos a $16.900 en Mercado Libre a padres de bebés que empiezan a comer solos y necesitan que la ropa no se moje pero los baberos que se venden como impermeables traspasan los líquidos y les quedan enormes en el cuello."
+   },
+   "productos": [
+    {
+     "id": "U004.P1",
+     "producto": "Pintorcito (babero de manga larga) de PU impermeable con cuello ajustable en tres posiciones, bolsillo recolector rígido y puños elásticos, talle 6 a 24 meses, se vende en pack de dos",
+     "como": "Resuelve los tres reclamos que se repiten en las dos publicaciones líderes: 'no es impermeable, que sería lo ideal', 'el cuello es demasiado amplio se ensucia igual por ahí' y 'es grande, si tu bebé tiene menos de 10 meses le queda gigante'. El cierre de cuello regulable y el PU real convierten la promesa en resultado, y el pack de dos permite rotar sin lavar a diario, que es la ganancia que buscan las familias con bebés en jardín. La búsqueda tiene demanda repartida entre $8.451, $8.990 (+1000 vendidos), $17.900 por dos (+5000 vendidos), $21.850 y $23.500 por seis, con el líder cuestionado justamente en impermeabilidad.",
+     "busqueda_ml": "babero manga larga impermeable",
+     "busqueda_1688": "宝宝长袖围兜 PU防水 可调节",
+     "largo_cm": 32,
+     "ancho_cm": 26,
+     "alto_cm": 3,
+     "restriccion": {
+      "regimen": "libre",
+      "organismo": null,
+      "por_que": null
+     }
+    }
+   ]
+  }
+ ]
+}

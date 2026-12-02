@@ -1,0 +1,244 @@
+{
+ "version": "de_una_3",
+ "particion": "escala_test_de_una_r11",
+ "corrida": 11,
+ "semilla": 5262365999767155222,
+ "quien": "deepseek-flash",
+ "costo": {
+  "tokens_entrada": 534763,
+  "tokens_salida": 14766,
+  "usd": 0.1781,
+  "segundos": 95.5
+ },
+ "hipotesis_entregadas": 4,
+ "segmentos": [
+  {
+   "id": "U001",
+   "comparten": true,
+   "personas_del_grupo": null,
+   "grupo": "Personas que preparan café en casa y quieren moler al momento sin electricidad ni comprar un molinillo profesional",
+   "quiere": "Moler café con un grosor repetible para espresso, moka o prensa francesa, sin depender de un molinillo eléctrico caro",
+   "problema": "Los molinillos manuales baratos tienen muelas plásticas, ajuste a ojo, tapa que no traba y limpieza difícil; los premium cuestan más de $100.000",
+   "lienzo_del_modelo": {
+    "trabajos": [
+     "moler café en casa para espresso, moka o prensa francesa",
+     "viajar o ir a la oficina con café recién molido",
+     "controlar el grosor de molienda sin electricidad"
+    ],
+    "dolores": [
+     "las muelas plásticas se desgastan y descalibran",
+     "el ajuste es a ojo y no se repite",
+     "la tapa no traba y se vuelca café",
+     "limpiar el café pegado entre las muelas es difícil"
+    ],
+    "ganancias": [
+     "molienda pareja y repetible",
+     "muelas de acero que no se desgastan rápido",
+     "ajuste externo con clics visibles",
+     "se guarda y transporta sin cable"
+    ]
+   },
+   "lo_que_estimo": {
+    "unidades_del_primer_lote": 300,
+    "precio_en_ml_ars": 35000,
+    "costo_puesto_ars": 9500,
+    "ganancia_esperada_del_lote_ars": 5025000,
+    "riesgos": [
+     "Competencia con Gadnic barato y Timemore premium",
+     "Calibrar bien las muelas antes de escalar",
+     "Confirmar con despachante si el contacto alimentario exige certificado",
+     "MOQ y flete por peso"
+    ],
+    "hipotesis": "Conviene importar 300 unidades de Molinillo manual de café de 30 g con muelas cónicas de acero inoxidable y ajuste externo de 36 clics de 1688 a $9.500 puestas en Argentina y venderlo a $35.000 en Mercado Libre a personas que preparan café en casa y quieren moler al momento sin electricidad ni comprar un molinillo profesional que no quieren muelas plásticas, ajuste a ojo ni tapa que se vuelque."
+   },
+   "productos": [
+    {
+     "id": "U001.P1",
+     "producto": "Molinillo manual de café de 30 g con muelas cónicas de acero inoxidable, ajuste externo de 36 clics y manivela plegable",
+     "como": "Alivia las muelas plásticas, el ajuste a ojo y la tapa que se suelta; crea molienda repetible, mayor durabilidad y portabilidad real para café de especialidad doméstico",
+     "busqueda_ml": "molinillo cafe manual muelas acero",
+     "busqueda_1688": "手摇咖啡磨豆机 不锈钢磨芯 外调 便携",
+     "largo_cm": 22,
+     "ancho_cm": 10,
+     "alto_cm": 10,
+     "restriccion": {
+      "regimen": "libre",
+      "organismo": null,
+      "por_que": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "U002",
+   "comparten": true,
+   "personas_del_grupo": null,
+   "grupo": "Dueños de gatos con salida al exterior que quieren ponerles un AirTag sin que se les caiga ni los ahorque",
+   "quiere": "Localizar al gato si se escapa y que el collar sea seguro, cómodo y resistente al uso diario",
+   "problema": "Los collares con porta AirTag dejan el localizador expuesto, son anchos, se estiran o no tienen broche de seguridad; el gato se rasca y puede engancharse",
+   "lienzo_del_modelo": {
+    "trabajos": [
+     "dejar salir al gato al patio o a la calle",
+     "encontrarlo si se pierde",
+     "usar un AirTag sin que se caiga"
+    ],
+    "dolores": [
+     "el porta AirTag abierto deja el tag expuesto",
+     "collares anchos incomodan al gato",
+     "sin broche de seguridad hay riesgo de ahorque",
+     "se estira y queda flojo"
+    ],
+    "ganancias": [
+     "tranquilidad de localización",
+     "seguridad anti-ahorque",
+     "tag protegido y fijo",
+     "reflectivo para verlo de noche"
+    ]
+   },
+   "lo_que_estimo": {
+    "unidades_del_primer_lote": 300,
+    "precio_en_ml_ars": 16490,
+    "costo_puesto_ars": 4200,
+    "ganancia_esperada_del_lote_ars": 2450250,
+    "riesgos": [
+     "Compatibilidad exacta con AirTag",
+     "Elasticidad y broche deben probarse con gatos reales",
+     "Competencia con collares genéricos",
+     "No reemplaza un GPS con cobertura celular"
+    ],
+    "hipotesis": "Conviene importar 300 unidades de Collar para gato elastizado con porta AirTag cerrado, cinta reflectiva y broche de seguridad anti-ahorque de 1688 a $4.200 puestas en Argentina y venderlo a $16.490 en Mercado Libre a dueños de gatos con salida al exterior que quieren localizar al gato sin que el collar lo ahorque ni el tag se caiga."
+   },
+   "productos": [
+    {
+     "id": "U002.P1",
+     "producto": "Collar para gato elastizado con porta AirTag cerrado, cinta reflectiva y broche de seguridad anti-ahorque",
+     "como": "Alivia el tag expuesto, el collar ancho y el riesgo de enganche; crea localización segura, comodidad y visibilidad nocturna",
+     "busqueda_ml": "collar gato airtag elastizado",
+     "busqueda_1688": "猫咪项圈 airtag 防窒息 反光 弹性",
+     "largo_cm": 12,
+     "ancho_cm": 8,
+     "alto_cm": 1,
+     "restriccion": {
+      "regimen": "libre",
+      "organismo": null,
+      "por_que": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "U003",
+   "comparten": true,
+   "personas_del_grupo": null,
+   "grupo": "Padres que cambian pañales fuera de casa y necesitan una superficie firme, grande e impermeable",
+   "quiere": "Cambiar al bebé en el auto, baño público o casa ajena sin que quede incómodo, sucio ni inseguro",
+   "problema": "Los cambiadores portátiles son finos, chicos, sin laterales rígidos y no protegen si el bebé se mueve; algunos no entran en el bolso",
+   "lienzo_del_modelo": {
+    "trabajos": [
+     "cambiar pañal en auto, baño público o casa ajena",
+     "transportar el cambiador en el bolso maternal",
+     "limpiar rápido después de un accidente"
+    ],
+    "dolores": [
+     "almohadilla muy fina",
+     "laterales blandos y bebé se puede caer",
+     "tamaño chico para bebés grandes",
+     "no entra en el bolso o es difícil de plegar"
+    ],
+    "ganancias": [
+     "superficie firme y grande",
+     "impermeable y lavable",
+     "plegable con bolsillos",
+     "seguridad en altura"
+    ]
+   },
+   "lo_que_estimo": {
+    "unidades_del_primer_lote": 200,
+    "precio_en_ml_ars": 22990,
+    "costo_puesto_ars": 6200,
+    "ganancia_esperada_del_lote_ars": 2208500,
+    "riesgos": [
+     "Tamaño plegado frente al bolso maternal",
+     "Costuras y cierres",
+     "MOQ del proveedor",
+     "Competencia con cambiadores básicos"
+    ],
+    "hipotesis": "Conviene importar 200 unidades de Cambiador portátil plegable de 70x45 cm con laterales rígidos, almohadilla acolchada y bolsillos de 1688 a $6.200 puestas en Argentina y venderlo a $22.990 en Mercado Libre a padres que cambian pañales fuera de casa y necesitan una superficie firme, grande e impermeable que no sea fina ni inestable."
+   },
+   "productos": [
+    {
+     "id": "U003.P1",
+     "producto": "Cambiador portátil plegable de 70x45 cm con laterales rígidos, almohadilla acolchada, bolsillos y exterior impermeable",
+     "como": "Alivia la falta de rigidez, el tamaño chico y la incomodidad; crea una estación de cambio segura, limpia y transportable",
+     "busqueda_ml": "cambiador portatil bebe rigido",
+     "busqueda_1688": "婴儿外出换尿布垫 硬边 防水 便携 大号",
+     "largo_cm": 38,
+     "ancho_cm": 28,
+     "alto_cm": 8,
+     "restriccion": {
+      "regimen": "libre",
+      "organismo": null,
+      "por_que": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "U004",
+   "comparten": true,
+   "personas_del_grupo": null,
+   "grupo": "Padres de bebés que empiezan la alimentación complementaria y quieren que coman solos sin manchar ropa ni cuello",
+   "quiere": "Dar de comer al bebé en casa y fuera, permitir que explore la comida y lavar rápido sin cambiar toda la ropa",
+   "problema": "Los baberos manga larga no son 100% impermeables, el cuello queda grande y pasa comida, el abrojo se gasta y el talle es enorme para bebés de 6 meses",
+   "lienzo_del_modelo": {
+    "trabajos": [
+     "dar de comer al bebé en casa y fuera",
+     "lavar rápido y reutilizar",
+     "dejar que el bebé explore comida con menos ropa"
+    ],
+    "dolores": [
+     "pasa líquido y moja la ropa",
+     "cuello grande deja pasar comida",
+     "abrojo se gasta y se abre",
+     "manga larga queda enorme en bebés chicos"
+    ],
+    "ganancias": [
+     "ropa limpia",
+     "menos lavado",
+     "bebé cómodo y libre",
+     "fácil de enjuagar y secar"
+    ]
+   },
+   "lo_que_estimo": {
+    "unidades_del_primer_lote": 500,
+    "precio_en_ml_ars": 8990,
+    "costo_puesto_ars": 3200,
+    "ganancia_esperada_del_lote_ars": 1771250,
+    "riesgos": [
+     "Talle real para 6 meses",
+     "Impermeabilidad del PU",
+     "Durabilidad del abrojo",
+     "Competencia con packs de 2 unidades"
+    ],
+    "hipotesis": "Conviene importar 500 unidades de Babero manga larga impermeable de PU con bolsillo catcher, cuello ajustable y puños elásticos de 1688 a $3.200 puestas en Argentina y venderlo a $8.990 en Mercado Libre a padres de bebés que empiezan la alimentación complementaria y quieren que coman solos sin manchar ropa ni cuello."
+   },
+   "productos": [
+    {
+     "id": "U004.P1",
+     "producto": "Babero manga larga impermeable de PU con bolsillo catcher, cuello ajustable, puños elásticos y talle real desde 6 meses",
+     "como": "Alivia las filtraciones, el cuello suelto y el abrojo débil; crea protección completa, menos lavado y mejor calce",
+     "busqueda_ml": "babero manga larga impermeable",
+     "busqueda_1688": "宝宝吃饭围兜 长袖 PU防水 接饭兜 可调节",
+     "largo_cm": 28,
+     "ancho_cm": 22,
+     "alto_cm": 2,
+     "restriccion": {
+      "regimen": "libre",
+      "organismo": null,
+      "por_que": null
+     }
+    }
+   ]
+  }
+ ]
+}
