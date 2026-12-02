@@ -150,7 +150,10 @@ AirTag, con margen neto de 7,3 %.
 | Reseñas de líderes | dev: 52 publicaciones de los finalistas | `data/capturas/captura_resenas_*` |
 | Tipo de cambio | yuan y dólar oficial del día de la captura, de API | dentro de cada captura de 1688 |
 
-Capturados entre el 5/11 y el 2/12/2026. Mercado Libre se lee desde un navegador con sesión
+**Actualización.** Capturados entre el 5/11 y el 2/12/2026; cada archivo lleva su fecha y se
+vuelve a capturar con `scripts/`. **Licencia.** No tienen licencia abierta: son páginas públicas
+de Mercado Libre y 1688, sujetas a sus términos de uso; el repo guarda solo lo necesario para
+replicar. Mercado Libre se lee desde un navegador con sesión
 iniciada (la API devuelve 403); 1688, con un actor de Apify que no necesita cuenta. Solo datos
 públicos, sin nombres de usuarios; uso académico. Los datos crudos se agregan, nunca se editan.
 
@@ -163,6 +166,11 @@ públicos, sin nombres de usuarios; uso académico. Los datos crudos se agregan,
 | ¿Es el mismo producto? | Claude Sonnet 5.5 | necesita visión para comparar fotos | | |
 | Búsqueda por imagen en 1688 | Apify (`laptime/1688-scraper`) | no exige cuenta china | más de USD 5 (no quedó medido) | sin medir |
 
+**Alternativas descartadas.** Un solo modelo para todo: quien propone se evaluaría a sí mismo.
+Claude también para proponer: más caro por token justo en el paso de mayor volumen. Modelo local:
+no medido; el paso de fotos exige visión. Cuenta propia en 1688 en vez de Apify: pide un
+teléfono chino verificado.
+
 Por hipótesis final en dev: unos USD 7. Cada llamada queda en la traza de su salida con tokens,
 dólares y segundos.
 
@@ -171,21 +179,37 @@ dólares y segundos.
 **Mercado.** Nubimetrics, Jungle Scout y Helium 10 miden cuánto se vende y cuánta competencia hay;
 los importadores completan el circuito a mano (ven el producto, lo buscan en 1688, cotizan con un
 agente). Ninguna dice qué necesidad queda sin atender ni para quién, ni intenta refutar la idea
-antes de recomendarla. De Jungle Scout tomamos su checklist como chequeos 2 y 3.
+antes de recomendarla. **Diferenciación:** parte de la gente
+y su problema, no del producto, y cada recomendación llega con el dato que no la pudo matar. De
+Jungle Scout tomamos su checklist como chequeos 2 y 3.
 **Literatura.** Timoshenko y Hauser (2019) extraen necesidades de reseñas; Terwiesch et al. (2026)
 y Si et al. (2024) miden ideas de LLM contra personas; Zheng et al. (2023) muestran que un juez
-LLM hay que calibrarlo contra humanos; Osterwalder et al. (2014) dan el lienzo.
+LLM hay que calibrarlo contra humanos; Osterwalder et al. (2014) dan el lienzo. Métodos, métricas
+y resultados de referencia de cada trabajo: `CONSIGNA.md`.
 
 ## Áreas trabajadas en profundidad
 
-1. **Diseño del sistema: workflow, no agente.** Encadenamiento con validación en cada paso
-   (guardrails en código: las citas existen, el JSON cumple; si falla, el error vuelve al modelo),
-   paralelización, y evaluador separado del que propone. `harness/modelo.py`, `skills/`.
-2. **Evaluación.** Partición fija, prerregistro, baseline de un solo prompt por el mismo embudo,
-   jueces validados contra una persona y contra la regla tonta, validación humana a ciegas.
-   `data/evaluacion/`.
-3. **Herramientas y datos reales.** Búsqueda por imagen, visión, tipo de cambio de API, costo
-   puesto con cada costo citado. `harness/proveedores.py`, `harness/costo_puesto.py`.
+De la lista de la consigna:
+
+1. **Orquestación.** Un workflow, no un agente: encadenamiento de pasos con validación en cada
+   uno y un loop de verificación y reintento contra un criterio automático (las citas existen en
+   el texto, el JSON cumple el contrato; si falla, el error vuelve al modelo). `harness/modelo.py`,
+   `harness/emprender.py`.
+2. **Evaluación.** Benchmark propio con partición fija, prerregistro, baseline de un solo prompt
+   por el mismo embudo, y jueces LLM calibrados contra evaluación humana a ciegas y contra la
+   regla tonta. `data/evaluacion/`.
+3. **Uso de herramientas e integración vía HTTP.** Búsqueda por imagen en 1688 (Apify), tipo de
+   cambio (dos API) y visión, con contrato de salida y manejo de errores: un lote caído se anota
+   y se reintenta. `harness/proveedores.py`.
+
+También: **skills** (`skills/`, uno por paso con LLM) y **observabilidad y guardrails** (traza de
+cada llamada con tokens, dólares, segundos e intentos).
+
+## Limitaciones y próximos pasos
+
+Pocas hipótesis por corrida (3 de 254 en dev): la comparación tiene poca potencia. El costo de
+Apify no quedó medido. Faltan la posición arancelaria y las medidas reales de cada producto, el
+reconocimiento de marcas nacionales y mostrarle el resultado a importadores reales.
 
 ## Correrlo
 
@@ -194,7 +218,10 @@ make setup        # dependencias
 make test         # 24 pruebas, sin red
 make converger    # el embudo sobre lo guardado -> data/serendipia/hipotesis_escala_dev.json
 make tablero      # la página con el ranking y los lienzos
+make todo         # test, converger y tablero
 ```
+
+Con Docker: `docker build -t faltante . && docker run faltante` corre `make todo`.
 
 Los pasos con claves corren en GitHub Actions (workflow `llm`; tareas `emprender`, `emparejar`,
 `proveedores`, `de_una`), con las claves como secretos del repo.

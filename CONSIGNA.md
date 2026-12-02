@@ -17,6 +17,19 @@ repo y qué falta. ✅ cumplido · 🟡 parcial · ❌ falta.
 | **Relato del desarrollo** (bloqueos, qué no funcionó, qué cambió el rumbo) | `BITACORA.md` | ✅ |
 | **Presentación** (15 min, 10-11/12) | — | ❌ después de la entrega |
 
+## Criterios de evaluación de la consigna
+
+| Criterio | Peso | Con qué se responde |
+|---|---|---|
+| Problema, utilidad e hipótesis | 15 % | README: usuario, tarea, hipótesis prerregistrada |
+| Diseño del sistema y uso de LLMs | 25 % | README: proceso, diagrama y áreas; `skills/` (contratos), `harness/modelo.py` (errores y reintento) |
+| Evaluación, evidencia y costos | 25 % | Baseline de un solo prompt medido en test por el mismo embudo; fallas analizadas en "Qué tan confiable es"; costo y latencia por paso |
+| Ingeniería y trabajo en equipo | 10 % | `make todo` o Docker; `git log` |
+| Exposición y defensa | 25 % | `BITACORA.md` como base del relato |
+
+Áreas de la lista elegidas: orquestación, evaluación y uso de herramientas (más skills y
+observabilidad); detalle en el README.
+
 ## Antecedentes
 
 **Mercado.** Las herramientas para vendedores miden *cuánto* se vende y *cuánta* competencia

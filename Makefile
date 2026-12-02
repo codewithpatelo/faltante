@@ -1,7 +1,7 @@
 PY ?= python3
 PARTICION ?= escala_dev
 
-.PHONY: setup test converger tablero limpiar
+.PHONY: setup test converger tablero todo limpiar
 
 setup:
 	$(PY) -m pip install -r requirements.txt
@@ -17,6 +17,8 @@ converger:
 # La página con el ranking y el lienzo de propuesta de valor de cada grupo.
 tablero: converger
 	$(PY) scripts/tablero.py $(PARTICION) tablero_$(PARTICION).html
+
+todo: test tablero
 
 limpiar:
 	rm -rf .pytest_cache __pycache__ */__pycache__
