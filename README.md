@@ -123,6 +123,14 @@ programa le gane al modelo con un solo prompt**; lo que aporta es volumen (USD 1
 hipótesis). Falta la medida 2: la validación humana a ciegas de las 10 hipótesis
 (`data/evaluacion/test2/validacion.json`).
 
+**Cómo se lee.** Las tasas no miden lo mismo: los 224 del programa son candidatos antes de
+filtrar y los 6 del baseline son los que él mismo ya filtró; con 6 casos, además, 1 de 6 es
+compatible con cualquier tasa entre 0,4 % y 64 %. Lo que el test sí muestra: (1) sin
+verificación, 5 de las 6 hipótesis del modelo eran falsas, y fueron las herramientas del programa
+(1688, reseñas, costo puesto) las que lo detectaron; (2) no hay evidencia de que leer personas y
+armar el lienzo genere mejores candidatos que pedírselos al modelo de una vez. El valor medido
+está en la parte convergente, no en la divergente.
+
 **Dónde murió cada producto.** Programa: 120 por saturación (ventas concentradas o líderes con
 500 reseñas o más), 15 porque 1688 no tiene el mismo producto, 77 por rentabilidad, 3 sin nadie
 que lo venda. Baseline: 3 por rentabilidad (el costo puesto real fue de 1,5 a 2,3 veces el que
