@@ -92,7 +92,7 @@ def converger_producto(p: dict, ml: dict, c1688: dict, cambio: dict | None) -> d
     if r.get("regimen") == "prohibido":
         return {"estado": "descartado", "en": "1 restricciones", "motivo": f"prohibido: {r.get('por_que')}", "evidencia": ev}
     captura = ml.get(p["busqueda_ml"])
-    if captura is None:
+    if captura is None or captura.get("error"):          # no capturada, o la captura falló: no es "nadie lo vende"
         return {"estado": "falta dato", "en": "3 saturación", "motivo": "falta capturar su búsqueda en Mercado Libre", "evidencia": ev}
     lid = lideres(captura)
     ventas = [x["vendidos"] for x in lid]
@@ -144,7 +144,7 @@ def converger(emprendido: dict, ml: dict, c1688: dict, cambio: dict | None) -> d
         if not s.get("comparten") or not s.get("productos"):
             continue
         prods = [p for p in s["productos"] if (p.get("restriccion") or {}).get("regimen") != "prohibido"]
-        sin_captura = [p["busqueda_ml"] for p in prods if p["busqueda_ml"] not in ml]
+        sin_captura = [p["busqueda_ml"] for p in prods if p["busqueda_ml"] not in ml or ml[p["busqueda_ml"]].get("error")]
         demanda = sum(x["vendidos"] for p in prods for x in lideres(ml.get(p["busqueda_ml"])))
         grupo = {"id": s["id"], "enunciado": enunciado(s), "personas_del_grupo": s["personas_del_grupo"],
                  "demanda_del_problema": demanda, "productos": []}
