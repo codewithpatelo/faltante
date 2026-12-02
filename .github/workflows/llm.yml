@@ -10,13 +10,14 @@ on:
         description: "Qué productos leer: escala_dev o escala_test (test se corre una sola vez)"
         default: "escala_dev"
       tarea:
-        description: "serendipia (todo el programa), directo (baseline B3, zero-shot de generación), de_una (baseline B4, one-shot de punta a punta) o equivalencias (juzga, para las propuestas guardadas en ARCHIVOS, qué publicaciones son equivalentes)"
+        description: "guardar (sube a la rama resultados-<id> el archivo de la corrida ARCHIVOS), serendipia (todo el programa), directo (baseline B3, zero-shot de generación), de_una (baseline B4, one-shot de punta a punta) o equivalencias (juzga, para las propuestas guardadas en ARCHIVOS, qué publicaciones son equivalentes)"
         default: "serendipia"
       archivos:
         description: "Para equivalencias: las salidas de la divergencia a juzgar (glob)"
         default: "data/serendipia/divergente_escala_dev_api.json"
 permissions:
   contents: write
+  actions: read
 jobs:
   correr:
     runs-on: ubuntu-latest
@@ -25,8 +26,26 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Guardar en la rama resultados-<id> el archivo de otra corrida (tarea guardar; ARCHIVOS = id de la corrida)
+        if: inputs.tarea == 'guardar'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ inputs.archivos }}
+          github-token: ${{ github.token }}
+          path: guardados
+      - name: Subir lo guardado
+        if: inputs.tarea == 'guardar'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "resultados-${{ inputs.archivos }}"
+          git add -f guardados
+          git commit -m "Resultados de la corrida ${{ inputs.archivos }}"
+          git push origin "resultados-${{ inputs.archivos }}"
       - run: pip install -r requirements.txt
+        if: inputs.tarea != 'guardar'
       - run: make test
+        if: inputs.tarea != 'guardar'
       - name: Equivalencias de las propuestas guardadas
         if: inputs.tarea == 'equivalencias'
         env:
