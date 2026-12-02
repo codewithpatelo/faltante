@@ -1,0 +1,5492 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "costo_usd": 0.0798,
+ "pedidos": 3,
+ "errores": [],
+ "busquedas": {
+  "traba ventana corrediza ajustable seguridad": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "764427047872",
+     "titulo": "厂家直销窗户限位器安全锁扣免打孔儿童开窗铝合金加厚家用防盗锁",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01DLHtDz1URv0X26lyl_!!4050922515-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+     "parecido": 0.983,
+     "precio_cny": 0.2,
+     "precio_max_cny": 6.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "单孔内径22mm",
+       "precio_cny": 1.55,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "双孔内径16mm（含黄色钥匙）",
+       "precio_cny": 2.65,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径10mm",
+       "precio_cny": 1.5,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径14.5mm",
+       "precio_cny": 1.55,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "爱心钥匙",
+       "precio_cny": 0.55,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色钥匙",
+       "precio_cny": 0.2,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径7.5mm",
+       "precio_cny": 1.5,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径12.5mm",
+       "precio_cny": 1.5,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色单孔内径16mm（含黄色钥匙）",
+       "precio_cny": 1.78,
+       "peso_kg": 0.034,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢通用款（锁住2扇）",
+       "precio_cny": 6.5,
+       "peso_kg": 0.122,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色双孔内径16mm（含黄色钥匙）",
+       "precio_cny": 2.68,
+       "peso_kg": 0.071,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径18mm",
+       "precio_cny": 1.55,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径16mm（含黄色钥匙）",
+       "precio_cny": 1.75,
+       "peso_kg": 0.034,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径16mm",
+       "precio_cny": 1.55,
+       "peso_kg": 0.036,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.122,
+     "vendidos": 390423,
+     "recompra": 50,
+     "proveedor": "广州精为五金制品有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "659524329033",
+     "titulo": "免打孔窗户限位器不锈钢窗锁扣铝合金推拉门儿童防护神器安全防盗",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01UScstw1kh42TaRDiB_!!2208667254714-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+     "parecido": 0.99,
+     "precio_cny": 0.5,
+     "precio_max_cny": 5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "（单孔）黑色胶垫一个",
+       "precio_cny": 0.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁烤漆=单孔（内宽18mm）象牙白",
+       "precio_cny": 1.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号不锈钢=方形六字钥匙（可调节）",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=双孔（内宽16mm）银色",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=单孔（内宽10mm）黑色",
+       "precio_cny": 2.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号不锈钢=方形一字钥匙（可调节）",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（双孔）黑色胶垫一个",
+       "precio_cny": 0.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁烤漆=双孔（内宽18mm）沙银色",
+       "precio_cny": 2.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "多功能双孔（内宽18mm）雅黑色",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁烤漆=单孔（内宽18mm）沙银色",
+       "precio_cny": 1.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=单孔（内宽16mm）银色",
+       "precio_cny": 1.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢=方形六字钥匙（可调节）",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁烤漆=双孔（内宽18mm）象牙白",
+       "precio_cny": 2.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "清洁毛刷",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=双孔（内宽10mm）黑色",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=单孔（内宽10mm）银色",
+       "precio_cny": 1.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=双孔（内宽10mm）银色",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "多功能双孔（内宽18mm）象牙白",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金-单孔（内宽16mm）黑色",
+       "precio_cny": 2.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "多功能双孔（内宽18mm）深灰色",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁烤漆=双孔（内宽18mm）雅黑色",
+       "precio_cny": 2.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "多功能双孔（内宽18mm）沙银色",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=双孔（内宽16mm）黑色",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁烤漆=单孔（内宽18mm）雅黑色",
+       "precio_cny": 1.9,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.13,
+     "vendidos": 623469,
+     "recompra": 55,
+     "proveedor": "揭阳市榕城区永诚五金制品厂",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "862653729311",
+     "titulo": "太空铝肥皂盒壁挂式卫生间置物架免打孔浴室香皂盒双层沥水架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01fBW0n81hnWof5ZiR9_!!2218263134322-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+     "parecido": 1.021,
+     "precio_cny": 7.3,
+     "precio_max_cny": 21.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 7.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "枪灰-太空铝肥皂盒【单个装】可拆卸 带沥水盘",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "枪灰-太空铝肥皂盒【三个装】可拆卸 带沥水盘",
+       "precio_cny": 21.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "枪灰-太空铝肥皂盒【两个装】可拆卸 带沥水盘",
+       "precio_cny": 14.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.5,
+     "vendidos": 6631,
+     "recompra": 45,
+     "proveedor": "温州市云轩家居科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "891486219518",
+     "titulo": "跨境美式三杆重型执手卧室房门门把手通用型现代简约无钥匙执手锁",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Bv3QEz24lSGE7YKTR_!!2219053117431-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+     "parecido": 1.06,
+     "precio_cny": 23.31,
+     "precio_max_cny": 30,
+     "pedido_minimo": 1,
+     "unidad": "把",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 23.31
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "哑黑方盖通道款(不带钥匙)",
+       "precio_cny": 23.31,
+       "peso_kg": 0.552,
+       "vendidos": null
+      },
+      {
+       "nombre": "哑黑方盖ET款2(带钥匙)",
+       "precio_cny": 26,
+       "peso_kg": 0.575,
+       "vendidos": null
+      },
+      {
+       "nombre": "哑黑方盖BK款(不带钥匙)",
+       "precio_cny": 26,
+       "peso_kg": 0.558,
+       "vendidos": null
+      },
+      {
+       "nombre": "哑黑方盖ET款(带钥匙)",
+       "precio_cny": 30,
+       "peso_kg": 0.602,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.602,
+     "vendidos": 2199,
+     "recompra": 42,
+     "proveedor": "中山市小榄镇稳固五金制品厂",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "617033572250",
+     "titulo": "厂家直销窗户限位器免打孔防护儿童固定安全锁铝合金防盗窗户锁扣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01DLHtDz1URv0X26lyl_!!4050922515-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+     "parecido": 0.983,
+     "precio_cny": 1.65,
+     "precio_max_cny": 6.2,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.65
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "铝合金-短款黑（带爱心钥匙）",
+       "precio_cny": 2.4,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金-短款（含钥匙）",
+       "precio_cny": 1.65,
+       "peso_kg": 0.033,
+       "vendidos": null
+      },
+      {
+       "nombre": "通用窄款10mm（带爱心钥匙）",
+       "precio_cny": 2.1,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "通用宽款16mm（带爱心钥匙）",
+       "precio_cny": 2.1,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金-长款黑（带爱心钥匙）",
+       "precio_cny": 3.4,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金-长款黑（含钥匙）",
+       "precio_cny": 2.75,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金-长款（含钥匙）",
+       "precio_cny": 2.65,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "升级款不锈钢（锁住2扇含钥匙）",
+       "precio_cny": 6.2,
+       "peso_kg": 0.076,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.076,
+     "vendidos": 786876,
+     "recompra": 50,
+     "proveedor": "广州精为五金制品有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "836356860221",
+     "titulo": "免打孔卫生间纸巾盒纸盒壁挂式浴室抽纸厕所洗手间卷纸打孔置物架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01dvJkK52JxZ0FBz2yL_!!2218603119488-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+     "parecido": 1.161,
+     "precio_cny": 6.8,
+     "precio_max_cny": 21.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色【升级带盖款】加厚铝合金材质",
+       "precio_cny": 13.8,
+       "peso_kg": 0.46,
+       "vendidos": null
+      },
+      {
+       "nombre": "枪灰-抽纸架【标准款】",
+       "precio_cny": 11.25,
+       "peso_kg": 0.572,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色-抽纸架【加长款】",
+       "precio_cny": 16.55,
+       "peso_kg": 0.836,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色【无盖款】加厚铝合金材质",
+       "precio_cny": 10.1,
+       "peso_kg": 0.41,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色-抽纸架【标准款】",
+       "precio_cny": 11.25,
+       "peso_kg": 0.572,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色-抽纸架【加长款】",
+       "precio_cny": 16.55,
+       "peso_kg": 0.836,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色-抽纸架【标准款】",
+       "precio_cny": 11.25,
+       "peso_kg": 0.572,
+       "vendidos": null
+      },
+      {
+       "nombre": "枪灰【无盖款】加厚铝合金材质",
+       "precio_cny": 10.1,
+       "peso_kg": 0.41,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色【无盖款】加厚铝合金材质",
+       "precio_cny": 10.1,
+       "peso_kg": 0.41,
+       "vendidos": null
+      },
+      {
+       "nombre": "枪灰【升级带盖款】加厚铝合金材质",
+       "precio_cny": 13.8,
+       "peso_kg": 0.46,
+       "vendidos": null
+      },
+      {
+       "nombre": "枪灰【无盖】加厚太空铝纸巾架",
+       "precio_cny": 15.4,
+       "peso_kg": 0.34,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色-双抽架【经典款】",
+       "precio_cny": 13.5,
+       "peso_kg": 0.685,
+       "vendidos": null
+      },
+      {
+       "nombre": "枪灰【无盖】加厚太空铝双位纸巾架",
+       "precio_cny": 21.5,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "枪灰-双抽架【经典款】",
+       "precio_cny": 13.5,
+       "peso_kg": 0.685,
+       "vendidos": null
+      },
+      {
+       "nombre": "奶白【无盖】加厚太空铝双位纸巾架",
+       "precio_cny": 21.5,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色-双抽架【经典款】",
+       "precio_cny": 13.8,
+       "peso_kg": 0.685,
+       "vendidos": null
+      },
+      {
+       "nombre": "奶白【无盖】加厚太空铝纸巾架",
+       "precio_cny": 15.4,
+       "peso_kg": 0.34,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色【无盖】加厚太空铝双位纸巾架",
+       "precio_cny": 21.5,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "枪灰-抽纸架【加长款】",
+       "precio_cny": 16.55,
+       "peso_kg": 0.836,
+       "vendidos": null
+      },
+      {
+       "nombre": "枪灰【单层纸巾架】",
+       "precio_cny": 6.8,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色【无盖】加厚太空铝纸巾架",
+       "precio_cny": 15.4,
+       "peso_kg": 0.34,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.836,
+     "vendidos": 6770,
+     "recompra": 41,
+     "proveedor": "温州精鹏家居有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "742148610623",
+     "titulo": "新品18mm堵孔防盗门木门堵孔器镀锌猫眼锁孔补洞神器装饰盖补门孔",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01NU0u8Y1GYPzRWbUIF_!!2216660470634-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+     "parecido": 1.019,
+     "precio_cny": 3.5,
+     "precio_max_cny": 16,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黄钛金半圆50密码",
+       "precio_cny": 16,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "红古铜半圆50mm",
+       "precio_cny": 11,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "红古铜半圆30mm",
+       "precio_cny": 9,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "红古铜40mm",
+       "precio_cny": 4,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "尊贵黑40mm",
+       "precio_cny": 4,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄钛金40mm",
+       "precio_cny": 8,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢半圆50mm",
+       "precio_cny": 12,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色地球款堵孔器",
+       "precio_cny": 6.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "新品18mm型不锈钢本色",
+       "precio_cny": 6,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄钛金半圆40mm",
+       "precio_cny": 15,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢本色50mm",
+       "precio_cny": 6,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢本色30mm",
+       "precio_cny": 4.5,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "星空灰30mm",
+       "precio_cny": 8,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "红古铜半圆40mm",
+       "precio_cny": 10,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "尊贵黑50mm",
+       "precio_cny": 5,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "红古铜30mm",
+       "precio_cny": 3.8,
+       "peso_kg": 0.052,
+       "vendidos": null
+      },
+      {
+       "nombre": "红古铜50mm",
+       "precio_cny": 4.8,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "尊贵黑30mm",
+       "precio_cny": 3.5,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄钛金50mm",
+       "precio_cny": 9,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢半圆40mm",
+       "precio_cny": 11,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢半圆30mm",
+       "precio_cny": 10,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄钛金半圆30mm",
+       "precio_cny": 14,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色梅花堵孔器",
+       "precio_cny": 6.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "红古铜地球可折断堵孔器",
+       "precio_cny": 6.9,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢本色40mm",
+       "precio_cny": 5.5,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "红古铜梅花堵孔器",
+       "precio_cny": 6.9,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫瑰金半圆40mm",
+       "precio_cny": 14,
+       "peso_kg": 0.09,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.09,
+     "vendidos": 55156,
+     "recompra": 49,
+     "proveedor": "永康市奕昕五金制品经营部",
+     "antiguedad": 4,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "886906464930",
+     "titulo": "窗户锁扣隐形纱窗防开扣免打孔移动门儿童加厚安全防盗开窗固定器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01DLHtDz1URv0X26lyl_!!4050922515-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+     "parecido": 0.983,
+     "precio_cny": 0.2,
+     "precio_max_cny": 18.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "单孔内径22mm",
+       "precio_cny": 1.6,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "【内径16*6+黄色钥匙*6】+爱心钥匙*1",
+       "precio_cny": 11.4,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径10mm",
+       "precio_cny": 1.55,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径14.5mm",
+       "precio_cny": 1.6,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "爱心钥匙",
+       "precio_cny": 0.55,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色钥匙",
+       "precio_cny": 0.2,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径7.5mm",
+       "precio_cny": 1.55,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "双孔内径16mm【含黄色钥匙】",
+       "precio_cny": 2.62,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径12.5mm",
+       "precio_cny": 1.55,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "【内径16*8+黄色钥匙*8】+爱心钥匙*1",
+       "precio_cny": 14.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "【内径16*10+黄色钥匙*10】+爱心钥匙*1",
+       "precio_cny": 18.5,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径16mm【含黄色钥匙】",
+       "precio_cny": 1.62,
+       "peso_kg": 0.034,
+       "vendidos": null
+      },
+      {
+       "nombre": "【内径16*4+黄色钥匙*4】+爱心钥匙*1",
+       "precio_cny": 7.8,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "【内径16*2+黄色钥匙*2】",
+       "precio_cny": 4.2,
+       "peso_kg": 0.068,
+       "vendidos": null
+      },
+      {
+       "nombre": "升级款不锈钢【锁住2扇含钥匙】",
+       "precio_cny": 6.8,
+       "peso_kg": 0.122,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径18mm",
+       "precio_cny": 1.6,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑-单孔内径16mm【含钥匙】",
+       "precio_cny": 2.7,
+       "peso_kg": 0.034,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑-双孔内径16mm【含钥匙】",
+       "precio_cny": 3.65,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔内径16mm",
+       "precio_cny": 1.6,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "以下多个装【详情咨询客服】",
+       "precio_cny": 10,
+       "peso_kg": 1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 75966,
+     "recompra": 50,
+     "proveedor": "广州精为五金制品有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "749592538164",
+     "titulo": "长虹玻璃门锁1618型材黑色有框铝合金单舌锁钥匙卫生间门新型反锁",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ouVjHX1EfAbyT5jl3_!!2215426150378-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+     "parecido": 1.015,
+     "precio_cny": 8,
+     "precio_max_cny": 23,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "【新型反锁】黑色小双玻-配50锁舌",
+       "precio_cny": 23,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【48锁舌】专用锁舌",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【新型反锁】灰色小双玻-配48锁舌",
+       "precio_cny": 23,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【50锁舌】专用锁舌",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【新型反锁】黑色小双玻-不带锁舌",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【新型反锁】灰色小双玻-不配锁舌",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【新型反锁】灰色小双玻-配50锁舌",
+       "precio_cny": 23,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【新型反锁】黑色小双玻-配48锁舌",
+       "precio_cny": 23,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": null,
+     "vendidos": 718,
+     "recompra": 46,
+     "proveedor": "义乌市极沃电子商务商行",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "847933863342",
+     "titulo": "不锈钢免打孔窗户限位器儿童防护安全窗锁扣推拉门开窗固定器防盗",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01sYZMY82FnhtAjpfZe_!!2218006608925-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_693572-MLA107954568561_032026-F.jpg",
+     "parecido": 0.909,
+     "precio_cny": 0.5,
+     "precio_max_cny": 5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "（单孔）黑色胶垫一个",
+       "precio_cny": 0.5,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁烤漆=单孔（内宽18mm)沙银色",
+       "precio_cny": 1.9,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=双孔（内宽16mm）银色",
+       "precio_cny": 3,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁烤漆=单孔（内宽18mm)象牙白",
+       "precio_cny": 1.9,
+       "peso_kg": 0.052,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号不锈钢=方形六字钥匙(可调节",
+       "precio_cny": 5,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "多功能双孔（内宽18mm）黑色",
+       "precio_cny": 3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=单孔（内宽10mm）黑色",
+       "precio_cny": 2.2,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "（双孔）黑色胶垫一个",
+       "precio_cny": 0.8,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=单孔（内宽16mm）银色",
+       "precio_cny": 1.8,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁烤漆=双孔（内宽18mm)沙银色",
+       "precio_cny": 2.6,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "清洁毛刷",
+       "precio_cny": 1,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=双孔（内宽10mm）黑色",
+       "precio_cny": 3.5,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁烤漆=单孔（内宽18mm)黑色",
+       "precio_cny": 1.9,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号不锈钢=方形一字钥匙(可调节",
+       "precio_cny": 5,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=单孔（内宽10mm）银色",
+       "precio_cny": 1.8,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁烤漆=双孔（内宽18mm)象牙白",
+       "precio_cny": 2.6,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢=方形六字钥匙（可调节",
+       "precio_cny": 4.5,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "多功能双孔（内宽18mm）银色",
+       "precio_cny": 3,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁烤漆=双孔（内宽18mm)黑色",
+       "precio_cny": 2.6,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=双孔（10mm）银色",
+       "precio_cny": 3,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "多功能双孔（内宽18mm）象牙白",
+       "precio_cny": 3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=单孔（内宽16mm）黑色",
+       "precio_cny": 2.2,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "多功能双孔（内宽18mm）深灰色",
+       "precio_cny": 3,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金=双孔（内宽16mm）黑色",
+       "precio_cny": 3.5,
+       "peso_kg": 0.077,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.65,
+     "vendidos": 17889,
+     "recompra": 46,
+     "proveedor": "揭阳市榕城区德固邦五金制品厂(个体工商户)",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "620087842593",
+     "titulo": "窗户锁扣铝合金推拉门窗门锁安全锁防盗限位器儿童防爬窗安全防护",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/16457442805_243490205.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+     "parecido": 0.186,
+     "precio_cny": 4.4,
+     "precio_max_cny": 5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5
+      },
+      {
+       "desde": 50,
+       "precio_cny": 4.6
+      },
+      {
+       "desde": 100,
+       "precio_cny": 4.4
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "窗锁限位器（内六角钥匙）",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "窗锁限位器（一字型钥匙）",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.13,
+     "vendidos": 29203,
+     "recompra": 50,
+     "proveedor": "揭阳市榕城区光耀家具金属配件厂",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1053512484331",
+     "titulo": "窗户限位器安全锁定位器限位固定儿童推拉窗门窗移窗卡扣铝合金",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01nNIcMl1k2IwgRRvI9_!!2220170934625-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+     "parecido": 0.771,
+     "precio_cny": 1.65,
+     "precio_max_cny": 4.45,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.65
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "铝合金|黑色单孔限位器（内宽10mm）",
+       "precio_cny": 1.98,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金|黑色双孔限位器（内宽10mm）",
+       "precio_cny": 2.85,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔短款[1只试用装]",
+       "precio_cny": 1.7,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢|可调节限位器（一字钥匙）",
+       "precio_cny": 4.4,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金|黑色单孔限位器（内宽16mm）",
+       "precio_cny": 2.06,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金|黑色双孔限位器（内宽16mm）",
+       "precio_cny": 2.95,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金|银色单孔限位器（内宽10mm）",
+       "precio_cny": 1.65,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢|可调节限位器（方型钥匙）",
+       "precio_cny": 4.45,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金|银色双孔限位器（内宽16mm）",
+       "precio_cny": 2.65,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金|银色双孔限位器（内宽10mm）",
+       "precio_cny": 2.55,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "需要内弯钥匙（散装） 下划选购",
+       "precio_cny": 4,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金|银色单孔限位器（内宽16mm）",
+       "precio_cny": 1.7,
+       "peso_kg": 0.06,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.15,
+     "vendidos": 8547,
+     "recompra": 57,
+     "proveedor": "揭阳市揭东区磐东诺锋五金制品厂（个体工商户）",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "732446222629",
+     "titulo": "窗户锁扣铝合金纱窗门窗锁推拉门锁儿童防护安全锁神器防盗限位器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01cbp2Ed1TWD4Em3iQP_!!4167642389-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+     "parecido": 0.186,
+     "precio_cny": 10.3,
+     "precio_max_cny": 12,
+     "pedido_minimo": 1,
+     "unidad": "支",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 10.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "安全窗锁（一字钥匙）",
+       "precio_cny": 10.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色窗锁（六角钥匙）",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "安全窗锁（六角钥匙）",
+       "precio_cny": 10.3,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": null,
+     "vendidos": 0,
+     "recompra": 56,
+     "proveedor": "广州澳莱福五金制品有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "650962244213",
+     "titulo": "免打孔窗户限位器门窗锁扣家用儿童固定器卡扣推拉门锁防盗月牙锁",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01kb92RU1URunfB0wgn_!!4050922515-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+     "parecido": 1.035,
+     "precio_cny": 1.5,
+     "precio_max_cny": 5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小号-单孔宽款",
+       "precio_cny": 1.5,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "中号-双孔窄款",
+       "precio_cny": 2.22,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号-不锈钢升级款（锁住2扇）",
+       "precio_cny": 5,
+       "peso_kg": 0.076,
+       "vendidos": null
+      },
+      {
+       "nombre": "小号-单孔窄款",
+       "precio_cny": 1.5,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "中号-双孔宽款",
+       "precio_cny": 2.25,
+       "peso_kg": 0.06,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.076,
+     "vendidos": 98160,
+     "recompra": 50,
+     "proveedor": "广州精为五金制品有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "945809533499",
+     "titulo": "限位链推拉窗户定位器固定神器儿童窗锁扣栓防安全链玻璃移窗卡扣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01D0gdxi2JfhUgC3Owr_!!2218973769449-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+     "parecido": 0.794,
+     "precio_cny": 1.38,
+     "precio_max_cny": 12,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.38
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "单孔窗锁-银色【4只装】",
+       "precio_cny": 4.8,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "双孔窗锁-黑色【一只装】",
+       "precio_cny": 2,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔窗锁-银色【2只装】",
+       "precio_cny": 2.5,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "双孔窗锁-黑色【4只装】",
+       "precio_cny": 8.2,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "窗锁-黄色-钥匙10装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "双孔窗锁-黑色【2只装】",
+       "precio_cny": 4.2,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "双孔窗锁-银色【一只装】",
+       "precio_cny": 1.99,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "5CM-调节款窗锁-小号",
+       "precio_cny": 2.9,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "6.55CM-调节款窗锁-大号",
+       "precio_cny": 3.5,
+       "peso_kg": 0.098,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔窗锁-黑色【4只装】",
+       "precio_cny": 5.2,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔窗锁-黑色【2只装】",
+       "precio_cny": 2.7,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔窗锁-银色【一只装】",
+       "precio_cny": 1.5,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔窗锁-黑色【一只装】",
+       "precio_cny": 1.38,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔窗锁-银色【10只装】",
+       "precio_cny": 9.8,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "双孔窗锁-银色【2只装】",
+       "precio_cny": 4.2,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "双孔窗锁-银色【4只装】",
+       "precio_cny": 8.2,
+       "peso_kg": 0.088,
+       "vendidos": null
+      },
+      {
+       "nombre": "单孔窗锁-黑色【10只装】",
+       "precio_cny": 12,
+       "peso_kg": 0.088,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.098,
+     "vendidos": 6142,
+     "recompra": 48,
+     "proveedor": "揭阳市榕城区龙邦家具金属配件厂",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "841002824317",
+     "titulo": "窗户定位器限位器铝合金儿童推拉窗门窗锁扣安全锁玻璃窗移窗卡扣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN013adky527objiJhWgE_!!2508507844-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+     "parecido": 0.772,
+     "precio_cny": 1.1,
+     "precio_max_cny": 5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "银色铝窗夹单孔（内槽16mm）",
+       "precio_cny": 1.5,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "窗锁钥匙（一字）3支装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮黑铝窗夹单孔（内槽16mm）",
+       "precio_cny": 1.8,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮白铝窗夹单孔（内槽16mm）",
+       "precio_cny": 1.8,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色铝窗夹双孔（内槽16mm）",
+       "precio_cny": 2.6,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮白铝窗夹双孔（内槽16mm）",
+       "precio_cny": 3,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "窗锁钥匙（六角）3支装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮黑铝窗夹双孔（内槽16mm）",
+       "precio_cny": 3,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢可调窗锁（雅黑）送配件",
+       "precio_cny": 5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮白铝窗夹单孔（内槽10mm）",
+       "precio_cny": 1.8,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色铝窗夹单孔（内槽10mm）",
+       "precio_cny": 1.5,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮黑铝窗夹双孔（内槽10mm）",
+       "precio_cny": 3,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢可调窗锁（亮白）送配件",
+       "precio_cny": 5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色铝窗夹双孔（内槽10mm）",
+       "precio_cny": 2.6,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "砂银F款窗锁（内槽18mm）送配件",
+       "precio_cny": 3.2,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮白铝窗夹双孔（内槽10mm）",
+       "precio_cny": 3,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢可调窗锁（拉丝）送配件",
+       "precio_cny": 4.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "窗锁钥匙（爱心）3支装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮白F款窗锁（内槽18mm）送配件",
+       "precio_cny": 3.2,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮黑铝窗夹单孔（内槽10mm）",
+       "precio_cny": 1.8,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "雅黑F款窗锁（内槽18mm）送配件",
+       "precio_cny": 3.2,
+       "peso_kg": 0.14,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 5846,
+     "recompra": 51,
+     "proveedor": "广州萨利姆五金有限公司",
+     "antiguedad": 12,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "995970837237",
+     "titulo": "燃气灶台面盖板罩橱柜厨房置物架下空式煤气灶台支架锅燃气灶盖板",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01kzlfCT1odB7qpryzo_!!2218128835247-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+     "parecido": 1.041,
+     "precio_cny": 15.67,
+     "precio_max_cny": 23,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 15.67
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "【加厚】35*45*7",
+       "precio_cny": 18,
+       "peso_kg": 1.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "【加厚】40*50*7",
+       "precio_cny": 21.5,
+       "peso_kg": 1.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "【加厚】35*40*7",
+       "precio_cny": 16.5,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "【加厚】40*48*7",
+       "precio_cny": 21,
+       "peso_kg": 1.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "【加厚】40*48*9",
+       "precio_cny": 21.5,
+       "peso_kg": 2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【加厚】35*48*9",
+       "precio_cny": 20.5,
+       "peso_kg": 1.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "【加厚】30*40*5",
+       "precio_cny": 15.67,
+       "peso_kg": 1.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "【加厚】35*48*7",
+       "precio_cny": 19.5,
+       "peso_kg": 1.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "【加厚】40*50*9",
+       "precio_cny": 23,
+       "peso_kg": 2.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "【加厚】35*45*9",
+       "precio_cny": 20,
+       "peso_kg": 1.65,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 2.1,
+     "vendidos": 2780,
+     "recompra": 39,
+     "proveedor": "霸州市璟铭五金制品厂",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1052009646755",
+     "titulo": "免打孔推拉窗锁儿童安全防护窗锁铝合金塑钢窗户限位器任意定位防",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01kFpPxT1qqa7PNPNlZ_!!2217201875547-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+     "parecido": 0.638,
+     "precio_cny": 1.6,
+     "precio_max_cny": 5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "窗户限位器(长）内宽16mm",
+       "precio_cny": 2.5,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "窗户限位器(双用）",
+       "precio_cny": 5,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "窗户限位器(短）内宽16mm",
+       "precio_cny": 1.6,
+       "peso_kg": 0.035,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 1395,
+     "recompra": 50,
+     "proveedor": "佛山市禅城区拓亚固金属制品厂（个体工商户）",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1017965226233",
+     "titulo": "厂家直销窗户限位器多功能锁儿童安全防护锁扣推拉门窗卡扣免打孔",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/15086316048_444210911.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+     "parecido": 0.913,
+     "precio_cny": 1.8,
+     "precio_max_cny": 7,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "铝合金-短款黑（带爱心钥匙）",
+       "precio_cny": 2.3,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金-短款（含钥匙）",
+       "precio_cny": 1.8,
+       "peso_kg": 0.033,
+       "vendidos": null
+      },
+      {
+       "nombre": "通用窄款10mm（带爱心钥匙）",
+       "precio_cny": 2.1,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "通用宽款16mm（带爱心钥匙）",
+       "precio_cny": 2.1,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金-长款黑（带爱心钥匙）",
+       "precio_cny": 3.3,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金-长款黑（含钥匙）",
+       "precio_cny": 2.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金-长款（含钥匙）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "升级款不锈钢（锁住2扇含钥匙）",
+       "precio_cny": 7,
+       "peso_kg": 0.076,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.076,
+     "vendidos": 11709,
+     "recompra": 50,
+     "proveedor": "广州精为五金制品有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "951681717501",
+     "titulo": "窗锁扣纱窗门推拉门锁限位器儿童门窗护防盗限位器窗帘窗户锁",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01MMNxmI214SCmITYiQ_!!2217341966931-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_913255-MLA84541300672_052025-F.jpg",
+     "parecido": 0.776,
+     "precio_cny": 5.8,
+     "precio_max_cny": 5.8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "特厚不锈钢窗锁扣一个送锁匙",
+       "precio_cny": 5.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 15,
+     "recompra": 53,
+     "proveedor": "揭阳市永固五金有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  },
+  "tapa arranque desmalezadora facil reforzada": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "561871856500",
+     "titulo": "40-5割草机拉盘430二冲程割灌机打草机配件老款新款钢丝款启动器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01jKXUEZ2MMPeN1qFBK_!!3471659813-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+     "parecido": 0.237,
+     "precio_cny": 4.91,
+     "precio_max_cny": 7,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.91
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "40-5老款拉盘+启动杯",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5新款拉盘",
+       "precio_cny": 4.91,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5老款拉盘",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5新款拉盘+启动杯",
+       "precio_cny": 6.4,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.15,
+     "vendidos": 25599,
+     "recompra": 54,
+     "proveedor": "平乡县双晓机械设备有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1043413898925",
+     "titulo": "二冲程割草机拉盘启动器割灌机启动拉盘40-5地钻起动器430配件",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016Yqdzv1oLJqS8946L_!!2221037495208-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+     "parecido": 0.279,
+     "precio_cny": 4.5,
+     "precio_max_cny": 8.5,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "40-5易启动拉盘+启动杯",
+       "precio_cny": 6.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5双簧拉盘+启动杯",
+       "precio_cny": 8.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5双簧拉盘",
+       "precio_cny": 6.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5易启动拉盘",
+       "precio_cny": 4.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 6600,
+     "recompra": 48,
+     "proveedor": "深圳市龙华区田立机械配件商行(个体工商户)",
+     "antiguedad": 2,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1077585663747",
+     "titulo": "52CC割草机发动机反冲启动器43CC拉力套件 43CC 49CC 52CC 启动器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01iZfzYb1DbJJ1chua_!!2222826938286-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+     "parecido": 0.303,
+     "precio_cny": 3,
+     "precio_max_cny": 12,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "40-5易启动器+拨盘+铝板",
+       "precio_cny": 12,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "（2爪启动）43CC 49CC 52CC 启动器",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "（4爪启动）43CC 49CC 52CC 启动器",
+       "precio_cny": 7,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "（2爪启动+拨盘）43CC 49CC 52CC 启动器",
+       "precio_cny": 9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "43CC 49CC 52CC（拨盘）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "(4爪启动+拨盘）43CC 49CC 52CC 启动器",
+       "precio_cny": 10,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "43CC/ 52CC启动绳轮",
+       "precio_cny": 3,
+       "peso_kg": 0.07,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 91,
+     "recompra": 33,
+     "proveedor": "丽水市森菱园林机械有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1061491817929",
+     "titulo": "批发Anmu40-5汽油割灌机拉盘双簧易启动背负侧挂式款割草机启动器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ZLtcrV1EL1R1HntSg_!!2221025930334-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+     "parecido": 0.286,
+     "precio_cny": 4.1,
+     "precio_max_cny": 8,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "40-5易启动",
+       "precio_cny": 5.3,
+       "peso_kg": 0.194,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5钢丝启动器",
+       "precio_cny": 4.1,
+       "peso_kg": 0.139,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5老款启动器",
+       "precio_cny": 4.1,
+       "peso_kg": 0.122,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5易启动（斜角）",
+       "precio_cny": 5.3,
+       "peso_kg": 0.194,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5双簧易启动",
+       "precio_cny": 8,
+       "peso_kg": 0.249,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5一点红易启动",
+       "precio_cny": 8,
+       "peso_kg": 0.252,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.252,
+     "vendidos": 767,
+     "recompra": 49,
+     "proveedor": "永康市安牧五金制品厂（个体工商户）",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "835233836943",
+     "titulo": "适用川崎TH34启动器割灌机拉盘手拉盘打草机起动器总成拉盘手盘",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016KMum227Y7TO13NHp_!!2215543537808-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+     "parecido": 0.362,
+     "precio_cny": 13,
+     "precio_max_cny": 13,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 13
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "TH34启动器",
+       "precio_cny": 13,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 404,
+     "recompra": 37,
+     "proveedor": "永康市成田园林工具有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "522222294065",
+     "titulo": "CG430 520 TL43 TL52割草机启动器 40-5 44-5拉盘 拨盘 钢丝 易",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01PwznkZ1EUdgZKU8r9_!!2627890355-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+     "parecido": 0.263,
+     "precio_cny": 0.2,
+     "precio_max_cny": 15,
+     "pedido_minimo": 3,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 3,
+       "precio_cny": 0.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "单拨盘",
+       "precio_cny": 1.2,
+       "peso_kg": 0.044,
+       "vendidos": null
+      },
+      {
+       "nombre": "易启动",
+       "precio_cny": 5.2,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "易拨盘",
+       "precio_cny": 2.2,
+       "peso_kg": 0.044,
+       "vendidos": null
+      },
+      {
+       "nombre": "钢丝",
+       "precio_cny": 4.4,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "轴承拉盘",
+       "precio_cny": 12,
+       "peso_kg": 0.34,
+       "vendidos": null
+      },
+      {
+       "nombre": "轴承拉盘组件",
+       "precio_cny": 15,
+       "peso_kg": 0.39,
+       "vendidos": null
+      },
+      {
+       "nombre": "一点红组件",
+       "precio_cny": 11.5,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "单启动",
+       "precio_cny": 4.1,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "易启动组件",
+       "precio_cny": 8,
+       "peso_kg": 0.23,
+       "vendidos": null
+      },
+      {
+       "nombre": "超易启动组件",
+       "precio_cny": 10.5,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "拉盘固定螺丝4个",
+       "precio_cny": 0.8,
+       "peso_kg": 0.016,
+       "vendidos": null
+      },
+      {
+       "nombre": "拨盘垫圈",
+       "precio_cny": 0.2,
+       "peso_kg": 0.003,
+       "vendidos": null
+      },
+      {
+       "nombre": "一点红拉盘",
+       "precio_cny": 9,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "单启动组件",
+       "precio_cny": 7,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "钢丝拉盘组件",
+       "precio_cny": 6.5,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "超易启动",
+       "precio_cny": 7.5,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "拉盘保护片",
+       "precio_cny": 0.8,
+       "peso_kg": 0.012,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.39,
+     "vendidos": 34890,
+     "recompra": 55,
+     "proveedor": "丽水帕丁动力机械有限责任公司",
+     "antiguedad": 12,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1008893666701",
+     "titulo": "CG430 hand puller 工厂批发44-5启动器520 TL33 TL43 40-5启动器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01kamSQ01c5x9JUiAvV_!!2221455133550-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+     "parecido": 0.251,
+     "precio_cny": 0.8,
+     "precio_max_cny": 4.8,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "铝垫片",
+       "precio_cny": 0.8,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "钢丝拨盘",
+       "precio_cny": 1.2,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "（钢丝启动）TL33 TL43 44-5 40-5启动器",
+       "precio_cny": 4.2,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "(单启动）TL33 TL43 44-5 40-5启动器",
+       "precio_cny": 3.8,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "（易启动）TL33 TL43 44-5 40-5启动器",
+       "precio_cny": 4.8,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "双爪拨盘",
+       "precio_cny": 2.2,
+       "peso_kg": 0.05,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.25,
+     "vendidos": 199,
+     "recompra": 47,
+     "proveedor": "永康市贞观贸易有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "691623830170",
+     "titulo": "适用于割草机三菱TU43/TU33拉盘430/330启动器总成TL43/TL33拉盘",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01HWdKoB1kdr8MKgSbQ_!!2868264707-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+     "parecido": 0.251,
+     "precio_cny": 2.5,
+     "precio_max_cny": 20,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "TL43/TL33拉盘（易启动）",
+       "precio_cny": 8.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "TL43/TL33拉盘+拨盘（单启动）+油管",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "TL43/TL33（钢丝）拉盘+垫片",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "TL43/TL33 拨盘",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "TL43/TL33双弹簧易启动器",
+       "precio_cny": 13,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5易启动器+拨盘+铝板",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "TL43/TL33拉盘（单启动）",
+       "precio_cny": 8.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "TL43/TL33双弹簧易启动器+拨盘",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "TL43/TL33拉盘+拨盘（易启动）",
+       "precio_cny": 9.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5/44-5钢丝拉盘+拨盘",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "TL43/TL33拉盘+拨盘（单启动）",
+       "precio_cny": 9.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "TL43/TL33拉盘（2个）+1根油管+1个拨盘（单启动）",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.35,
+     "vendidos": 7920,
+     "recompra": 52,
+     "proveedor": "金华市磐盾工具有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "599206662299",
+     "titulo": "33CC43CC47CC49CC2冲程微型摩托车越野车ATV启动器手拉器点火开关",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01CCrUXu1CfyGyVfxqL_!!2466640109-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+     "parecido": 0.287,
+     "precio_cny": 5,
+     "precio_max_cny": 8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 8
+      },
+      {
+       "desde": 5,
+       "precio_cny": 7
+      },
+      {
+       "desde": 50,
+       "precio_cny": 5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "如图",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.08,
+     "vendidos": 177,
+     "recompra": 46,
+     "proveedor": "永康市金源车业有限公司",
+     "antiguedad": 11,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "673908212708",
+     "titulo": "A051000960 A051000961ES250拉盘EchoES-250ES-210SRM2400手拉器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01KUnJzxscghE1Nqts_!!2868264707-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_676144-MLA88803835911_072025-F.jpg",
+     "parecido": 0.444,
+     "precio_cny": 10,
+     "precio_max_cny": 15,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 10
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "(白色绳轮）ES250 PB252 PE250拉盘＋4个螺丝＋1根拉绳",
+       "precio_cny": 15,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "(白色绳轮）ES250 PB252 PE250拉盘",
+       "precio_cny": 10,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "(黑色绳轮）ES250 PB252",
+       "precio_cny": 15,
+       "peso_kg": 0.12,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.12,
+     "vendidos": 876,
+     "recompra": 52,
+     "proveedor": "金华市磐盾工具有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1039483176641",
+     "titulo": "49CC小越野启动器 发动机配件2冲小跑车手拉启动器全铝手拉器普拉",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01aKBwFZ1XIFk47QVjQ_!!2222185742900-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+     "parecido": 0.283,
+     "precio_cny": 6,
+     "precio_max_cny": 7.7,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 7.7
+      },
+      {
+       "desde": 10,
+       "precio_cny": 7
+      },
+      {
+       "desde": 30,
+       "precio_cny": 6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "2号发动机手拉器",
+       "precio_cny": 7.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1号发动机手拉器",
+       "precio_cny": 7.7,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.16,
+     "vendidos": 0,
+     "recompra": 49,
+     "proveedor": "永康市恒序工贸有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "791417428461",
+     "titulo": "汽油割草机40-5/44-5钢丝轴承超易启动拉盘CG430/520汽油总成拉盘",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01UUOEAI1mn8UgI4Ghe_!!2217846954998-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+     "parecido": 0.228,
+     "precio_cny": 6.5,
+     "precio_max_cny": 17,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "40-5/44-5易启动器",
+       "precio_cny": 7,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5/44-5钢丝启动器",
+       "precio_cny": 6.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5/44-5轴承启动器",
+       "precio_cny": 17,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5/44-5超易启动器",
+       "precio_cny": 8,
+       "peso_kg": 0.22,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.26,
+     "vendidos": 310,
+     "recompra": 36,
+     "proveedor": "永康市时昕园林工具有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "755386066810",
+     "titulo": "割草机启动器拉盘 139/140/GX35/40-5背负侧挂式打草机通用起动器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016yknjF27Y7O1sQbKa_!!2215543537808-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+     "parecido": 0.319,
+     "precio_cny": 4.5,
+     "precio_max_cny": 18,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "32F割草机轴承启动拉盘",
+       "precio_cny": 16,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5/44-5易启动拉盘",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "GX25钢丝单启动拉盘",
+       "precio_cny": 9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "145钢丝易启动",
+       "precio_cny": 11,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "140/GX35钢丝启动拉盘",
+       "precio_cny": 5.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "139HS款钢丝启动器",
+       "precio_cny": 7.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5/44-5钢丝启动拉盘",
+       "precio_cny": 4.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "TU26轴承启动拉盘",
+       "precio_cny": 16,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "140/GX35易启动拉盘",
+       "precio_cny": 7.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5/44-5超易启动拉盘",
+       "precio_cny": 9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "328单启动拉盘",
+       "precio_cny": 9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "48F通用启动拉盘",
+       "precio_cny": 12,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-6/411大四角款启动器",
+       "precio_cny": 10,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-6/411罗宾款启动拉盘",
+       "precio_cny": 15,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "145易启动拉盘",
+       "precio_cny": 13,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-6伸缩款启动器",
+       "precio_cny": 10,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-6/411易启动款启动器",
+       "precio_cny": 10,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "139老款钢丝启动器",
+       "precio_cny": 7.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5/44-5轴承启动拉盘",
+       "precio_cny": 18,
+       "peso_kg": 0.366,
+       "vendidos": null
+      },
+      {
+       "nombre": "139新款启动器",
+       "precio_cny": 9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "32F割草机超易启动拉盘",
+       "precio_cny": 8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.366,
+     "vendidos": 2963,
+     "recompra": 37,
+     "proveedor": "永康市成田园林工具有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "919018240322",
+     "titulo": "跨境割草机启动拉盘汽油打草机启动器易拉手拉盘园林工具配件批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN014TgdLo1xut41YzujN_!!2217898366504-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+     "parecido": 0.285,
+     "precio_cny": 5,
+     "precio_max_cny": 18,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "G45钢丝款拉盘",
+       "precio_cny": 9,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "139新款拉盘",
+       "precio_cny": 8,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "32四爪易启动拉盘",
+       "precio_cny": 12,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "139华盛款拉盘",
+       "precio_cny": 8,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "140钢丝启动拉盘",
+       "precio_cny": 6,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "G45易启动拉盘",
+       "precio_cny": 12,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5双簧易启动拉盘",
+       "precio_cny": 15,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5易启动拉盘",
+       "precio_cny": 8,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "34易启动拉盘",
+       "precio_cny": 8,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "TU26单启动拉盘",
+       "precio_cny": 6.5,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "145钢丝款拉盘",
+       "precio_cny": 13,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5钢丝拉盘",
+       "precio_cny": 6.5,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "145易启动拉盘",
+       "precio_cny": 13,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "TU26双簧易启动拉盘",
+       "precio_cny": 18,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "32轴承款拉盘",
+       "precio_cny": 12,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5老款拉盘",
+       "precio_cny": 5,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "32单启动拉盘",
+       "precio_cny": 6,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "139易迈款拉盘",
+       "precio_cny": 13,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "145圆型拉盘.",
+       "precio_cny": 13,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "139宇森分体拉盘",
+       "precio_cny": 12,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-6上升款拉盘",
+       "precio_cny": 13,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "139老款拉盘",
+       "precio_cny": 8,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5轴承款拉盘",
+       "precio_cny": 14,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "34单启动拉盘",
+       "precio_cny": 5.5,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "328单启动拉盘",
+       "precio_cny": 8,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "TU26易启动拉盘",
+       "precio_cny": 9,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "GX25钢丝款拉盘",
+       "precio_cny": 10,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "TU26六角单启动拉盘",
+       "precio_cny": 15,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "140易启动拉盘",
+       "precio_cny": 11,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "139格致款拉盘",
+       "precio_cny": 9,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-6易启动拉盘",
+       "precio_cny": 12,
+       "peso_kg": 0.05,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 221,
+     "recompra": 38,
+     "proveedor": "永康市维泰力五金工具商行(个体工商户)",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "843036244200",
+     "titulo": "割草机配件139f 140 gx35 40-5割草机启动器绿篱机打草机地钻拉盘",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN012iT1h51KHi7HUvJRY_!!2207697631139-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+     "parecido": 0.282,
+     "precio_cny": 4.5,
+     "precio_max_cny": 15.77,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "GX钢丝款 孔距6-9-9",
+       "precio_cny": 6.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "GX35新款",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "139新款 中心孔距8.5",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "32超易起 中心孔距5厘米",
+       "precio_cny": 8.53,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-6易起动 孔距8-12-12",
+       "precio_cny": 15.77,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5单起动 中心孔距6.7",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "139老款 中心孔距8.5",
+       "precio_cny": 5.46,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "142吹风机拉盘",
+       "precio_cny": 8.61,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "32易起 中心孔距5厘米",
+       "precio_cny": 5.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5钢丝款中心孔距6.7",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "32单起动 中心孔距5厘米",
+       "precio_cny": 5.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "328三孔孔距6.8-7-7",
+       "precio_cny": 12.83,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-3地钻拉盘 中心孔距6.7",
+       "precio_cny": 8.16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5超易起 中心孔距6.7",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5易起动 中心孔距6.7",
+       "precio_cny": 6.38,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5超易起 新料中心孔距6.7",
+       "precio_cny": 7.89,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": null,
+     "vendidos": 188,
+     "recompra": 46,
+     "proveedor": "邢台诚货通商贸有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "962419324027",
+     "titulo": "40-5割草机拉盘易启动拉盘44-5割草机打草机除草机启动器02257",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ituWaJ1E7HU4IlRT4_!!3249850304-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+     "parecido": 0.33,
+     "precio_cny": 4.8,
+     "precio_max_cny": 4.99,
+     "pedido_minimo": 1,
+     "unidad": "只",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.99
+      },
+      {
+       "desde": 100,
+       "precio_cny": 4.9
+      },
+      {
+       "desde": 1000,
+       "precio_cny": 4.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "02257",
+       "precio_cny": 4.99,
+       "peso_kg": 0.181,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.181,
+     "vendidos": 16,
+     "recompra": 49,
+     "proveedor": "永康市维发电子商务有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "844840672524",
+     "titulo": "适配Kawasak 490880711 TJ53E HA053A HA053B KBH53A  TJ53起动器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01BhGj781Jn1a9OP8lb_!!2218504521072-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+     "parecido": 0.362,
+     "precio_cny": 5,
+     "precio_max_cny": 20,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "TJ53E TJ53起动器+拨盘（490880711）",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "TJ53E TJ53起动器（490880711）",
+       "precio_cny": 18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "TJ53E TJ53拨盘",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.35,
+     "vendidos": 168,
+     "recompra": 50,
+     "proveedor": "缙云县速卖通工贸有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "586559598812",
+     "titulo": "40-5汽油割灌机拉盘双簧易启动地钻轴承款430割草机启动器总成",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01QI4BBE2MMPSAaotVN_!!3471659813-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+     "parecido": 0.278,
+     "precio_cny": 4.5,
+     "precio_max_cny": 10,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "40-5钢丝拉盘",
+       "precio_cny": 4.5,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5双簧拉盘+拨盘",
+       "precio_cny": 9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5易启动拉盘+拨盘",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5双簧易启动/红色",
+       "precio_cny": 7,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5老款拉盘",
+       "precio_cny": 4.5,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5双簧易启动/黑色",
+       "precio_cny": 5.5,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5轴承款拉盘",
+       "precio_cny": 10,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5易启动拉盘",
+       "precio_cny": 4.5,
+       "peso_kg": 0.17,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 58826,
+     "recompra": 54,
+     "proveedor": "平乡县双晓机械设备有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1080845394930",
+     "titulo": "割草机启动拉盘 40-5/44-5割草机割灌机启动器配件双簧易启动拉盘",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN011M6Mz72xG3I1chua_!!2222229140291-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+     "parecido": 0.288,
+     "precio_cny": 4.5,
+     "precio_max_cny": 9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "40-5钢丝启动器+拔盘",
+       "precio_cny": 7.5,
+       "peso_kg": 0.185,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5钢丝启动器",
+       "precio_cny": 5,
+       "peso_kg": 0.141,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5易启动拉盘+拔盘",
+       "precio_cny": 9,
+       "peso_kg": 0.209,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5单启动拉盘",
+       "precio_cny": 4.5,
+       "peso_kg": 0.126,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5双簧启动器",
+       "precio_cny": 7,
+       "peso_kg": 0.236,
+       "vendidos": null
+      },
+      {
+       "nombre": "40-5易启动拉盘",
+       "precio_cny": 6.5,
+       "peso_kg": 0.178,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.236,
+     "vendidos": 1,
+     "recompra": 43,
+     "proveedor": "永康市科客隆工贸有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1042226709141",
+     "titulo": "适用Fuxtec FX-MT152 FX-MT252 FX-FSR152 FX-PS152 FX-MS152拉盘",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01jhCAO51akb5BdXRP5_!!2218092243368-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_790050-MLA116806068674_092026-F.jpg",
+     "parecido": 0.182,
+     "precio_cny": 20,
+     "precio_max_cny": 25,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 25
+      },
+      {
+       "desde": 10,
+       "precio_cny": 22
+      },
+      {
+       "desde": 100,
+       "precio_cny": 20
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1个",
+       "precio_cny": 25,
+       "peso_kg": 0.05,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 83,
+     "recompra": 46,
+     "proveedor": "清河县尚总贸易商行",
+     "antiguedad": 3,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    }
+   ]
+  },
+  "mochila portabebe ergonomica 3 en 1": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "1060896159354",
+     "titulo": "圆形饭桶保温饭盒牛津布手提饭兜铝箔加厚防水学生班族便携便当包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN0144qSaf1FJ1Jw2r7oj_!!2215872240465-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 11.61,
+     "precio_max_cny": 11.61,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 11.61
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 11.61,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏青色",
+       "precio_cny": 11.61,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 11.61,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.27,
+     "vendidos": 847,
+     "recompra": 52,
+     "proveedor": "义乌市磊网日用品有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1007611146365",
+     "titulo": "2026新款保温加厚大容量圆形饭盒包手提防水圆桶保温包圆桶保温袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN0156iZPW208HwjgfN7T_!!2088706804-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 8,
+     "precio_max_cny": 19.8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色圆桶保温包",
+       "precio_cny": 15.84,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "小号蓝色直径17高度22厘米",
+       "precio_cny": 8,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色圆桶保温包",
+       "precio_cny": 15.84,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏青圆桶保温包",
+       "precio_cny": 15.84,
+       "peso_kg": 0.27,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.27,
+     "vendidos": 105,
+     "recompra": 51,
+     "proveedor": "义乌市品能箱包有限公司",
+     "antiguedad": 13,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1080600695200",
+     "titulo": "圆形饭桶保温饭盒牛津布手提饭兜铝箔加厚防水学生班族便携便当包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01uWWnuvnd53C1chua_!!2222303523599-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 13,
+     "precio_max_cny": 13,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 13
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "藏青色",
+       "precio_cny": 13,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色",
+       "precio_cny": 13,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 13,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.015,
+     "vendidos": 22,
+     "recompra": 50,
+     "proveedor": "义乌市舒潘贸易商行(个体工商户)",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "858540701466",
+     "titulo": "跨境亚马逊新款巨能野餐包大容量饭盒保温袋车载冰包饭盒袋保温包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Kqwfua1ljBWCHUtdq_!!1818874854-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.893,
+     "precio_cny": 18.88,
+     "precio_max_cny": 19.88,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 19.88
+      },
+      {
+       "desde": 100,
+       "precio_cny": 19.58
+      },
+      {
+       "desde": 500,
+       "precio_cny": 18.88
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "巨能野餐包—藏青色加厚大号",
+       "precio_cny": 19.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "巨能野餐包—经典黑加厚大号",
+       "precio_cny": 19.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "巨能野餐包—酒红色加厚大号",
+       "precio_cny": 19.88,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.75,
+     "vendidos": 723,
+     "recompra": 50,
+     "proveedor": "义乌市誉承箱包有限公司",
+     "antiguedad": 13,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1009386700352",
+     "titulo": "圆筒保温袋饭盒手提包便携上班族保温便当包小学生专用圆形餐包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01HOxx7F1jfP7DutW4Z_!!1007934575-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 14.8,
+     "precio_max_cny": 18.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 14.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 14.8,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 14.8,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝色",
+       "precio_cny": 14.8,
+       "peso_kg": 0.27,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.27,
+     "vendidos": 208,
+     "recompra": 52,
+     "proveedor": "义乌市义纳箱包有限公司",
+     "antiguedad": 17,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1066711556921",
+     "titulo": "新款圆筒形保温包肩带款圆形多层饭盒包上班族上学手提斜挎便当包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01gP9fvm20bbKfkKsSt_!!2220820536868-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 10.71,
+     "precio_max_cny": 16.6,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 10.71
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1680D牛津布粉色中号 / 均码",
+       "precio_cny": 12.41,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布粉色大号 / 均码",
+       "precio_cny": 14.11,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布紫色小号 / 均码",
+       "precio_cny": 10.71,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布粉色小号 / 均码",
+       "precio_cny": 10.71,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布藏青中号 / 均码",
+       "precio_cny": 12.41,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布紫色中号 / 均码",
+       "precio_cny": 12.41,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布藏青小号 / 均码",
+       "precio_cny": 10.71,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布紫色大号 / 均码",
+       "precio_cny": 14.11,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "1680D牛津布藏青大号 / 均码",
+       "precio_cny": 14.11,
+       "peso_kg": 0.25,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.25,
+     "vendidos": 874,
+     "recompra": 40,
+     "proveedor": "义乌市霖颂日用品厂（个体工商户）",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1011148451679",
+     "titulo": "新款圆桶保温包尼龙加厚铝箔保温饭盒袋圆筒冰包保鲜圆形便当包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01hqfhk81DDrb6HlgZC_!!2379210183-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 14.8,
+     "precio_max_cny": 18.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 14.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 14.8,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏青",
+       "precio_cny": 14.8,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 14.8,
+       "peso_kg": 0.26,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.26,
+     "vendidos": 10,
+     "recompra": 57,
+     "proveedor": "义乌市善存箱包有限公司",
+     "antiguedad": 12,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1072050683071",
+     "titulo": "ins风潮流户外单肩包情侣百搭手机水杯一体包通勤旅行时尚斜挎包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01KPkI3MX7oUK2b8G8_!!2222650273727-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 1.008,
+     "precio_cny": 15,
+     "precio_max_cny": 16,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 16
+      },
+      {
+       "desde": 100,
+       "precio_cny": 15.5
+      },
+      {
+       "desde": 500,
+       "precio_cny": 15
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "紫色",
+       "precio_cny": 16,
+       "peso_kg": 0.017,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色",
+       "precio_cny": 16,
+       "peso_kg": 0.017,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色",
+       "precio_cny": 16,
+       "peso_kg": 0.017,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色",
+       "precio_cny": 16,
+       "peso_kg": 0.017,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.017,
+     "vendidos": 360,
+     "recompra": 40,
+     "proveedor": "高碑店市新城乾瑞箱包厂（个体工商户）",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1065687363456",
+     "titulo": "保温饭盒袋子手提袋袋铝箔饭袋提饭的手提包圆形包",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN017gCw7X1ch3GiKQgrM_!!2222703043631-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.701,
+     "precio_cny": 37.25,
+     "precio_max_cny": 46.54,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 37.25
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉色 / 大号",
+       "precio_cny": 46.54,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝 / 大号",
+       "precio_cny": 46.54,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 大号",
+       "precio_cny": 46.54,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 大号",
+       "precio_cny": 46.54,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 小号",
+       "precio_cny": 37.25,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝 / 中号",
+       "precio_cny": 42.64,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 中号",
+       "precio_cny": 42.64,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝 / 小号",
+       "precio_cny": 38.74,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 小号",
+       "precio_cny": 38.74,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 中号",
+       "precio_cny": 42.64,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 小号",
+       "precio_cny": 38.74,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 中号",
+       "precio_cny": 42.64,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 4,
+     "recompra": 24,
+     "proveedor": "广州钿昕贸易有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1064837529546",
+     "titulo": "跨境饭盒手提袋小学生专用女士高颜值保温加厚耐脏饭盒袋便当包袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01zjYobe22qNL6EOL2S_!!2218301767171-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_841015-MLA96077511533_102025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 11.92,
+     "precio_max_cny": 14.9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 11.92
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 11.92,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏青色",
+       "precio_cny": 11.92,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 11.92,
+       "peso_kg": 0.27,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.27,
+     "vendidos": 181,
+     "recompra": 64,
+     "proveedor": "义乌市橙优日用品厂（个体工商户）",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "631870339448",
+     "titulo": "厂家直销一件代发婴儿腰凳宝宝背带单凳前后两用多功能四季简易",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/22759190796_950080997.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 0.927,
+     "precio_cny": 19,
+     "precio_max_cny": 36,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 19
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1903灰色腰凳+背带",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "正红色腰凳+背带",
+       "precio_cny": 31,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "珍珠灰-升级轻便款",
+       "precio_cny": 36,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅绿色腰凳+背带",
+       "precio_cny": 31,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1903薄荷绿腰凳+背带",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "耀光黑-升级轻便款",
+       "precio_cny": 36,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "砚云紫-升级轻便款",
+       "precio_cny": 36,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "太空灰腰凳+背带",
+       "precio_cny": 31,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独腰凳-太空灰",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1903粉色腰凳+背带",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独腰凳-深蓝色",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯黑色腰凳+背带",
+       "precio_cny": 33,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝色腰凳+背带",
+       "precio_cny": 31,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1903蓝色腰凳+背带",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "莫宝蓝-升级轻便款",
+       "precio_cny": 36,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.4,
+     "vendidos": 79983,
+     "recompra": 50,
+     "proveedor": "深圳市龙华区爱源美服装厂(个体工商户)",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "587191190465",
+     "titulo": "厂家直销婴儿背带腰凳可收纳宝宝腰凳横抱式前后两用双肩抱娃神器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/10372830869_1450421394.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 1.017,
+     "precio_cny": 49,
+     "precio_max_cny": 56,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 49
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "中国红(涤棉四季款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝(涤棉四季款)",
+       "precio_cny": 49,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝(涤棉透气款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红(纯棉透气）",
+       "precio_cny": 53,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红(涤棉透气款)",
+       "precio_cny": 49,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰星绿(涤棉四季款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰心绿(纯棉透气款)",
+       "precio_cny": 53,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝(涤棉四季款)",
+       "precio_cny": 49,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝(涤棉透气款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "鎏金黑（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.525,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉(纯棉四季款)",
+       "precio_cny": 56,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝(纯棉四季款)",
+       "precio_cny": 56,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉(纯棉透气款)",
+       "precio_cny": 53,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰心绿(涤棉透气款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝(纯棉透气款)",
+       "precio_cny": 53,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "玛瑙灰(纯棉四季款)",
+       "precio_cny": 56,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉(涤棉四季款)",
+       "precio_cny": 49,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "流金黑（涤棉四季）",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰星绿(纯棉四季款)",
+       "precio_cny": 56,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉(涤棉透气款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰色（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰色(涤棉四季款)",
+       "precio_cny": 49,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝(纯棉四季款)",
+       "precio_cny": 56,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "深黑色（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.8,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.9,
+     "vendidos": 1138240,
+     "recompra": 48,
+     "proveedor": "江山市西西里母婴用品有限公司",
+     "antiguedad": 11,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1076385117201",
+     "titulo": "婴儿背带宝宝腰凳轻便四季多功能前抱式前后两用坐凳外出抱娃",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01JE2XVY7UUuC1chua_!!2222930936044-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 1.011,
+     "precio_cny": 22,
+     "precio_max_cny": 40,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 22
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "藏青《纯棉二合一款》",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色《普通款》",
+       "precio_cny": 22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰色（四季款）",
+       "precio_cny": 40,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色《普通款》",
+       "precio_cny": 22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色《普通款》",
+       "precio_cny": 22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰星绿（四季款）",
+       "precio_cny": 40,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色《纯棉二合一款》",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红（四季款）",
+       "precio_cny": 40,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色《纯棉二合一款》",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜篮（四季款）",
+       "precio_cny": 40,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝色《普通款》",
+       "precio_cny": 22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色《普通款》",
+       "precio_cny": 22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝（四季款）",
+       "precio_cny": 40,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉（四季款）",
+       "precio_cny": 40,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色《纯棉二合一款》",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.4,
+     "vendidos": 1200,
+     "recompra": 54,
+     "proveedor": "寿光安质洁百货店（个体工商户）",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "559192063567",
+     "titulo": "【爆款】爱儿宝婴儿腰凳新生儿背带宝宝前抱式多功能四季通用透气",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/4773472818_773217437.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 0.456,
+     "precio_cny": 55,
+     "precio_max_cny": 56,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 56
+      },
+      {
+       "desde": 50,
+       "precio_cny": 55.5
+      },
+      {
+       "desde": 200,
+       "precio_cny": 55
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 56,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色",
+       "precio_cny": 56,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色",
+       "precio_cny": 56,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "静灰色",
+       "precio_cny": 56,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 56,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色",
+       "precio_cny": 56,
+       "peso_kg": 0.95,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.95,
+     "vendidos": 29527,
+     "recompra": 44,
+     "proveedor": "义乌市楚爵母婴用品商行",
+     "antiguedad": 15,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "727108973559",
+     "titulo": "腰凳婴儿轻便四季前抱式宝宝背带多功能轻便抱托外出抱娃神器夏季",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01dmUlMI25qmExAdqzO_!!2215843407578-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 1.031,
+     "precio_cny": 19,
+     "precio_max_cny": 36,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 19
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "深海蓝腰凳 二合一",
+       "precio_cny": 31,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "轻便升级款-纯黑",
+       "precio_cny": 36,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅绿色腰凳 二合一",
+       "precio_cny": 31,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "太空灰单凳款",
+       "precio_cny": 19,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "太空灰腰凳 二合一",
+       "precio_cny": 31,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "深海蓝单凳款",
+       "precio_cny": 19,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "轻便升级款-浅灰",
+       "precio_cny": 36,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "轻便升级款-海蓝",
+       "precio_cny": 36,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "轻便升级款-紫色",
+       "precio_cny": 36,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "正红色腰凳 二合一",
+       "precio_cny": 31,
+       "peso_kg": 0.38,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.38,
+     "vendidos": 4543,
+     "recompra": 44,
+     "proveedor": "肇庆市高要区南岸天美广告设计部（个体工商户）",
+     "antiguedad": 4,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "932067718942",
+     "titulo": "美国egobaby breeze二子狗婴儿背带前后两用新生宝宝腰凳多功能抱",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01iChXQI1fMqJJpi0D3_!!2207576413993-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 0.929,
+     "precio_cny": 120,
+     "precio_max_cny": 190,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 120
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "Omni透气黑",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni珍珠灰",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze蓝摘心",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气绿",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze浅粉",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze黑芬芳",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni绿色",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze米色",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气粉",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe米色",
+       "precio_cny": 190,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气炭灰",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气午夜蓝",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni星空灰",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe石墨灰",
+       "precio_cny": 190,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气紫色",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni小雏菊",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe浅蓝",
+       "precio_cny": 190,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze宝石蓝",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni灰色",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze午夜蓝",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze石墨灰",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze蓝色花线",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni黑色",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni粉kitty",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze黄色花线",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni印花蓝",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气红",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni织纹灰",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni蓝kitty",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze黑色",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe黑色",
+       "precio_cny": 190,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气浅蓝",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze心连心",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni蓝色",
+       "precio_cny": 120,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze珍珠灰",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze橄榄绿",
+       "precio_cny": 140,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe灰色",
+       "precio_cny": 190,
+       "peso_kg": 1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 1480,
+     "recompra": 43,
+     "proveedor": "深圳市菲懿达贸易有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "562192232161",
+     "titulo": "爱儿宝婴儿背带多功能四季通用单凳抱宝宝腰带坐背凳幼儿腰凳跨境",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01zgxICc24mpLh99DoG_!!946327434-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 0.456,
+     "precio_cny": 57,
+     "precio_max_cny": 59,
+     "pedido_minimo": 3,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 3,
+       "precio_cny": 59
+      },
+      {
+       "desde": 100,
+       "precio_cny": 58
+      },
+      {
+       "desde": 800,
+       "precio_cny": 57
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "经典黑色",
+       "precio_cny": 59,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄荷绿",
+       "precio_cny": 59,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "曼莎红",
+       "precio_cny": 59,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色",
+       "precio_cny": 59,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "深海蓝",
+       "precio_cny": 59,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "樱花粉",
+       "precio_cny": 59,
+       "peso_kg": 0.92,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.95,
+     "vendidos": 29145,
+     "recompra": 58,
+     "proveedor": "义乌市贝瑞母婴用品有限公司",
+     "antiguedad": 15,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "616240689747",
+     "titulo": "工厂现货  婴儿背带    婴儿腰凳   四季多功能通用 CPC  CE证书",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN015Rt29a23TImQWIs3l_!!2206928547256-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 1.017,
+     "precio_cny": 49,
+     "precio_max_cny": 56,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 49
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "中国红（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰心绿（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰心绿（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰心绿（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "玛瑙灰（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰心绿（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "星辰蓝（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "玛瑙灰（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "公主粉（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰色（涤棉透气款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "深黑色（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰色（涤棉四季款）",
+       "precio_cny": 49,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "午夜蓝（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "深黑色（纯棉透气款）",
+       "precio_cny": 53,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "深黑色（纯棉四季款）",
+       "precio_cny": 56,
+       "peso_kg": 0.78,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.78,
+     "vendidos": 414770,
+     "recompra": 52,
+     "proveedor": "江山市景远母婴用品有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "837137924760",
+     "titulo": "跨境多功能婴儿腰凳方便舒适出行四季适用透气宝宝腰凳批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN015J2TyB21Ngl8Ew9no_!!2218146086973-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 0.456,
+     "precio_cny": 54,
+     "precio_max_cny": 58,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 58
+      },
+      {
+       "desde": 50,
+       "precio_cny": 55
+      },
+      {
+       "desde": 200,
+       "precio_cny": 54
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "绿色",
+       "precio_cny": 58,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色",
+       "precio_cny": 58,
+       "peso_kg": 0.65,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.65,
+     "vendidos": 222,
+     "recompra": 67,
+     "proveedor": "宁波茉恩母婴用品有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "707633351338",
+     "titulo": "美国同款Omn breeze二子狗婴儿背带前后两用新生儿宝宝背巾前抱式",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Pa3RGa1fMqYBzlLsi_!!2207576413993-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_639323-MLA103754350767_012026-F.jpg",
+     "parecido": 0.929,
+     "precio_cny": 120,
+     "precio_max_cny": 190,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 120
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "Omni透气黑",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni珍珠灰",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze蓝摘心",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气绿",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze浅粉",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni绿色",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze米色",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气粉",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe米色",
+       "precio_cny": 190,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气炭灰",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气午夜蓝",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni星空灰",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe石墨灰",
+       "precio_cny": 190,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气紫色",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni小雏菊",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe浅蓝",
+       "precio_cny": 190,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze宝石蓝",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni灰色",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze午夜蓝",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze石墨灰",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze蓝色花线",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni黑色",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni粉kitty",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze黄色花线",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni印花蓝",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气红",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni织纹灰",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni蓝kitty",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze黑色",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe黑色",
+       "precio_cny": 190,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni透气浅蓝",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze心连心",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Omni蓝色",
+       "precio_cny": 120,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze珍珠灰",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze黑色芬芳",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Breeze橄榄绿",
+       "precio_cny": 140,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Deluxe灰色",
+       "precio_cny": 190,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.85,
+     "vendidos": 2420,
+     "recompra": 43,
+     "proveedor": "深圳市菲懿达贸易有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,4119 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "costo_usd": 0.0133,
+ "pedidos": 2,
+ "errores": [],
+ "busquedas": {
+  "cubre asiento auto mascotas impermeable": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "1050452411880",
+     "titulo": "跨境宠物防水防污垫汽车后备箱垫车载宠物垫耐用后备箱狗狗垫SUV",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01WHypqP25GbF8hl3rQ_!!2220046827499-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+     "parecido": 0.554,
+     "precio_cny": 3.9,
+     "precio_max_cny": 13.6,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "车载宠物垫180*105 加厚款-黑色包边 / 通用",
+       "precio_cny": 12.92,
+       "peso_kg": 0.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "车载宠物垫180*105 加厚款-橙色包边 / 通用",
+       "precio_cny": 12.92,
+       "peso_kg": 0.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "车载宠物垫180*105 常规款-橙色包边 / 通用",
+       "precio_cny": 9.41,
+       "peso_kg": 0.23,
+       "vendidos": null
+      },
+      {
+       "nombre": "后备箱垫145*122 普通款-橙色包边 / 通用",
+       "precio_cny": 6.56,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "正副驾垫50*110CM普通款-橙色 / 通用",
+       "precio_cny": 3.9,
+       "peso_kg": 0.065,
+       "vendidos": null
+      },
+      {
+       "nombre": "后备箱垫145*122 加厚款-黑色包边 / 通用",
+       "precio_cny": 9.03,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "正副驾垫50*110CM加厚款-黑色 / 通用",
+       "precio_cny": 5.61,
+       "peso_kg": 0.162,
+       "vendidos": null
+      },
+      {
+       "nombre": "车载宠物垫后排145*122 后排橙色包边 / 通用",
+       "precio_cny": 7.51,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "正副驾垫50*110CM加厚款-橙色 / 通用",
+       "precio_cny": 5.61,
+       "peso_kg": 0.162,
+       "vendidos": null
+      },
+      {
+       "nombre": "车载宠物垫180*105 常规款-黑色包边 / 通用",
+       "precio_cny": 9.41,
+       "peso_kg": 0.23,
+       "vendidos": null
+      },
+      {
+       "nombre": "正副驾垫50*110CM普通款-黑色 / 通用",
+       "precio_cny": 3.9,
+       "peso_kg": 0.065,
+       "vendidos": null
+      },
+      {
+       "nombre": "车载宠物垫后排145*122 后排-黑色包边 / 通用",
+       "precio_cny": 7.51,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "后备箱垫145*122 普通款-黑色包边 / 通用",
+       "precio_cny": 6.56,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "后备箱垫145*122 加厚款-橙色包边 / 通用",
+       "precio_cny": 9.03,
+       "peso_kg": 0.5,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.7,
+     "vendidos": 28552,
+     "recompra": 51,
+     "proveedor": "义乌市歆珺贸易有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1080413759617",
+     "titulo": "跨境热销宠物垫防水通用车载宠物垫加厚座椅后排座垫宠物狗座椅套",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01YBLz7J55jYB1pIOu_!!2222981071046-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+     "parecido": 0.709,
+     "precio_cny": 12.2,
+     "precio_max_cny": 21.85,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 12.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "宠物双拉链加厚后排坐垫 黑色包边",
+       "precio_cny": 20.33,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物双拉链加厚后排坐垫 橙色包边F9",
+       "precio_cny": 20.33,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "双拉链加厚后排黑色包边+黑色牵引绳",
+       "precio_cny": 21.85,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "双拉链加厚后排橙色包边+橙色牵引绳",
+       "precio_cny": 21.85,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层无拉链款座套底部防滑",
+       "precio_cny": 12.2,
+       "peso_kg": 0.43,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层垫拉链款",
+       "precio_cny": 12.73,
+       "peso_kg": 0.45,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.75,
+     "vendidos": 127,
+     "recompra": 33,
+     "proveedor": "天台县时豫汽车用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1041831347896",
+     "titulo": "跨境热销车载宠物垫防水耐磨车用狗垫子加厚牛津布汽车宠物垫批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01JQlRyd1KGL459myyn_!!2222169251136-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+     "parecido": 0.709,
+     "precio_cny": 9.3,
+     "precio_max_cny": 23.5,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 9.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "宠物坐垫单层无拉链款座套底部防滑C-2749B",
+       "precio_cny": 9.7,
+       "peso_kg": 0.175,
+       "vendidos": null
+      },
+      {
+       "nombre": "双拉链加厚后排橙色包边+橙色牵引绳26011517",
+       "precio_cny": 23.5,
+       "peso_kg": 0.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层垫拉链款C-806B",
+       "precio_cny": 13.3,
+       "peso_kg": 0.41,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层垫拉链款+黑色固定绳26012610",
+       "precio_cny": 16.3,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫双层垫拉链款+黑色固定绳26012613",
+       "precio_cny": 21.3,
+       "peso_kg": 0.405,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层无拉链款C-806A",
+       "precio_cny": 11.3,
+       "peso_kg": 0.41,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫双层垫拉链款C-806C",
+       "precio_cny": 18.3,
+       "peso_kg": 0.73,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层无拉链款+黑色固定绳26012609",
+       "precio_cny": 14.3,
+       "peso_kg": 0.265,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物双拉链加厚后排坐垫 黑色包边C-2751A",
+       "precio_cny": 21.3,
+       "peso_kg": 0.46,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物双拉链加厚后排坐垫 橙色包边C-2751B",
+       "precio_cny": 21.3,
+       "peso_kg": 0.46,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层无拉链款座套款C-2749A",
+       "precio_cny": 9.3,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "双拉链加厚后排黑色包边+黑色牵引绳26011516",
+       "precio_cny": 23.5,
+       "peso_kg": 0.48,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.73,
+     "vendidos": 1399,
+     "recompra": 37,
+     "proveedor": "天台县轮悦汽车用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1043410986579",
+     "titulo": "副驾驶宠物垫加厚防水车载宠物垫SUV通用狗狗前排宠物垫跨境热销",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01GRJ7vb1D8pFyCe7mT_!!2222134970172-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+     "parecido": 0.709,
+     "precio_cny": 9.3,
+     "precio_max_cny": 23.5,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 9.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "C3宠物坐垫单层垫拉链款+黑色固定绳",
+       "precio_cny": 16.4,
+       "peso_kg": 0.54,
+       "vendidos": null
+      },
+      {
+       "nombre": "C1宠物坐垫单层无拉链款",
+       "precio_cny": 11.3,
+       "peso_kg": 0.54,
+       "vendidos": null
+      },
+      {
+       "nombre": "C3宠物坐垫双层垫拉链款+黑色固定绳",
+       "precio_cny": 21.4,
+       "peso_kg": 0.54,
+       "vendidos": null
+      },
+      {
+       "nombre": "C5宠物坐垫单层无拉链款座套款",
+       "precio_cny": 9.3,
+       "peso_kg": 0.54,
+       "vendidos": null
+      },
+      {
+       "nombre": "C3宠物坐垫双层垫拉链款",
+       "precio_cny": 18.3,
+       "peso_kg": 0.54,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物双拉链加厚后排坐垫 橙色包边薄款",
+       "precio_cny": 21.4,
+       "peso_kg": 0.54,
+       "vendidos": null
+      },
+      {
+       "nombre": "C3宠物坐垫单层无拉链款+黑色固定绳",
+       "precio_cny": 14.4,
+       "peso_kg": 0.54,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物双拉链加厚后排坐垫 黑色包边薄款",
+       "precio_cny": 21.4,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "F9双拉链加厚后排橙色包边+橙色牵引绳",
+       "precio_cny": 23.5,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "F1双拉链加厚后排黑色包边+黑色牵引绳",
+       "precio_cny": 23.5,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "C3宠物坐垫单层垫拉链款",
+       "precio_cny": 13.3,
+       "peso_kg": 0.54,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层无拉链款座套底部防滑C6",
+       "precio_cny": 9.7,
+       "peso_kg": 0.6,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.9,
+     "vendidos": 194,
+     "recompra": 30,
+     "proveedor": "天台县晟悦汽车用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "973878939926",
+     "titulo": "汽车后排座垫猫狗车载垫防水防脏宠物汽车折叠垫子四季通用",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01z1AsAf1GNQgnOe7uy_!!2220306410610-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+     "parecido": 0.709,
+     "precio_cny": 9,
+     "precio_max_cny": 23.1,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "双拉链加厚后排橙色包边+橙色牵引绳26011517",
+       "precio_cny": 23.1,
+       "peso_kg": 0.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物 双拉链加厚后排坐垫 橙色 包边 C-2751B",
+       "precio_cny": 21,
+       "peso_kg": 0.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫双层拉链款C-806C",
+       "precio_cny": 17.6,
+       "peso_kg": 0.33,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层无拉链款座套底部防滑款 C-2749B",
+       "precio_cny": 9.3,
+       "peso_kg": 0.175,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层垫拉链款+黑色固定绳26012610",
+       "precio_cny": 14.6,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层无拉链C-806A",
+       "precio_cny": 10.6,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物 双拉链加厚后排坐垫 黑色 包边 C-2751A",
+       "precio_cny": 21,
+       "peso_kg": 0.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫双层垫拉链款+黑色固定绳26012613",
+       "precio_cny": 20.6,
+       "peso_kg": 0.405,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层无拉链款+黑色固定绳26012609",
+       "precio_cny": 13.6,
+       "peso_kg": 0.265,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层拉链款C-806B",
+       "precio_cny": 11.6,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层无拉链款座套款C-2749A",
+       "precio_cny": 9,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "双拉链加厚后排黑色包边+黑色牵引绳26011516",
+       "precio_cny": 23.1,
+       "peso_kg": 0.48,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.48,
+     "vendidos": 36236,
+     "recompra": 52,
+     "proveedor": "丽水市悠派宠物用品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1043852332584",
+     "titulo": "跨境热销宠物垫防水通用车载宠物垫加厚座椅后排座垫宠物狗座椅套",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01qbZ7fA2DIRkqQynzo_!!2219075368586-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+     "parecido": 0.709,
+     "precio_cny": 9.02,
+     "precio_max_cny": 28,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 9.02
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "宠物坐垫双层垫拉链款C-806C",
+       "precio_cny": 17.66,
+       "peso_kg": 0.73,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物双拉链加厚后排坐垫 黑色包边C-2751A",
+       "precio_cny": 26.88,
+       "peso_kg": 0.46,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物双拉链加厚后排坐垫 橙色包边C-2751B",
+       "precio_cny": 26.88,
+       "peso_kg": 0.46,
+       "vendidos": null
+      },
+      {
+       "nombre": "宠物坐垫单层无拉链款座套款C-2749A",
+       "precio_cny": 9.02,
+       "peso_kg": 0.17,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.73,
+     "vendidos": 760,
+     "recompra": 39,
+     "proveedor": "金华市日进汽车用品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "902342710532",
+     "titulo": "狗狗嘴套狗口罩金毛萨摩马小中大型犬防咬叫乱吃宠物狗狗用品嘴套",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01zpd8NB1TxEc3gPV5O_!!2219499672448-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+     "parecido": 0.88,
+     "precio_cny": 3.7,
+     "precio_max_cny": 12.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.7
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "M码（建议20-50斤） / 黑色嘴套+黑色尼龙项圈",
+       "precio_cny": 8.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "S码（建议8-25斤） / 棕色嘴套+黑色尼龙项圈",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XS码（建议3-8斤） / 黑色嘴套+黑色尼龙项圈",
+       "precio_cny": 5.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "S码（建议8-25斤） / 黑色皮质嘴套",
+       "precio_cny": 4.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "S码（建议8-25斤） / 黑色嘴套+黑色尼龙项圈",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "L码（建议50-75斤） / 棕色皮质嘴套",
+       "precio_cny": 7.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "M码（建议20-50斤） / 棕色皮质嘴套",
+       "precio_cny": 5.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "L码（建议50-75斤） / 黑色嘴套+黑色尼龙项圈",
+       "precio_cny": 10.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "M码（建议20-50斤） / 黑色皮质嘴套",
+       "precio_cny": 5.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XS码（建议3-8斤） / 棕色嘴套+黑色尼龙项圈",
+       "precio_cny": 5.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "L码（建议50-75斤） / 黑色皮质嘴套",
+       "precio_cny": 7.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "L码（建议50-75斤） / 棕色嘴套+黑色尼龙项圈",
+       "precio_cny": 10.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XL码（建议75-120斤） / 棕色皮质嘴套",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XS码（建议3-8斤） / 棕色皮质嘴套",
+       "precio_cny": 3.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XL码（建议75-120斤） / 棕色嘴套+黑色尼龙项圈",
+       "precio_cny": 12.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XL码（建议75-120斤） / 黑色嘴套+黑色尼龙项圈",
+       "precio_cny": 12.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XS码（建议3-8斤） / 黑色皮质嘴套",
+       "precio_cny": 3.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "S码（建议8-25斤） / 棕色皮质嘴套",
+       "precio_cny": 4.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "M码（建议20-50斤） / 棕色嘴套+黑色尼龙项圈",
+       "precio_cny": 8.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XL码（建议75-120斤） / 黑色皮质嘴套",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.01,
+     "vendidos": 3612,
+     "recompra": 56,
+     "proveedor": "平阳县海逸电子商务商行",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1035742933002",
+     "titulo": "车载宠物垫安全全包围汽车后排宠物垫耐脏猫狗宠物坐垫厂家直销",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01nOWP8T1D8pFkPCPsz_!!2222134970172-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+     "parecido": 0.718,
+     "precio_cny": 32.3,
+     "precio_max_cny": 38,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 32.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙色",
+       "precio_cny": 32.3,
+       "peso_kg": 1.4,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.4,
+     "vendidos": 232,
+     "recompra": 30,
+     "proveedor": "天台县晟悦汽车用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1036378015782",
+     "titulo": "跨境智能宠物玩具球狗狗电动跳跳球etpu高回弹狗狗互动耐咬球磨牙",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN015YsUk91qrxIOHunVc_!!2218540405550-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+     "parecido": 0.872,
+     "precio_cny": 17,
+     "precio_max_cny": 35,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 17
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "82cm弹力球橙色",
+       "precio_cny": 29.75,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "65cm弹力球黄色",
+       "precio_cny": 17,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "82cm弹力球蓝色",
+       "precio_cny": 29.75,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "65cm弹力球蓝色",
+       "precio_cny": 17,
+       "peso_kg": 0.26,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.26,
+     "vendidos": 3766,
+     "recompra": 45,
+     "proveedor": "温州伊克雅宠物用品有限公司",
+     "antiguedad": 3,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1071146045285",
+     "titulo": "宠物用品猫狗用品通用款汽车座椅套防脏防污坐垫套防水车载宠物垫",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tqWU8a2H7EXkELqFn_!!2218594149103-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_608099-MLA93190713175_092025-F.jpg",
+     "parecido": 0.438,
+     "precio_cny": 7.4,
+     "precio_max_cny": 14.4,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 7.4
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "前排单做一个套装",
+       "precio_cny": 7.4,
+       "peso_kg": 0.092,
+       "vendidos": null
+      },
+      {
+       "nombre": "前排单做两个套装",
+       "precio_cny": 14.4,
+       "peso_kg": 0.172,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.172,
+     "vendidos": 432,
+     "recompra": 53,
+     "proveedor": "东阳市鸿泽贸易有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1016116081557",
+     "titulo": "跨境车用后排宠物垫安全舒适狗狗宠物车载垫加厚牛津布车载宠物垫",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN018JCDTA20UGxdZgQDX_!!2220324506852-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+     "parecido": 0.472,
+     "precio_cny": 33.83,
+     "precio_max_cny": 44.7,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 33.83
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "车载宠物垫-黑色常规款",
+       "precio_cny": 39.06,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "车载宠物垫-爪印款",
+       "precio_cny": 40.27,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "车载宠物垫-带网全黑款",
+       "precio_cny": 36.25,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "车载宠物垫-带网橘口袋款",
+       "precio_cny": 36.25,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "车载宠物垫-拉链款",
+       "precio_cny": 38.13,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "车载宠物垫-带网橙边款",
+       "precio_cny": 36.25,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "车载宠物垫-可拆卸款",
+       "precio_cny": 41.57,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "车载宠物垫-无网加厚款",
+       "precio_cny": 33.83,
+       "peso_kg": 1.4,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.5,
+     "vendidos": 2972,
+     "recompra": 43,
+     "proveedor": "义乌市凌途汽车用品厂（个体工商户）",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1052806722178",
+     "titulo": "跨境新款车用后排宠物坐垫防水易打理汽车后座狗狗座垫后备箱垫子",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01SSHFvi1fxwiLxS3sw_!!2222386854074-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+     "parecido": 0.436,
+     "precio_cny": 40.85,
+     "precio_max_cny": 45,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 40.85
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色中网通风款",
+       "precio_cny": 40.85,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "中间开网口袋款",
+       "precio_cny": 41.8,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "网口黑色橙边款",
+       "precio_cny": 42.75,
+       "peso_kg": 1.25,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.3,
+     "vendidos": 43,
+     "recompra": 33,
+     "proveedor": "天台凯拓汽车用品厂(个体工商户)",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "939672263139",
+     "titulo": "车载狗垫防脏防水车载宠物后排垫绗缝棉狗狗车载垫汽车后座宠物垫",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01I5EZ7t1aPWnNvETcS_!!2220032783322-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+     "parecido": 0.418,
+     "precio_cny": 39,
+     "precio_max_cny": 45,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 45
+      },
+      {
+       "desde": 100,
+       "precio_cny": 42
+      },
+      {
+       "desde": 500,
+       "precio_cny": 39
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "全绗缝-拉链款 / 147*137*40cm",
+       "precio_cny": 45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "全绗缝-带网橘口袋款 / 147*137*40cm",
+       "precio_cny": 45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "全绗缝-带网橙边款 / 147*137*40cm",
+       "precio_cny": 45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "全绗缝-带网全黑款 / 147*137*40cm",
+       "precio_cny": 45,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 3097,
+     "recompra": 34,
+     "proveedor": "嘉兴魔仔宠物用品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1033414018141",
+     "titulo": "跨境宠物车载后排垫加厚牛津布车载宠物垫防水汽车后备箱垫宠物垫",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01NqoP7c1D8pFhf46Ie_!!2222134970172-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+     "parecido": 0.406,
+     "precio_cny": 10.88,
+     "precio_max_cny": 94,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 10.88
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "后排黑色F1",
+       "precio_cny": 26.32,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "副驾驶（四拉链）",
+       "precio_cny": 18.33,
+       "peso_kg": 0.54,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色包边F26",
+       "precio_cny": 37.6,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "三块板黑色",
+       "precio_cny": 88.36,
+       "peso_kg": 2.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色",
+       "precio_cny": 26.32,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "中间拉链款F23",
+       "precio_cny": 35.25,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "八块板",
+       "precio_cny": 68.62,
+       "peso_kg": 2.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "双口袋黑边A12",
+       "precio_cny": 29.14,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "后排网格款F13",
+       "precio_cny": 37.6,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "后备箱宠物垫(橙色包边)A1",
+       "precio_cny": 10.88,
+       "peso_kg": 0.23,
+       "vendidos": null
+      },
+      {
+       "nombre": "双口袋白边A10",
+       "precio_cny": 29.14,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "双口袋橙边A11",
+       "precio_cny": 29.14,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "三块板灰色",
+       "precio_cny": 88.36,
+       "peso_kg": 2.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色包边F25",
+       "precio_cny": 37.6,
+       "peso_kg": 1.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 2.5,
+     "vendidos": 259,
+     "recompra": 30,
+     "proveedor": "天台县晟悦汽车用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1085150564031",
+     "titulo": "跨境热销车载宠物垫加厚牛津布防水耐磨可折叠汽车后排宠物坐垫",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01oJ7kiKLxOxC1chua_!!2222984198427-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+     "parecido": 0.536,
+     "precio_cny": 12.88,
+     "precio_max_cny": 76.95,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 12.88
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "不带拉链款",
+       "precio_cny": 33.94,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "中间开网加口袋",
+       "precio_cny": 36.37,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "中间开网加口袋款",
+       "precio_cny": 33.94,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "网口口袋加盖款",
+       "precio_cny": 36.37,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布拉链款",
+       "precio_cny": 36.37,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "加大承重款",
+       "precio_cny": 76.95,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄款",
+       "precio_cny": 12.88,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "全包围四面加厚款",
+       "precio_cny": 33.94,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "爪印款",
+       "precio_cny": 40.42,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "小耳朵-黑色橙边",
+       "precio_cny": 27.46,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "不带侧翼款",
+       "precio_cny": 26.65,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "小耳朵-黑色黑边",
+       "precio_cny": 27.46,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "可拆卸款",
+       "precio_cny": 44.47,
+       "peso_kg": 1.4,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.4,
+     "vendidos": 1437,
+     "recompra": 35,
+     "proveedor": "天台县崇和汽车用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "651072639216",
+     "titulo": "跨境宠物汽车垫车载狗垫子防水防抓耐磨后排宠物专用车垫厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/9137192188_675132111.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+     "parecido": 0.458,
+     "precio_cny": 12.8,
+     "precio_max_cny": 88,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 12.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "灰色网窗带拉链加厚",
+       "precio_cny": 44,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印网窗",
+       "precio_cny": 46,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "中间开网加口袋款",
+       "precio_cny": 41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小耳朵黑",
+       "precio_cny": 33,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "后备箱专用全黑色常规",
+       "precio_cny": 48,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款车垫灰色系",
+       "precio_cny": 66,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚副驾单座款",
+       "precio_cny": 18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色底线单拉链设计款",
+       "precio_cny": 44,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六角网窗全包围",
+       "precio_cny": 43,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小耳朵橙",
+       "precio_cny": 33,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "狗笼垫防水面料140*80",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "中间拉链款",
+       "precio_cny": 39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "单层薄款不带拉链不带耳朵款",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色底线单拉链设计",
+       "precio_cny": 44,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "双口袋",
+       "precio_cny": 48,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款车垫橘色系",
+       "precio_cny": 66,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色双拉链款",
+       "precio_cny": 32.97,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "后备箱专用橘色包边双口袋设计",
+       "precio_cny": 49,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "没有耳朵款",
+       "precio_cny": 30,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "副驾围栏带拉链款",
+       "precio_cny": 24,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "单眼皮网窗防水面料",
+       "precio_cny": 48,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "全包围四面加厚款黑",
+       "precio_cny": 42,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橘色双拉链",
+       "precio_cny": 35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款车垫粉色系",
+       "precio_cny": 66,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "全包围款",
+       "precio_cny": 35.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "超声波黑色带网窗",
+       "precio_cny": 44,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款车垫黄色系",
+       "precio_cny": 66,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款脚印花纹网窗带拉链",
+       "precio_cny": 48,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "本家专利骨头设计款",
+       "precio_cny": 40.76,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "回字形中控板（加大承重款）防水面料",
+       "precio_cny": 88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四面厚网窗带拉链",
+       "precio_cny": 42,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四面厚中间带拉链防水面料",
+       "precio_cny": 48,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "全包围四面加厚款橘",
+       "precio_cny": 42,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橘边网口口袋带盖",
+       "precio_cny": 42,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款专利骨头加承重板款（防水面料）",
+       "precio_cny": 80,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.5,
+     "vendidos": 63624,
+     "recompra": 61,
+     "proveedor": "义乌市森尼宠物用品厂",
+     "antiguedad": 11,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1029617547569",
+     "titulo": "跨境热销车载宠物垫安全舒适汽车后排狗垫加厚牛津布宠物车载坐垫",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01fCmbDo1vMQ6IJapYn_!!2222130586158-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+     "parecido": 0.406,
+     "precio_cny": 19.98,
+     "precio_max_cny": 93.11,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 19.98
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "F16全包围口袋全黑款",
+       "precio_cny": 35.69,
+       "peso_kg": 1.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "F8薄款中间双拉链橙边",
+       "precio_cny": 19.98,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "F7薄款黑边",
+       "precio_cny": 21,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "F14中间开网口袋加盖橙色边",
+       "precio_cny": 36.27,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "F4印刷小骨头",
+       "precio_cny": 30,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "F18全包围黑口袋款",
+       "precio_cny": 35.69,
+       "peso_kg": 1.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "F12小耳朵橙色边",
+       "precio_cny": 27.36,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "F15全包围橙口袋款",
+       "precio_cny": 35.69,
+       "peso_kg": 1.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "F5薄款橙边",
+       "precio_cny": 21,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "F1中间双拉链",
+       "precio_cny": 25.2,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "F2全包围黑色",
+       "precio_cny": 23.99,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "F6不带拉链",
+       "precio_cny": 24.48,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "F20可拆卸款",
+       "precio_cny": 41.49,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "F10全包围中间带拉链",
+       "precio_cny": 30,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "F19底部八块板承重款",
+       "precio_cny": 69.99,
+       "peso_kg": 2.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "F21爪印款",
+       "precio_cny": 40.28,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "F13中间开网加口袋",
+       "precio_cny": 36.27,
+       "peso_kg": 1.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "F9中间双拉链橙边",
+       "precio_cny": 25.2,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "F11小耳朵黑色边",
+       "precio_cny": 27.36,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "F3印刷小脚印",
+       "precio_cny": 30,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "F23全包围中间带拉链全黑色",
+       "precio_cny": 32,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "F17底部三块板承重款",
+       "precio_cny": 83.8,
+       "peso_kg": 2.6,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 2.6,
+     "vendidos": 7775,
+     "recompra": 37,
+     "proveedor": "天台县凯途汽车用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1036690661095",
+     "titulo": "车载宠物垫汽车后排耐磨防水狗狗座垫加厚牛津布汽车宠物垫批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ceSZHe1KGL3piICy7_!!2222169251136-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+     "parecido": 0.406,
+     "precio_cny": 11,
+     "precio_max_cny": 94,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 11
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "后排垫加口袋开网格款",
+       "precio_cny": 38,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "后排垫黑色（承重八块板）",
+       "precio_cny": 69.35,
+       "peso_kg": 3,
+       "vendidos": null
+      },
+      {
+       "nombre": "后排垫黑色（双拉链款）",
+       "precio_cny": 25.65,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "后排垫（橘色包边)",
+       "precio_cny": 38,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "后排垫（白色包边)",
+       "precio_cny": 38,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "后备箱垫薄款(橙色包边",
+       "precio_cny": 11,
+       "peso_kg": 0.24,
+       "vendidos": null
+      },
+      {
+       "nombre": "副驾垫（四拉链款）",
+       "precio_cny": 19,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "后备箱垫厚款双口袋（白色包边）",
+       "precio_cny": 29.45,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "后备箱垫厚款双口袋（橘色包边）",
+       "precio_cny": 29.45,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "后备箱垫厚款双口袋（全黑色）",
+       "precio_cny": 29.45,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "后排垫灰色（承重三块板）",
+       "precio_cny": 89.3,
+       "peso_kg": 3,
+       "vendidos": null
+      },
+      {
+       "nombre": "后排垫黑色（承重三块板）",
+       "precio_cny": 89.3,
+       "peso_kg": 3,
+       "vendidos": null
+      },
+      {
+       "nombre": "后排垫（灰色）",
+       "precio_cny": 26.6,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "后排垫黑色（中间拉链款）",
+       "precio_cny": 35.63,
+       "peso_kg": 1.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 3,
+     "vendidos": 78,
+     "recompra": 37,
+     "proveedor": "天台县轮悦汽车用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1083129831362",
+     "titulo": "厂家直销车载宠物垫防污防水汽车后排宠物垫600D加厚牛津布宠物垫",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01wY4ELeNk5cD1A0QM_!!2222984198427-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+     "parecido": 0.406,
+     "precio_cny": 19.98,
+     "precio_max_cny": 80,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 21
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "F16全包围口袋全黑款",
+       "precio_cny": 36,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "F7薄款黑边",
+       "precio_cny": 21,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "F8薄款中间双拉链橙边",
+       "precio_cny": 19.98,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "F14中间开网口袋加盖橙色边",
+       "precio_cny": 38.49,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "F4印刷小骨头",
+       "precio_cny": 30,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "F18全包围黑口袋款",
+       "precio_cny": 36,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "F12小耳朵橙色边",
+       "precio_cny": 27.99,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "F15全包围橙口袋款",
+       "precio_cny": 36,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "F5薄款橙边",
+       "precio_cny": 21,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "F1中间双拉链",
+       "precio_cny": 25.5,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "F2全包围黑色",
+       "precio_cny": 23.99,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "F6不带拉链",
+       "precio_cny": 24.48,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "F20可拆卸款",
+       "precio_cny": 43.99,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "F10全包围中间带拉链",
+       "precio_cny": 30,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "F17承重三块板方格款",
+       "precio_cny": 80,
+       "peso_kg": 3.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "F21爪印款",
+       "precio_cny": 41.99,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "F13中间开网加口袋",
+       "precio_cny": 38,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "F9中间双拉链橙边",
+       "precio_cny": 25.5,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "F3印刷小脚印",
+       "precio_cny": 30,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "F11小耳朵黑色边",
+       "precio_cny": 27.99,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "F23全包围中间带拉链全黑色",
+       "precio_cny": 38,
+       "peso_kg": 1.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 3.2,
+     "vendidos": 23,
+     "recompra": 35,
+     "proveedor": "天台县崇和汽车用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1029266982547",
+     "titulo": "跨境车载后排宠物垫防水汽车后座宠物窝600D牛津布防抓宠物垫批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ZbAX7W2Gt2EfktbeU_!!2218875999072-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_980354-MLU78848616735_082024-F.jpg",
+     "parecido": 0.406,
+     "precio_cny": 19.98,
+     "precio_max_cny": 74,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 19.98
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "F16全包围口袋全黑款",
+       "precio_cny": 36,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "F8薄款中间双拉链橙边",
+       "precio_cny": 19.98,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "F7薄款黑边",
+       "precio_cny": 21,
+       "peso_kg": 0.33,
+       "vendidos": null
+      },
+      {
+       "nombre": "F14中间开网口袋加盖橙色边",
+       "precio_cny": 38.49,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "F4印刷小骨头",
+       "precio_cny": 30,
+       "peso_kg": 0.94,
+       "vendidos": null
+      },
+      {
+       "nombre": "F18全包围黑口袋款",
+       "precio_cny": 36,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "F12小耳朵橙色边",
+       "precio_cny": 27.99,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "F15全包围橙口袋款",
+       "precio_cny": 36,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "F5薄款橙边",
+       "precio_cny": 21,
+       "peso_kg": 0.33,
+       "vendidos": null
+      },
+      {
+       "nombre": "F1中间双拉链",
+       "precio_cny": 25.65,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "F2全包围黑色",
+       "precio_cny": 23.99,
+       "peso_kg": 0.94,
+       "vendidos": null
+      },
+      {
+       "nombre": "F6不带拉链",
+       "precio_cny": 24.48,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "F20可拆卸款",
+       "precio_cny": 43.99,
+       "peso_kg": 2.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "F10全包围中间带拉链",
+       "precio_cny": 29.97,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "F21爪印款",
+       "precio_cny": 41.99,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "F13中间开网加口袋",
+       "precio_cny": 38,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "F9中间双拉链橙边",
+       "precio_cny": 25.65,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "F19八块板",
+       "precio_cny": 66.6,
+       "peso_kg": 2.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "F11小耳朵黑色边",
+       "precio_cny": 27.99,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "F3印刷小脚印",
+       "precio_cny": 30,
+       "peso_kg": 0.94,
+       "vendidos": null
+      },
+      {
+       "nombre": "F23全包围中间带拉链全黑色",
+       "precio_cny": 38,
+       "peso_kg": 1.55,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 2.5,
+     "vendidos": 2042,
+     "recompra": 39,
+     "proveedor": "义乌市芳琦汽车用品厂（个体工商户）",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  },
+  "vaso silicona resina medidor": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_695977-MLA100103233851_122025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "977340647033",
+     "titulo": "硅胶量杯水晶滴胶diy制作工具100ml250ml 600ml 1000ml分装硅胶杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01kDyxyt1LFi5ujjzOS_!!2219478551270-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_695977-MLA100103233851_122025-F.jpg",
+     "parecido": 0.334,
+     "precio_cny": 0.8,
+     "precio_max_cny": 16,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "圆口分装杯-大 / 硅胶量杯",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ML量杯 / 硅胶量杯",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆口分装杯-小 / 硅胶量杯",
+       "precio_cny": 0.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1号调胶杯 / 硅胶量杯",
+       "precio_cny": 1.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "斜口量杯500ml / 硅胶量杯",
+       "precio_cny": 4.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款-100ML量杯 / 硅胶量杯",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "30ML量杯 / 硅胶量杯",
+       "precio_cny": 0.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "350ML量杯 / 硅胶量杯",
+       "precio_cny": 4.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "600ML量杯-带丝印 / 硅胶量杯",
+       "precio_cny": 5.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "量杯搅拌棒工具 / 硅胶量杯",
+       "precio_cny": 13,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50ML量杯 / 硅胶量杯",
+       "precio_cny": 0.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "斜口量杯250ml / 硅胶量杯",
+       "precio_cny": 2.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ML量杯 / 硅胶量杯",
+       "precio_cny": 0.83,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "250ML量杯 / 硅胶量杯",
+       "precio_cny": 2.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ML量杯 / 硅胶量杯",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "量杯工具 / 硅胶量杯",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄款-100ML量杯 / 硅胶量杯",
+       "precio_cny": 0.85,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "凹槽调胶杯 / 硅胶量杯",
+       "precio_cny": 1.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2号调胶杯 / 硅胶量杯",
+       "precio_cny": 1.4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款-250ML量杯 / 硅胶量杯",
+       "precio_cny": 2.98,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "600ML量杯 / 硅胶量杯",
+       "precio_cny": 4.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ML量杯-带丝印 / 硅胶量杯",
+       "precio_cny": 8.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 18521,
+     "recompra": 54,
+     "proveedor": "东莞市彩福饰品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "651000943828",
+     "titulo": "厂家现货水晶滴胶环氧树脂硅胶量杯调胶工具搅拌棒硅胶模具套装",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01jKpVsu2I21e59OjiO_!!2200978109227-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_695977-MLA100103233851_122025-F.jpg",
+     "parecido": 0.334,
+     "precio_cny": 0.65,
+     "precio_max_cny": 10.8,
+     "pedido_minimo": 3,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 3,
+       "precio_cny": 0.65
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "调胶杯",
+       "precio_cny": 0.65,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯-100ml",
+       "precio_cny": 1.4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "雪糕棒-10个",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "搅拌棒",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "量杯-600毫升",
+       "precio_cny": 5.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "量杯-1000毫升",
+       "precio_cny": 10.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯-30ml",
+       "precio_cny": 0.65,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶刷子",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯-250ml",
+       "precio_cny": 2.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "搅拌棒-10个",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml量杯新款",
+       "precio_cny": 0.68,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "滴管-10个",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "手指套-10个",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 96391,
+     "recompra": 70,
+     "proveedor": "东莞市喜彩工贸有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "595204364289",
+     "titulo": "DIY水晶滴胶手工工具材料包 搅拌棒 量杯 滴管 打磨条 镊子迷你套",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/11105598677_451428952.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_695977-MLA100103233851_122025-F.jpg",
+     "parecido": 0.455,
+     "precio_cny": 0.96,
+     "precio_max_cny": 39.84,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.96
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "手捻钻+2种钻头",
+       "precio_cny": 6.8,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "抛光块1个",
+       "precio_cny": 1.2,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "2000目砂纸",
+       "precio_cny": 4.8,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "一次性分胶杯40ml（10个装）",
+       "precio_cny": 0.96,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "挖粉勺",
+       "precio_cny": 1.8,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "手指套10个装",
+       "precio_cny": 1.44,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "USB加热垫",
+       "precio_cny": 7.04,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "搅拌棒",
+       "precio_cny": 1.8,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "直头镊子1个",
+       "precio_cny": 3.36,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "量杯100ml（5个装）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "弯头镊子",
+       "precio_cny": 3.84,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "打磨条2个",
+       "precio_cny": 2,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷你工具包",
+       "precio_cny": 7.04,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆嘴钳",
+       "precio_cny": 15,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "滴管10根",
+       "precio_cny": 0.96,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "豪华工具包",
+       "precio_cny": 39.84,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "5ml吸筒5个",
+       "precio_cny": 1.44,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "新手工具包",
+       "precio_cny": 20,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "透明搅拌棒（10根）",
+       "precio_cny": 1.6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "量杯30ml（5个装）",
+       "precio_cny": 1.6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml硅胶量杯1个",
+       "precio_cny": 2,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "电子称1个",
+       "precio_cny": 15.04,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "免洗硅胶量杯250ml",
+       "precio_cny": 7.04,
+       "peso_kg": 0.02,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.4,
+     "vendidos": 4691,
+     "recompra": 62,
+     "proveedor": "吉安迪艾歪科技有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "659625075458",
+     "titulo": "恒芝PC量杯奶茶专用工具食品级家用塑料刻度杯商用计量杯大容量pp",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01N9xvGN22mFU1wkJrA_!!3846067162-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_695977-MLA100103233851_122025-F.jpg",
+     "parecido": 0.656,
+     "precio_cny": 0.38,
+     "precio_max_cny": 44,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.38
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "100ml量杯（无盖）",
+       "precio_cny": 0.38,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "2000ml量杯（无盖）",
+       "precio_cny": 2.78,
+       "peso_kg": 0.268,
+       "vendidos": null
+      },
+      {
+       "nombre": "带盖5000ml量杯",
+       "precio_cny": 11.3,
+       "peso_kg": 0.582,
+       "vendidos": null
+      },
+      {
+       "nombre": "直柄50ml量杯（无盖）",
+       "precio_cny": 0.55,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ml环纹刻度【带盖直柄】",
+       "precio_cny": 5.58,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "直柄100ml量杯（无盖）",
+       "precio_cny": 0.88,
+       "peso_kg": 0.016,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款PC量杯500ml",
+       "precio_cny": 7.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "带盖1000ml量杯",
+       "precio_cny": 4.37,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "直柄3500ml量杯（无盖）",
+       "precio_cny": 5.6,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "带盖2000ml量杯",
+       "precio_cny": 5.82,
+       "peso_kg": 0.232,
+       "vendidos": null
+      },
+      {
+       "nombre": "5000ml环纹刻度【带盖直柄】",
+       "precio_cny": 11.75,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款PC量杯5000ml",
+       "precio_cny": 44,
+       "peso_kg": 0.946,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款PC量杯2000ml",
+       "precio_cny": 22,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "直柄500ml量杯（无盖）",
+       "precio_cny": 1.74,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "直柄2000ml量杯（无盖）",
+       "precio_cny": 3.8,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "直柄5000ml量杯（无盖）",
+       "precio_cny": 8.9,
+       "peso_kg": 0.799,
+       "vendidos": null
+      },
+      {
+       "nombre": "带盖3500ml量杯",
+       "precio_cny": 9.68,
+       "peso_kg": 0.472,
+       "vendidos": null
+      },
+      {
+       "nombre": "250ml量杯（无盖）",
+       "precio_cny": 0.64,
+       "peso_kg": 0.051,
+       "vendidos": null
+      },
+      {
+       "nombre": "2000ml环纹刻度【带盖直柄】",
+       "precio_cny": 7.29,
+       "peso_kg": 0.29,
+       "vendidos": null
+      },
+      {
+       "nombre": "250ml环纹黑刻度【360°无死角】",
+       "precio_cny": 1.81,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "3000ml量杯（无盖）",
+       "precio_cny": 5.28,
+       "peso_kg": 0.413,
+       "vendidos": null
+      },
+      {
+       "nombre": "500ml环纹刻度【带盖直柄】",
+       "precio_cny": 4.15,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "3500ml环纹黑刻度【360°无死角】",
+       "precio_cny": 8.17,
+       "peso_kg": 0.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "直柄1000ml量杯（无盖）",
+       "precio_cny": 2.07,
+       "peso_kg": 0.092,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款PC量杯1000ml",
+       "precio_cny": 14.5,
+       "peso_kg": 0.193,
+       "vendidos": null
+      },
+      {
+       "nombre": "500ml环纹黑刻度【360°无死角】",
+       "precio_cny": 2.98,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "500ml量杯（无盖）",
+       "precio_cny": 1,
+       "peso_kg": 0.102,
+       "vendidos": null
+      },
+      {
+       "nombre": "2000ml环纹黑刻度【360°无死角】",
+       "precio_cny": 5.42,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "带盖500ml量杯",
+       "precio_cny": 2.95,
+       "peso_kg": 0.101,
+       "vendidos": null
+      },
+      {
+       "nombre": "直柄250ml量杯（无盖）",
+       "precio_cny": 1.21,
+       "peso_kg": 0.031,
+       "vendidos": null
+      },
+      {
+       "nombre": "5000ml量杯（无盖）",
+       "precio_cny": 6.21,
+       "peso_kg": 0.667,
+       "vendidos": null
+      },
+      {
+       "nombre": "5000ml环纹黑刻度【360°无死角】",
+       "precio_cny": 9.58,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款PC量杯3000ml",
+       "precio_cny": 33,
+       "peso_kg": 0.546,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ml量杯（无盖）",
+       "precio_cny": 1.55,
+       "peso_kg": 0.152,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ml环纹黑刻度【360°无死角】",
+       "precio_cny": 4.07,
+       "peso_kg": 0.16,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.946,
+     "vendidos": 7353438,
+     "recompra": 60,
+     "proveedor": "广州鼎胜国际餐饮设备有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1095654391761",
+     "titulo": "批发15ml20ml30ml50ml100ml塑料量杯带刻度量杯实验室带刻度烧杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01lHcvIMgXnkH1chua_!!2220872763826-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_695977-MLA100103233851_122025-F.jpg",
+     "parecido": 0.516,
+     "precio_cny": 0.04,
+     "precio_max_cny": 1.5,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.04
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "50ml量杯",
+       "precio_cny": 0.08,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "500ml烧杯",
+       "precio_cny": 0.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "20ml量杯",
+       "precio_cny": 0.04,
+       "peso_kg": 0.002,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml烧杯",
+       "precio_cny": 0.18,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "500ml量杯",
+       "precio_cny": 0.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ml量杯",
+       "precio_cny": 1.5,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "30ml量杯",
+       "precio_cny": 0.06,
+       "peso_kg": 0.003,
+       "vendidos": null
+      },
+      {
+       "nombre": "15ml量杯",
+       "precio_cny": 0.04,
+       "peso_kg": 0.002,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml量杯",
+       "precio_cny": 0.11,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "50ml烧杯",
+       "precio_cny": 0.15,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "150ml烧杯",
+       "precio_cny": 0.36,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ml烧杯",
+       "precio_cny": 1.5,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "60ml量杯",
+       "precio_cny": 0.09,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "200ml量杯",
+       "precio_cny": 0.4,
+       "peso_kg": 0.009,
+       "vendidos": null
+      },
+      {
+       "nombre": "10ml量杯",
+       "precio_cny": 0.04,
+       "peso_kg": 0.002,
+       "vendidos": null
+      },
+      {
+       "nombre": "250ml烧杯",
+       "precio_cny": 0.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "200ml烧杯",
+       "precio_cny": 0.4,
+       "peso_kg": 0.009,
+       "vendidos": null
+      },
+      {
+       "nombre": "250ml量杯",
+       "precio_cny": 0.6,
+       "peso_kg": 0.08,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.35,
+     "vendidos": 121330,
+     "recompra": 50,
+     "proveedor": "衡水凯顺医疗器械有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "532048540506",
+     "titulo": "厂价批发塑料量杯pp带柄实验室烧杯带刻度50-5000ml耐高温",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/12269134854_769357070.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_695977-MLA100103233851_122025-F.jpg",
+     "parecido": 0.763,
+     "precio_cny": 0.9,
+     "precio_max_cny": 13,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "250ml-带柄",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "3000ml-带柄",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "5000ml-带柄",
+       "precio_cny": 13,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50ml-无柄",
+       "precio_cny": 0.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "500ml-带柄",
+       "precio_cny": 1.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2000ml-带柄",
+       "precio_cny": 5.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml-无柄",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ml-带柄",
+       "precio_cny": 2.3,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.5,
+     "vendidos": 29078,
+     "recompra": 46,
+     "proveedor": "成都典锐实验仪器有限公司",
+     "antiguedad": 11,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "748780044827",
+     "titulo": "滴胶调胶工具杯子石膏蜡烛液体容量杯收纳笔架洗笔调色盘便利硅胶",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01odckHy21GMZLx9KPk_!!2213253986957-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_695977-MLA100103233851_122025-F.jpg",
+     "parecido": 0.334,
+     "precio_cny": 0.65,
+     "precio_max_cny": 9.5,
+     "pedido_minimo": 5,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 5,
+       "precio_cny": 0.65
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "GJ116多功能笔架调色收纳盘模具大002",
+       "precio_cny": 9.5,
+       "peso_kg": 0.091,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯100ml",
+       "precio_cny": 1.1,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "GJ硅胶量杯（100ml）丝印款",
+       "precio_cny": 1.4,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "GJ硅胶量杯（100毫升）升级款",
+       "precio_cny": 0.65,
+       "peso_kg": 0.017,
+       "vendidos": null
+      },
+      {
+       "nombre": "GJ114长嘴折叠量杯模具500ml",
+       "precio_cny": 4.8,
+       "peso_kg": 0.078,
+       "vendidos": null
+      },
+      {
+       "nombre": "GJ113长嘴折叠量杯模具250ml",
+       "precio_cny": 3.2,
+       "peso_kg": 0.047,
+       "vendidos": null
+      },
+      {
+       "nombre": "GJ111硅胶量杯50ml007",
+       "precio_cny": 0.7,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "GJ115长嘴折叠量杯模具50ml",
+       "precio_cny": 1,
+       "peso_kg": 0.012,
+       "vendidos": null
+      },
+      {
+       "nombre": "GJ117多功能笔架调色收纳盘模具小001",
+       "precio_cny": 5.5,
+       "peso_kg": 0.042,
+       "vendidos": null
+      },
+      {
+       "nombre": "GJ112长嘴折叠量杯模具100ml",
+       "precio_cny": 1.6,
+       "peso_kg": 0.027,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.091,
+     "vendidos": 278510,
+     "recompra": 73,
+     "proveedor": "广州庆伦硅胶科技有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "876900153867",
+     "titulo": "现货批发实验室带刻度烧杯PP料10ml 20ml 30ml 100ml加厚塑料量杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01iUGIYn1tjCSzxdDVU_!!2219003935937-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_695977-MLA100103233851_122025-F.jpg",
+     "parecido": 0.516,
+     "precio_cny": 0.16,
+     "precio_max_cny": 1.3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.16
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "150ml",
+       "precio_cny": 0.4,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "50ml",
+       "precio_cny": 0.16,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "250ml",
+       "precio_cny": 0.52,
+       "peso_kg": 0.028,
+       "vendidos": null
+      },
+      {
+       "nombre": "500ml",
+       "precio_cny": 0.8,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "200ml",
+       "precio_cny": 0.45,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ml",
+       "precio_cny": 1.3,
+       "peso_kg": 0.068,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml",
+       "precio_cny": 0.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.068,
+     "vendidos": 183994,
+     "recompra": 50,
+     "proveedor": "衡水嘉骏塑料制品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1046386449633",
+     "titulo": "新又好环氧树脂水晶滴胶调胶工具套装硅胶垫量杯搅拌棒",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01b9PnVG1c99wSRXyeX_!!2220051783557-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_695977-MLA100103233851_122025-F.jpg",
+     "parecido": 0.338,
+     "precio_cny": 6.4,
+     "precio_max_cny": 20.6,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.4
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "27件套PA031",
+       "precio_cny": 13.8,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "6件套滴胶工具Y016",
+       "precio_cny": 6.4,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "37件套Y001",
+       "precio_cny": 20.6,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "36件套（4个量杯）PA024",
+       "precio_cny": 14.3,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "29件套PA005",
+       "precio_cny": 14.4,
+       "peso_kg": 0.23,
+       "vendidos": null
+      },
+      {
+       "nombre": "13件套Y072",
+       "precio_cny": 9.9,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "12件套PA115",
+       "precio_cny": 8.6,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "31件套Y035",
+       "precio_cny": 16.6,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "37件套PA073",
+       "precio_cny": 18.3,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "26件套PA008",
+       "precio_cny": 13.3,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "12件套量杯套装Y024",
+       "precio_cny": 9.3,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "43件套PA003",
+       "precio_cny": 7.3,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "32件套PA039",
+       "precio_cny": 17.7,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "8件套PA009",
+       "precio_cny": 6.8,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "36件套（6个量杯）PA004",
+       "precio_cny": 16.1,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "18件套Y046",
+       "precio_cny": 8.8,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 5,
+     "recompra": 51,
+     "proveedor": "广州市新又好科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "958901883728",
+     "titulo": "跨境热销diy滴胶石膏分装杯多规格带刻度免洗硅胶量杯卡槽调胶杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN012ROGzm2HtmRgrO81M_!!2220276499209-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_695977-MLA100103233851_122025-F.jpg",
+     "parecido": 0.334,
+     "precio_cny": 0.5,
+     "precio_max_cny": 16,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "30ml量杯 / 硅胶模具",
+       "precio_cny": 0.7,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "250m量杯 / 硅胶模具",
+       "precio_cny": 2.8,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ml量杯（带丝印） / 硅胶模具",
+       "precio_cny": 8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "600ml量杯(无丝印） / 硅胶模具",
+       "precio_cny": 4.5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "量杯套装2 / 硅胶模具",
+       "precio_cny": 14,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml量杯 / 硅胶模具",
+       "precio_cny": 0.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "调胶杯 / 硅胶模具",
+       "precio_cny": 0.5,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "凹槽调胶杯 / 硅胶模具",
+       "precio_cny": 0.5,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "250ml量杯（新款） / 硅胶模具",
+       "precio_cny": 2,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml量杯（新款） / 硅胶模具",
+       "precio_cny": 0.75,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "350ml量杯 / 硅胶模具",
+       "precio_cny": 4.8,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ml量杯（无丝印） / 硅胶模具",
+       "precio_cny": 7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "分装杯 / 硅胶模具",
+       "precio_cny": 0.6,
+       "peso_kg": 0.013,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml量杯（升级款） / 硅胶模具",
+       "precio_cny": 0.63,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "600ml量杯（带丝印） / 硅胶模具",
+       "precio_cny": 5.5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml量杯（双面丝印） / 硅胶模具",
+       "precio_cny": 1.6,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "量杯套装1 / 硅胶模具",
+       "precio_cny": 16,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "50ml量杯 / 硅胶模具",
+       "precio_cny": 0.7,
+       "peso_kg": 0.016,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml量杯（带丝印） / 硅胶模具",
+       "precio_cny": 1.2,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "量杯套装3 / 硅胶模具",
+       "precio_cny": 16,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml量杯 / 硅胶模具",
+       "precio_cny": 7.5,
+       "peso_kg": 0.11,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.25,
+     "vendidos": 38550,
+     "recompra": 77,
+     "proveedor": "东莞市顺涵硅胶制品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1009390101261",
+     "titulo": "跨境水晶滴胶免洗硅胶量杯 DIY制作工具带刻度100ml毫升调胶杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tJebn727FLMGrSuxQ_!!2211763567767-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+     "parecido": 0.574,
+     "precio_cny": 0.24,
+     "precio_max_cny": 5.2,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.24
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "56067袋子包装100ml",
+       "precio_cny": 0.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无包装分胶杯60-454",
+       "precio_cny": 0.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "56067无包装100ml",
+       "precio_cny": 0.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无包装调色杯60-291",
+       "precio_cny": 0.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无包装小号分胶杯60-455",
+       "precio_cny": 0.24,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "750ml硅胶杯60-791",
+       "precio_cny": 5.2,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 4750,
+     "recompra": 61,
+     "proveedor": "浦江县晨启贸易有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1015527736184",
+     "titulo": "diy水晶滴胶套装 免洗量杯滴管勺子手指套搅拌棒套装配件",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN015lmCjp27FLMSjcKN8_!!2211763567767-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+     "parecido": 0.59,
+     "precio_cny": 0.8,
+     "precio_max_cny": 5.88,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉色50-2459-A",
+       "precio_cny": 1.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "60-860",
+       "precio_cny": 5.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "PA091",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无包装56067",
+       "precio_cny": 0.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊50-3246-D",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "PA093",
+       "precio_cny": 4.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "opp袋子包装56067",
+       "precio_cny": 0.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "PA092",
+       "precio_cny": 2.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "60-402白色",
+       "precio_cny": 5.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "PA094",
+       "precio_cny": 4.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "60-861",
+       "precio_cny": 5.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "60-610杯垫",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.175,
+     "vendidos": 20079,
+     "recompra": 61,
+     "proveedor": "浦江县晨启贸易有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "722249674017",
+     "titulo": "硅胶量杯516插片蜡烛翻糖滴胶饼干模果冻布丁模具",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01eGsdoW2It9HozK7md_!!2214349459343-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+     "parecido": 0.577,
+     "precio_cny": 0.7,
+     "precio_max_cny": 0.7,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.7
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "量杯516 / 透明色",
+       "precio_cny": 0.7,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 425699,
+     "recompra": 58,
+     "proveedor": "宁海鑫优橡胶制品厂",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1076647687550",
+     "titulo": "批发小量杯20ml 30ml50ml100ml塑料量杯带刻度量杯实验室刻度烧杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01QVAkKJCgPFK3thOC_!!2222871869290-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+     "parecido": 0.78,
+     "precio_cny": 0.04,
+     "precio_max_cny": 6.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.04
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "50ml量杯",
+       "precio_cny": 0.08,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "5000ml量杯",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "30毫升烧杯",
+       "precio_cny": 0.14,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "2000ml量杯",
+       "precio_cny": 2.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "3000ml量杯",
+       "precio_cny": 3.5,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000毫升烧杯",
+       "precio_cny": 1.2,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "20ml量杯",
+       "precio_cny": 0.04,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "100毫升烧杯",
+       "precio_cny": 0.2,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "500ml量杯",
+       "precio_cny": 0.8,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ml量杯",
+       "precio_cny": 1.3,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "250/300ml量杯",
+       "precio_cny": 0.45,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "150毫升烧杯",
+       "precio_cny": 0.36,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "30ml量杯",
+       "precio_cny": 0.06,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "15ml量杯",
+       "precio_cny": 0.04,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml量杯",
+       "precio_cny": 0.11,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "250毫升烧杯",
+       "precio_cny": 0.45,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "50毫升烧杯",
+       "precio_cny": 0.18,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "500毫升烧杯",
+       "precio_cny": 0.7,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "10ml量杯",
+       "precio_cny": 0.04,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 102974,
+     "recompra": 53,
+     "proveedor": "衡水盛进科技有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "744981019550",
+     "titulo": "胖丫丫 滴胶模具100ml印字硅胶量杯模具100毫升免洗刻度量杯滴胶",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01fpX1Hs1Ti7RrqhDEE_!!2214277012415-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+     "parecido": 0.467,
+     "precio_cny": 0.68,
+     "precio_max_cny": 1.6,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.68
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "100ml量杯：30克",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml印字量杯：21克",
+       "precio_cny": 1.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml量杯：21克",
+       "precio_cny": 0.68,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml印字量杯：30克",
+       "precio_cny": 1.6,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.28,
+     "vendidos": 82595,
+     "recompra": 58,
+     "proveedor": "东莞市胖丫丫饰品有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "618476120953",
+     "titulo": "100ml750ml带刻度水晶滴胶免洗硅胶量杯手工调胶杯计量杯大容量",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN010CD2T31siuJuhxeIo_!!2208143815801-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+     "parecido": 0.574,
+     "precio_cny": 0.8,
+     "precio_max_cny": 5.6,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "100ml单个无包装56067",
+       "precio_cny": 0.8,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml2个装J2215",
+       "precio_cny": 1.8,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml4个装56067x4",
+       "precio_cny": 3.4,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "750ml量杯60-791",
+       "precio_cny": 5.6,
+       "peso_kg": 0.14,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.14,
+     "vendidos": 340353,
+     "recompra": 67,
+     "proveedor": "浦江县所然网络科技有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "989249276589",
+     "titulo": "跨境水晶滴胶免洗硅胶量杯DIY制作工具带刻度100ml烘培蜡烛模具",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01FjZyT91zNZX3CjZR6_!!2219894316702-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+     "parecido": 0.6,
+     "precio_cny": 0.75,
+     "precio_max_cny": 0.75,
+     "pedido_minimo": 10,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 10,
+       "precio_cny": 0.75
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "透明",
+       "precio_cny": 0.75,
+       "peso_kg": 0.026,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.026,
+     "vendidos": 11057,
+     "recompra": 48,
+     "proveedor": "东莞市臻荣硅橡胶制品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1040188137283",
+     "titulo": "厂家直发塑料量杯50 100 500 1000ml实验室量器250mlPP带刻度烧杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01nm1u7y1KhMQlHPbNK_!!2217760961195-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+     "parecido": 0.704,
+     "precio_cny": 0.15,
+     "precio_max_cny": 1.22,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.15
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "250/300ml塑料烧杯",
+       "precio_cny": 0.48,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000ml塑料烧杯",
+       "precio_cny": 1.22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "200ml塑料烧杯",
+       "precio_cny": 0.42,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "500ml塑料烧杯",
+       "precio_cny": 0.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "50ml塑料烧杯",
+       "precio_cny": 0.15,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "25ml塑料烧杯",
+       "precio_cny": 0.15,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "150ml塑料烧杯",
+       "precio_cny": 0.38,
+       "peso_kg": 0.035,
+       "vendidos": null
+      },
+      {
+       "nombre": "100ml塑料烧杯",
+       "precio_cny": 0.16,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 131721,
+     "recompra": 54,
+     "proveedor": "冀州区星冉塑料制品厂",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "727223936894",
+     "titulo": "diy30 50 100 250 350 450  600 1000ml水晶滴胶硅胶量杯分装杯模",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01uiY0B31P7hOikizz0_!!2968401794-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+     "parecido": 0.492,
+     "precio_cny": 0.65,
+     "precio_max_cny": 8,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.65
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "硅胶量杯100ml",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯双倒流嘴（350ml）",
+       "precio_cny": 4.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯（250ml）新款",
+       "precio_cny": 1.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯（30ml）",
+       "precio_cny": 0.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯250ml",
+       "precio_cny": 2.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯双倒流嘴(450ml)",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "双面丝印硅胶量杯100ml010",
+       "precio_cny": 1.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯（100毫升）升级款",
+       "precio_cny": 0.65,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯（1000ml）",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯（600ml丝印黑色刻度）",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯（50ml）",
+       "precio_cny": 0.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯100ml新款",
+       "precio_cny": 0.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯（600ml）",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶量杯（1000ml丝印黑色刻度）",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "丝印硅胶量杯100ml003-1742",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 1751963,
+     "recompra": 81,
+     "proveedor": "东莞市横沥虞美人饰品厂",
+     "antiguedad": 11,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "806511654827",
+     "titulo": "塑料烧杯透明带刻度实验工具量筒50 150 300 500 1000ml 无柄量杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN019r436n28EiHStg1by_!!3417407901-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_809013-MLA73508250694_122023-F.jpg",
+     "parecido": 0.704,
+     "precio_cny": 0.18,
+     "precio_max_cny": 1.25,
+     "pedido_minimo": 1,
+     "unidad": "PCS",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.18
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "250毫升烧杯",
+       "precio_cny": 0.42,
+       "peso_kg": 0.065,
+       "vendidos": null
+      },
+      {
+       "nombre": "50毫升烧杯",
+       "precio_cny": 0.18,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "500毫升烧杯",
+       "precio_cny": 0.75,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "1000毫升烧杯",
+       "precio_cny": 1.25,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "100毫升烧杯",
+       "precio_cny": 0.22,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "300毫升烧杯",
+       "precio_cny": 0.42,
+       "peso_kg": 0.065,
+       "vendidos": null
+      },
+      {
+       "nombre": "150毫升烧杯",
+       "precio_cny": 0.39,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "200毫升烧杯",
+       "precio_cny": 0.4,
+       "peso_kg": 0.05,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.12,
+     "vendidos": 106947,
+     "recompra": 47,
+     "proveedor": "衡水融光塑料制品销售有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}

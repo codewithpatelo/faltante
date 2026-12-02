@@ -1,0 +1,5363 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "costo_usd": 0.0532,
+ "pedidos": 2,
+ "errores": [],
+ "busquedas": {
+  "mate termico acero 180 ml": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_688922-MLA108580536813_032026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "1082601145202",
+     "titulo": "不锈钢笔筒金属圆形桌面收纳筒创意办公学生文具化妆刷筒摆件定制",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01czJrhPbjv3F1chua_!!2217642434336-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_688922-MLA108580536813_032026-F.jpg",
+     "parecido": 1.265,
+     "precio_cny": 1.99,
+     "precio_max_cny": 4.59,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.99
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "银色（不锈钢本色） / 【内光亮】升级款",
+       "precio_cny": 2.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色（外喷漆工艺） / 【内光亮】升级款",
+       "precio_cny": 2.89,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色（不锈钢本色） / 【内拉丝】",
+       "precio_cny": 1.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色【304材质款】 / 【内拉丝】",
+       "precio_cny": 4.59,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "金色（外喷漆工艺） / 【内拉丝】",
+       "precio_cny": 2.59,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色（外喷漆工艺） / 【内光亮】升级款",
+       "precio_cny": 2.89,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "金色（外喷漆工艺） / 【内光亮】升级款",
+       "precio_cny": 2.89,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色（外喷漆工艺） / 【内拉丝】",
+       "precio_cny": 2.59,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色（外喷漆工艺） / 【内拉丝】",
+       "precio_cny": 2.59,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（外喷漆工艺） / 【内拉丝】",
+       "precio_cny": 2.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（外喷漆工艺） / 【内光亮】升级款",
+       "precio_cny": 2.59,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.186,
+     "vendidos": 803,
+     "recompra": 51,
+     "proveedor": "潮州市潮安区彩塘镇龙彩五金制品厂(个体工商户)",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "765876373377",
+     "titulo": "百货300ml不锈钢漱口杯牛奶杯双层咖啡杯儿童水杯洗漱杯牙刷杯缸",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01RucvVB28HSc11Hh6Q_!!2201262017907-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_688922-MLA108580536813_032026-F.jpg",
+     "parecido": 0.862,
+     "precio_cny": 0.9,
+     "precio_max_cny": 12.9,
+     "pedido_minimo": 5,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 5,
+       "precio_cny": 0.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "360ml本色双内外不锈钢层漱口杯（无盖） / 白盒包装",
+       "precio_cny": 8.3,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢漱口杯白色（无盖） / 白盒包装",
+       "precio_cny": 4.3,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml镜面不锈钢双层带柄洗漱杯（灰色无盖） / 白盒包装",
+       "precio_cny": 7,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml镜面不锈钢双层带柄洗漱杯（浅蓝色有盖） / OPP袋包装",
+       "precio_cny": 7.5,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml淡绿色双层不锈钢马克杯（无盖） / 白盒包装",
+       "precio_cny": 5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "（带盖）450ml有柄不锈钢漱口杯灰色 / OPP袋包装",
+       "precio_cny": 5.8,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml镜面不锈钢双层带柄洗漱杯（墨绿色无盖） / OPP袋包装",
+       "precio_cny": 6.5,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "300ml淡绿色单层塑料漱口杯 / OPP袋包装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml有柄不锈钢漱口杯白色（无盖） / 白盒包装",
+       "precio_cny": 5,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢漱口杯灰色（无盖） / 白盒包装",
+       "precio_cny": 4.3,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml有柄不锈钢漱口杯黑色（无盖） / OPP袋包装",
+       "precio_cny": 4.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "300ml咖啡色单层塑料漱口杯 / 白盒包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "360ml黑色内外不锈钢双层漱口杯（无盖） / 白盒包装",
+       "precio_cny": 8.3,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢漱口杯红色（无盖） / OPP袋包装",
+       "precio_cny": 3.9,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml镜面不锈钢双层带柄洗漱杯（浅蓝色有盖） / 白盒包装",
+       "precio_cny": 8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "360ml军绿色保温不锈钢马克杯（无盖） / 白盒包装",
+       "precio_cny": 12,
+       "peso_kg": 0.37,
+       "vendidos": null
+      },
+      {
+       "nombre": "360ml白色内外不锈钢双层漱口杯（无盖） / 白盒包装",
+       "precio_cny": 8.3,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml有柄不锈钢漱口杯灰色（无盖） / OPP袋包装",
+       "precio_cny": 4.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢漱口杯黑色（无盖） / OPP袋包装",
+       "precio_cny": 3.9,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml有柄不锈钢漱口杯灰色（无盖） / 白盒包装",
+       "precio_cny": 5,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢漱口杯橙色（有盖） / OPP袋包装",
+       "precio_cny": 5.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "360ml本色保温不锈钢马克杯（带盖） / 白盒包装",
+       "precio_cny": 12.9,
+       "peso_kg": 0.37,
+       "vendidos": null
+      },
+      {
+       "nombre": "（带盖）450ml有柄不锈钢漱口杯白色 / OPP袋包装",
+       "precio_cny": 5.8,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml镜面不锈钢双层带柄洗漱杯（红色有盖） / 白盒包装",
+       "precio_cny": 8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml淡蓝色双层不锈钢马克杯（无盖） / OPP袋包装",
+       "precio_cny": 4.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml镜面不锈钢双层带柄洗漱杯（红色有盖） / OPP袋包装",
+       "precio_cny": 7.5,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml镜面不锈钢双层带柄洗漱杯（浅蓝色无盖） / OPP袋包装",
+       "precio_cny": 6.5,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢漱口杯红色（有盖） / 白盒包装",
+       "precio_cny": 6.2,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml粉红色双层不锈钢马克杯（无盖） / OPP袋包装",
+       "precio_cny": 4.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢漱口杯黑色（有盖） / OPP袋包装",
+       "precio_cny": 5.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "360ml本色保温不锈钢马克杯（无盖） / 白盒包装",
+       "precio_cny": 12,
+       "peso_kg": 0.37,
+       "vendidos": null
+      },
+      {
+       "nombre": "300ml咖啡色单层塑料漱口杯 / OPP袋包装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢漱口杯粉色（有盖） / OPP袋包装",
+       "precio_cny": 5.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢漱口杯黑色（有盖） / 白盒包装",
+       "precio_cny": 6.2,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "360ml本色保温不锈钢马克杯（无盖） / OPP袋包装",
+       "precio_cny": 11.6,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml镜面不锈钢双层带柄洗漱杯（黑色无盖） / 白盒包装",
+       "precio_cny": 7,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml有柄不锈钢漱口杯白色（无盖） / OPP袋包装",
+       "precio_cny": 4.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "360ml白色保温不锈钢马克杯（带盖） / 白盒包装",
+       "precio_cny": 12.9,
+       "peso_kg": 0.37,
+       "vendidos": null
+      },
+      {
+       "nombre": "450ml镜面不锈钢双层带柄洗漱杯（黑色有盖） / 白盒包装",
+       "precio_cny": 8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢漱口杯灰色（无盖） / OPP袋包装",
+       "precio_cny": 3.9,
+       "peso_kg": 0.13,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.42,
+     "vendidos": 580702,
+     "recompra": 66,
+     "proveedor": "永康市蓉峰工贸有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1071947740806",
+     "titulo": "304不锈钢漱口杯家用牙刷杯高档情侣亲子刷牙杯防摔杯子带手柄",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01wsLmIlZ50gC2XrKe_!!2217529646484-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+     "parecido": 0.867,
+     "precio_cny": 2.84,
+     "precio_max_cny": 5.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "灰色【无手柄】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色【牙刷插孔款】",
+       "precio_cny": 4.4,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色【牙刷插孔款】",
+       "precio_cny": 4.4,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色【无手柄】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色",
+       "precio_cny": 3.84,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 3.84,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色【牙刷插孔款】",
+       "precio_cny": 4.4,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色",
+       "precio_cny": 3.84,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色【无手柄】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色",
+       "precio_cny": 3.84,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色【牙刷插孔款】",
+       "precio_cny": 4.4,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色【无手柄】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色【牙刷插孔款】",
+       "precio_cny": 4.4,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色",
+       "precio_cny": 3.84,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色【无手柄】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.22,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.28,
+     "vendidos": 8970,
+     "recompra": 55,
+     "proveedor": "义乌市丞奕贸易有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1083779090640",
+     "titulo": "304不锈钢漱口杯家用洗漱杯ins风简约高颜值带柄牙刷学生宿舍杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN018T7SI7WXbPG2XrKe_!!2222124001911-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+     "parecido": 0.867,
+     "precio_cny": 1.95,
+     "precio_max_cny": 4.7,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.95
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色无手柄 / 401-500ml",
+       "precio_cny": 1.95,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 401-500ml",
+       "precio_cny": 2.35,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 401-500ml",
+       "precio_cny": 2.35,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色 / 401-500ml",
+       "precio_cny": 2.35,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色无手柄 / 401-500ml",
+       "precio_cny": 1.95,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色无手柄 / 401-500ml",
+       "precio_cny": 1.95,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色无手柄 / 401-500ml",
+       "precio_cny": 1.95,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色无手柄 / 401-500ml",
+       "precio_cny": 1.95,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 401-500ml",
+       "precio_cny": 2.35,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色无手柄 / 401-500ml",
+       "precio_cny": 1.95,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 401-500ml",
+       "precio_cny": 2.35,
+       "peso_kg": 0.22,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.22,
+     "vendidos": 1205,
+     "recompra": 63,
+     "proveedor": "义乌市云珩日用百货有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1068604931732",
+     "titulo": "304不锈钢漱口杯带柄家用ins简约洗漱杯牙缸刷牙杯学生宿舍牙刷杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN018T7SI7WXbPG2XrKe_!!2222124001911-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+     "parecido": 0.867,
+     "precio_cny": 1.95,
+     "precio_max_cny": 4.7,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.95
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色无手柄 / 401-500ml",
+       "precio_cny": 1.95,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 401-500ml",
+       "precio_cny": 2.35,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 401-500ml",
+       "precio_cny": 2.35,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色 / 401-500ml",
+       "precio_cny": 2.35,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色无手柄 / 401-500ml",
+       "precio_cny": 1.95,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色无手柄 / 401-500ml",
+       "precio_cny": 1.95,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色无手柄 / 401-500ml",
+       "precio_cny": 1.95,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色无手柄 / 401-500ml",
+       "precio_cny": 1.95,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 401-500ml",
+       "precio_cny": 2.35,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色无手柄 / 401-500ml",
+       "precio_cny": 1.95,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 401-500ml",
+       "precio_cny": 2.35,
+       "peso_kg": 0.22,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.22,
+     "vendidos": 18007,
+     "recompra": 63,
+     "proveedor": "义乌市云珩日用百货有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "686801016664",
+     "titulo": "日本不锈钢漱口杯牙杯家用洗漱杯牙刷杯子高级感刷牙杯儿童漱口杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tInNj7kIlWH3thOC_!!2214655397803-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+     "parecido": 0.783,
+     "precio_cny": 2.3,
+     "precio_max_cny": 11.7,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "0824●45度倾斜款-灰色 / 350ML",
+       "precio_cny": 6.9,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "474●常规款-黑色【送贴纸】 / 350ML",
+       "precio_cny": 6.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS473●灰色带盖 / 350ML",
+       "precio_cny": 8.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS473●蓝色带盖【送贴纸】 / 350ML",
+       "precio_cny": 8.9,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "474●常规款-白色 / 350ML",
+       "precio_cny": 6.7,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "9098A●磁吸款白色 / 350ML",
+       "precio_cny": 7.84,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS473●白色带盖【送贴纸】 / 350ML",
+       "precio_cny": 8.9,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "474●常规款-灰色 / 350ML",
+       "precio_cny": 6.7,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "H17A●吸顶式磁吸-绿色 / 350ML",
+       "precio_cny": 11.5,
+       "peso_kg": 0.51,
+       "vendidos": null
+      },
+      {
+       "nombre": "9098●磁吸款（升级款）-灰色【带支架】 / 350ML",
+       "precio_cny": 10.15,
+       "peso_kg": 0.52,
+       "vendidos": null
+      },
+      {
+       "nombre": "H17A●吸顶式磁吸-白色 / 350ML",
+       "precio_cny": 11.5,
+       "peso_kg": 0.51,
+       "vendidos": null
+      },
+      {
+       "nombre": "9098●字母常规款-奶白 / 350ML",
+       "precio_cny": 6.3,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "0824●45度倾斜款-黑色 / 350ML",
+       "precio_cny": 6.9,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS473●蓝色带盖 / 350ML",
+       "precio_cny": 8.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "H17A●吸顶式磁吸-奶黄 / 350ML",
+       "precio_cny": 11.5,
+       "peso_kg": 0.51,
+       "vendidos": null
+      },
+      {
+       "nombre": "0824●45度倾斜款-白色 / 350ML",
+       "precio_cny": 6.9,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS012●带手柄白【送贴纸】 / 350ML",
+       "precio_cny": 11.7,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "9098A●磁吸款（升级款）-米色【带支架】 / 350ML",
+       "precio_cny": 10.15,
+       "peso_kg": 0.52,
+       "vendidos": null
+      },
+      {
+       "nombre": "474●常规款-白色【送贴纸】 / 350ML",
+       "precio_cny": 6.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS473●黑色带盖 / 350ML",
+       "precio_cny": 8.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "9098●字母常规款-白色 / 350ML",
+       "precio_cny": 6.3,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "474●常规款-黑色 / 350ML",
+       "precio_cny": 6.7,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS473●粉色带盖 / 350ML",
+       "precio_cny": 8.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "474●常规款-灰色【送贴纸】 / 350ML",
+       "precio_cny": 6.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "9098●磁吸款（升级款）-白色【带支架】 / 350ML",
+       "precio_cny": 10.15,
+       "peso_kg": 0.52,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS012●带手柄黑【送贴纸】 / 350ML",
+       "precio_cny": 11.7,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "0826●升级壁挂磁吸支架【仅适用于升级款】 / 350ML",
+       "precio_cny": 2.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS473●白色带盖 / 350ML",
+       "precio_cny": 8.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "9098A●磁吸款灰色 / 350ML",
+       "precio_cny": 7.84,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "9098●字母常规款-灰色 / 350ML",
+       "precio_cny": 6.3,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS473●黑色带盖【送贴纸】 / 350ML",
+       "precio_cny": 8.9,
+       "peso_kg": 0.35,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.52,
+     "vendidos": 19241,
+     "recompra": 54,
+     "proveedor": "深圳爱优汇家居有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1069968878196",
+     "titulo": "不锈钢304牙刷杯家用漱口杯防摔成人刷牙杯子大容量便携式洗漱杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01wsLmIlZ50gC2XrKe_!!2217529646484-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+     "parecido": 0.867,
+     "precio_cny": 2.84,
+     "precio_max_cny": 5.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "灰色【无手柄】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色【牙刷插孔款】",
+       "precio_cny": 4.4,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色【牙刷插孔款】",
+       "precio_cny": 4.4,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色【无手柄】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色",
+       "precio_cny": 3.84,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 3.84,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色【牙刷插孔款】",
+       "precio_cny": 4.4,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色",
+       "precio_cny": 3.84,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色【无手柄】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色",
+       "precio_cny": 3.84,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色【牙刷插孔款】",
+       "precio_cny": 4.4,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色【无手柄】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色【牙刷插孔款】",
+       "precio_cny": 4.4,
+       "peso_kg": 0.22,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色",
+       "precio_cny": 3.84,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色【无手柄】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.22,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.28,
+     "vendidos": 1041,
+     "recompra": 55,
+     "proveedor": "义乌市丞奕贸易有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1074849589325",
+     "titulo": "日式刷牙漱口杯子不锈钢防霉成人牙杯一家三口儿童情侣牙缸漱口杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01VTssNnZWRaB1bRrY_!!2218010861973-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+     "parecido": 0.903,
+     "precio_cny": 5.7,
+     "precio_max_cny": 5.7,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.7
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "单人款：白色【304不锈钢/不惧高温】 / 350ml",
+       "precio_cny": 5.7,
+       "peso_kg": 0.115,
+       "vendidos": null
+      },
+      {
+       "nombre": "单人款：灰色【304不锈钢/不惧高温】 / 350ml",
+       "precio_cny": 5.7,
+       "peso_kg": 0.115,
+       "vendidos": null
+      },
+      {
+       "nombre": "单人款：黑色【304不锈钢/不惧高温】 / 350ml",
+       "precio_cny": 5.7,
+       "peso_kg": 0.115,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.115,
+     "vendidos": 151,
+     "recompra": 37,
+     "proveedor": "义乌市小黑匠电子商务有限公司",
+     "antiguedad": 3,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1076674988185",
+     "titulo": "304不锈钢漱口杯高级防霉抗菌刷牙专用牙杯洗漱家用喝水杯啤酒杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ZqkrV2Ea9QE0blSy_!!2220125531370-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+     "parecido": 0.777,
+     "precio_cny": 4.1,
+     "precio_max_cny": 5.3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "白色直筒杯 / 301-400ml",
+       "precio_cny": 4.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色直筒杯 / 301-400ml",
+       "precio_cny": 5.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色直筒杯 / 301-400ml",
+       "precio_cny": 4.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色直筒杯 / 301-400ml",
+       "precio_cny": 4.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色直筒杯 / 301-400ml",
+       "precio_cny": 5.3,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.06,
+     "vendidos": 110,
+     "recompra": 59,
+     "proveedor": "金华市初鎏电子商务有限公司",
+     "antiguedad": 2,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "899283645895",
+     "titulo": "跨境亚马逊12oz蛋壳杯双层不锈钢大肚水杯鸡蛋杯咖啡杯带勺子批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01mtdd1s2NigViEYvlp_!!2218034339997-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+     "parecido": 0.906,
+     "precio_cny": 11,
+     "precio_max_cny": 19.3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 11
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "松木色 / 12oz/360ml无勺",
+       "precio_cny": 13.8,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 12oz/360ml勺子+刷子",
+       "precio_cny": 13.5,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "松木色 / 12oz/360ml勺子+刷子",
+       "precio_cny": 16.3,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "松木色 / 12oz/360ml勺子+刷子+扁吸管",
+       "precio_cny": 19.3,
+       "peso_kg": 0.44,
+       "vendidos": null
+      },
+      {
+       "nombre": "木纹 / 12oz/360ml勺子+刷子+扁吸管",
+       "precio_cny": 19.3,
+       "peso_kg": 0.44,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 12oz/360ml勺子+刷子+扁吸管",
+       "precio_cny": 16.5,
+       "peso_kg": 0.44,
+       "vendidos": null
+      },
+      {
+       "nombre": "木纹 / 12oz/360ml无勺",
+       "precio_cny": 13.8,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 12oz/360ml勺子+刷子+扁吸管",
+       "precio_cny": 16.5,
+       "peso_kg": 0.44,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色 / 12oz/360ml勺子+刷子",
+       "precio_cny": 13.5,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 12oz/360ml无勺",
+       "precio_cny": 11,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑森林 / 12oz/360ml勺子+刷子",
+       "precio_cny": 16.3,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色 / 12oz/360ml勺子+刷子+扁吸管",
+       "precio_cny": 16.5,
+       "peso_kg": 0.44,
+       "vendidos": null
+      },
+      {
+       "nombre": "高贵紫 / 12oz/360ml勺子+刷子",
+       "precio_cny": 16.3,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "大理石 / 12oz/360ml勺子+刷子+扁吸管",
+       "precio_cny": 19.3,
+       "peso_kg": 0.44,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑森林 / 12oz/360ml无勺",
+       "precio_cny": 13.8,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "木纹 / 12oz/360ml勺子+刷子",
+       "precio_cny": 16.3,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 12oz/360ml无勺",
+       "precio_cny": 11,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 12oz/360ml勺子+刷子+扁吸管",
+       "precio_cny": 16.5,
+       "peso_kg": 0.44,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑森林 / 12oz/360ml勺子+刷子+扁吸管",
+       "precio_cny": 19.3,
+       "peso_kg": 0.44,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色 / 12oz/360ml无勺",
+       "precio_cny": 11,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "大理石 / 12oz/360ml无勺",
+       "precio_cny": 13.8,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "大理石 / 12oz/360ml勺子+刷子",
+       "precio_cny": 16.3,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "高贵紫 / 12oz/360ml勺子+刷子+扁吸管",
+       "precio_cny": 19.3,
+       "peso_kg": 0.44,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 12oz/360ml无勺",
+       "precio_cny": 11,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 12oz/360ml勺子+刷子",
+       "precio_cny": 13.5,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 12oz/360ml勺子+刷子",
+       "precio_cny": 13.5,
+       "peso_kg": 0.42,
+       "vendidos": null
+      },
+      {
+       "nombre": "高贵紫 / 12oz/360ml无勺",
+       "precio_cny": 13.8,
+       "peso_kg": 0.4,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.44,
+     "vendidos": 15274,
+     "recompra": 46,
+     "proveedor": "永康市诺韵工贸有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "805491283372",
+     "titulo": "家用不锈钢漱口杯加厚防摔儿童牙刷杯情侣杯子印制logo高颜值水杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tdli0q21jDQvZDlSA_!!2217871557020-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+     "parecido": 0.958,
+     "precio_cny": 3.98,
+     "precio_max_cny": 7.21,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.98
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "妈妈漱口杯 / 350ml",
+       "precio_cny": 6.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "男孩漱口杯 / 350ml",
+       "precio_cny": 6.59,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "光漆紫色露营杯 / 350ml",
+       "precio_cny": 4.89,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂紫色露营杯 / 350ml",
+       "precio_cny": 5.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "光漆藏蓝色露营杯 / 350ml",
+       "precio_cny": 4.89,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "光漆绿色露营杯 / 350ml",
+       "precio_cny": 4.89,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂浅黄色露营杯 / 350ml",
+       "precio_cny": 5.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "祖父漱口杯 / 500ml",
+       "precio_cny": 7.21,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "祖母漱口杯 / 350ml",
+       "precio_cny": 6.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂海蓝色露营杯 / 350ml",
+       "precio_cny": 5.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "光漆紫色露营杯 / 500ml",
+       "precio_cny": 5.93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "爸爸漱口杯 / 500ml",
+       "precio_cny": 7.21,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "祖母漱口杯 / 500ml",
+       "precio_cny": 7.21,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂浅蓝色露营杯 / 500ml",
+       "precio_cny": 6.49,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂大红色露营杯 / 500ml",
+       "precio_cny": 6.49,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂玫红色露营杯 / 350ml",
+       "precio_cny": 5.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "光漆米白露营杯 / 500ml",
+       "precio_cny": 5.93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "祖父漱口杯 / 350ml",
+       "precio_cny": 6.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "妈妈漱口杯 / 500ml",
+       "precio_cny": 7.21,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂黑色露营杯 / 350ml",
+       "precio_cny": 5.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂浅黄色露营杯 / 500ml",
+       "precio_cny": 6.49,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂紫色露营杯 / 500ml",
+       "precio_cny": 6.49,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂闪电黄露营杯 / 500ml",
+       "precio_cny": 6.49,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂闪电黄露营杯 / 350ml",
+       "precio_cny": 5.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "光漆黑色露营杯 / 500ml",
+       "precio_cny": 5.93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "光漆米白露营杯 / 350ml",
+       "precio_cny": 4.89,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "光漆闪电黄露营杯 / 350ml",
+       "precio_cny": 4.89,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无图光杯可定制 / 350ml",
+       "precio_cny": 3.98,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂黑色露营杯 / 500ml",
+       "precio_cny": 6.49,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂浅蓝色露营杯 / 350ml",
+       "precio_cny": 5.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂米白露营杯 / 500ml",
+       "precio_cny": 6.49,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "爸爸漱口杯 / 350ml",
+       "precio_cny": 6.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂米白露营杯 / 350ml",
+       "precio_cny": 5.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂大红色露营杯 / 350ml",
+       "precio_cny": 5.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂玫红色露营杯 / 500ml",
+       "precio_cny": 6.49,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "磨砂海蓝色露营杯 / 500ml",
+       "precio_cny": 6.49,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "光漆黑色露营杯 / 350ml",
+       "precio_cny": 4.89,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "光漆藏蓝色露营杯 / 500ml",
+       "precio_cny": 5.93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "女孩漱口杯 / 350ml",
+       "precio_cny": 6.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "光漆闪电黄露营杯 / 500ml",
+       "precio_cny": 5.93,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.4,
+     "vendidos": 40142,
+     "recompra": 57,
+     "proveedor": "永康市岚骑洛可贸易有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1073975740320",
+     "titulo": "卡通可爱不锈钢洗漱杯壁挂式牙杯牙刷置物架卫生间磁吸倒挂漱口杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01i2JFPOiSWgK1chua_!!2220125531370-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_800985-MLA119847905123_102026-F.jpg",
+     "parecido": 0.777,
+     "precio_cny": 4.1,
+     "precio_max_cny": 9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "白色-直筒漱口杯",
+       "precio_cny": 4.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色+磁吸置物架",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色+磁吸置物架",
+       "precio_cny": 8.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色+磁吸置物架",
+       "precio_cny": 8.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色+磁吸置物架",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色+磁吸置物架",
+       "precio_cny": 8.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色-直筒漱口杯",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色-直筒漱口杯",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色-直筒漱口杯",
+       "precio_cny": 4.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色-直筒漱口杯",
+       "precio_cny": 4.1,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.06,
+     "vendidos": 592,
+     "recompra": 59,
+     "proveedor": "金华市初鎏电子商务有限公司",
+     "antiguedad": 2,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1033406022884",
+     "titulo": "蛋糕预拌粉家用蛋糕粉懒人电饭锅空气炸锅蛋糕美食轻松在家做蛋糕",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01mwc1Yl1pqIEzi2t2a_!!2221085965411-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_688922-MLA108580536813_032026-F.jpg",
+     "parecido": 1.112,
+     "precio_cny": 3.6,
+     "precio_max_cny": 6.18,
+     "pedido_minimo": 1,
+     "unidad": "份",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "家用蛋糕预拌粉100g*1袋",
+       "precio_cny": 4.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "家用蛋糕预拌粉100g*2袋",
+       "precio_cny": 3.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "家用蛋糕预拌粉100g*3袋",
+       "precio_cny": 4.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "家用蛋糕预拌粉100g*4袋",
+       "precio_cny": 6.18,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 223,
+     "recompra": 36,
+     "proveedor": "山东四季嘉选网络服务有限公司",
+     "antiguedad": 2,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "726916811951",
+     "titulo": "Hike Mount户外露营水杯不锈钢便携咖啡啤酒杯350ML茶饮杯子批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Tl6DgU1Uxyv4CMd2h_!!2553422585-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_688922-MLA108580536813_032026-F.jpg",
+     "parecido": 1.06,
+     "precio_cny": 1.9,
+     "precio_max_cny": 22,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "350ML大号杯-玫瑰金【无logo】",
+       "precio_cny": 5.3,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "40ML小号杯-玫瑰金【有logo】",
+       "precio_cny": 3,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "帆布袋",
+       "precio_cny": 3.6,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "4个四色-小号杯【有logo】",
+       "precio_cny": 11.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "40ML小号杯-绿色【有logo】",
+       "precio_cny": 3,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "350ML大号杯-玫瑰金【有logo】",
+       "precio_cny": 5.6,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "350ML大号杯-黑色【无logo】",
+       "precio_cny": 5.3,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "350ML大号杯-乳白色【无logo】",
+       "precio_cny": 5.3,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "40ML小号杯-绿色【无logo】",
+       "precio_cny": 2.8,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "杯身全部采用食品级304不锈钢",
+       "precio_cny": 5.6,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "350ML大号杯-黑色【有logo】",
+       "precio_cny": 5.6,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "350ML大号杯-乳白色【有logo】",
+       "precio_cny": 5.6,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "4个四色-大号杯【无logo】",
+       "precio_cny": 21,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "350ML大号杯-绿色【有logo】",
+       "precio_cny": 5.6,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "350ML大号杯-绿色【无logo】",
+       "precio_cny": 5.3,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "40ML小号杯-黑色【无logo】",
+       "precio_cny": 2.8,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "40ML小号杯-玫瑰金【无logo】",
+       "precio_cny": 2.8,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "40ML小号杯-乳白色【有logo】",
+       "precio_cny": 3,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "40ML小号杯-黑色【有logo】",
+       "precio_cny": 3,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "4个四色-大号杯【有logo】",
+       "precio_cny": 22,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "4个四色-小号杯【无logo】",
+       "precio_cny": 11,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "防烫套",
+       "precio_cny": 1.9,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "40ML小号杯-乳白色【无logo】",
+       "precio_cny": 2.8,
+       "peso_kg": 0.02,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.32,
+     "vendidos": 2375,
+     "recompra": 41,
+     "proveedor": "义乌市旷奥电子商务有限公司",
+     "antiguedad": 12,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1076331839592",
+     "titulo": "304不锈钢漱口杯防滑防摔防霉刷牙杯家用杯子带柄学生宿舍洗漱杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Z8Wiyc1a6IBzMRW4m_!!2828983280-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_688922-MLA108580536813_032026-F.jpg",
+     "parecido": 1.08,
+     "precio_cny": 0.55,
+     "precio_max_cny": 4.7,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.55
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "不锈钢马克杯灰色1个 / 现货今天发",
+       "precio_cny": 4.65,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢马克杯的盒子1个（无产品只有盒子） / 现货今天发",
+       "precio_cny": 1.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢马克杯的袋子1个（无产品只有袋子） / 现货今天发",
+       "precio_cny": 0.99,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢马克杯蓝色1个 / 现货今天发",
+       "precio_cny": 4.65,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢马克杯白色1个 / 现货今天发",
+       "precio_cny": 4.65,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢马克杯旳袋子1个（无产品只有袋子） / 现货今天发",
+       "precio_cny": 0.55,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢马克杯黑色1个 / 现货今天发",
+       "precio_cny": 4.65,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢马克杯粉色1个 / 现货今天发",
+       "precio_cny": 4.65,
+       "peso_kg": 0.25,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.25,
+     "vendidos": 781,
+     "recompra": 55,
+     "proveedor": "义乌市饮财电子商务商行(个体工商户)",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1006251022048",
+     "titulo": "原创纯色不锈钢洗漱杯防霉家用跨境批发刷牙杯牙缸牙刷杯子漱口杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01xW2Bjg22mi8Hju8se_!!2220840167163-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_688922-MLA108580536813_032026-F.jpg",
+     "parecido": 0.857,
+     "precio_cny": 4.2,
+     "precio_max_cny": 5.4,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "灰色直筒漱口杯 / 301-400ml",
+       "precio_cny": 4.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色直筒漱口杯 / 301-400ml",
+       "precio_cny": 4.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色把手杯 / 301-400ml",
+       "precio_cny": 5.4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色把手杯 / 301-400ml",
+       "precio_cny": 5.4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色直筒漱口杯 / 301-400ml",
+       "precio_cny": 4.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色把手杯 / 301-400ml",
+       "precio_cny": 5.4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色把手杯 / 301-400ml",
+       "precio_cny": 5.4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色把手杯 / 301-400ml",
+       "precio_cny": 5.4,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 1006,
+     "recompra": 75,
+     "proveedor": "金华市坤词电子商务有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "680408112500",
+     "titulo": "300ml日式简约漱口杯不锈钢牛奶杯咖啡杯便携式家庭牙缸牙刷杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN010b9pjs1rcfKxGc8cz_!!2210921445652-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_688922-MLA108580536813_032026-F.jpg",
+     "parecido": 1.011,
+     "precio_cny": 4.8,
+     "precio_max_cny": 5.8,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "清新白带盖 / 300ml",
+       "precio_cny": 5.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "北欧蓝 / 300ml",
+       "precio_cny": 4.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "高级灰 / 300ml",
+       "precio_cny": 4.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "桃桃粉带盖 / 300ml",
+       "precio_cny": 5.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "高级灰带盖 / 300ml",
+       "precio_cny": 5.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "北欧蓝带盖 / 300ml",
+       "precio_cny": 5.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "简约黑带盖 / 300ml",
+       "precio_cny": 5.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "桃桃粉 / 300ml",
+       "precio_cny": 4.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "清新白 / 300ml",
+       "precio_cny": 4.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "简约黑 / 300ml",
+       "precio_cny": 4.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.5,
+     "vendidos": 904450,
+     "recompra": 59,
+     "proveedor": "浙江创饮科技有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "719973006783",
+     "titulo": "不锈钢防霉洗漱杯刷牙杯牙缸牙刷杯子家用套装儿童日式简约漱口杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01gNSjoZ1jNXe77i1q5_!!2214106704536-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_688922-MLA108580536813_032026-F.jpg",
+     "parecido": 0.857,
+     "precio_cny": 4.1,
+     "precio_max_cny": 5.4,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "灰色直筒漱口杯 / 301-400ml",
+       "precio_cny": 4.1,
+       "peso_kg": 0.121,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色直筒漱口杯 / 301-400ml",
+       "precio_cny": 4.1,
+       "peso_kg": 0.121,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色把手杯 / 301-400ml",
+       "precio_cny": 5.4,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色把手杯 / 301-400ml",
+       "precio_cny": 5.4,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色直筒漱口杯 / 301-400ml",
+       "precio_cny": 4.1,
+       "peso_kg": 0.121,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色把手杯 / 301-400ml",
+       "precio_cny": 5.4,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色把手杯 / 301-400ml",
+       "precio_cny": 5.4,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色把手杯 / 301-400ml",
+       "precio_cny": 5.4,
+       "peso_kg": 0.15,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.15,
+     "vendidos": 12900,
+     "recompra": 73,
+     "proveedor": "金华市云渺电子商务有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1072995153366",
+     "titulo": "304不锈钢漱口杯子可爱卡通家用刷牙杯子儿童牙缸防摔高级洗漱杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01i2JFPOiSWgK1chua_!!2220125531370-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_688922-MLA108580536813_032026-F.jpg",
+     "parecido": 0.865,
+     "precio_cny": 4.1,
+     "precio_max_cny": 9,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "白色-直筒漱口杯",
+       "precio_cny": 4.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色+磁吸置物架",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色+磁吸置物架",
+       "precio_cny": 8.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色+磁吸置物架",
+       "precio_cny": 8.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色+磁吸置物架",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色+磁吸置物架",
+       "precio_cny": 8.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色-直筒漱口杯",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色-直筒漱口杯",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色-直筒漱口杯",
+       "precio_cny": 4.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色-直筒漱口杯",
+       "precio_cny": 4.1,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.06,
+     "vendidos": 24,
+     "recompra": 59,
+     "proveedor": "金华市初鎏电子商务有限公司",
+     "antiguedad": 2,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "641193241238",
+     "titulo": "陶瓷祭祀三钱杯小酒杯白瓷品茗杯白酒小酒盅logo个性批发烈酒杯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN015bZopy1MWTnQNjQsu_!!2210962621442-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_688922-MLA108580536813_032026-F.jpg",
+     "parecido": 0.98,
+     "precio_cny": 10.8,
+     "precio_max_cny": 16.8,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 10.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1两白瓷小酒杯（10个装",
+       "precio_cny": 14.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "3钱白瓷小酒杯（10个装",
+       "precio_cny": 10.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "玉瓷描线-反口杯10个装",
+       "precio_cny": 16.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1两黑釉小酒杯（10个装",
+       "precio_cny": 16.8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 11587,
+     "recompra": 41,
+     "proveedor": "福建省德化陶知星瓷业有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  },
+  "kit bandas elasticas resistencia gym": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "870387817097",
+     "titulo": "充电宝收纳袋绒布保护套适用于小米罗马仕移动电源耳机数据线",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01mP8Whq23eHzPLY1F9_!!847487280.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg",
+     "parecido": 0.986,
+     "precio_cny": 1.3,
+     "precio_max_cny": 1.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "米色 / 中号【18cm*10cm】",
+       "precio_cny": 1.4,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色 / 大号【21cm*12cm】",
+       "precio_cny": 1.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 中号【18cm*10cm】",
+       "precio_cny": 1.4,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 大号【21cm*12cm】",
+       "precio_cny": 1.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 小号【13cm*9cm】",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色 / 小号【13cm*9cm】",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.01,
+     "vendidos": 11185,
+     "recompra": 49,
+     "proveedor": "义乌市松音贸易有限公司",
+     "antiguedad": 2,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1034631360807",
+     "titulo": "品牌logo大容量棉布翻盖袋 皮具包包帆布收纳袋 锁边大号防尘布袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01OPlmfm22sCtuMkpXa_!!2222104977175-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg",
+     "parecido": 0.892,
+     "precio_cny": 5.19,
+     "precio_max_cny": 25,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.19
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "迪奥 / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "普拉达 / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FENDI / 小号35*35",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "迪奥 / 小号35*35",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "LP / 小号35*35",
+       "precio_cny": 5.19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "龙骧 / 大号 50*45",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "古驰 / 小号35*35",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "MM / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "LV / 小号35*35",
+       "precio_cny": 5.41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "MCM / 小号35*35",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "普拉达 / 小号35*35",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "戈雅 / 中号45*45",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "圣罗兰白色 / 超大号60*60",
+       "precio_cny": 25,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "托里伯奇 / 大号 50*45",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "普拉达 / 中号45*45",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "克罗依 / 小号35*35",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "BV / 中号45*45",
+       "precio_cny": 8.43,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "H / 大号 50*45",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "华伦天奴红色 / 超大号60*60",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "LV翻盖版定制35*30*19 / 小号35*35",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "BV / 小号35*35",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CLLINE / 小号35*35",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "巴宝莉 / 小号35*35",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "戈雅 / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "巴宝莉 / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "范思哲 / 小号35*35",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "LP / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CH / 超大号60*60",
+       "precio_cny": 15,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "古驰 / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "LV / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "巴宝莉 / 中号45*45",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "MCM / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔻驰 / 大号 50*45",
+       "precio_cny": 9.58,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "BV / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "罗意威 / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "罗意威 / 小号35*35",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "LV / 超大号60*60",
+       "precio_cny": 15,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "圣罗兰黑色 / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CLLINE / 中号45*45",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "克罗依 / 大号 50*45",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.02,
+     "vendidos": 3114,
+     "recompra": 58,
+     "proveedor": "广州创宏包装制品商行(个人独资)",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "819377533891",
+     "titulo": "无纺布束口袋现货收纳袋服装包包鞋子包装可印logo抽绳玩具防尘袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01y3DTbA1bFHTXPmWSJ_!!2217828163435-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg",
+     "parecido": 1.139,
+     "precio_cny": 0.3,
+     "precio_max_cny": 1.79,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "白色;45*55",
+       "precio_cny": 1.16,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;25*30",
+       "precio_cny": 0.47,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色;16*20",
+       "precio_cny": 0.3,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;30*40",
+       "precio_cny": 0.66,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;50*65",
+       "precio_cny": 1.41,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;45*55",
+       "precio_cny": 1.16,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;50*65",
+       "precio_cny": 1.41,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;16*130",
+       "precio_cny": 0.77,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色;40*50",
+       "precio_cny": 0.94,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;45*55",
+       "precio_cny": 1.16,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;16*130",
+       "precio_cny": 0.77,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;40*50",
+       "precio_cny": 0.94,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;35*45",
+       "precio_cny": 0.81,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;60*75",
+       "precio_cny": 1.79,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;16*20",
+       "precio_cny": 0.3,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;35*45",
+       "precio_cny": 0.81,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;35*45",
+       "precio_cny": 0.81,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色;35*45",
+       "precio_cny": 0.81,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;25*36",
+       "precio_cny": 0.51,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;25*30",
+       "precio_cny": 0.47,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;16*20",
+       "precio_cny": 0.3,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;20*28",
+       "precio_cny": 0.4,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;25*30",
+       "precio_cny": 0.47,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;25*36",
+       "precio_cny": 0.51,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;40*50",
+       "precio_cny": 0.94,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;16*20",
+       "precio_cny": 0.3,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;35*45",
+       "precio_cny": 0.81,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;20*28",
+       "precio_cny": 0.4,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;25*36",
+       "precio_cny": 0.51,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;40*50",
+       "precio_cny": 0.94,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;40*50",
+       "precio_cny": 0.94,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;25*30",
+       "precio_cny": 0.47,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;20*28",
+       "precio_cny": 0.4,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;30*40",
+       "precio_cny": 0.66,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;20*28",
+       "precio_cny": 0.4,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;16*35",
+       "precio_cny": 0.38,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色;25*30",
+       "precio_cny": 0.47,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;60*75",
+       "precio_cny": 1.79,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;16*20",
+       "precio_cny": 0.3,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;30*40",
+       "precio_cny": 0.66,
+       "peso_kg": 0.21,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.21,
+     "vendidos": 3482652,
+     "recompra": 53,
+     "proveedor": "温州文蔚里工艺品有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1045422414775",
+     "titulo": "现货大牌logo束口布袋包包鞋子防尘布袋棉布绸布帆布麻棉抽绳布袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN014Aj69N1ssX1xxkf27_!!2220898585822-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg",
+     "parecido": 0.943,
+     "precio_cny": 8,
+     "precio_max_cny": 12,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "50*50;LP",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;迪",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50*50;圣罗",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "35*35;L√",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;罗一味",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;BV",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "35*35;巴黎",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;古",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;小香",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;扣",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50*50;可乐一",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50*50;粉底",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50*50;啪嗒",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "35*35;小香",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;可乐一",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;巴黎",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "35*35;罗一味",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50*50;迪",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "35*35;人头",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50*50;古",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "35*35;滑轮",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50*50;扣",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50*50;滑轮",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50*50;人头",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;爱玛",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;托里",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50*50;BV",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "35*35;BV",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "35*35;miu",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;LP",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;哥呀",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;噻霖",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "35*35;圣罗",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "35*35;扣",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "35*35;古",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;粉底",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "45*45;miu",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "35*35;八宝力",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50*50;L√",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "50*50;巴黎",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 1920,
+     "recompra": 62,
+     "proveedor": "广州十九包装制品商行(个人独资)",
+     "antiguedad": 2,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "757463636910",
+     "titulo": "船用折叠船锚快艇冲锋舟固定碳钢铁锚充气钓鱼船硬体船艇配件批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01yb8kMJ2LiZ9syqa17_!!2206748369726-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg",
+     "parecido": 0.906,
+     "precio_cny": 15,
+     "precio_max_cny": 59,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 15
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1.5KG喷红塑+20米锚绳（赠送浮球扎带）",
+       "precio_cny": 45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5KG+20米锚绳（赠送浮球扎带）",
+       "precio_cny": 48,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "0.7KG+20米锚绳（赠送浮球扎带）",
+       "precio_cny": 21,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "0.22KG铝制蓝色+5米锚绳",
+       "precio_cny": 50,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5KG+20米锚绳（赠送浮球扎带）",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号船锚收纳袋",
+       "precio_cny": 15,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5KG喷红塑+20米锚绳（赠送浮球扎带）",
+       "precio_cny": 55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "3.2KG+20米锚绳（赠送浮球扎带）",
+       "precio_cny": 59,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 15,
+     "vendidos": 9932,
+     "recompra": 51,
+     "proveedor": "台州市宾士域游艇有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "851184020254",
+     "titulo": "现货420D防水户外背包抽绳足球包拉绳包袋鞋袋篮球袋束口牛津定制",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Uu7nZO1wTZn3caVsx_!!2217541156309-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg",
+     "parecido": 0.88,
+     "precio_cny": 1.29,
+     "precio_max_cny": 2.49,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.29
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "210D黑色耳朵款 / 34*42厘米小号",
+       "precio_cny": 1.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D黑色三角皮款 / 34*42厘米小号",
+       "precio_cny": 2.09,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D白色三角皮款 / 40*48大号（可装篮球）",
+       "precio_cny": 2.49,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D黑色三角皮款 / 40*48大号（可装篮球）",
+       "precio_cny": 1.89,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D白色耳朵款 / 34*42厘米小号",
+       "precio_cny": 2.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D黑色耳朵款 / 34*42厘米小号",
+       "precio_cny": 1.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D白色耳朵款 / 40*48大号（可装篮球）",
+       "precio_cny": 1.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D白色三角皮款 / 34*42厘米小号",
+       "precio_cny": 1.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D黑色三角皮款 / 40*48大号（可装篮球）",
+       "precio_cny": 2.49,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D白色三角皮款 / 40*48大号（可装篮球）",
+       "precio_cny": 1.89,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D黑色耳朵款 / 40*48大号（可装篮球）",
+       "precio_cny": 1.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D黑色三角皮款 / 34*42厘米小号",
+       "precio_cny": 1.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D白色三角皮款 / 34*42厘米小号",
+       "precio_cny": 2.09,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D白色耳朵款 / 34*42厘米小号",
+       "precio_cny": 1.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D黑色耳朵款 / 40*48大号（可装篮球）",
+       "precio_cny": 2.39,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D白色耳朵款 / 40*48大号（可装篮球）",
+       "precio_cny": 1.99,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.035,
+     "vendidos": 55341,
+     "recompra": 56,
+     "proveedor": "龙港市茂麟制袋厂(个体工商户)",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "773617494088",
+     "titulo": "无纺布束口袋定制包包鞋袋子玩具收口防尘收纳袋现货印logo抽绳袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01vibPhS1KnJQ3wJNjd_!!2217533561208-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg",
+     "parecido": 1.295,
+     "precio_cny": 0.31,
+     "precio_max_cny": 1.81,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.31
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色;40*50cm",
+       "precio_cny": 0.95,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;50*65cm",
+       "precio_cny": 1.43,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色;16*130cm",
+       "precio_cny": 0.78,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;35*45cm",
+       "precio_cny": 0.82,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色;40*50cm",
+       "precio_cny": 0.95,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;16*35cm",
+       "precio_cny": 0.39,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;45*55cm",
+       "precio_cny": 1.18,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色;50*65cm",
+       "precio_cny": 1.43,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;25*36cm",
+       "precio_cny": 0.52,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;25*30cm",
+       "precio_cny": 0.48,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色;25*30cm",
+       "precio_cny": 0.48,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;16*20cm",
+       "precio_cny": 0.31,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;50*65cm",
+       "precio_cny": 1.43,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;30*40cm",
+       "precio_cny": 0.67,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;16*35cm",
+       "precio_cny": 0.39,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;30*40cm",
+       "precio_cny": 0.67,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;25*30cm",
+       "precio_cny": 0.48,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色;16*35cm",
+       "precio_cny": 0.39,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;40*50cm",
+       "precio_cny": 0.95,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;40*50cm",
+       "precio_cny": 0.95,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色;35*45cm",
+       "precio_cny": 0.82,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;25*36cm",
+       "precio_cny": 0.52,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;30*40cm",
+       "precio_cny": 0.67,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色;45*55cm",
+       "precio_cny": 1.18,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;16*130cm",
+       "precio_cny": 0.78,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;45*55cm",
+       "precio_cny": 1.18,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;16*35cm",
+       "precio_cny": 0.39,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;16*20cm",
+       "precio_cny": 0.31,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;16*35cm",
+       "precio_cny": 0.39,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;40*50cm",
+       "precio_cny": 0.95,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;25*36cm",
+       "precio_cny": 0.52,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;45*55cm",
+       "precio_cny": 1.18,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;25*30cm",
+       "precio_cny": 0.48,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色;30*40cm",
+       "precio_cny": 0.67,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色;25*30cm",
+       "precio_cny": 0.48,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;20*28cm",
+       "precio_cny": 0.41,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;35*45cm",
+       "precio_cny": 0.82,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色;30*40cm",
+       "precio_cny": 0.67,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色;16*20cm",
+       "precio_cny": 0.31,
+       "peso_kg": 48,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色;25*36cm",
+       "precio_cny": 0.52,
+       "peso_kg": 48,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 48,
+     "vendidos": 18780701,
+     "recompra": 61,
+     "proveedor": "温州优蔚贸易有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1046984594454",
+     "titulo": "充电宝收纳袋绒布保护套耳机数据线防尘束口袋迷你数码手机袋便携",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ysKfIE21q5Sa3JnV4_!!2207923347035-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg",
+     "parecido": 0.986,
+     "precio_cny": 0.46,
+     "precio_max_cny": 0.48,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.48
+      },
+      {
+       "desde": 2000,
+       "precio_cny": 0.46
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "绒布保护袋【颜色随机】 / 18*9cm",
+       "precio_cny": 0.48,
+       "peso_kg": 0.009,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.009,
+     "vendidos": 1175,
+     "recompra": 52,
+     "proveedor": "义乌市高鸿塑料制品有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "776658517127",
+     "titulo": "抽绳首饰珠宝礼品绒布束口袋批发文玩饰品包装小布袋子",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN019G9Edz1rqPLzVUE2c_!!2216949165682-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg",
+     "parecido": 0.816,
+     "precio_cny": 6,
+     "precio_max_cny": 12,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "G家白色-35*35cm",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "普拉家35*35cm",
+       "precio_cny": 7.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "巴宝家-35*35cm",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色无LOGO绸缎-35*35cm",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "DR-35*35cm",
+       "precio_cny": 7.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "超大号爱马家-50*46cm",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FD家-35*35cm",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "超大号G家老虎-50*46cm",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "超大号驴家—50*46cm",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "超大号普拉家-50*46cm",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "驴折叠翻盖中号-39*26*20cm",
+       "precio_cny": 8.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FD家-50*46cm",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "驴家-35*35cm",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "爱马家-35*35cm",
+       "precio_cny": 7.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "超大号DR家-50*46cm",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "赛Li-35*35cm",
+       "precio_cny": 7.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "超大号小香家-50*46cm",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "圣罗家-35*35cm",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "驴折叠翻盖大号-56*38*30cm",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "G家老虎-35*35cm",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "巴黎家双拉-35*35cm",
+       "precio_cny": 7.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小香黑-35*35cm",
+       "precio_cny": 7.6,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 6738,
+     "recompra": 63,
+     "proveedor": "广州锐诩包装商行(个人独资)",
+     "antiguedad": 4,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1054505941242",
+     "titulo": "现货420D牛津布束口袋户外背包抽绳足球拉绳包袋鞋袋篮球袋束口",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01iGFGrm1wTZvPVka1Y_!!2217541156309-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_613928-MLA119995997253_102026-F.jpg",
+     "parecido": 0.914,
+     "precio_cny": 1.29,
+     "precio_max_cny": 2.39,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.29
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "420D白色耳朵款 / 小号34*42厘米收纳袋",
+       "precio_cny": 1.89,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D黑色耳朵款 / 小号34*42厘米收纳袋",
+       "precio_cny": 1.29,
+       "peso_kg": 0.033,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D黑色三角皮款 / 大号40*48厘米篮球袋",
+       "precio_cny": 2.39,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D黑色耳朵款 / 大号40*48厘米篮球袋",
+       "precio_cny": 1.69,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D白色三角皮款 / 小号34*42厘米收纳袋",
+       "precio_cny": 1.29,
+       "peso_kg": 0.033,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D黑色三角皮款 / 小号34*42厘米收纳袋",
+       "precio_cny": 1.29,
+       "peso_kg": 0.033,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D白色三角皮款 / 大号40*48厘米篮球袋",
+       "precio_cny": 1.79,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D白色耳朵款 / 小号34*42厘米收纳袋",
+       "precio_cny": 1.29,
+       "peso_kg": 0.033,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D白色三角皮款 / 小号34*42厘米收纳袋",
+       "precio_cny": 1.99,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D黑色三角皮款 / 大号40*48厘米篮球袋",
+       "precio_cny": 1.89,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D白色三角皮款 / 大号40*48厘米篮球袋",
+       "precio_cny": 2.39,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D黑色三角皮款 / 小号34*42厘米收纳袋",
+       "precio_cny": 1.99,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D黑色耳朵款 / 小号34*42厘米收纳袋",
+       "precio_cny": 1.89,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "210D白色耳朵款 / 大号40*48厘米篮球袋",
+       "precio_cny": 1.69,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D黑色耳朵款 / 大号40*48厘米篮球袋",
+       "precio_cny": 2.29,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "420D白色耳朵款 / 大号40*48厘米篮球袋",
+       "precio_cny": 2.29,
+       "peso_kg": 0.06,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.06,
+     "vendidos": 13313,
+     "recompra": 56,
+     "proveedor": "龙港市茂麟制袋厂(个体工商户)",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "810896356013",
+     "titulo": "专业级弹力带阻力带力量训练塑型可调男士练肩膀健身弹力带拉力绳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01EQNK0h2GyzE1xByMt_!!2211905159085-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+     "parecido": 0.728,
+     "precio_cny": 1.55,
+     "precio_max_cny": 20,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.55
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "中国红-（39kg/85磅）大众女士选择",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "梦幻橙-（39kg/85磅）大众女士选择",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（9kg/20磅）儿童款颜色随机",
+       "precio_cny": 1.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "坚毅黑-（45kg/115磅）大众男士选择",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红-（29kg/65磅）适用女生/学生",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "坚毅黑-（72kg/160磅）适合专业运动员",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖水蓝-（55kg/130磅）适用力度偏大者",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖水蓝-（39kg/85磅）大众女士选择",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖水蓝-（29kg/65磅）适用女生/学生",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "梦幻橙-（29kg/65磅）适用女生/学生",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "梦幻橙-（16kg/35磅）适用青少年",
+       "precio_cny": 4.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "坚毅黑-（55kg/130磅）适用力度偏大者",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红-（45kg/115磅）大众男士选择",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "坚毅黑-（29kg/65磅）适用女生/学生",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "坚毅黑-（39kg/85磅）大众女士选择",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖水蓝-（72kg/160磅）适合专业运动员",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖水蓝-（16kg/35磅）适用青少年",
+       "precio_cny": 4.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "梦幻橙-（72kg/160磅）适合专业运动员",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "坚毅黑-（16kg/35磅）适用青少年",
+       "precio_cny": 4.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红-（55kg/130磅）适用力度偏大者",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖水蓝-（45kg/115磅）大众男士选择",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "梦幻橙-（45kg/115磅）大众男士选择",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红-（16kg/35磅）适用青少年",
+       "precio_cny": 4.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "梦幻橙-（55kg/130磅）适用力度偏大者",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "中国红-（72kg/160磅）适合专业运动员",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": null,
+     "vendidos": 6692,
+     "recompra": 54,
+     "proveedor": "义乌市艾蒂体育用品有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "639674117864",
+     "titulo": "2080阻力带弹力圈宽皮筋圈深蹲瑜伽带厚圈拉力圈负重阻力带抗阻",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01jcZBjx1glrPNHNDmA_!!2207817934183-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+     "parecido": 0.844,
+     "precio_cny": 1.2,
+     "precio_max_cny": 15.6,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "2080*4.5*21MM【65磅黑色】1条装",
+       "precio_cny": 3.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【门扣套餐】黑色70磅（适合体重120斤左右）",
+       "precio_cny": 4.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【门扣套餐】红色30磅（适合体重90-110斤左右）",
+       "precio_cny": 3.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*6.4MM【15磅黄色】1条装",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【门扣套餐】蓝色170磅（适合体重180斤以上）",
+       "precio_cny": 12.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "门扣一对",
+       "precio_cny": 2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【门扣套餐】绿色120磅（适合体重150-180斤）",
+       "precio_cny": 8.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*44MM【125磅绿色】1条装",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*32MM【85磅紫色】1条装",
+       "precio_cny": 5.32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*83MM橙色【230磅橙色】1条装",
+       "precio_cny": 15.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*13MM【35磅红色】1条装",
+       "precio_cny": 2.28,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*64MM【175磅蓝色】1条装",
+       "precio_cny": 11.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【门扣套餐】紫色90磅（适合体重120-150斤）",
+       "precio_cny": 6.4,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 17637,
+     "recompra": 51,
+     "proveedor": "金华市岑越体育用品有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1053796682458",
+     "titulo": "健身弹力带引体向上阻力带力量训练弹力绳男女瑜伽伸展辅助拉力带",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01DBCeql26VXmNeXNvy_!!2219471747667-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+     "parecido": 0.723,
+     "precio_cny": 1.3,
+     "precio_max_cny": 26.12,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "WH2080樱桃红(13-35LB)",
+       "precio_cny": 2.34,
+       "peso_kg": 0.121,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080沁心绿(55-125LB)",
+       "precio_cny": 7.9,
+       "peso_kg": 0.421,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080黄+红+黑+紫",
+       "precio_cny": 14.35,
+       "peso_kg": 0.52,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080黄+红+黑+收纳袋",
+       "precio_cny": 9.87,
+       "peso_kg": 0.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080黄+红+黑+紫+绿+黑色收纳袋+门扣把手套装+OPP袋子",
+       "precio_cny": 26.12,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080典雅黑(25-65LB)",
+       "precio_cny": 3.8,
+       "peso_kg": 0.196,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080黄+红+黑+紫+绿",
+       "precio_cny": 22.52,
+       "peso_kg": 0.813,
+       "vendidos": null
+      },
+      {
+       "nombre": "经济配件（不含拉力带）",
+       "precio_cny": 4.1,
+       "peso_kg": 0.012,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080黄+红+黑+黑色收纳袋+门扣",
+       "precio_cny": 10.75,
+       "peso_kg": 0.485,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080丁香紫(35-85LB)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.299,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080湖水蓝（65-175LB）",
+       "precio_cny": 11.5,
+       "peso_kg": 0.599,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080柠檬黄（2-15LB）",
+       "precio_cny": 1.5,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独门扣",
+       "precio_cny": 1.3,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080红+黑+紫+绿",
+       "precio_cny": 21,
+       "peso_kg": 0.52,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080黄+红+黑+紫+黑色收纳袋",
+       "precio_cny": 16.2,
+       "peso_kg": 0.52,
+       "vendidos": null
+      },
+      {
+       "nombre": "WH2080黄+红+黑+紫+绿+黑色收纳袋",
+       "precio_cny": 23.45,
+       "peso_kg": 0.823,
+       "vendidos": null
+      },
+      {
+       "nombre": "牛津布束口袋",
+       "precio_cny": 1.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.95,
+     "vendidos": 2859,
+     "recompra": 48,
+     "proveedor": "义乌市小圈体育用品商行",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "651798850638",
+     "titulo": "多功能瑜伽阻力带健身弹力带引体向上辅助带田径拉力带乳胶弹力圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01UKlrmjXbchL1CWSp_!!2206544534928-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+     "parecido": 0.848,
+     "precio_cny": 0.8,
+     "precio_max_cny": 13.2,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "布袋",
+       "precio_cny": 2.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "手柄+登山扣+门扣",
+       "precio_cny": 3.2,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*13红色",
+       "precio_cny": 2.24,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*64蓝色",
+       "precio_cny": 10,
+       "peso_kg": 0.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "手柄",
+       "precio_cny": 2,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*6.4黄色",
+       "precio_cny": 1.17,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*45绿色",
+       "precio_cny": 7.1,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*21黑色",
+       "precio_cny": 3.48,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*83橙色",
+       "precio_cny": 13.2,
+       "peso_kg": 0.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*32紫色",
+       "precio_cny": 5.1,
+       "peso_kg": 0.24,
+       "vendidos": null
+      },
+      {
+       "nombre": "门口",
+       "precio_cny": 0.8,
+       "peso_kg": 0.04,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.7,
+     "vendidos": 17552,
+     "recompra": 50,
+     "proveedor": "金华市恒健体育用品有限公司",
+     "antiguedad": 8,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "984285293756",
+     "titulo": "健身弹力带2080组合阻力带负重拉力带引体向上弹力带力量拉力带",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Z5WWqo1Iex51j96Yi_!!2218021840919-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+     "parecido": 0.94,
+     "precio_cny": 1.08,
+     "precio_max_cny": 19.9,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.08
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "2080*3.5*32mm紫色",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.0*32mm紫色",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*3.5*83mm橙色",
+       "precio_cny": 13.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*3.5*0.64mm黄色",
+       "precio_cny": 1.08,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带五件套（黄+红+黑+紫+绿）",
+       "precio_cny": 19.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "双把手+门扣",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.0*13mm红色",
+       "precio_cny": 2.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*3.5*45mm绿色",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*3.5*64mm蓝色",
+       "precio_cny": 10.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.0*45mm绿色",
+       "precio_cny": 8.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.0*64mm蓝色",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.0*22mm黑色",
+       "precio_cny": 4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "收纳袋20*25",
+       "precio_cny": 2.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*3.5*13mm红色",
+       "precio_cny": 2.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.0*0.64mm黄色",
+       "precio_cny": 1.25,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*3.5*22mm黑色",
+       "precio_cny": 3.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.0*83mm橙色",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.5,
+     "vendidos": 7961,
+     "recompra": 52,
+     "proveedor": "义乌市极悦鸟体育科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "734850080643",
+     "titulo": "健身弹力带引体向上阻力带力量训练弹力绳男女瑜伽伸展辅助拉力带",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01v9C12j1lCCxuv5RIk_!!2213947454782-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+     "parecido": 0.723,
+     "precio_cny": 0.8,
+     "precio_max_cny": 47.2,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黄+红+黑+紫+收纳袋",
+       "precio_cny": 13.2,
+       "peso_kg": 0.52,
+       "vendidos": null
+      },
+      {
+       "nombre": "典雅黑(25-65LB)",
+       "precio_cny": 3.2,
+       "peso_kg": 0.196,
+       "vendidos": null
+      },
+      {
+       "nombre": "【印刷磅数】紫兰（25-65lbs）",
+       "precio_cny": 4.6,
+       "peso_kg": 0.196,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+紫+绿+收纳袋",
+       "precio_cny": 20.6,
+       "peso_kg": 0.823,
+       "vendidos": null
+      },
+      {
+       "nombre": "牛津布束口袋（橙色）",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+紫+绿+OPP袋子",
+       "precio_cny": 20.1,
+       "peso_kg": 0.82,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄红黑紫+收纳袋+门扣把手套装+弹力圈套装+彩盒",
+       "precio_cny": 28.2,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+紫+绿+收纳袋+彩盒",
+       "precio_cny": 22.8,
+       "peso_kg": 0.92,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色（90-280LB）",
+       "precio_cny": 22.5,
+       "peso_kg": 0.954,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙+红+黑+紫",
+       "precio_cny": 12,
+       "peso_kg": 0.52,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄红黑紫+收纳袋+门扣把手套装+弹力圈套装",
+       "precio_cny": 26.1,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "渐变紫色5件套+收纳袋+OPP袋子",
+       "precio_cny": 24.5,
+       "peso_kg": 0.842,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独门扣",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "渐变紫色4件套+收纳袋+OPP袋子",
+       "precio_cny": 16.7,
+       "peso_kg": 0.525,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙+黑+紫+绿",
+       "precio_cny": 18.3,
+       "peso_kg": 0.52,
+       "vendidos": null
+      },
+      {
+       "nombre": "红+黑+紫+绿",
+       "precio_cny": 18.3,
+       "peso_kg": 0.52,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑+紫+绿+蓝+橙",
+       "precio_cny": 47.2,
+       "peso_kg": 1.675,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+紫+绿+收纳袋+OPP袋子",
+       "precio_cny": 20.8,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+紫+绿",
+       "precio_cny": 19.2,
+       "peso_kg": 0.813,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色4件套+门扣+收纳袋",
+       "precio_cny": 15.3,
+       "peso_kg": 0.504,
+       "vendidos": null
+      },
+      {
+       "nombre": "丁香紫(35-85LB)",
+       "precio_cny": 5,
+       "peso_kg": 0.299,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+收纳袋",
+       "precio_cny": 8.5,
+       "peso_kg": 0.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "【印刷磅数】深紫色（50-125bs）",
+       "precio_cny": 9.2,
+       "peso_kg": 0.421,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+紫",
+       "precio_cny": 12,
+       "peso_kg": 0.52,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+紫+OPP袋子",
+       "precio_cny": 12.8,
+       "peso_kg": 0.51,
+       "vendidos": null
+      },
+      {
+       "nombre": "彩色包装袋（需要对应的颜色备注）",
+       "precio_cny": 0.95,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "【印刷磅数】渐变粉（2-15LBS）",
+       "precio_cny": 1.4,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+收纳袋+门扣",
+       "precio_cny": 9.5,
+       "peso_kg": 0.485,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖水蓝（65-175LB）",
+       "precio_cny": 11.5,
+       "peso_kg": 0.599,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+紫+绿+收纳袋+门扣把手套装+彩盒",
+       "precio_cny": 27.9,
+       "peso_kg": 1.169,
+       "vendidos": null
+      },
+      {
+       "nombre": "樱桃红(13-35LB)",
+       "precio_cny": 2.2,
+       "peso_kg": 0.121,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+紫+绿+收纳袋+门扣把手套装+OPP袋子",
+       "precio_cny": 25.8,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "柠檬黄（2-15LB）",
+       "precio_cny": 1,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色5件套",
+       "precio_cny": 19.5,
+       "peso_kg": 0.504,
+       "vendidos": null
+      },
+      {
+       "nombre": "说明书【有英语/西班牙语双语选择】",
+       "precio_cny": 0.8,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "沁心绿(55-125LB)",
+       "precio_cny": 7.5,
+       "peso_kg": 0.421,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+紫+门口+OPP袋子",
+       "precio_cny": 15.4,
+       "peso_kg": 0.535,
+       "vendidos": null
+      },
+      {
+       "nombre": "【印刷磅数】紫色（35-85lbs）",
+       "precio_cny": 6.2,
+       "peso_kg": 0.299,
+       "vendidos": null
+      },
+      {
+       "nombre": "手柄门扣（不含拉力带）",
+       "precio_cny": 5,
+       "peso_kg": 0.012,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+红+黑+紫+绿+收纳袋+门扣+OPP袋子",
+       "precio_cny": 22.5,
+       "peso_kg": 0.91,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.675,
+     "vendidos": 830245,
+     "recompra": 54,
+     "proveedor": "义乌市昪跃体育用品有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1063200600835",
+     "titulo": "弹力带瑜伽拉力带4.0mmTPE阻力带居家引体向上男女健身训练拉力绳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01f6BHIA2JMvKuqjtN9_!!2222669609408-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+     "parecido": 0.759,
+     "precio_cny": 1.29,
+     "precio_max_cny": 68.8,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.29
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "阻力带-乳胶紫色（35-85）",
+       "precio_cny": 18.2,
+       "peso_kg": 0.223,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE四件套+布袋（黄红黑紫）",
+       "precio_cny": 16.99,
+       "peso_kg": 0.58,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带-乳胶红色（15-35）",
+       "precio_cny": 7.6,
+       "peso_kg": 0.079,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE黑色(25-65lb)",
+       "precio_cny": 4.69,
+       "peso_kg": 0.135,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE四件套+OPP（黄红黑紫）",
+       "precio_cny": 15.99,
+       "peso_kg": 0.58,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE绿色(55-125lb)",
+       "precio_cny": 9.48,
+       "peso_kg": 0.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE五件套+配件",
+       "precio_cny": 33.99,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE黄色（5—15lb）",
+       "precio_cny": 1.29,
+       "peso_kg": 0.046,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带-乳胶灰色（230-250）",
+       "precio_cny": 68.8,
+       "peso_kg": 0.735,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带-乳胶黄色（5-15）",
+       "precio_cny": 3.9,
+       "peso_kg": 0.047,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带-乳胶蓝色（65-175）",
+       "precio_cny": 36.3,
+       "peso_kg": 0.431,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE紫色(35-85lb)",
+       "precio_cny": 6.99,
+       "peso_kg": 0.223,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带-乳胶黑色（25-65）",
+       "precio_cny": 12.3,
+       "peso_kg": 0.142,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE五件套+布袋+门扣+手柄+登山钩（黄红黑紫绿）",
+       "precio_cny": 31.99,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带-乳胶绿色（55-125）",
+       "precio_cny": 24.3,
+       "peso_kg": 0.338,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带-乳胶橘色（200-230）",
+       "precio_cny": 51.6,
+       "peso_kg": 0.613,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE红色(15-35lb)",
+       "precio_cny": 2.89,
+       "peso_kg": 0.083,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE蓝色(65-175lb)",
+       "precio_cny": 14.62,
+       "peso_kg": 0.46,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE灰色(230-250lb)",
+       "precio_cny": 22.39,
+       "peso_kg": 0.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE五件套+布袋（黄红黑紫绿）",
+       "precio_cny": 25.99,
+       "peso_kg": 0.88,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE橘色(200-230lb)",
+       "precio_cny": 18.93,
+       "peso_kg": 0.61,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE五件套+OPP（黄红黑紫绿）",
+       "precio_cny": 24.99,
+       "peso_kg": 0.88,
+       "vendidos": null
+      },
+      {
+       "nombre": "阻力带4.0mm-TPE五件套彩盒装",
+       "precio_cny": 26.99,
+       "peso_kg": 1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.1,
+     "vendidos": 68165,
+     "recompra": 56,
+     "proveedor": "金华市坤铭体育用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "935101167009",
+     "titulo": "TPE健身阻力带弹力带练胸引体向上拉力器瑜伽力量辅助深蹲运动带",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01cbwe2f2GVfyKmuvIp_!!2219900279021-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+     "parecido": 0.723,
+     "precio_cny": 1.2,
+     "precio_max_cny": 16.5,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 1.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "牛津布袋套装（跨境贴标）",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*102灰色",
+       "precio_cny": 16.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*13红色",
+       "precio_cny": 2.4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*64蓝色",
+       "precio_cny": 10.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*6.4黄色",
+       "precio_cny": 1.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*45绿色",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*21黑色",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*83橙色",
+       "precio_cny": 13.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2个手柄+门扣",
+       "precio_cny": 3.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*32紫色",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 56113,
+     "recompra": 48,
+     "proveedor": "江西佑伽运动用品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "643809711953",
+     "titulo": "多功能弹力带瑜伽健身引体向上专用加厚弹力带乳胶拉力抗阻带",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01AbuhUc1Mxxkzfc8zS_!!945031502-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+     "parecido": 0.755,
+     "precio_cny": 5.5,
+     "precio_max_cny": 42.9,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "2080*4.5*22mm墨绿",
+       "precio_cny": 13.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*13mm蓝色",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*32mm咖啡",
+       "precio_cny": 18.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*22mm经典黑",
+       "precio_cny": 13.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*83mm深蓝色",
+       "precio_cny": 42.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*32mm大红色",
+       "precio_cny": 18.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*29mm灰色",
+       "precio_cny": 17.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*22mm天蓝",
+       "precio_cny": 13.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*45mm深蓝色",
+       "precio_cny": 27.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*64mm黑色",
+       "precio_cny": 35.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*6.4mm娇粉",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*45mm深灰",
+       "precio_cny": 27.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2080*4.5*13mm黑色",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.5,
+     "vendidos": 75617,
+     "recompra": 50,
+     "proveedor": "常州市阳源缓冲材料有限公司",
+     "antiguedad": 16,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1046246615168",
+     "titulo": "弹力带健身男阻力带力量训练拉力带练胸肌引体向上助力带弹力绳m3",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01zUOsdT1azFlEXj0Dr_!!2220255563400-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+     "parecido": 0.858,
+     "precio_cny": 1.8,
+     "precio_max_cny": 11,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "45KG/115磅/梦幻橙【防断加厚加宽】",
+       "precio_cny": 8.4,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "16KG/35磅/晴空蓝【防断加厚加宽】",
+       "precio_cny": 3.9,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "16KG/35磅/热血红【防断加厚加宽】",
+       "precio_cny": 3.9,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "55KG/130磅/豆青色【防断加厚加宽】",
+       "precio_cny": 11,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "9KG/20磅/菊黄/青少年款（不带卡纸）",
+       "precio_cny": 1.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "39KG/85磅/米洛黄【防断加厚加宽】",
+       "precio_cny": 6.4,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "39KG/85磅/神秘黑【防断加厚加宽】",
+       "precio_cny": 6.4,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "45KG/115磅/黛紫色【防断加厚加宽】",
+       "precio_cny": 8.4,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "55KG/130磅/热血红【防断加厚加宽】",
+       "precio_cny": 11,
+       "peso_kg": 0.5,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.5,
+     "vendidos": 4843,
+     "recompra": 44,
+     "proveedor": "宁波逆光白电子商务有限公司",
+     "antiguedad": 2,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}

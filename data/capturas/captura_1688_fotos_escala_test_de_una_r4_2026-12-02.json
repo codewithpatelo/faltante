@@ -1,0 +1,5383 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "costo_usd": 0,
+ "pedidos": 2,
+ "errores": [],
+ "busquedas": {
+  "pintorcito impermeable manga larga": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_718567-MLA91344365296_092025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "569685523999",
+     "titulo": "雪欧妮宝宝罩衣儿童防水吃饭衣婴幼儿卡通反穿衣韩风倒褂免洗围兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01y7FB1p1JkH1RRBFy6_!!3586281066-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+     "parecido": 0.061,
+     "precio_cny": 5.2,
+     "precio_max_cny": 6.2,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小恐龙 / 100码（适合2岁左右的宝宝）",
+       "precio_cny": 6.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "火烈鸟 / 90码（适合1岁左右的宝宝）",
+       "precio_cny": 5.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小恐龙 / 90码（适合1岁左右的宝宝）",
+       "precio_cny": 5.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "仙人球 / 100码（适合2岁左右的宝宝）",
+       "precio_cny": 6.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小麋鹿 / 90码（适合1岁左右的宝宝）",
+       "precio_cny": 5.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小麋鹿 / 100码（适合2岁左右的宝宝）",
+       "precio_cny": 6.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "火烈鸟 / 100码（适合2岁左右的宝宝）",
+       "precio_cny": 6.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊头 / 90码（适合1岁左右的宝宝）",
+       "precio_cny": 5.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊头 / 100码（适合2岁左右的宝宝）",
+       "precio_cny": 6.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "仙人球 / 90码（适合1岁左右的宝宝）",
+       "precio_cny": 5.2,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.03,
+     "vendidos": 10714,
+     "recompra": 78,
+     "proveedor": "益阳市俏恬恬服饰有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "845768815960",
+     "titulo": "秋冬宝宝一体K饭衣儿童反穿衣带兜罩衣清新满印吃饭反穿衣画画衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01JhY37u1WgEienGvI4_!!2218648212817-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+     "parecido": 0.061,
+     "precio_cny": 5,
+     "precio_max_cny": 6,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "麋鹿 / 90",
+       "precio_cny": 5,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "麋鹿 / 100",
+       "precio_cny": 6,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "仙人掌 / 90",
+       "precio_cny": 5,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙 / 90",
+       "precio_cny": 5,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊 / 90",
+       "precio_cny": 5,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊 / 100",
+       "precio_cny": 6,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "仙人掌 / 100",
+       "precio_cny": 6,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "火烈鸟 / 90",
+       "precio_cny": 5,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "火烈鸟 / 100",
+       "precio_cny": 6,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙 / 100",
+       "precio_cny": 6,
+       "peso_kg": 0.036,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.036,
+     "vendidos": 40360,
+     "recompra": 76,
+     "proveedor": "曹县安蔡楼镇贝依母婴用品厂(个体工商户)",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "961078075853",
+     "titulo": "新品婴儿反穿衣宝宝饭衣新生儿防水罩衣男女童卡通吃饭衣围嘴围兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01xePDZ11ViEueR6hDd_!!2220345892686-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+     "parecido": 0.524,
+     "precio_cny": 5.39,
+     "precio_max_cny": 6.9,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.39
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "卡其龙 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其龙 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "企鹅 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "鳄鱼 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "企鹅 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "鳄鱼 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "怪兽 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "怪兽 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "长颈鹿 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "长颈鹿 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝恐龙 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝴蝶熊 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝恐龙 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝴蝶熊 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "奶白龙 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "奶白龙 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "蛋糕 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "蛋糕 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "太阳 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "彩虹 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "彩虹 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "太阳 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕熊 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆点 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "樱桃兔 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕熊 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "樱桃兔 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆点 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "小兔 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "西瓜 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "西瓜 / L",
+       "precio_cny": 6.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "小兔 / M",
+       "precio_cny": 5.39,
+       "peso_kg": 0.036,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.036,
+     "vendidos": 182353,
+     "recompra": 69,
+     "proveedor": "曹县贝多服饰店（个体工商户）",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "868104146718",
+     "titulo": "外贸工厂加工反穿衣防水宝宝罩衣婴儿童免洗吃饭衣围兜围嘴画画衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01VNnlsl2MpixvSHcN1_!!2219104719877-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+     "parecido": 0.061,
+     "precio_cny": 4.7,
+     "precio_max_cny": 5.7,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.7
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小熊 / 90（0-2岁）",
+       "precio_cny": 4.7,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鹿 / 90（0-2岁）",
+       "precio_cny": 4.7,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙 / 100（2-4岁）",
+       "precio_cny": 5.7,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "火烈鸟 / 100（2-4岁）",
+       "precio_cny": 5.7,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙 / 90（0-2岁）",
+       "precio_cny": 4.7,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "仙人掌 / 90（0-2岁）",
+       "precio_cny": 4.7,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "火烈鸟 / 90（0-2岁）",
+       "precio_cny": 4.7,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊 / 100（2-4岁）",
+       "precio_cny": 5.7,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鹿 / 100（2-4岁）",
+       "precio_cny": 5.7,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "仙人掌 / 100（2-4岁）",
+       "precio_cny": 5.7,
+       "peso_kg": 0.036,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.036,
+     "vendidos": 148917,
+     "recompra": 84,
+     "proveedor": "曹县多罗服饰店(个体工商户)",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "961075583751",
+     "titulo": "新生儿反穿衣婴儿印花罩衣男女童吃饭衣倒挂宝宝免洗罩衣围兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01EmHyCT1ViEueKDW4B_!!2220345892686-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+     "parecido": 0.061,
+     "precio_cny": 4.9,
+     "precio_max_cny": 5.9,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "仙人掌 / M",
+       "precio_cny": 4.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "火烈鸟 / L",
+       "precio_cny": 5.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "火烈鸟 / M",
+       "precio_cny": 4.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "仙人掌 / L",
+       "precio_cny": 5.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鹿 / M",
+       "precio_cny": 4.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鹿 / L",
+       "precio_cny": 5.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙 / M",
+       "precio_cny": 4.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙 / L",
+       "precio_cny": 5.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊 / M",
+       "precio_cny": 4.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊 / L",
+       "precio_cny": 5.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.032,
+     "vendidos": 138091,
+     "recompra": 69,
+     "proveedor": "曹县贝多服饰店（个体工商户）",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1070561634339",
+     "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01DTE0aU2JuoeSBIWGr_!!2207851339482-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+     "parecido": 0.723,
+     "precio_cny": 8,
+     "precio_max_cny": 8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "长袖彩虹熊猫 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖棒棒糖 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫吃竹 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖汽车派对 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖海洋乐园 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫吃竹 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖樱桃狮子 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖樱桃狮子 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖海洋乐园 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖海洋乐园 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖樱桃狮子 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖luck草莓 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖兔揽草莓 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖汽车派对 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖luck草莓 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖luck草莓 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖棒棒糖 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖云朵太阳 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖汽车派对 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖云朵太阳 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖彩虹熊猫 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖彩虹熊猫 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫竹林 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖兔揽草莓 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫竹林 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖兔揽草莓 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖恐龙乐园 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖云朵太阳 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖棒棒糖 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫吃竹 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫竹林 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖恐龙乐园 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖恐龙乐园 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖苹安纳福 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖苹安纳福 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖苹安纳福 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.06,
+     "vendidos": 4910,
+     "recompra": 65,
+     "proveedor": "晋州市伊莎服饰有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "868893326683",
+     "titulo": "婴儿罩衣儿童防水吃饭衣宝宝卡通反穿衣INS风倒挂男女童免洗围兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01RBJTWQ1n500VOx45i_!!2219107825037-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+     "parecido": 0.061,
+     "precio_cny": 4.9,
+     "precio_max_cny": 5.9,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小熊 / 90码",
+       "precio_cny": 4.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "仙人掌 / 90码",
+       "precio_cny": 4.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鹿 / 90码",
+       "precio_cny": 4.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙 / 90码",
+       "precio_cny": 4.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊 / 100码",
+       "precio_cny": 5.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "火烈鸟 / 90码",
+       "precio_cny": 4.9,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙 / 100码",
+       "precio_cny": 5.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鹿 / 100码",
+       "precio_cny": 5.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "火烈鸟 / 100码",
+       "precio_cny": 5.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "仙人掌 / 100码",
+       "precio_cny": 5.9,
+       "peso_kg": 0.036,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.036,
+     "vendidos": 65467,
+     "recompra": 75,
+     "proveedor": "曹县阿妮娅服装工作室",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "969933513496",
+     "titulo": "丹麦婴儿围兜宝宝吃饭罩衣儿童四季防水饭兜防油围嘴长袖反穿衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01nwhFTD1yoJ1OtS2AJ_!!2928606625-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+     "parecido": 0.694,
+     "precio_cny": 7,
+     "precio_max_cny": 7,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 7
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "迷茫兔兔-长袖 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小兔小公主-长袖 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小精灵们-长袖 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖黑边-果赖熊猫 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖蓝边-鲲鹏祥云 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖绿边-迷茫兔兔 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖绿边-魔法小兔 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "魔法小兔-长袖 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "鲸鱼迁徙-长袖 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小精灵们-长袖 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "果赖熊猫-长袖 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖粉边-小精灵们 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "鲲鹏祥云-长袖 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖蓝边-鲸鱼迁徙 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小飞象-长袖 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "鲸鱼迁徙-长袖 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖蓝边-鲸鱼迁徙 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖绿边-迷茫兔兔 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖蓝边-鲲鹏祥云 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小兔小公主-长袖 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小兔小公主-长袖 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖黑边-果赖熊猫 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖绿边-魔法小兔 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖蓝边-鲲鹏祥云 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小羊羊-长袖 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小飞象-长袖 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖黑边-果赖熊猫 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷茫兔兔-长袖 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小羊羊-长袖 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "鲸鱼迁徙-长袖 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖绿边-迷茫兔兔 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小羊羊-长袖 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖粉边-小精灵们 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小飞象-长袖 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "果赖熊猫-长袖 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "鲲鹏祥云-长袖 / 90【建议身高80-90cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "魔法小兔-长袖 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无袖绿边-魔法小兔 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "果赖熊猫-长袖 / 110【建议身高100-110cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "魔法小兔-长袖 / 100【建议身高90-100cm】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.06,
+     "vendidos": 24612,
+     "recompra": 70,
+     "proveedor": "台州市禾时利服饰有限公司",
+     "antiguedad": 11,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "969982520623",
+     "titulo": "新款宝宝防水罩衣幼儿园吃饭长袖护衣儿童薄款防污反穿衣婴儿饭兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN015eYL3p21JZHtYkzhl_!!3369346964-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+     "parecido": 0.798,
+     "precio_cny": 6.5,
+     "precio_max_cny": 6.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小橙子【长袖】B-2 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小萌狗【长袖】B-2 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小火箭【长袖】B-2 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小苹果【长袖】B-2 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小萌熊【长袖】B-2 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小旺旺【长袖】B-2 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小橙子【长袖】B-2 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小萌狗【长袖】B-2 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小星星【长袖】B-2 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小旺旺【长袖】B-2 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小萌狗【长袖】B-2 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小橙子【长袖】B-2 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小萌熊【长袖】B-2 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小星星【长袖】B-2 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小苹果【长袖】B-2 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小苹果【长袖】B-2 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小火箭【长袖】B-2 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小旺旺【长袖】B-2 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小萌熊【长袖】B-2 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小星星【长袖】B-2 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "小火箭【长袖】B-2 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 8922,
+     "recompra": 72,
+     "proveedor": "晋州市晴文商贸有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "584337796321",
+     "titulo": "外贸工厂加工罩衣反穿衣防水宝宝婴儿童免洗吃饭衣围兜围嘴画画衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01xqfiyk2IpU9S6oSIP_!!1963119335-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+     "parecido": 0.139,
+     "precio_cny": 4.5,
+     "precio_max_cny": 4.9,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.9
+      },
+      {
+       "desde": 60,
+       "precio_cny": 4.7
+      },
+      {
+       "desde": 120,
+       "precio_cny": 4.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "美式涤纶印花罩衣黑黄色字母 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣灰色波浪纹 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣圣诞树 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣黄边树叶小鹿 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣黄色小狗 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣蓝边恐龙 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣圣诞树 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣黄边树叶小鹿 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣绿边仙人掌 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣绿边仙人掌 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣黄色小狗 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣黑黄色字母 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣蓝边恐龙 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵袖子罩衣小鸟 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣棕边小猪 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣灰色波浪纹 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵袖子罩衣小鸟 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣浅灰小猪 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣棕边小猪 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵袖子罩衣小鹿 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣浅灰小猪 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣河马大象 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣黄色气球 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣黄色气球 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵袖子罩衣小鹿 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵袖子罩衣狐狸 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣粉底白天鹅 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣浅蓝圆圈企鹅 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣粉底白天鹅 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣河马大象 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵袖子罩衣狐狸 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣多彩熊头 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣浅蓝圆圈企鹅 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣多彩熊头 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣粉边火烈鸟 / M码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "美式涤纶印花罩衣粉边火烈鸟 / S码",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.06,
+     "vendidos": 34308,
+     "recompra": 70,
+     "proveedor": "苍南青城服饰有限公司",
+     "antiguedad": 13,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1052905873295",
+     "titulo": "宝宝纯棉罩衣儿童夏季薄款口水巾1-3岁a类婴儿短袖吃饭围兜长袖款",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01TdbRcO2FWlNGMZbe7_!!2222449428888-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_718567-MLA91344365296_092025-F.jpg",
+     "parecido": 0.112,
+     "precio_cny": 5.22,
+     "precio_max_cny": 8.8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.22
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "长袖小云朵 / 15码（建议2-3岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小恐龙 / 18码（建议5-6岁）",
+       "precio_cny": 7.92,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小云朵 / 14码（建议0-2岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小黄兔 / 17码（建议4-5岁）",
+       "precio_cny": 7.92,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小云朵 / 16码（建议3-4岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖小鳄鱼 / 15码（建议2-3岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小云朵 / 17码（建议4-5岁）",
+       "precio_cny": 7.92,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小黄兔 / 18码（建议5-6岁）",
+       "precio_cny": 7.92,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖小天鹅 / 15码（建议2-3岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖调皮熊 / 14码（建议0-2岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小恐龙 / 14码（建议0-2岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖食草龙 / 16码（建议3-4岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖小黄兔 / 14码（建议0-2岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖小黄兔 / 16码（建议3-4岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖水果熊 / 14码（建议0-2岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖水果熊 / 16码（建议3-4岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖调皮熊 / 16码（建议3-4岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖蓝星球 / 14码（建议0-2岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小恐龙 / 16码（建议3-4岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小黄兔 / 15码（建议2-3岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小天鹅 / 18码（建议5-6岁）",
+       "precio_cny": 7.92,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖小狮子 / 15码（建议2-3岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小天鹅 / 14码（建议0-2岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖蓝动物 / 14码（建议0-2岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖食草龙 / 16码（建议3-4岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖粉桃桃 / 15码（建议2-3岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖蓝星球 / 16码（建议3-4岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖蓝动物 / 15码（建议2-3岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小鳄鱼 / 16码（建议3-4岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小天鹅 / 16码（建议3-4岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖食草龙 / 14码（建议0-2岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖水果熊 / 15码（建议2-3岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖小恐龙 / 15码（建议2-3岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小天鹅 / 15码（建议2-3岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖蓝星球 / 15码（建议2-3岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖食草龙 / 15码（建议2-3岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖小彩虹 / 16码（建议3-4岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖小彩虹 / 14码（建议0-2岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "短袖蓝星球 / 15码（建议2-3岁）",
+       "precio_cny": 5.22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖小鳄鱼 / 15码（建议2-3岁）",
+       "precio_cny": 7.2,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 14254,
+     "recompra": 74,
+     "proveedor": "晋州市悦诺服饰店(个体工商户)",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "640857444146",
+     "titulo": "春秋薄款卡通棉布儿童罩衣防水内衬男女孩宝宝防脏长袖反穿衣批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN013KcILJ1wOXLa43sed_!!2206399286298-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_718567-MLA91344365296_092025-F.jpg",
+     "parecido": 0.112,
+     "precio_cny": 6.8,
+     "precio_max_cny": 9.8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "白底红萝卜 / 140/20码适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色云朵 / 120/18码 适合4-5岁",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大恐龙三色 / 130/19码适合5-7岁",
+       "precio_cny": 9.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底七彩虹 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底小动物 / 130/19码适合5-7岁",
+       "precio_cny": 9.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大恐龙三色 / 140/20码适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底小动物 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊斜纹棉 / 100/16码 适合2-3岁",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊斜纹棉 / 90/15码 适合1-2岁",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底红萝卜 / 130/19码适合5-7岁",
+       "precio_cny": 9.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底红萝卜 / 120/18码 适合4-5岁",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底小动物 / 80/14码 适合0-1岁",
+       "precio_cny": 6.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青色底小牛 / 140/20码适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色云朵 / 100/16码 适合2-3岁",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色云朵 / 80/14码 适合0-1岁",
+       "precio_cny": 6.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底红萝卜 / 80/14码 适合0-1岁",
+       "precio_cny": 6.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底小动物 / 140/20码适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "牛兰小动物 / 130/19码适合5-7岁",
+       "precio_cny": 9.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底小恐龙 / 90/15码 适合1-2岁",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色底卡通 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色云朵 / 140/20码适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底七彩虹 / 80/14码 适合0-1岁",
+       "precio_cny": 6.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青色底小牛 / 100/16码 适合2-3岁",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "天鹅斜纹棉 / 120/18码 适合4-5岁",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色云朵 / 90/15码 适合1-2岁",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色底卡通 / 90/15码 适合1-2岁",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底小动物 / 120/18码 适合4-5岁",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色底卡通 / 140/20码适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大恐龙三色 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "天鹅斜纹棉 / 100/16码 适合2-3岁",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青色底小牛 / 80/14码 适合0-1岁",
+       "precio_cny": 6.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青色底小牛 / 120/18码 适合4-5岁",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大恐龙三色 / 90/15码 适合1-2岁",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底小恐龙 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "天鹅斜纹棉 / 80/14码 适合0-1岁",
+       "precio_cny": 6.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底小动物 / 100/16码 适合2-3岁",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊斜纹棉 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊斜纹棉 / 130/19码适合5-7岁",
+       "precio_cny": 9.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底小恐龙 / 80/14码 适合0-1岁",
+       "precio_cny": 6.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊斜纹棉 / 140/20码适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.15,
+     "vendidos": 27917,
+     "recompra": 68,
+     "proveedor": "晋州市君达制衣厂",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "601565772736",
+     "titulo": "儿童罩衣春秋纯棉长袖反穿衣防水宝宝吃饭衣小孩围裙婴儿围兜护衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN014QKSMW29KxJ4TZekD_!!2527738050-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_718567-MLA91344365296_092025-F.jpg",
+     "parecido": 0.551,
+     "precio_cny": 7.5,
+     "precio_max_cny": 8.9,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 7.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "长袖皇冠小牛粉 / 100码建议2-3岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠小萌龙 / 90码建议0-2岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠爱心熊 / 110码建议3-4岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "7758蜜桃粉 / 90码建议0-2岁",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠挖掘机 / 110码建议3-4岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "7758小萌龙 / 110码建议3-4岁",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠小鲸鱼 / 110码建议3-4岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠南瓜兔 / 90码建议0-2岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "7758小兔白 / 90码建议0-2岁",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "7758小兔白 / 100码建议2-3岁",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠可爱龙 / 110码建议3-4岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠南瓜兔 / 110码建议3-4岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠小兔白 / 110码建议3-4岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠蜜桃粉 / 110码建议3-4岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠小萌龙 / 100码建议2-3岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "7758维尼熊 / 90码建议0-2岁",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠草莓粉 / 100码建议2-3岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "7758狮子绿 / 110码建议3-4岁",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "7758蜜桃粉 / 100码建议2-3岁",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠爱心熊 / 90码建议0-2岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "7758维尼熊 / 110码建议3-4岁",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠小兔子 / 110码建议3-4岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠小鲸鱼 / 90码建议0-2岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠公主粉 / 100码建议2-3岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠小牛粉 / 110码建议3-4岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠公主粉 / 110码建议3-4岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠南瓜兔 / 100码建议2-3岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠挖掘机 / 100码建议2-3岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠小鲸鱼 / 100码建议2-3岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠小牛粉 / 90码建议0-2岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠可爱龙 / 100码建议2-3岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "7758狮子绿 / 100码建议2-3岁",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠蜜桃粉 / 90码建议0-2岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠挖掘机 / 90码建议0-2岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠草莓粉 / 90码建议0-2岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠小兔白 / 90码建议0-2岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "7758小兔白 / 110码建议3-4岁",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "7758小萌龙 / 90码建议0-2岁",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "7758狮子绿 / 90码建议0-2岁",
+       "precio_cny": 7.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖皇冠小兔白 / 100码建议2-3岁",
+       "precio_cny": 8.9,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 87415,
+     "recompra": 67,
+     "proveedor": "晋州市启蒙服装加工厂",
+     "antiguedad": 12,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "611533306343",
+     "titulo": "儿童罩衣防水长袖反穿衣宝宝吃饭衣围裙棉小孩罩衣婴儿围兜护衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN0179nWww1Bs32czyV0A_!!0-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_718567-MLA91344365296_092025-F.jpg",
+     "parecido": 0.702,
+     "precio_cny": 5.35,
+     "precio_max_cny": 9,
+     "pedido_minimo": 3,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 3,
+       "precio_cny": 5.35
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉色马短袖（兜兜款） / 120码建议2-4岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色开会短袖（兜兜款） / 100码建议0-2岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "公路开车短袖（兜兜款） / 120码建议2-4岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款小老虎（兜兜款） / 90码建议0-1岁",
+       "precio_cny": 7.34,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色小王子短袖（兜兜款） / 120码建议2-4岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "ins头（兜兜款） / 110码建议1-3岁",
+       "precio_cny": 8.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色动物园（兜兜款） / 110码建议1-3岁",
+       "precio_cny": 8.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色开会短袖（兜兜款） / 120码建议2-4岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深色星空短袖（兜兜款） / 90码建议0-1岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色动物园短袖（兜兜款） / 120码建议2-4岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色动物园短袖（兜兜款） / 110码建议1-3岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "数字短袖（兜兜款） / 110码建议1-3岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款小老虎（兜兜款） / 100码建议0-2岁",
+       "precio_cny": 7.91,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款粉色小女孩（兜兜款） / 110码建议1-3岁",
+       "precio_cny": 8.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款粉色小女孩（兜兜款） / 90码建议0-1岁",
+       "precio_cny": 7.34,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖-蓝色动物开会（兜兜款） / 110码建议1-3岁",
+       "precio_cny": 8.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深色星空短袖（兜兜款） / 110码建议1-3岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝星球（兜兜款） / 90码建议0-1岁",
+       "precio_cny": 7.34,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色底直升机（兜兜款） / 100码建议0-2岁",
+       "precio_cny": 7.91,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "ins黑白风短袖（兜兜款） / 120码建议2-4岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色城堡马(兜兜款) / 100码建议0-2岁",
+       "precio_cny": 7.91,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色底直升机（兜兜款） / 120码建议2-4岁",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色小王子短袖（兜兜款） / 90码建议0-1岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝星球（兜兜款） / 100码建议0-2岁",
+       "precio_cny": 7.91,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色城堡马(兜兜款) / 120码建议2-4岁",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色动物园（兜兜款） / 100码建议0-2岁",
+       "precio_cny": 7.91,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色动物园（兜兜款） / 120码建议2-4岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "ins头（兜兜款） / 120码建议2-4岁",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "公路开车短袖（兜兜款） / 100码建议0-2岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "公路开车（兜兜款） / 100码建议0-2岁",
+       "precio_cny": 7.91,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色小王子（兜兜款） / 110码建议1-3岁",
+       "precio_cny": 8.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色动物园（兜兜款） / 100码建议0-2岁",
+       "precio_cny": 7.91,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色小王子短袖（兜兜款） / 100码建议0-2岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "公路开车（兜兜款） / 120码建议2-4岁",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色动物园短袖（兜兜款） / 100码建议0-2岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色动物园短袖（兜兜款） / 90码建议0-1岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色马短袖（兜兜款） / 110码建议1-3岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "ins黑白风短袖（兜兜款） / 90码建议0-1岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝星球（兜兜款） / 120码建议2-4岁",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "公路开车短袖（兜兜款） / 90码建议0-1岁",
+       "precio_cny": 5.35,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.065,
+     "vendidos": 523132,
+     "recompra": 70,
+     "proveedor": "台州市禾时利服饰有限公司",
+     "antiguedad": 11,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "668897360748",
+     "titulo": "儿童罩衣防水防脏纯棉饭兜女宝宝吃饭围兜秋冬季长袖男婴儿反穿衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01gl9AYi1ikbdFXFsiT_!!3231934451-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_718567-MLA91344365296_092025-F.jpg",
+     "parecido": 0.176,
+     "precio_cny": 6.5,
+     "precio_max_cny": 7.29,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 6.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "长EVA棕字母 / 16(110码建议3-4岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA粉云朵 / 16(110码建议3-4岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖H女款 / 14(90码建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA小白恐龙 / 14(90码建议0-2岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖H男款 / 14(90码建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA小白恐龙 / 16(110码建议3-4岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA粉天鹅 / 16(110码建议3-4岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖H男款 / 16(110码建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA白鳄鱼 / 15(100码建议2-3岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA白鳄鱼 / 16(110码建议3-4岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA青恐龙 / 15(100码建议2-3岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖H男款 / 15(100码建议2-3岁)",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖H女款 / 16(110码建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA粉天鹅 / 15(100码建议2-3岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA小白恐龙 / 15(100码建议2-3岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖H女款 / 15(100码建议2-3岁)",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA青恐龙 / 16(110码建议3-4岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA粉天鹅 / 14(90码建议0-2岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA粉云朵 / 15(100码建议2-3岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA棕字母 / 15(100码建议2-3岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA棕字母 / 14(90码建议0-2岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA白鳄鱼 / 14(90码建议0-2岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA青恐龙 / 14(90码建议0-2岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长EVA粉云朵 / 14(90码建议0-2岁)",
+       "precio_cny": 7.29,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.01,
+     "vendidos": 22373,
+     "recompra": 72,
+     "proveedor": "河北金恰服饰有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "661896344367",
+     "titulo": "薄款棉布儿童罩衣2024新款春秋防水内衬男女宝宝长袖反穿罩衣批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN013KcILJ1wOXLa43sed_!!2206399286298-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_718567-MLA91344365296_092025-F.jpg",
+     "parecido": 0.112,
+     "precio_cny": 6.5,
+     "precio_max_cny": 9.8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "斜纹棉小熊 / 80/14码 适合0-1岁",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色云朵 / 120/18码 适合4-5岁",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底七彩虹 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大恐龙三色 / 130/19码 适合5-7岁",
+       "precio_cny": 9.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色云朵 / 140/20码 适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "斜纹棉天鹅 / 140/20码 适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "斜纹棉天鹅 / 120/18码 适合4-5岁",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底狮子老虎 / 80/14码 适合0-1岁",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色云朵 / 100/16码 适合2-3岁",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底狮子老虎 / 140/20码 适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底七彩虹 / 130/19码 适合5-7岁",
+       "precio_cny": 9.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色云朵 / 80/14码 适合0-1岁",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底狮子老虎 / 100/16码 适合2-3岁",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底小恐龙 / 90/15码 适合1-2岁",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "斜纹棉天鹅 / 80/14码 适合0-1岁",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色底卡通 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底七彩虹 / 80/14码 适合0-1岁",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色云朵 / 130/19码 适合5-7岁",
+       "precio_cny": 9.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底狮子老虎 / 120/18码 适合4-5岁",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色云朵 / 90/15码 适合1-2岁",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色底卡通 / 90/15码 适合1-2岁",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "斜纹棉天鹅 / 130/19码 适合5-7岁",
+       "precio_cny": 9.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大恐龙三色 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "斜纹棉天鹅 / 100/16码 适合2-3岁",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "斜纹棉小熊 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大恐龙三色 / 90/15码 适合1-2岁",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底小恐龙 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "斜纹棉天鹅 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底狮子老虎 / 130/19码 适合5-7岁",
+       "precio_cny": 9.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底狮子老虎 / 90/15码 适合1-2岁",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底小恐龙 / 80/14码 适合0-1岁",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "斜纹棉小熊 / 90/15码 适合1-2岁",
+       "precio_cny": 7.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底七彩虹 / 120/18码 适合4-5岁",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底七彩虹 / 140/20码 适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大恐龙三色 / 100/16码 适合2-3岁",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄底狮子老虎 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色云朵 / 110/17码 适合3-4岁",
+       "precio_cny": 8.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "斜纹棉小熊 / 140/20码 适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白底七彩虹 / 100/16码 适合2-3岁",
+       "precio_cny": 7.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大恐龙三色 / 140/20码 适合6-8岁",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.15,
+     "vendidos": 5994,
+     "recompra": 68,
+     "proveedor": "晋州市君达制衣厂",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "971157389153",
+     "titulo": "宝宝吃饭罩衣防水儿童围兜宝宝吃饭围嘴反穿衣防水婴幼儿园饭兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN015FEqMf1J8OK1chua_!!3231934451-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_718567-MLA91344365296_092025-F.jpg",
+     "parecido": 0.722,
+     "precio_cny": 5.5,
+     "precio_max_cny": 13.2,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "花印 粉满花 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "青花熊+粉满花 / 90(建议0-2岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长嘟嘟车队 / 110(建议4-5岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+花印萝卜 / 90(建议0-2岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 粉 / 100(建议2-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 绿 / 100(建议2-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 粉 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长熊猫甜点 / 110(建议4-5岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 线条 / 110(建议4-5岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 蓝虹狮 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+粉满花 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印萝卜+青花熊 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 粉满花 / 110(建议4-5岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 萝卜 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖D女款 / 100(建议2-4岁)",
+       "precio_cny": 5.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 绿恐龙 / 100(建议2-4岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl熊猫和狗 / 100(建议2-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 米汽车 / 110(建议4-5岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 线条 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+粉满花 / 90(建议0-2岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 粉角兽 / 90(建议0-2岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 米兰 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 蓝虹狮 / 100(建议2-4岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "青花熊+粉满花 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 青花熊 / 110(建议4-5岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长小狗派对 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 蓝 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl桔子熊 / 90(建议0-2岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 顽皮狗 / 90(建议0-2岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长小狗派对 / 100(建议2-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 顽皮狗 / 100(建议2-4岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+青花熊 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长小狗派对 / 110(建议4-5岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 米兰 / 100(建议2-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl小宇宙 / 100(建议2-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+花印萝卜 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl兔熊狗 / 90(建议0-2岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl小宇宙 / 110(建议4-5岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl恐龙鸭 / 100(建议2-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 粉可熊 / 110(建议4-5岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 10192,
+     "recompra": 72,
+     "proveedor": "河北金恰服饰有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1002754533112",
+     "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN018h0vEE1T5eLACuzz7_!!2212374502331-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_718567-MLA91344365296_092025-F.jpg",
+     "parecido": 0.754,
+     "precio_cny": 6.9,
+     "precio_max_cny": 6.9,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "LS长袖防水小象 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水粉色小熊 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小汽车 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水独角兽 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水恐龙 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水粉色小熊 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水蓝色小熊 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水蓝色小熊 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小象 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水粉色小熊 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水独角兽 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小汽车 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小狗 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小汽车 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水独角兽 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水恐龙 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水蓝色小熊 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水恐龙 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小象 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小狗 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小狗 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 4382,
+     "recompra": 71,
+     "proveedor": "晋州市沐芽服装店(个体工商户)",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "968173087045",
+     "titulo": "儿童罩衣男宝宝吃饭防水防脏反穿衣女孩长袖薄款围裙婴儿围兜外穿",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01PpLSt8PU1JB1chua_!!3369346964-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_718567-MLA91344365296_092025-F.jpg",
+     "parecido": 0.752,
+     "precio_cny": 6.5,
+     "precio_max_cny": 6.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "反转兜森林【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜彩虹【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜咖狮【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜恐龙【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜兔子【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜工程车【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜橙子【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜森林【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜蓝龙【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜恐龙【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜兔子【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜橙子【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜恐龙【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜咖狮【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜橙子【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜蓝龙【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜咖狮【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜工程车【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜彩虹【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜森林【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜蓝龙【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜工程车【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜兔子【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜彩虹【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 7045,
+     "recompra": 72,
+     "proveedor": "晋州市晴文商贸有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "678985641503",
+     "titulo": "儿童罩衣反穿衣婴幼儿护衣宝宝吃饭衣纯棉防水防油围裙小孩饭兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01TAghQ01W7QNzUnQmf_!!2211643032741-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_718567-MLA91344365296_092025-F.jpg",
+     "parecido": 0.112,
+     "precio_cny": 7.49,
+     "precio_max_cny": 7.49,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 7.49
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "长袖粉色小云朵 / 100",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖白色小恐龙 / 90",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖蓝色火箭兔 / 110",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖粉色草莓 / 100",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖绿色小恐龙 / 110",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖黄色小兔子 / 110",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖粉色草莓 / 90",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖绿色小恐龙 / 90",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖白色小鳄鱼 / 110",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖蓝色小象 / 110",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖粉色小彩虹 / 100",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖粉色小天鹅 / 110",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖粉色小云朵 / 90",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖白色小恐龙 / 100",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖黄色小兔子 / 90",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖玩具小熊熊 / 110",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖粉色小云朵 / 110",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖蓝色火箭兔 / 100",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖粉色草莓 / 110",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖黄色小兔子 / 100",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖绿色小恐龙 / 100",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖白色小鳄鱼 / 100",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖蓝色小象 / 100",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖粉色小天鹅 / 90",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖粉色小彩虹 / 110",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖蓝色火箭兔 / 90",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖粉色小彩虹 / 90",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖白色小鳄鱼 / 90",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖粉色小天鹅 / 100",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖白色小恐龙 / 110",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖蓝色小象 / 90",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖玩具小熊熊 / 90",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖玩具小熊熊 / 100",
+       "precio_cny": 7.49,
+       "peso_kg": 0.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 15509,
+     "recompra": 61,
+     "proveedor": "晋州亿赫服饰有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  },
+  "mandolina cortador verduras seguridad": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "972159181198",
+     "titulo": "十六合一多功能切菜器跨境切菜神器蔬果切片器土豆刨丝器厨房家用",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01mPipzt1pCu8bPZaUb_!!2217022595325-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+     "parecido": 0.2,
+     "precio_cny": 9.5,
+     "precio_max_cny": 13.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 9.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "14件套【彩盒装】勺子",
+       "precio_cny": 13,
+       "peso_kg": 0.72,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套【彩盒装】方形",
+       "precio_cny": 13.5,
+       "peso_kg": 0.76,
+       "vendidos": null
+      },
+      {
+       "nombre": "11件套【彩盒装】红色",
+       "precio_cny": 9.5,
+       "peso_kg": 0.65,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.76,
+     "vendidos": 5402,
+     "recompra": 42,
+     "proveedor": "义乌市森烷电子商务商行(个体工商户)",
+     "antiguedad": 3,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1003571027848",
+     "titulo": "多功能切菜神器家用削土豆丝切丝切丁器厨房擦丝萝卜刨丝器切片机",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01R5Ofez2GCRO2Z0Pla_!!2220268538979-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+     "parecido": 0.388,
+     "precio_cny": 12.5,
+     "precio_max_cny": 13,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 12.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "彩盒装16件套",
+       "precio_cny": 13,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "彩盒装14件套",
+       "precio_cny": 12.5,
+       "peso_kg": 0.68,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.68,
+     "vendidos": 2286,
+     "recompra": 29,
+     "proveedor": "义乌市铁头日用品商行(个体工商户)",
+     "antiguedad": 2,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1039497559054",
+     "titulo": "跨境多功能切菜神器家用土豆切丝切丁器厨房擦丝萝卜刨丝器切片机",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01MkG2pq1oig2huSKtW_!!2222213135259-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+     "parecido": 0.388,
+     "precio_cny": 12.5,
+     "precio_max_cny": 13,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 12.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "彩盒装14件套勺子",
+       "precio_cny": 12.5,
+       "peso_kg": 0.69,
+       "vendidos": null
+      },
+      {
+       "nombre": "彩盒装16件套方形",
+       "precio_cny": 13,
+       "peso_kg": 0.705,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.705,
+     "vendidos": 406,
+     "recompra": 43,
+     "proveedor": "永康市中皓日用品商行(个体工商户)",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "871380939403",
+     "titulo": "严选多功能切菜器刨丝器不锈钢切片器厨具厨房用品擦丝器厨房工具",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01SDPNMi22ZQaGrhRXA_!!2219041057134-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+     "parecido": 0.508,
+     "precio_cny": 26.5,
+     "precio_max_cny": 29.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 26.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "818灰绿15件套（含削皮刀）",
+       "precio_cny": 26.5,
+       "peso_kg": 0.66,
+       "vendidos": null
+      },
+      {
+       "nombre": "818黑色盖18件套（卷丝卷片）",
+       "precio_cny": 29.5,
+       "peso_kg": 0.71,
+       "vendidos": null
+      },
+      {
+       "nombre": "818灰绿18件套（卷丝卷片）",
+       "precio_cny": 29.5,
+       "peso_kg": 0.71,
+       "vendidos": null
+      },
+      {
+       "nombre": "818白色盖15件套（含削皮刀）",
+       "precio_cny": 26.5,
+       "peso_kg": 0.66,
+       "vendidos": null
+      },
+      {
+       "nombre": "818白色盖18件套（卷丝卷片）",
+       "precio_cny": 29.5,
+       "peso_kg": 0.71,
+       "vendidos": null
+      },
+      {
+       "nombre": "818黑色盖15件套（含削皮刀）",
+       "precio_cny": 26.5,
+       "peso_kg": 0.66,
+       "vendidos": null
+      },
+      {
+       "nombre": "818白绿15件套（含削皮刀）",
+       "precio_cny": 26.5,
+       "peso_kg": 0.66,
+       "vendidos": null
+      },
+      {
+       "nombre": "818白绿18件套（卷丝卷片）",
+       "precio_cny": 29.5,
+       "peso_kg": 0.71,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.71,
+     "vendidos": 4869,
+     "recompra": 42,
+     "proveedor": "义乌市雅焱塑业有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "700320827287",
+     "titulo": "亚马逊厨房神器 切菜神器 多功能切丁器切丝器刨丝器切片器 餐厨",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01BprfDgcCwtB1chua_!!6000000005061-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+     "parecido": 0.35,
+     "precio_cny": 0.29,
+     "precio_max_cny": 16,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.29
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "14件套【方形】",
+       "precio_cny": 12,
+       "peso_kg": 0.69,
+       "vendidos": null
+      },
+      {
+       "nombre": "刮皮刀",
+       "precio_cny": 0.29,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套绿白款",
+       "precio_cny": 16,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套灰绿款11刀",
+       "precio_cny": 15,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套蓝白款",
+       "precio_cny": 16,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套灰绿款3刀",
+       "precio_cny": 14,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "五级防刀割手套",
+       "precio_cny": 3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套【长勺】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.73,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套粉白款",
+       "precio_cny": 16,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "清洁刷",
+       "precio_cny": 0.29,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "必读【方形】跟【长勺】其中蛋滤过滤器不一样",
+       "precio_cny": 0.99,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套【方形】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.73,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套黑白款",
+       "precio_cny": 16,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "14件套【长勺】",
+       "precio_cny": 12,
+       "peso_kg": 0.69,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套灰绿款3刀",
+       "precio_cny": 14,
+       "peso_kg": 0.76,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.78,
+     "vendidos": 268404,
+     "recompra": 36,
+     "proveedor": "宁波东钱湖旅游度假区昊杰塑料制品厂",
+     "antiguedad": 17,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1038618697799",
+     "titulo": "跨境货源多功能切菜器切丁器土豆切丝器擦丝器切片器家用必备神器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01NdtKkR1S1hKJwDxO9_!!2222130872187-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+     "parecido": 0.371,
+     "precio_cny": 9.5,
+     "precio_max_cny": 13.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 9.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "勺子【14件套】彩盒包装",
+       "precio_cny": 13,
+       "peso_kg": 0.72,
+       "vendidos": null
+      },
+      {
+       "nombre": "方形【16件套】彩盒包装",
+       "precio_cny": 13.5,
+       "peso_kg": 0.76,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色【11件套】彩盒包装",
+       "precio_cny": 9.5,
+       "peso_kg": 0.7,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.76,
+     "vendidos": 1994,
+     "recompra": 52,
+     "proveedor": "义乌市翔科日用品有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "956276536760",
+     "titulo": "切菜器多功能切丁器切丝器刨丝器切片器切片机多功能擦丝神器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01itSCdt1u4j8MLPM1D_!!2552885984-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+     "parecido": 0.19,
+     "precio_cny": 13.06,
+     "precio_max_cny": 13.06,
+     "pedido_minimo": 1,
+     "unidad": "盒",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 13.06
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "16件套",
+       "precio_cny": 13.06,
+       "peso_kg": 0.8,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.8,
+     "vendidos": 1637,
+     "recompra": 46,
+     "proveedor": "义乌市晨蝶日用品有限公司",
+     "antiguedad": 11,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "918613837230",
+     "titulo": "跨境亚马逊多功能厨房切菜神器土豆切丁切丝器家用切丁器刨丝器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01GWjiyf1ySmNAIrGqt_!!2854996578-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+     "parecido": 0.546,
+     "precio_cny": 15,
+     "precio_max_cny": 16.5,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 15
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "15件套密网粉色(P)",
+       "precio_cny": 16,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套密网黑白色(H)",
+       "precio_cny": 16,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套粉色密网（P+1)",
+       "precio_cny": 16.5,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "特惠16件套大网格灰色(A)",
+       "precio_cny": 15,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "特惠16件套大网格蓝色（N-16)",
+       "precio_cny": 15,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套密网蓝色(N)",
+       "precio_cny": 16,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "特惠16件套大网格绿色(WB-16）",
+       "precio_cny": 15,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套密网绿色(WB)",
+       "precio_cny": 16,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "特惠16件套大网格粉色（p-16）",
+       "precio_cny": 15,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套密网灰色(S)",
+       "precio_cny": 16,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "特惠16件套大网格黑白色(H-16)",
+       "precio_cny": 15,
+       "peso_kg": 0.75,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.75,
+     "vendidos": 1563,
+     "recompra": 46,
+     "proveedor": "义乌市简伊电子商务商行",
+     "antiguedad": 11,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "714729217479",
+     "titulo": "多功能切菜神器刨丝器土豆切丝器厨房萝卜擦丝器切丁器蔬菜切片机",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01nLPj5V2CEwyIXR9ke_!!3398058443-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+     "parecido": 0.046,
+     "precio_cny": 11.2,
+     "precio_max_cny": 22,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 11.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "25件套手提款",
+       "precio_cny": 22,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套（K)",
+       "precio_cny": 13,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套大网格（高品质款）",
+       "precio_cny": 13.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套勺型（热销款）",
+       "precio_cny": 11.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套密刀（高品质款）",
+       "precio_cny": 14.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色（高品质密刀款）",
+       "precio_cny": 15.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "22件套手提款",
+       "precio_cny": 18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套密刀（高品质白盒子）",
+       "precio_cny": 15.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "14件套方型（热销款）",
+       "precio_cny": 11.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套密刀款",
+       "precio_cny": 13,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色（高品质密刀款）",
+       "precio_cny": 15.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套（高品质款）",
+       "precio_cny": 14.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（高品质密刀款）",
+       "precio_cny": 15.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套方型（热销款）",
+       "precio_cny": 11.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色（高品质密刀款）",
+       "precio_cny": 15.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套密刀+手套一只",
+       "precio_cny": 17.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.5,
+     "vendidos": 44655,
+     "recompra": 43,
+     "proveedor": "义乌市美铃日用品厂(个体工商户)",
+     "antiguedad": 10,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1071498556254",
+     "titulo": "跨境批发厨房蔬果切丁器刨丝器擦丝器蔬菜切碎器多功能切菜神器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01yUjGv02DvNRUclvXB_!!2221511028671-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_844623-MLA99466154926_112025-F.jpg",
+     "parecido": 0.2,
+     "precio_cny": 6,
+     "precio_max_cny": 18.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "新款12件套勺型",
+       "precio_cny": 11,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套牛皮纸包装",
+       "precio_cny": 12.5,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套勺型（B）",
+       "precio_cny": 13,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "勺型和方型鸡蛋过滤(配件可自由组合）",
+       "precio_cny": 8,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套方型上把手（F）",
+       "precio_cny": 12.5,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "14件套方型（D）",
+       "precio_cny": 12.5,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款14件套勺型(T)",
+       "precio_cny": 11.5,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套密刀款",
+       "precio_cny": 13.5,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "22件套手提",
+       "precio_cny": 18.5,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款16件套勺型(E)",
+       "precio_cny": 12,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "14件套勺型（M)",
+       "precio_cny": 12.5,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "热销16件套方型（K）",
+       "precio_cny": 13,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款16件套方型（J)",
+       "precio_cny": 12,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "新品14件套方型(Q)",
+       "precio_cny": 11.5,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套勺型上把手（A）",
+       "precio_cny": 12.5,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "FCM食品级证书",
+       "precio_cny": 6,
+       "peso_kg": 1,
+       "vendidos": null
+      },
+      {
+       "nombre": "14件套勺型上把手(V)",
+       "precio_cny": 12.5,
+       "peso_kg": 1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 2,
+     "recompra": 37,
+     "proveedor": "台州市黄岩俱宏塑料厂",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "969308185820",
+     "titulo": "多功能切菜器切丁器土豆切丝器擦丝器切片器家用必备神器跨境货源",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN0194ODJD27J0XLpQ1rL_!!2217004767775-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+     "parecido": 0.727,
+     "precio_cny": 9.5,
+     "precio_max_cny": 13.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 9.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "方形【16件套】彩盒",
+       "precio_cny": 13.5,
+       "peso_kg": 0.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色【11件套】彩盒",
+       "precio_cny": 9.5,
+       "peso_kg": 0.46,
+       "vendidos": null
+      },
+      {
+       "nombre": "勺子【14件套】彩盒",
+       "precio_cny": 13,
+       "peso_kg": 0.68,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.7,
+     "vendidos": 942,
+     "recompra": 55,
+     "proveedor": "义乌市乔栖电子商务商行(个体工商户)",
+     "antiguedad": 3,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "867966081795",
+     "titulo": "跨境新款多功能切菜器蔬菜水果切丝切片神器家用厨房刨丝器切丁器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tB1A6j22S6DYQqapN_!!2212746937118-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+     "parecido": 0.8,
+     "precio_cny": 23.5,
+     "precio_max_cny": 29.9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 23.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "818灰绿色—15件（含削皮刀）",
+       "precio_cny": 26.9,
+       "peso_kg": 0.66,
+       "vendidos": null
+      },
+      {
+       "nombre": "818黑色盖—15件（含削皮刀）",
+       "precio_cny": 26.9,
+       "peso_kg": 0.66,
+       "vendidos": null
+      },
+      {
+       "nombre": "818黑色盖+白色—14件",
+       "precio_cny": 26.9,
+       "peso_kg": 0.66,
+       "vendidos": null
+      },
+      {
+       "nombre": "818-白盖-18件套",
+       "precio_cny": 29.9,
+       "peso_kg": 0.66,
+       "vendidos": null
+      },
+      {
+       "nombre": "818黑色盖+灰色—定制款2000套起",
+       "precio_cny": 26.9,
+       "peso_kg": 0.66,
+       "vendidos": null
+      },
+      {
+       "nombre": "816-咖啡色",
+       "precio_cny": 23.5,
+       "peso_kg": 0.605,
+       "vendidos": null
+      },
+      {
+       "nombre": "818—白色盖—15件（含削皮刀）",
+       "precio_cny": 26.9,
+       "peso_kg": 0.66,
+       "vendidos": null
+      },
+      {
+       "nombre": "818-黑盖-18件套",
+       "precio_cny": 29.9,
+       "peso_kg": 0.66,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.66,
+     "vendidos": 33998,
+     "recompra": 41,
+     "proveedor": "义乌市世博塑料制品厂",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "918102989801",
+     "titulo": "多功能切菜神器跨境亚马逊厨房切丁器刨丝器擦丝器套件蔬菜切碎器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01HBshmy1ySmRLIca79_!!2854996578-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+     "parecido": 0.796,
+     "precio_cny": 15,
+     "precio_max_cny": 16,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 15
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "16件套蓝色N-16",
+       "precio_cny": 15,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套粉色P-16",
+       "precio_cny": 15,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套黑+白密网格H",
+       "precio_cny": 16,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套密网格绿色WB",
+       "precio_cny": 16,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套绿色WB-16",
+       "precio_cny": 15,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套密网格灰色(S白盒）",
+       "precio_cny": 16,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套密网格粉色P",
+       "precio_cny": 16,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套密网格蓝色N",
+       "precio_cny": 16,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套黑+白H-16",
+       "precio_cny": 15,
+       "peso_kg": 0.8,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.8,
+     "vendidos": 4470,
+     "recompra": 46,
+     "proveedor": "义乌市简伊电子商务商行",
+     "antiguedad": 11,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "995920109359",
+     "titulo": "含税多功能切菜器切块土豆丝刮片胡萝卜丝蒜蓉切丁擦丝器切菜刨丝",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01VX3xKc1ERsyL4yFfw_!!2301790349-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+     "parecido": 0.59,
+     "precio_cny": 33.52,
+     "precio_max_cny": 36.71,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 36.71
+      },
+      {
+       "desde": 2,
+       "precio_cny": 33.52
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蓝白",
+       "precio_cny": 36.71,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "白绿",
+       "precio_cny": 36.71,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰绿",
+       "precio_cny": 36.71,
+       "peso_kg": 1.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.1,
+     "vendidos": 23,
+     "recompra": 33,
+     "proveedor": "杭州一路发严选电子商务有限公司",
+     "antiguedad": 12,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1010227727531",
+     "titulo": "跨境亚马逊家用多功能切菜器厨房神器15合一土豆蔬菜切片机切菜机",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01H9Xe162A1YHQEXhzd_!!2221346458143-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+     "parecido": 0.8,
+     "precio_cny": 23.5,
+     "precio_max_cny": 29.9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 23.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "818灰绿色—15件（含削皮刀）",
+       "precio_cny": 26.9,
+       "peso_kg": 0.71,
+       "vendidos": null
+      },
+      {
+       "nombre": "818黑色盖—15件（含削皮刀）",
+       "precio_cny": 26.9,
+       "peso_kg": 0.71,
+       "vendidos": null
+      },
+      {
+       "nombre": "818黑色盖+白色—14件",
+       "precio_cny": 26.5,
+       "peso_kg": 0.71,
+       "vendidos": null
+      },
+      {
+       "nombre": "818-灰绿18件套",
+       "precio_cny": 29.9,
+       "peso_kg": 0.73,
+       "vendidos": null
+      },
+      {
+       "nombre": "818-白盖-18件套",
+       "precio_cny": 29.9,
+       "peso_kg": 0.71,
+       "vendidos": null
+      },
+      {
+       "nombre": "818深灰色盖+浅灰色—定制款2000套起",
+       "precio_cny": 26.9,
+       "peso_kg": 0.71,
+       "vendidos": null
+      },
+      {
+       "nombre": "816咖啡色",
+       "precio_cny": 23.5,
+       "peso_kg": 0.605,
+       "vendidos": null
+      },
+      {
+       "nombre": "818—白色盖—15件（含削皮刀）",
+       "precio_cny": 26.9,
+       "peso_kg": 0.71,
+       "vendidos": null
+      },
+      {
+       "nombre": "818-黑盖-18件套",
+       "precio_cny": 29.9,
+       "peso_kg": 0.71,
+       "vendidos": null
+      },
+      {
+       "nombre": "818-白绿18件套",
+       "precio_cny": 29.9,
+       "peso_kg": 0.73,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.73,
+     "vendidos": 52962,
+     "recompra": 45,
+     "proveedor": "义乌市安巴拉塑业有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "887377821460",
+     "titulo": "跨境15件套透明收纳盒切菜器沙拉切丝器切丁器厨房多功能切菜器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01upOHXY1sLYPcgUT7K_!!2631595750-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+     "parecido": 0.544,
+     "precio_cny": 16.5,
+     "precio_max_cny": 19.5,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 19.5
+      },
+      {
+       "desde": 240,
+       "precio_cny": 17.5
+      },
+      {
+       "desde": 2400,
+       "precio_cny": 16.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "灰绿色彩盒装",
+       "precio_cny": 19.5,
+       "peso_kg": 0.82,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.82,
+     "vendidos": 472,
+     "recompra": 45,
+     "proveedor": "金华泰泰日用品有限公司",
+     "antiguedad": 12,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "902885867499",
+     "titulo": "新款切菜器透明收纳盒切菜器沙拉切丝器切丁器厨房多功能切菜神器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN010YwyeV1PKWfymMPiH_!!2215385961822-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+     "parecido": 0.436,
+     "precio_cny": 9,
+     "precio_max_cny": 21,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "16件套【方型】【十一刀】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "15PCS切菜器【小号手把】",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "23PCS切菜器",
+       "precio_cny": 21,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "22PCS切菜器",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "13PCS切菜器【小号手把】",
+       "precio_cny": 15,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "14件套【方型】【十一刀】",
+       "precio_cny": 13.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16PCS切菜器【小号手把】",
+       "precio_cny": 16.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "可选【勺型】【方形】蛋液过滤器",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套【方型】【十一刀】＋小白刷",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "可选【黑白色系切菜器】",
+       "precio_cny": 13.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套【方型】【三刀】",
+       "precio_cny": 11.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "20PCS切菜器",
+       "precio_cny": 18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套【方型】【十一刀】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "14件套【方型】【三刀】",
+       "precio_cny": 11.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "21PCS切菜器",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "14PCS切菜器【小号手把】",
+       "precio_cny": 15.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.8,
+     "vendidos": 25,
+     "recompra": 51,
+     "proveedor": "平阳县云斌电子商务商行",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "920944433810",
+     "titulo": "跨境多功能切菜器切菜机切块切丁切片土豆擦丝器切菜神器厂家直销",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01A2MyT31MAxZ9iCRbm_!!2219726321395-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+     "parecido": 0.59,
+     "precio_cny": 11,
+     "precio_max_cny": 15,
+     "pedido_minimo": 2,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 11
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "16件套加厚勺形三刀】",
+       "precio_cny": 11.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套加厚【勺形十一刀】",
+       "precio_cny": 14.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套加厚【方形十一刀】＋小白刷",
+       "precio_cny": 15,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "14件套加厚【勺形三刀】",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "15件套加厚【方形十一刀】",
+       "precio_cny": 14.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "14件套加厚【方形三刀】",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套加厚【方形十一刀】",
+       "precio_cny": 14.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16件套加厚【方形三刀】",
+       "precio_cny": 11.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.5,
+     "vendidos": 23854,
+     "recompra": 50,
+     "proveedor": "平阳县创挺塑料制品厂(个体工商户)",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1026662296409",
+     "titulo": "跨境亚马逊多功能切菜器切菜机土豆丝刨丝器切菜神器厨房用品套装",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Yhi9BD2A1YHwdWqUF_!!2221346458143-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+     "parecido": 0.638,
+     "precio_cny": 24.8,
+     "precio_max_cny": 28,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 28
+      },
+      {
+       "desde": 500,
+       "precio_cny": 25.8
+      },
+      {
+       "desde": 5000,
+       "precio_cny": 24.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "919灰绿—15件",
+       "precio_cny": 28,
+       "peso_kg": 0.66,
+       "vendidos": null
+      },
+      {
+       "nombre": "919白绿—15件",
+       "precio_cny": 28,
+       "peso_kg": 0.668,
+       "vendidos": null
+      },
+      {
+       "nombre": "919湖蓝白—15件",
+       "precio_cny": 28,
+       "peso_kg": 0.668,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.668,
+     "vendidos": 166,
+     "recompra": 45,
+     "proveedor": "义乌市安巴拉塑业有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1014224414053",
+     "titulo": "新款切菜器透明收纳盒切菜器沙拉切丝器切丁器厨房多功能切菜神器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01YMwXB71qmuvYDMRZe_!!2221558505539-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_994349-MLA118977228113_102026-F.jpg",
+     "parecido": 0.436,
+     "precio_cny": 14.85,
+     "precio_max_cny": 16.2,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 16.2
+      },
+      {
+       "desde": 100,
+       "precio_cny": 15.75
+      },
+      {
+       "desde": 1000,
+       "precio_cny": 14.85
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "16件套【方型】【十一刀】",
+       "precio_cny": 16.2,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 50,
+     "recompra": 47,
+     "proveedor": "义乌市见素日用品有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}

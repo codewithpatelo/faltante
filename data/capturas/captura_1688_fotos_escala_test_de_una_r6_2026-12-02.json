@@ -1,0 +1,7961 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "costo_usd": 0,
+ "pedidos": 2,
+ "errores": [],
+ "busquedas": {
+  "filtro bomba bebedero gato": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_644534-MLA95397710050_102025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA98417024870_112025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "821275922141",
+     "titulo": "亚马逊热销宠物饮水机滤芯喂水器活性炭过滤棉配件猫狗喷泉过滤器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ksZ3QH1HP5mdFAvc7_!!2218117710749-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA98417024870_112025-F.jpg",
+     "parecido": 0.566,
+     "precio_cny": 0.35,
+     "precio_max_cny": 3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.35
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小花方形滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道+方形海绵 / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "二代VEKEN滤芯 / 一个装",
+       "precio_cny": 1.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "VEKEN-001滤芯 / 一个装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "半月滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW-2滤芯 / 一个装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF040/120/160/350滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-002滤芯 / 一个装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫头滤芯 / 一个装",
+       "precio_cny": 3,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF190滤芯（直径10.5cm） / 一个装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "PiXi滤芯（8.4cm） / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF050/060蓝白滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF340/380滤芯 / 一个装",
+       "precio_cny": 1.7,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666黑白滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT006滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道黑棉 / 一个装",
+       "precio_cny": 0.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花饮水机水泵黑棉 / 一个装",
+       "precio_cny": 0.65,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666蓝白滤芯 / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形滤芯（直径12.5cm） / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "3.5x2.8x1cm海绵 / 一个装",
+       "precio_cny": 0.4,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "PL滤芯 / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF180滤芯（直径10.5cm） / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT008滤芯 / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF020黑白滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯14cm外径 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW-1滤芯 / 一个装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF110滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "10.5cm滤芯 / 一个装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF080/090/240/250滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT200滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "凸点跑道（1+1） / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-001滤芯 / 一个装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "XS滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "DP滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯（1+1） / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道单滤芯 / 一个装",
+       "precio_cny": 0.7,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT999滤芯 / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "铲型滤芯 / 一个装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF410滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF140滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.015,
+     "vendidos": 248722,
+     "recompra": 38,
+     "proveedor": "江西省丰泰宠物用品有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "865300536839",
+     "titulo": "适用于宠物小花饮水机方形滤芯滤棉活性炭过滤离子树脂替换滤芯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01prwfHh1hEiiO85OLl_!!2212734404246-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA98417024870_112025-F.jpg",
+     "parecido": 0.379,
+     "precio_cny": 2.5,
+     "precio_max_cny": 36,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "U形海绵8片装/盒",
+       "precio_cny": 12,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "方形滤芯6片/盒",
+       "precio_cny": 13.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "方形滤芯4片/盒",
+       "precio_cny": 9,
+       "peso_kg": 0.065,
+       "vendidos": null
+      },
+      {
+       "nombre": "方形滤芯16片/盒",
+       "precio_cny": 32,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯12片装/盒",
+       "precio_cny": 30,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "散装圆形滤芯1片",
+       "precio_cny": 2.5,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "方形滤芯12片/盒",
+       "precio_cny": 24,
+       "peso_kg": 0.205,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯8片+4片U形海绵",
+       "precio_cny": 24,
+       "peso_kg": 0.157,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯4片+2片U形海绵",
+       "precio_cny": 12,
+       "peso_kg": 0.079,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯8片装/盒",
+       "precio_cny": 20,
+       "peso_kg": 0.121,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯2片装/盒",
+       "precio_cny": 5,
+       "peso_kg": 0.041,
+       "vendidos": null
+      },
+      {
+       "nombre": "方形滤芯8片+4片U形海绵",
+       "precio_cny": 22,
+       "peso_kg": 0.125,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯16片装/盒",
+       "precio_cny": 36,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "方形滤芯8片/盒",
+       "precio_cny": 18,
+       "peso_kg": 0.121,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯4片装/盒",
+       "precio_cny": 10,
+       "peso_kg": 0.072,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯6片装/盒",
+       "precio_cny": 15,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "方形滤芯4片+2片U形海绵",
+       "precio_cny": 12,
+       "peso_kg": 0.071,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯10片装/盒",
+       "precio_cny": 25,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "U形海绵4片装/盒",
+       "precio_cny": 6,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.27,
+     "vendidos": 1904,
+     "recompra": 42,
+     "proveedor": "佛山贝纷科技有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "988880267467",
+     "titulo": "宠物滤芯圆形滤芯宠物饮水机圆形滤芯猫咪喂水器过滤棉滤网滤水滤",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01sW9WEd1uUNKyhbww1_!!2221042906040-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA98417024870_112025-F.jpg",
+     "parecido": 0.437,
+     "precio_cny": 0.9,
+     "precio_max_cny": 1.3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "白色 / 过滤芯",
+       "precio_cny": 0.9,
+       "peso_kg": 0.009,
+       "vendidos": null
+      },
+      {
+       "nombre": "滤芯加海绵 / 过滤芯",
+       "precio_cny": 1.3,
+       "peso_kg": 0.012,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.012,
+     "vendidos": 99625,
+     "recompra": 52,
+     "proveedor": "惠州市奇帕电子科技有限公司",
+     "antiguedad": 2,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "670403332209",
+     "titulo": "亚马逊热卖宠物饮水机滤芯圆形弧形棉猫咪饮水器过滤棉芯厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01RLxuI71bxi3C6Av8v_!!2213423523532-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA98417024870_112025-F.jpg",
+     "parecido": 0.566,
+     "precio_cny": 0.35,
+     "precio_max_cny": 3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.35
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小花方形滤芯 / 一个装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花水泵棉 / 一个装",
+       "precio_cny": 0.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "VK滤芯 / 一个装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "半月滤芯 / 一个装",
+       "precio_cny": 0.98,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形滤芯 / 一个装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-002滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "3.5x2.8x1cm黑棉 / 一个装",
+       "precio_cny": 0.4,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF340/380滤芯 / 一个装",
+       "precio_cny": 1.7,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666黑白滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT006滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "PIXI滤芯 / 一个装",
+       "precio_cny": 1.08,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW001滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT007/008滤芯 / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "小P一代滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666蓝白滤芯 / 一个装",
+       "precio_cny": 3,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "PL滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF020黑白滤芯 / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT200/300滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形14cm / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯+方形海绵 / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF110滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "月亮岛滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "10.5cm单独滤芯 / 一个装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF040滤芯 / 一个装",
+       "precio_cny": 2.48,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-001滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW002滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "DP滤芯 / 一个装",
+       "precio_cny": 1.65,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF080滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯（1+1） / 一个装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF060蓝白滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "梯形滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT999滤芯 / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "铲型滤芯 / 一个装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF140滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道海绵 / 一个装",
+       "precio_cny": 0.6,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道单个滤芯 / 一个装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF410滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF150滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF170滤芯 / 一个装",
+       "precio_cny": 1.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF180滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.015,
+     "vendidos": 896007,
+     "recompra": 53,
+     "proveedor": "东莞市源水净化科技有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "966024767769",
+     "titulo": "宠物饮水机滤芯猫咪饮水机过滤棉多重过滤毛发椰壳霍曼饮水机滤芯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN012HhMyY1iML3Sxs3Am_!!2220146684398-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA98417024870_112025-F.jpg",
+     "parecido": 0.699,
+     "precio_cny": 0.49,
+     "precio_max_cny": 1.5,
+     "pedido_minimo": 30,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 30,
+       "precio_cny": 0.49
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1+1P6宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.27,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "四格宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 0.96,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "1+1霍曼宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.47,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "P6宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.08,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "霍曼宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.27,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小甜橙宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 0.84,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "1+1跑道款滤芯 / 磨砂袋包装",
+       "precio_cny": 0.96,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.14,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "p9宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.16,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "月牙款宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.08,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "饭盒款宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 0.98,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "免费寄样 / 磨砂袋包装",
+       "precio_cny": 0.49,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "两格宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 0.78,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "椭圆款宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "veken宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.23,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "（7.9 3.6*0.8cm）宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 0.67,
+       "peso_kg": 0.002,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款不锈钢宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.16,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "（12*3.4*cm）宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "铲子款宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.32,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.014,
+     "vendidos": 44293,
+     "recompra": 40,
+     "proveedor": "东莞市小皓电子科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1057043247917",
+     "titulo": "亚马逊爆款宠物饮水机滤芯猫喷泉过滤器喂水器活性炭滤芯厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01fbDqSE27mJuF9WtT5_!!2208135747839-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA98417024870_112025-F.jpg",
+     "parecido": 0.556,
+     "precio_cny": 0.9,
+     "precio_max_cny": 1.9,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小两格滤芯 / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "Petlibro滤芯 / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小佩MAX滤芯 / 独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配DF10.DF30 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢滤芯 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "helloleiboo滤芯 / 独立包装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配WF050 / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小圆滤芯 / 独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "8.5cm小圆滤芯 / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配WF220 / 独立包装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配DPWFP6 / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配PLWF008 / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "凹形四格滤芯 / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢X型滤芯 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "AK款 / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "六边形滤芯 / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "Oneisall滤芯 / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形风车滤芯两件套 / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "SIBAYS&Kastty滤芯 / 独立包装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "铲子滤芯 / 独立包装",
+       "precio_cny": 1.45,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "13.8cm滤芯 / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道款滤芯 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配PLWF002 / 独立包装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "14cm纯棉款 / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "两格滤芯 / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "U形滤芯 / 独立包装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形12.6cm / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配Petlibro / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "凹槽圆形 / 独立包装",
+       "precio_cny": 1.45,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "17*4.2cm黑白海绵 / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "陶瓷滤芯 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配PET / 独立包装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢跑道款 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "V形蓝白滤芯 / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配Veken / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形12.6cm / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配WF300 / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "霍曼二代滤芯 / 独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "罗马柱滤芯 / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "方形滤芯 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.001,
+     "vendidos": 188339,
+     "recompra": 53,
+     "proveedor": "深圳市光明区亿达净化材料制品商店",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "998871125066",
+     "titulo": "亚马逊热销宠物饮水机滤芯过滤棉片活性炭树脂过滤棉厂家批发直销",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01FfiaTI1XQUpNVJzRa_!!2218731642918-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA98417024870_112025-F.jpg",
+     "parecido": 0.556,
+     "precio_cny": 0.9,
+     "precio_max_cny": 1.8,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "16*5.6cm / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "6.8*3.4cm / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "8*5.2cm / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "10.5*3cm / 独立包装",
+       "precio_cny": 1.25,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "13*6cm / 独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "11.4*4.3cm / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "16.5*8.5cm / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "9.8*5cm / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形12.6*12.6cm / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "veken / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "10.2*10.2 / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "11*2.5cm / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "8.5*8.5cm / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "9.8*5.8cm / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "10.3*4.3cm / 独立包装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "21*5.7cm / 独立包装",
+       "precio_cny": 1.8,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "3.4*7.6cm / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "5.5*5.5cm / 独立包装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "veken10*10cm / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "13.8*13.8cm / 独立包装",
+       "precio_cny": 1.7,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "12.4*3.6cm / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "7*4cm / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "方形12.6*12.6cm / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "7.6*7.6cm / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "9.4*6.5cm / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "DF30黑白海绵 / 独立包装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.001,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.001,
+     "vendidos": 121588,
+     "recompra": 44,
+     "proveedor": "深圳市康滤净化科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1056920933659",
+     "titulo": "亚马逊爆款宠物饮水机滤芯猫喂水器活性炭过滤器多款适配厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01WAg2wl1vkEiIc3MSI_!!2222554066210-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA98417024870_112025-F.jpg",
+     "parecido": 0.556,
+     "precio_cny": 0.95,
+     "precio_max_cny": 3.55,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.95
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "Pixi 8.5X8.5cm",
+       "precio_cny": 1.21,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Veken滤芯",
+       "precio_cny": 1.4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW2 11.3X4.3cm",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝白对角款",
+       "precio_cny": 1.37,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配小佩纯棉款 14cm",
+       "precio_cny": 1.32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XCHO 6.5cm",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四格",
+       "precio_cny": 1.27,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW1 10.3X4.3cm",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道款 7.6X4.3cm",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形 12.6cm",
+       "precio_cny": 1.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铲子滤芯",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑白月牙款",
+       "precio_cny": 1.37,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "花纹圆形海绵+10.5cm",
+       "precio_cny": 2.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小甜橙 11.4X4.5cm",
+       "precio_cny": 0.98,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "花纹方形海绵+10.5cm",
+       "precio_cny": 2.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形2件套装10.5cm",
+       "precio_cny": 1.65,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "适用于petkit二三五六代",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝白月牙款 WF050/060",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形12.6cm",
+       "precio_cny": 1.42,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "U型（含海绵）",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "凸点款",
+       "precio_cny": 1.21,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑白海绵款",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "花纹C形海绵+10.5cm",
+       "precio_cny": 2.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Petlibro滤芯",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 1271,
+     "recompra": 49,
+     "proveedor": "东阳市奥汀宠物用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "924103186415",
+     "titulo": "工厂直销小花宠物饮水机圆形滤芯活性碳树脂滤棉片猫狗喂水器配件",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01OHlWcu1gZ2hOPkfpj_!!2216369124155-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA98417024870_112025-F.jpg",
+     "parecido": 0.139,
+     "precio_cny": 5,
+     "precio_max_cny": 40,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "4片圆形滤芯+2片U型滤棉",
+       "precio_cny": 10,
+       "peso_kg": 0.079,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯4片装一盒",
+       "precio_cny": 10,
+       "peso_kg": 0.072,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯16片装一盒",
+       "precio_cny": 40,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯2片装一盒",
+       "precio_cny": 5,
+       "peso_kg": 0.041,
+       "vendidos": null
+      },
+      {
+       "nombre": "8片圆形滤芯+4片U型滤棉",
+       "precio_cny": 20,
+       "peso_kg": 0.157,
+       "vendidos": null
+      },
+      {
+       "nombre": "U形海绵4片装",
+       "precio_cny": 5,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯8片装一盒",
+       "precio_cny": 20,
+       "peso_kg": 0.121,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯6片装一盒",
+       "precio_cny": 15,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "U形海绵8片装",
+       "precio_cny": 10,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯10片装一盒",
+       "precio_cny": 25,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯12片装一盒",
+       "precio_cny": 30,
+       "peso_kg": 0.19,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.21,
+     "vendidos": 740,
+     "recompra": 56,
+     "proveedor": "深圳市华耀星辰科技有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1039378992513",
+     "titulo": "亚马逊跨境热卖小花圆形滤芯方形宠物饮水机活性炭过滤棉源头批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01yg3V4i1bxi2DcHDoJ_!!2213423523532-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA98417024870_112025-F.jpg",
+     "parecido": 0.283,
+     "precio_cny": 1,
+     "precio_max_cny": 1.2,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.2
+      },
+      {
+       "desde": 5000,
+       "precio_cny": 1.1
+      },
+      {
+       "desde": 10000,
+       "precio_cny": 1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小花方形滤芯 / 1个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.022,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形滤芯 / 1个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.022,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.022,
+     "vendidos": 3609,
+     "recompra": 53,
+     "proveedor": "东莞市源水净化科技有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1075787357496",
+     "titulo": "亚马逊热卖宠物饮水机滤芯活性炭圆形过滤棉树脂猫咪饮水机过滤芯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01TH78XO1iML3SlghVg_!!2220146684398-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_644534-MLA95397710050_102025-F.jpg",
+     "parecido": 0.291,
+     "precio_cny": 0.96,
+     "precio_max_cny": 1,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1
+      },
+      {
+       "desde": 2000,
+       "precio_cny": 0.98
+      },
+      {
+       "desde": 10000,
+       "precio_cny": 0.96
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小花款宠物饮水机滤芯 / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": null,
+     "vendidos": 1091,
+     "recompra": 40,
+     "proveedor": "东莞市小皓电子科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1067910321631",
+     "titulo": "亚马逊爆款宠物饮水机过滤棉芯净化水质 活性炭树脂过滤棉",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01a9qSpD2JpJkJ7Y1bL_!!2218733629470-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_644534-MLA95397710050_102025-F.jpg",
+     "parecido": 0.323,
+     "precio_cny": 0.9,
+     "precio_max_cny": 1.6,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "LC037 / 单个",
+       "precio_cny": 1.45,
+       "peso_kg": 0.013,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC011(B) / 单个",
+       "precio_cny": 1.3,
+       "peso_kg": 0.011,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC022(A) / 单个",
+       "precio_cny": 1.4,
+       "peso_kg": 0.009,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC010 / 单个",
+       "precio_cny": 1.5,
+       "peso_kg": 0.017,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC016 / 单个",
+       "precio_cny": 1.1,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC034 / 单个",
+       "precio_cny": 1.5,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC011(A) / 单个",
+       "precio_cny": 1.3,
+       "peso_kg": 0.011,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC035 / 单个",
+       "precio_cny": 1.35,
+       "peso_kg": 0.012,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC014 / 单个",
+       "precio_cny": 1.1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC015 / 单个",
+       "precio_cny": 1.2,
+       "peso_kg": 0.011,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC001 / 单个",
+       "precio_cny": 1.1,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC025 / 单个",
+       "precio_cny": 1.6,
+       "peso_kg": 0.048,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC002 / 单个",
+       "precio_cny": 1.3,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC020 / 单个",
+       "precio_cny": 1.3,
+       "peso_kg": 0.032,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC004 / 单个",
+       "precio_cny": 1.25,
+       "peso_kg": 0.004,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC009 / 单个",
+       "precio_cny": 1.3,
+       "peso_kg": 0.011,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC003 / 单个",
+       "precio_cny": 1.4,
+       "peso_kg": 0.023,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC005 / 单个",
+       "precio_cny": 1.3,
+       "peso_kg": 0.011,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC008 / 单个",
+       "precio_cny": 0.9,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC021 / 单个",
+       "precio_cny": 1.4,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC024 / 单个",
+       "precio_cny": 1.6,
+       "peso_kg": 0.012,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC006 / 单个",
+       "precio_cny": 1.3,
+       "peso_kg": 0.011,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC007 / 单个",
+       "precio_cny": 1.4,
+       "peso_kg": 0.022,
+       "vendidos": null
+      },
+      {
+       "nombre": "LC023 / 单个",
+       "precio_cny": 1.3,
+       "peso_kg": 0.007,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.048,
+     "vendidos": 4829,
+     "recompra": 47,
+     "proveedor": "东莞市东城晟鸿电子经营部(个体工商户)",
+     "antiguedad": 3,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1024525391508",
+     "titulo": "宠物饮水机圆形滤芯滤棉椰壳活性碳离子树脂滤芯过滤片多重过滤",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01enGGTN258oUNRNQ5i_!!2221721617482-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_644534-MLA95397710050_102025-F.jpg",
+     "parecido": 0.224,
+     "precio_cny": 5,
+     "precio_max_cny": 40,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "圆形滤芯12片装",
+       "precio_cny": 30,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯滤棉4+2",
+       "precio_cny": 12,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯10片装",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯4片装",
+       "precio_cny": 10,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯16片装",
+       "precio_cny": 40,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯2片装",
+       "precio_cny": 5,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯8片装",
+       "precio_cny": 20,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯6片装",
+       "precio_cny": 15,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯滤棉8+4",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.16,
+     "vendidos": 16,
+     "recompra": 48,
+     "proveedor": "深圳市前道佳科技有限公司",
+     "antiguedad": 1,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1083330600526",
+     "titulo": "宠物饮水机滤芯猫咪喷泉过滤器喂水器活性炭过滤棉猫狗饮水器配件",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01AfAKpaMqKBH1SdTe_!!2223046227864-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_644534-MLA95397710050_102025-F.jpg",
+     "parecido": 0.3,
+     "precio_cny": 1,
+     "precio_max_cny": 2.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "HM滤芯 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "XCH滤芯 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "长款行单个装 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666升级ABS滤芯单个装 / 单个PP袋",
+       "precio_cny": 2.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "PLWF滤芯 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "060黑白滤芯单个装 / 单个PP袋",
+       "precio_cny": 1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF250滤芯单个装 / 单个PP袋",
+       "precio_cny": 2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小铲子滤芯 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "_PIXI滤芯单个装 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形滤芯单个装 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形滤芯单个装 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF150滤芯单个装 / 单个PP袋",
+       "precio_cny": 2.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯单个装 / 单个PP袋",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形2件套 / 单个PP袋",
+       "precio_cny": 1.4,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小清泉滤芯 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF160滤芯单个装 / 单个PP袋",
+       "precio_cny": 2.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道凸点款 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝白月牙滤芯单个装. / 单个PP袋",
+       "precio_cny": 1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF180滤芯单个装 / 单个PP袋",
+       "precio_cny": 2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小甜橙滤芯 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.01,
+     "vendidos": 31608,
+     "recompra": 34,
+     "proveedor": "东莞市宠鼎智科技有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1084480579606",
+     "titulo": "宠物饮水机滤芯通用适配跨境多款猫咪饮水机过滤毛发活性炭过滤棉",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01H0g4BN7f5LK1SdWK_!!2220927843839-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_644534-MLA95397710050_102025-F.jpg",
+     "parecido": 0.3,
+     "precio_cny": 0.35,
+     "precio_max_cny": 3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.35
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小花方形滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯 / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "二代VEKEN滤芯 / 一个装",
+       "precio_cny": 1.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "半月滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "VEKEN-001滤芯 / 一个装",
+       "precio_cny": 1.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF040/120/160/350滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW-2滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-002滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫头滤芯 / 一个装",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF180/333/444滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF050/060蓝白滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "PiXi滤芯 / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666黑白滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF340/380滤芯 / 一个装",
+       "precio_cny": 1.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT006滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道黑棉 / 一个装",
+       "precio_cny": 0.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花饮水机水泵黑棉 / 一个装",
+       "precio_cny": 0.65,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666蓝白滤芯 / 一个装",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形滤芯（直径12.5cm） / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "PL滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT008滤芯 / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF020黑白滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯14cm外径 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW-1滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF110滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF080/090/240/250滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT200滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-001滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "DP滤芯 / 一个装",
+       "precio_cny": 1.65,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道单滤芯 / 一个装",
+       "precio_cny": 0.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT999滤芯 / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF140滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF410滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF150滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF190滤芯 / 一个装",
+       "precio_cny": 1.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Nugget滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF050/060黑白滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF300滤芯 / 一个装",
+       "precio_cny": 1.4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "水泵白棉（适配FT010系列水泵） / 一个装",
+       "precio_cny": 0.35,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.01,
+     "vendidos": 1518,
+     "recompra": 45,
+     "proveedor": "东莞市最派特宠物用品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "964972128640",
+     "titulo": "亚马逊爆款宠物饮水机滤芯猫喷泉过滤器喂水器活性炭滤芯厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tIuRZL1HRq8nb0ya3_!!2220399050755-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_644534-MLA95397710050_102025-F.jpg",
+     "parecido": 0.276,
+     "precio_cny": 0.88,
+     "precio_max_cny": 1.9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.88
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "AK款 / 单片独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "适用于petlibro通用款 / 单片独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "ZELLAR99oz/2.8l / 单片独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "适用ZEKIRY / 单片独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "适用于D60 / 单片独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "V形三角滤芯 / 单片独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉款14CM / 单片独立包装",
+       "precio_cny": 1.45,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢X型专利款 / 单片独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "Pixi8.5X8.5CM / 单片独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形小风车 / 单片独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "彐形滤芯 / 单片独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号滤芯 / 单片独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小两格三件套 / 单片独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形12.6cm / 单片独立包装",
+       "precio_cny": 1.28,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "SIBAYS & Kastty滤芯 / 单片独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑白海绵款 / 单片独立包装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "Dog/KSpout / 单片独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "DF10.DF30 / 单片独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "适用于1代改款 / 单片独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "DeftPet / 单片独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "FEELFN-W25 / 单片独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "弧形 / 单片独立包装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "FEELFN-W18 / 单片独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW 10.3X4.3CM / 单片独立包装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "凹槽圆形 / 单片独立包装",
+       "precio_cny": 1.45,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "月牙滤芯 / 单片独立包装",
+       "precio_cny": 1.7,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "适用于1代 / 单片独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "大U形 / 单片独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "6个格带洞滤芯 / 单片独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "正方形滤芯 / 单片独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF220 / 单片独立包装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "干燥剂滤芯 / 单片独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢款 / 单片独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "长条两格滤芯 / 单片独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道款7.6X4.3CM / 单片独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "适用于petlibro专利款 / 单片独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "铲子款9.7x8.7CM / 单片独立包装",
+       "precio_cny": 1.45,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "Invengo 8L/270oz / 单片独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "U形带海绵 / 单片独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "XM款式 / 单片独立包装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.01,
+     "vendidos": 1178835,
+     "recompra": 57,
+     "proveedor": "深圳市中创泓溥科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "947264877331",
+     "titulo": "亚马逊热销宠物饮水机滤芯猫狗喷泉过滤器喂水器活性炭过滤棉配件",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01j8PRRE1QZ0k4YHNWP_!!2217731291989-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_644534-MLA95397710050_102025-F.jpg",
+     "parecido": 0.3,
+     "precio_cny": 0.6,
+     "precio_max_cny": 1.85,
+     "pedido_minimo": 12,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 12,
+       "precio_cny": 0.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "月牙滤芯 / 单独包装",
+       "precio_cny": 1.58,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "Petlibro喂食器干燥剂 / 单独包装",
+       "precio_cny": 1.28,
+       "peso_kg": 0.013,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢扇形滤芯1+1 / 单独包装",
+       "precio_cny": 1.38,
+       "peso_kg": 0.011,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯水泵黑棉 / 单独包装",
+       "precio_cny": 0.65,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "PIXI滤芯 / 单独包装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "C7滤芯1+1 / 单独包装",
+       "precio_cny": 1.25,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花缺口滤芯 / 单独包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.013,
+       "vendidos": null
+      },
+      {
+       "nombre": "半月双格子滤芯 / 单独包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "月亮岛滤芯 / 单独包装",
+       "precio_cny": 1.45,
+       "peso_kg": 0.012,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花饮水机水泵黑棉 / 单独包装",
+       "precio_cny": 0.6,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW002滤芯 / 单独包装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.009,
+       "vendidos": null
+      },
+      {
+       "nombre": "W04滤芯 / 单独包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.004,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯 / 单独包装",
+       "precio_cny": 0.8,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "Petory滤芯 / 单独包装",
+       "precio_cny": 1.65,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢三格子滤芯1+1 / 单独包装",
+       "precio_cny": 1.38,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小圆滤芯 / 单独包装",
+       "precio_cny": 0.78,
+       "peso_kg": 0.003,
+       "vendidos": null
+      },
+      {
+       "nombre": "大U形滤芯 / 单独包装",
+       "precio_cny": 1.58,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯1+1 / 单独包装",
+       "precio_cny": 1.35,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "长条滤芯1+1 / 单独包装",
+       "precio_cny": 1.38,
+       "peso_kg": 0.013,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形 / 单独包装",
+       "precio_cny": 1.38,
+       "peso_kg": 0.013,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF150滤芯 / 单独包装",
+       "precio_cny": 1.85,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF060滤芯 / 单独包装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.009,
+       "vendidos": null
+      },
+      {
+       "nombre": "方圆滤芯 / 单独包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.012,
+       "vendidos": null
+      },
+      {
+       "nombre": "PLWF猫头款滤芯1+1 / 单独包装",
+       "precio_cny": 1.25,
+       "peso_kg": 0.007,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-滤芯 / 单独包装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.009,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形 / 单独包装",
+       "precio_cny": 1.38,
+       "peso_kg": 0.013,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道升级版滤芯1+1 / 单独包装",
+       "precio_cny": 1.35,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "S圆形滤芯 / 单独包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "PWF-001滤芯 / 单独包装",
+       "precio_cny": 1.28,
+       "peso_kg": 0.007,
+       "vendidos": null
+      },
+      {
+       "nombre": "3格子滤芯 / 单独包装",
+       "precio_cny": 1.45,
+       "peso_kg": 0.011,
+       "vendidos": null
+      },
+      {
+       "nombre": "PL凸点滤芯 / 单独包装",
+       "precio_cny": 1.16,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "A款滤芯 / 单独包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.008,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.018,
+     "vendidos": 1134233,
+     "recompra": 51,
+     "proveedor": "东莞长旺宠物用品有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "981166081144",
+     "titulo": "宠物饮水机滤芯猫咪饮水器多重过滤毛发过滤棉活性炭适配多款",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01EVE9MC1oWJKs900NG_!!2218746905232-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_644534-MLA95397710050_102025-F.jpg",
+     "parecido": 0.3,
+     "precio_cny": 0.95,
+     "precio_max_cny": 3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.95
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "PIXI滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.08,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT200/FT300滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF200滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT006无纺布滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666黑白滤芯单个装 / 单个独立包装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF070滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形滤芯（直径12.5cm） / 单个独立包装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW-1滤芯 / 单个独立包装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT008滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT009滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF020滤芯单个装 / 单个独立包装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF050/060黑白滤芯单个装 / 单个独立包装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF120/WF040/WF350滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF190滤芯单个装 / 单个独立包装",
+       "precio_cny": 2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF140滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF180/FT333滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF150滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW-2滤芯 / 单个独立包装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "VEKEN-001滤芯 / 单个独立包装",
+       "precio_cny": 1.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-002滤芯 / 单个独立包装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666/FT888升级ABS滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF080/WF090滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫妈妈滤芯单个装 / 单个独立包装",
+       "precio_cny": 0.98,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT902滤芯单个装 / 单个独立包装",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形滤芯 / 单个独立包装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF050/060蓝白滤芯单个装 / 单个独立包装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT999/FT500ABS单个滤芯 / 单个独立包装",
+       "precio_cny": 2.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF110滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF130滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF300滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.007,
+     "vendidos": 116850,
+     "recompra": 45,
+     "proveedor": "东莞市最派特科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1016465348859",
+     "titulo": "亚马逊热卖宠物饮水机滤芯圆形弧形棉猫咪饮水器过滤棉芯厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01KdRCu21bxhh1d2Imw_!!2213423523532-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_644534-MLA95397710050_102025-F.jpg",
+     "parecido": 0.3,
+     "precio_cny": 0.35,
+     "precio_max_cny": 3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.35
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "跑道滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF040/120/160/350滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-002滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "水泵白棉/2*3CM / 一个装",
+       "precio_cny": 0.35,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666/888蓝白滤芯 / 一个装",
+       "precio_cny": 3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW2滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "DZ002 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF070/180/333/444滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花定制滤芯（全碳填料） / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小P一代滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF150/200滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF020黑白滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "雪山滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW1滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT009滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF080/090/240/250滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF130滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT008滤芯/11.5x4.5x1cm / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-001滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF060蓝白滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形4瓣滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT999滤芯 / 一个装",
+       "precio_cny": 3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF140滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF170滤芯 / 一个装",
+       "precio_cny": 2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF300滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形4瓣滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF060黑白滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT200/300/400滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.01,
+     "vendidos": 263453,
+     "recompra": 53,
+     "proveedor": "东莞市源水净化科技有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1059142567592",
+     "titulo": "亚马逊宠物饮水机滤芯活性炭树脂猫咪饮水器过滤棉过滤猫毛狗毛",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN012HhMyY1iML3Sxs3Am_!!2220146684398-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_644534-MLA95397710050_102025-F.jpg",
+     "parecido": 0.3,
+     "precio_cny": 0.69,
+     "precio_max_cny": 1.5,
+     "pedido_minimo": 30,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 30,
+       "precio_cny": 0.69
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1+1跑道款宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 0.96,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "P6宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.18,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "两格宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 0.78,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "pixi宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 0.96,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小甜橙宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 0.86,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.14,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款不锈钢宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.16,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "p13宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.47,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.18,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "1+1P6宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.37,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "月牙款宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.08,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "1+1霍曼宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.47,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "（12*3.4*cm）宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.18,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "铲子款宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.32,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "霍曼宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.27,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "四格宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 0.96,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "饭盒款宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 0.98,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "p9宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.16,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道款宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 0.69,
+       "peso_kg": 0.004,
+       "vendidos": null
+      },
+      {
+       "nombre": "p30宠物饮水机滤芯 / 磨砂袋",
+       "precio_cny": 1.27,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.014,
+     "vendidos": 29249,
+     "recompra": 40,
+     "proveedor": "东莞市小皓电子科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  },
+  "babero manga larga impermeable": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "981117701061",
+     "titulo": "ins韩版宝宝戒尿训练裤纯棉纱布尿裤学习裤婴儿防水尿布兜隔尿裤",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Cl7PTC1moVonHHVpI_!!2220883955001-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 0.929,
+     "precio_cny": 7.69,
+     "precio_max_cny": 8.99,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 8.99
+      },
+      {
+       "desde": 20,
+       "precio_cny": 8.29
+      },
+      {
+       "desde": 100,
+       "precio_cny": 7.69
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "纯棉学习裤-松鼠果子 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-粉郁金香 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透气学习裤-滑板恐龙 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-红围巾熊 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-单个柠檬 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-大头企鹅 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透气学习裤-星月熊 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-郁香小熊 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-小樱桃 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-咖色豹纹 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-太空动物 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-小波点 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-蓝条花熊 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-宝宝熊 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-敲鼓小熊 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-迷你小熊 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-星空浣熊 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-母子熊猫 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-缤纷花语 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透气学习裤-古飞机 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透气学习裤-北欧汽车 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-粉玫瑰 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-米底萌兔 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-棕色彩虹 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-米底桃心 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-白底桃心 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-两棵樱桃 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-戴帽咖熊 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-满印熊猫 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-星球小熊 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-粉色花朵 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-三只恐龙 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-粉色花朵 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-绘画恐龙 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-敲鼓小熊 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透气学习裤-滑板恐龙 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-红围巾熊 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-太空动物 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-单个松鼠 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-小波点 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.06,
+     "vendidos": 8529,
+     "recompra": 76,
+     "proveedor": "常州一鸣制衣有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "771009607756",
+     "titulo": "安旦婴儿围兜宝宝吃饭罩衣儿童四季防水饭兜防油防脏污围嘴反穿衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01xPhFeK2AN4lLJowM0_!!2210477678190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 0.814,
+     "precio_cny": 16,
+     "precio_max_cny": 19,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 16
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "彼得兔-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "秋日彼得兔-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "考拉胖塔塔-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "极地大冒险-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "秋日彼得兔-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹园熊猫-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "极地大冒险-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "极地大冒险-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "喵星花园-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "喵星花园-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "秋日彼得兔-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "秋日彼得兔-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡皮巴拉没烦恼-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "彼得兔-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "喵星花园-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹园熊猫-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "彼得兔-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹园熊猫-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡皮巴拉没烦恼-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "极地大冒险-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡皮巴拉没烦恼-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "彼得兔-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "考拉胖塔塔-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹园熊猫-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "考拉胖塔塔-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "喵星花园-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "考拉胖塔塔-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡皮巴拉没烦恼-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 8680,
+     "recompra": 80,
+     "proveedor": "绍兴安旦纺织品有限公司",
+     "antiguedad": 6,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "747231497419",
+     "titulo": "婴儿包屁衣春秋冬季长袖三角全棉无骨连体衣男女宝宝护肚哈衣爬服",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01uJHi5V1SJYjwtPcjT_!!2216828052226-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.033,
+     "precio_cny": 11.5,
+     "precio_max_cny": 11.9,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 11.9
+      },
+      {
+       "desde": 100,
+       "precio_cny": 11.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "包屁衣-黄色 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小松鼠 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-白色小狗 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-紫果小熊 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-星梦鲸鱼 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小兔 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小鸭一家 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-蓝色 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-木马小猪 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小象 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-白色小狗 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-蓝色小狗 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-平安喜乐 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小象 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-黄色小狗 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-蓝色 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-粉色 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-粉色小狗 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-白色 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小兔 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-木马小猪 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小熊 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小松鼠 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-城堡小熊 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-粉色 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-紫果小熊 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-木马小猪 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-城堡小熊 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-黄色小狗 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-粉色 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-星梦鲸鱼 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-云端飞行乐园 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-粉色小狗 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小鸭一家 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-黄色 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-蓝色 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小熊 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-平安喜乐 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小象 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-粉色小狗 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.01,
+     "vendidos": 5651,
+     "recompra": 70,
+     "proveedor": "安阳相辉制衣有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1016111807996",
+     "titulo": "bibado围兜宝宝吃饭罩衣婴儿防水防脏一体式辅食衣儿童围嘴饭兜冬",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Dags3O1qpCuQjJZzF_!!1925545544-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.084,
+     "precio_cny": 128.26,
+     "precio_max_cny": 128.3,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 128.26
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小猪佩奇 欧盟CE认证，妈妈放心 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙咆哮-短袖款 2026年新品 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "童话美食家-短袖款 2026年新品 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "挖掘机-短袖款 2026年新品 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "塞伦盖蒂意面-短袖款 2026年新品 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小猪乔治 欧盟CE认证，妈妈放心 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "追逐彩虹 欧盟CE认证，妈妈放心 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "盖伦盖蒂意面 欧盟CE认证，妈妈放心 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "植物丛林小兔 欧盟CE认证，妈妈放心 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙咆哮 欧盟CE认证，妈妈放心 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 12,
+     "recompra": 43,
+     "proveedor": "福州泽思远贸易有限公司",
+     "antiguedad": 13,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "670706943793",
+     "titulo": "安旦婴幼儿四六层竹棉纱布儿童睡袋春秋款大童防踢被四季宝宝睡袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01PMr3OJ2AN4rmGFAEC_!!2210477678190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.055,
+     "precio_cny": 93,
+     "precio_max_cny": 110,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 93
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "四层寻梦环游记-推荐室温24-26℃ / L码（身高95-110cm）",
+       "precio_cny": 93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-蝴蝶飞飞-推荐室温22-25℃ / L码（身高95-110cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层喵星花园-推荐室温20-24℃ / S码（身高65-80cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四层竹园熊猫-推荐室温24-26℃ / XXL码（身高125-135cm）",
+       "precio_cny": 93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款SheepSheep（羊年限定款） / XXL码（身高125-135cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层飞行日记-推荐室温20-24℃ / XXL码（身高125-135cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层秋日彼得兔-推荐室温20-24℃ / XXL码（身高125-135cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款青雾杉 / M码（身高80-95cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层小熊猫-推荐室温20-24℃ / L码（身高95-110cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款踏雪鹿 / S码（身高65-80cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款星眠兔 / XXL码（身高125-135cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层丛林派对-推荐室温20-24℃ / S码（身高65-80cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-小羊咩咩-推荐室温22-25℃ / S码（身高65-80cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四层秋日彼得兔-推荐室温24-26℃ / M码（身高80-95cm）",
+       "precio_cny": 93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款雪屋汪（圣诞限定款） / L码（身高95-110cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层卡皮巴拉没烦恼-推荐室温20-24℃ / S码（身高65-80cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层秋收（侧拼款）-推荐室温20-24℃ / S码（身高65-80cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层葡萄园-推荐室温20-24℃ / L码（身高95-110cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层彼得兔-推荐室温20-24℃ / XL码（身高110-125cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层小熊猫-推荐室温20-24℃ / XL码（身高110-125cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-狮与帝王花-推荐室温22-25℃ / M码（身高80-95cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-刺猬茸茸-推荐室温22-25℃ / XXL码（身高125-135cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款青雾杉 / XXL码（身高125-135cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款星眠兔 / XL码（身高110-125cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-狮与帝王花-推荐室温22-25℃ / XXL码（身高125-135cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-非洲漫游曲-推荐室温22-25℃ / XL码（身高110-125cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-热情火烈鸟-推荐室温22-25℃ / XL码（身高110-125cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层飞行日记-推荐室温20-24℃ / L码（身高95-110cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款雪屋汪（圣诞限定款） / S码（身高65-80cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款青雾杉 / XL码（身高110-125cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-狮与帝王花-推荐室温22-25℃ / L码（身高95-110cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四层秋日彼得兔-推荐室温24-26℃ / XL码（身高110-125cm）",
+       "precio_cny": 93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-小羊咩咩-推荐室温22-25℃ / XL码（身高110-125cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层花丛萌兔-推荐室温20-24℃ / L码（身高95-110cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-蝴蝶飞飞-推荐室温22-25℃ / S码（身高65-80cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款SheepSheep（羊年限定款） / M码（身高80-95cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层寻梦环游记-推荐室温20-24℃ / XXL码（身高125-135cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层冰川企鹅（侧拼款）-推荐室温20-24℃ / L码（身高95-110cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款野莓集 / XXL码（身高125-135cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-蝴蝶飞飞-推荐室温22-25℃ / XL码（身高110-125cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.423,
+     "vendidos": 106693,
+     "recompra": 80,
+     "proveedor": "绍兴安旦纺织品有限公司",
+     "antiguedad": 6,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "976763043195",
+     "titulo": "2件装包屁衣婴儿秋冬睡衣春秋长袖三角哈衣纯棉打底衣宝宝爬服",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01KUQs4S1SJYjV8ukJE_!!2216828052226-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.033,
+     "precio_cny": 22,
+     "precio_max_cny": 22,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 22
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "偏开包屁衣【木马小猪+小鸭一家】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+城堡小熊】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小象+小鸭一家】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+小象】 / 90码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小鸭一家】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+木马小猪】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+木马小猪】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+小鸭一家】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+小鸭一家】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+小象】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小象】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+小鸭一家】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+城堡小熊】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+城堡小熊】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【木马小猪+小鸭一家】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣自选2件 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小鸭一家】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+木马小猪】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小象+小鸭一家】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+小鸭一家】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+木马小猪】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+小鸭一家】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小鸭一家】 / 90码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+城堡小熊】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+木马小猪】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小象】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+城堡小熊】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣自选2件 / 90码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【木马小猪+小鸭一家】 / 90码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+木马小猪】 / 90码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣自选2件 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小鸭一家】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+小鸭一家】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+小象】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+木马小猪】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+城堡小熊】 / 90码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+木马小猪】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+城堡小熊】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小象】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+木马小猪】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 1995,
+     "recompra": 70,
+     "proveedor": "安阳相辉制衣有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "989886182031",
+     "titulo": "婴儿外套春秋冬款夹棉宝宝棉衣男童衣服女童棉服冬装棉袄儿童上衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01IxZlh21FeXt1jLtrv_!!2210976640512-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.23,
+     "precio_cny": 27.9,
+     "precio_max_cny": 31.9,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 31.9
+      },
+      {
+       "desde": 20,
+       "precio_cny": 29.9
+      },
+      {
+       "desde": 50,
+       "precio_cny": 27.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】太空幻想 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】银河巡游 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑妃影 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】浆果蔓语 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】天鹅湖畔 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】天鹅湖畔 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑青影 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】云舟织梦 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】云舟织梦 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】银河巡游 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】海域流光 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】海域流光 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】浆果蔓语 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】绒耳密语 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】银河巡游 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑青影 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】银河巡游 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】银河巡游 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】海域流光 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】天鹅湖畔 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】海域流光 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑青影 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】浆果蔓语 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】天鹅湖畔 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】太空幻想 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】绒耳密语 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】云舟织梦 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】海域流光 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】太空幻想 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】浆果蔓语 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】太空幻想 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】天鹅湖畔 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑妃影 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑青影 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑妃影 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】浆果蔓语 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】绒耳密语 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑妃影 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑青影 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】绒耳密语 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 2024,
+     "recompra": 65,
+     "proveedor": "安阳叁豫服饰有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "778124610528",
+     "titulo": "婴儿衣服纯棉包屁衣秋冬宝宝春夏季连体衣新生儿衣服三角哈衣长袖",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01yA596c1SJYjixkXuX_!!2216828052226-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.033,
+     "precio_cny": 11.5,
+     "precio_max_cny": 11.9,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 11.9
+      },
+      {
+       "desde": 100,
+       "precio_cny": 11.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "偏开包屁衣-大耳朵小兔 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-蓝色小狗 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-梅花鹿 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小象 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-黄色小狗 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小兔 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-城堡小熊 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小松鼠 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-采花松鼠 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-木马小猪 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-紫果小熊 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-黄色小狗 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-星梦鲸鱼 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小南瓜 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小考拉 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小鸭一家 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-梅花鹿 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-大耳朵小兔 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-平安喜乐 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-粉色小狗 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-白色小狗 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小考拉 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-木马小猪 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-星梦鲸鱼 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-云端飞行乐园 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-采花松鼠 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小象 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-黄色小狗 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小鸭一家 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小考拉 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-平安喜乐 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-城堡小熊 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小熊 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-梅花鹿 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小兔 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-黄色小狗 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小南瓜 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-紫果小熊 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-城堡小熊 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-星梦鲸鱼 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 3677,
+     "recompra": 70,
+     "proveedor": "安阳相辉制衣有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "743973057037",
+     "titulo": "四季款儿童睡袋加棉一体式保暖防踢被儿童竹棉连体拉链款分腿睡袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN010LWhVP2JsWXMApQlP_!!2216545319477-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.015,
+     "precio_cny": 108,
+     "precio_max_cny": 138,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 108
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "槿紫欢乐谷四层睡袋（建议室温22-26度） / 120cm（建议身高120以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "红蘑菇四层睡袋（建议室温22-26度） / 90cm（建议身高90以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿熊猫四层睡袋（建议室温22-26度） / 80cm（建议身高80以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "花仙子六层睡袋（建议室温20-24度） / 100cm（建议身高100以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "青岚谷精灵六层睡袋（建议室温20-24度） / 120cm（建议身高120以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "快乐农场薄夹棉140克睡袋（建议室温15-20度） / 80cm（建议身高80以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "草莓庄园六层睡袋（建议室温20-24度） / 100cm（建议身高100以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "草莓庄园薄夹棉140克睡袋（建议室温15-20度） / 110cm（建议身高110以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "春日乐游四层睡袋（建议室温22-26度） / 90cm（建议身高90以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "白熊猫六层睡袋（建议室温20-24度） / 100cm（建议身高100以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿熊猫四层睡袋（建议室温22-26度） / 110cm（建议身高110以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "蘑菇乐园薄夹棉140克睡袋（建议室温15-20度） / 120cm（建议身高120以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "快乐农场四层睡袋（建议室温22-26度） / 80cm（建议身高80以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "草莓庄园薄夹棉140克睡袋（建议室温15-20度） / 80cm（建议身高80以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "红蘑菇六层睡袋（建议室温20-24度） / 90cm（建议身高90以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "草莓庄园六层睡袋（建议室温20-24度） / 110cm（建议身高110以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "快乐农场六层睡袋（建议室温20-24度） / 80cm（建议身高80以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿熊猫六层睡袋（建议室温20-24度） / 80cm（建议身高80以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "春日乐游六层睡袋（建议室温20-24度） / 90cm（建议身高90以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "彼得兔四层睡袋（建议室温22-26度） / 80cm（建议身高80以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿熊猫六层睡袋（建议室温20-24度） / 120cm（建议身高120以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "草莓庄园薄夹棉140克睡袋（建议室温15-20度） / 100cm（建议身高100以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "花仙子六层睡袋（建议室温20-24度） / 110cm（建议身高110以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "雪青欢乐谷六层睡袋（建议室温20-24度） / 80cm（建议身高80以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿熊猫四层睡袋（建议室温22-26度） / 100cm（建议身高100以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "花仙子六层睡袋（建议室温20-24度） / 80cm（建议身高80以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "春日乐游六层睡袋（建议室温20-24度） / 120cm（建议身高120以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "彼得兔薄夹棉140克睡袋（建议室温15-20度） / 90cm（建议身高90以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫河马薄夹棉140睡袋（建议室温15-20度） / 90cm（建议身高90以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "青岚谷精灵四层睡袋（建议室温22-26度） / 100cm（建议身高100以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿熊猫薄夹棉140睡袋（建议室温15-20度） / 90cm（建议身高90以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "雪青欢乐谷四层睡袋（建议室温22-26度） / 80cm（建议身高80以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "青岚谷精灵六层睡袋（建议室温20-24度） / 110cm（建议身高110以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "快乐农场六层睡袋（建议室温20-24度） / 100cm（建议身高100以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "彼得兔六层睡袋（建议室温20-24度） / 80cm（建议身高80以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫瑰派对六层睡袋（建议室温20-24度） / 100cm（建议身高100以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "青岚谷精灵六层睡袋（建议室温20-24度） / 100cm（建议身高100以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "草莓庄园六层睡袋（建议室温20-24度） / 120cm（建议身高120以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉鹿六层睡袋（建议室温20-24度） / 80cm（建议身高80以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "白熊猫六层睡袋（建议室温20-24度） / 90cm（建议身高90以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 438,
+     "recompra": 44,
+     "proveedor": "莱阳市贝贝龙卷风商贸有限公司",
+     "antiguedad": 4,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1088783462806",
+     "titulo": "【新品】安旦竹棉纱布儿童夹棉睡袋生物基恒温薄夹棉厚夹棉防踢被",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tAwJ4j8aUjH1chua_!!2210477678190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.092,
+     "precio_cny": 143,
+     "precio_max_cny": 163,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 143
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "厚夹棉 星眠兔-建议室温14-17℃ / L码（推荐身高95-110cm）",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉非洲漫游曲-推荐室温14-17℃ / L码（推荐身高95-110cm）",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉 雪屋汪-建议室温14-17℃ / XL码（推荐身高110-125cm）",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉狮与帝王花-推荐室温13-16℃ / M码（推荐身高80-95cm",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉 青雾杉-建议室温14-17℃ / XL码（推荐身高110-125cm）",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉 雪屋汪-建议室温13-16℃ / M码（推荐身高80-95cm",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉 雪屋汪-建议室温13-16℃ / L码（推荐身高95-110cm）",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉热情火烈鸟-推荐室温14-17℃ / S码（推荐身高65-80cm）",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉 野莓集-建议室温13-16℃ / S码（推荐身高65-80cm）",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄夹棉 野莓集-建议室温16-20℃ / XL码（推荐身高110-125cm）",
+       "precio_cny": 143,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉 青雾杉-建议室温14-17℃ / XXL码（推荐身高125-135cm）",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉 踏雪鹿-建议室温14-17℃ / M码（推荐身高80-95cm",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉非洲漫游曲-推荐室温14-17℃ / M码（推荐身高80-95cm",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄夹棉熊猫胖达-推荐室温16-20℃ / L码（推荐身高95-110cm）",
+       "precio_cny": 143,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉非洲漫游曲-推荐室温13-16℃ / XXL码（推荐身高125-135cm）",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉非洲漫游曲-推荐室温13-16℃ / S码（推荐身高65-80cm）",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉熊猫胖达-推荐室温13-16℃ / S码（推荐身高65-80cm）",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉热情火烈鸟-推荐室温14-17℃ / M码（推荐身高80-95cm",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉 Sheepsheep-建议室温13-16℃ / S码（推荐身高65-80cm）",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉 雪屋汪-建议室温14-17℃ / S码（推荐身高65-80cm）",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄夹棉圣诞快乐-推荐室温16-20℃ / L码（推荐身高95-110cm）",
+       "precio_cny": 143,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄夹棉圣诞快乐-推荐室温16-20℃ / XL码（推荐身高110-125cm）",
+       "precio_cny": 143,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉狮与帝王花-推荐室温13-16℃ / XL码（推荐身高110-125cm）",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉热情火烈鸟-推荐室温13-16℃ / L码（推荐身高95-110cm）",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄夹棉 雪屋汪-建议室温16-20℃ / XXL码（推荐身高125-135cm）",
+       "precio_cny": 143,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉 Sheepsheep-建议室温14-17℃ / L码（推荐身高95-110cm）",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉自由狂想记-推荐室温14-17℃ / XXL码（推荐身高125-135cm）",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉 青雾杉-建议室温14-17℃ / L码（推荐身高95-110cm）",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉 青雾杉-建议室温13-16℃ / XXL码（推荐身高125-135cm）",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄夹棉 星眠兔-建议室温16-20℃ / M码（推荐身高80-95cm",
+       "precio_cny": 143,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉 Sheepsheep-建议室温13-16℃ / L码（推荐身高95-110cm）",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉狮与帝王花-推荐室温14-17℃ / XL码（推荐身高110-125cm）",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "厚夹棉 踏雪鹿-建议室温14-17℃ / XXL码（推荐身高125-135cm）",
+       "precio_cny": 153,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉熊猫胖达-推荐室温13-16℃ / XL码（推荐身高110-125cm）",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄夹棉 踏雪鹿-建议室温16-20℃ / S码（推荐身高65-80cm）",
+       "precio_cny": 143,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉 雪屋汪-建议室温13-16℃ / XXL码（推荐身高125-135cm）",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄夹棉 青雾杉-建议室温16-20℃ / M码（推荐身高80-95cm",
+       "precio_cny": 143,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄夹棉自由狂想记-推荐室温16-20℃ / XL码（推荐身高110-125cm）",
+       "precio_cny": 143,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "加厚夹棉圣诞快乐-推荐室温13-16℃ / M码（推荐身高80-95cm",
+       "precio_cny": 163,
+       "peso_kg": 0.55,
+       "vendidos": null
+      },
+      {
+       "nombre": "薄夹棉自由狂想记-推荐室温16-20℃ / L码（推荐身高95-110cm）",
+       "precio_cny": 143,
+       "peso_kg": 0.45,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.55,
+     "vendidos": 4064,
+     "recompra": 80,
+     "proveedor": "绍兴安旦纺织品有限公司",
+     "antiguedad": 6,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "971157389153",
+     "titulo": "宝宝吃饭罩衣防水儿童围兜宝宝吃饭围嘴反穿衣防水婴幼儿园饭兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tBTUIu1ikbyXDC8V3_!!3231934451-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.096,
+     "precio_cny": 5.5,
+     "precio_max_cny": 13.2,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "花印 粉满花 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "青花熊+粉满花 / 90(建议0-2岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长嘟嘟车队 / 110(建议4-5岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+花印萝卜 / 90(建议0-2岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 粉 / 100(建议2-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 绿 / 100(建议2-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 粉 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长熊猫甜点 / 110(建议4-5岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 线条 / 110(建议4-5岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 蓝虹狮 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+粉满花 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印萝卜+青花熊 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 粉满花 / 110(建议4-5岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 萝卜 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖D女款 / 100(建议2-4岁)",
+       "precio_cny": 5.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 绿恐龙 / 100(建议2-4岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl熊猫和狗 / 100(建议2-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 米汽车 / 110(建议4-5岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 线条 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+粉满花 / 90(建议0-2岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 粉角兽 / 90(建议0-2岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 米兰 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 蓝虹狮 / 100(建议2-4岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "青花熊+粉满花 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 青花熊 / 110(建议4-5岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长小狗派对 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 蓝 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl桔子熊 / 90(建议0-2岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 顽皮狗 / 90(建议0-2岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长小狗派对 / 100(建议2-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 顽皮狗 / 100(建议2-4岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+青花熊 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长小狗派对 / 110(建议4-5岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 米兰 / 100(建议2-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl小宇宙 / 100(建议2-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+花印萝卜 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl兔熊狗 / 90(建议0-2岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl小宇宙 / 110(建议4-5岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl恐龙鸭 / 100(建议2-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 粉可熊 / 110(建议4-5岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 10192,
+     "recompra": 72,
+     "proveedor": "河北金恰服饰有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "959891163026",
+     "titulo": "宝宝罩衣吃饭儿童防水反穿衣围兜宝宝吃饭围嘴超软防水婴儿饭兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Y3dCPG2JuoZikOR6q_!!2207851339482-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.044,
+     "precio_cny": 5.5,
+     "precio_max_cny": 14,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "云边狮趣+云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游（无袖） / 100【建议2-4岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游（无袖） / 110【建议4-5岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣（无袖） / 110【建议4-5岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝（无袖） / 90【建议0-2岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云边狮趣 / 110【建议4-5岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云边狮趣 / 90【建议0-2岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+蔬果派对 / 90【建议0-2岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣 / 90【建议0-2岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对（无袖） / 110【建议4-5岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+蔬果派对 / 110【建议4-5岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游 / 100【建议2-4岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对+云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+蔬果派对 / 90【建议0-2岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游 / 110【建议4-5岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣（无袖） / 90【建议0-2岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对+云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游（无袖） / 90【建议0-2岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云边狮趣 / 100【建议2-4岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对 / 100【建议2-4岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对 / 110【建议4-5岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+蔬果派对 / 110【建议4-5岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对（无袖） / 90【建议0-2岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣 / 100【建议2-4岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对（无袖） / 100【建议2-4岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+蔬果派对 / 100【建议2-4岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对 / 90【建议0-2岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游 / 90【建议0-2岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对+云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝（无袖） / 100【建议2-4岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+蔬果派对 / 100【建议2-4岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣（无袖） / 100【建议2-4岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝（无袖） / 110【建议4-5岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.13,
+     "vendidos": 86641,
+     "recompra": 65,
+     "proveedor": "晋州市伊莎服饰有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "737142101310",
+     "titulo": "儿童罩衣秋冬季新款PU全身防水防油宝宝长袖饭兜婴儿围裙外穿按扣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01yCnz2P1bp0FpaNeUS_!!3530733513-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.404,
+     "precio_cny": 13.8,
+     "precio_max_cny": 13.8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 13.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "（PU款）粉色樱桃兔 / 90码（建议0-2岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）蓝色字母狗 / 90码（建议0-2岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）卡其面包树 / 100码（建议2-3岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）米白恐龙 / 90码（建议0-2岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）米白恐龙 / 100码（建议2-3岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）粉色樱桃兔 / 110码（建议3-4岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）粉色小熊 / 90码（建议0-2岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）卡其面包树 / 90码（建议0-2岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）米白恐龙 / 110码（建议3-4岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）蓝色字母狗 / 110码（建议3-4岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）粉色小熊 / 100码（建议2-3岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）粉色小熊 / 110码（建议3-4岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）卡其面包树 / 110码（建议3-4岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）蓝色字母狗 / 100码（建议2-3岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "（PU款）粉色樱桃兔 / 100码（建议2-3岁）",
+       "precio_cny": 13.8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.12,
+     "vendidos": 9049,
+     "recompra": 67,
+     "proveedor": "晋州市泷泽商贸有限公司",
+     "antiguedad": 9,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1085390114678",
+     "titulo": "婴儿衣服宝宝罩衣四季长袖防水围兜防脏防污儿童饭兜幼儿园围裙",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01pb4FFSxqPKG1bpHG_!!2211048734226-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.044,
+     "precio_cny": 12.8,
+     "precio_max_cny": 19.8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 12.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "云边狮趣+云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云边狮趣 / 110【建议4-5岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云边狮趣 / 90【建议0-2岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+蔬果派对 / 90【建议0-2岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣 / 90【建议0-2岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+蔬果派对 / 110【建议4-5岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游 / 100【建议2-4岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对+云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+蔬果派对 / 90【建议0-2岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游 / 110【建议4-5岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对+云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云边狮趣 / 100【建议2-4岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对 / 100【建议2-4岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对 / 110【建议4-5岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+蔬果派对 / 110【建议4-5岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣 / 100【建议2-4岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+蔬果派对 / 100【建议2-4岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对 / 90【建议0-2岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游 / 90【建议0-2岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对+云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+蔬果派对 / 100【建议2-4岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣 / 110【建议4-5岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.15,
+     "vendidos": 60,
+     "recompra": 56,
+     "proveedor": "安阳禧贝服饰有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "972440672652",
+     "titulo": "儿童罩衣宝宝长袖防水反穿护衣婴幼儿园辅食饭兜吃饭围兜外穿薄款",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01hQ2KCh1ikbyyOhDvF_!!3231934451-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.119,
+     "precio_cny": 5.5,
+     "precio_max_cny": 13.8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "花印 粉满花 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长甜美爱心 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 顽皮狗 / 100(建议2-3岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 萝卜 / 100(建议2-3岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 萝卜 / 110(建议3-4岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长甜美爱心 / 100(建议2-3岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "（两件装）米汽车+顽皮狗 / 110(建议3-4岁)",
+       "precio_cny": 13.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 粉 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl小宇宙 / 100(建议2-3岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 蓝虹狮 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 粉角兽 / 100(建议2-3岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "（两件装）蓝可熊+米汽车 / 90(建议0-2岁)",
+       "precio_cny": 13.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 绿恐龙 / 110(建议3-4岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 萝卜 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl小宇宙 / 110(建议3-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "（两件装）米汽车+顽皮狗 / 100(建议2-3岁)",
+       "precio_cny": 13.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 粉 / 100(建议2-3岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 线条 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 粉角兽 / 90(建议0-2岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "（两件装）顽皮狗+粉角兽 / 110(建议3-4岁)",
+       "precio_cny": 13.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长熊熊心愿 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长软萌心朵 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 米兰 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl兔熊狗 / 110(建议3-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖E女款 / 110(建议3-4岁)",
+       "precio_cny": 5.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长熊猫甜点 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "（两件装）蓝可熊+顽皮狗 / 90(建议0-2岁)",
+       "precio_cny": 13.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长小狗派对 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 蓝 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 粉 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 绿 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl桔子熊 / 90(建议0-2岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 顽皮狗 / 90(建议0-2岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 绿 / 100(建议2-3岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长嘟嘟车队 / 100(建议2-3岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长嘟嘟车队 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖E男款 / 90(建议0-2岁)",
+       "precio_cny": 5.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl兔熊狗 / 90(建议0-2岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "（两件装）蓝可熊+米汽车 / 100(建议2-3岁)",
+       "precio_cny": 13.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 线条 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 4510,
+     "recompra": 72,
+     "proveedor": "河北金恰服饰有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1070561634339",
+     "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01sDLPPP2JuoeWFsGjb_!!2207851339482-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.422,
+     "precio_cny": 8,
+     "precio_max_cny": 8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "长袖彩虹熊猫 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖棒棒糖 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫吃竹 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖汽车派对 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖海洋乐园 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫吃竹 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖樱桃狮子 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖樱桃狮子 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖海洋乐园 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖海洋乐园 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖樱桃狮子 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖luck草莓 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖兔揽草莓 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖汽车派对 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖luck草莓 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖luck草莓 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖棒棒糖 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖云朵太阳 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖汽车派对 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖云朵太阳 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖彩虹熊猫 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖彩虹熊猫 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫竹林 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖兔揽草莓 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫竹林 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖兔揽草莓 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖恐龙乐园 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖云朵太阳 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖棒棒糖 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫吃竹 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫竹林 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖恐龙乐园 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖恐龙乐园 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖苹安纳福 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖苹安纳福 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖苹安纳福 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.06,
+     "vendidos": 4910,
+     "recompra": 65,
+     "proveedor": "晋州市伊莎服饰有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1002754533112",
+     "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01wFxhK21T5eL9PlwVO_!!2212374502331-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.494,
+     "precio_cny": 6.9,
+     "precio_max_cny": 6.9,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "LS长袖防水小象 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水粉色小熊 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小汽车 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水独角兽 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水恐龙 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水粉色小熊 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水蓝色小熊 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水蓝色小熊 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小象 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水粉色小熊 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水独角兽 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小汽车 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小狗 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小汽车 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水独角兽 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水恐龙 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水蓝色小熊 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水恐龙 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小象 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小狗 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小狗 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 4382,
+     "recompra": 71,
+     "proveedor": "晋州市沐芽服装店(个体工商户)",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "968173087045",
+     "titulo": "儿童罩衣男宝宝吃饭防水防脏反穿衣女孩长袖薄款围裙婴儿围兜外穿",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01FtxEIAGDhKK1chua_!!3369346964-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.457,
+     "precio_cny": 6.5,
+     "precio_max_cny": 6.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "反转兜森林【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜彩虹【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜咖狮【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜恐龙【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜兔子【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜工程车【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜橙子【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜森林【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜蓝龙【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜恐龙【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜兔子【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜橙子【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜恐龙【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜咖狮【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜橙子【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜蓝龙【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜咖狮【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜工程车【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜彩虹【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜森林【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜蓝龙【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜工程车【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜兔子【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜彩虹【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 7045,
+     "recompra": 72,
+     "proveedor": "晋州市晴文商贸有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "968670646919",
+     "titulo": "宝宝罩衣秋冬外穿儿童吃饭防水防脏幼儿园护衣女孩吃饭辅食围兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01k4LcKT21JZHt6B6Uz_!!3369346964-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.044,
+     "precio_cny": 6.88,
+     "precio_max_cny": 6.88,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.88
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "花季【长袖暗扣】B-5 / 100码【建议2-3周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "萝卜【长袖暗扣】B-5 / 110码【建议3-4周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "花季【长袖暗扣】B-5 / 90码【建议0-2周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌狮【长袖暗扣】B-5 / 90码【建议0-2周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝熊【长袖暗扣】B-5 / 110码【建议3-4周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "萝卜【长袖暗扣】B-5 / 90码【建议0-2周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "花季【长袖暗扣】B-5 / 110码【建议3-4周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌狮【长袖暗扣】B-5 / 100码【建议2-3周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝熊【长袖暗扣】B-5 / 100码【建议2-3周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌狮【长袖暗扣】B-5 / 110码【建议3-4周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "萝卜【长袖暗扣】B-5 / 100码【建议2-3周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝熊【长袖暗扣】B-5 / 90码【建议0-2周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 5165,
+     "recompra": 72,
+     "proveedor": "晋州市晴文商贸有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1029792811096",
+     "titulo": "宝宝罩衣防磨脖婴儿辅食围兜多功能卡通儿童饭兜无袖夏薄款罩衫",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN0168bYfs2JuochNha8Y_!!2207851339482-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.513,
+     "precio_cny": 6,
+     "precio_max_cny": 12,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "棒棒糖+苹安纳福 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "汽车派对+棒棒糖 / 100码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹安纳福 / 90码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "汽车派对 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棒棒糖+luck草莓 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "海洋乐园+棒棒糖 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "椰林狮宝 / 100码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "鸟语花香 / 100码",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园+棒棒糖 / 100码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "海洋乐园+棒棒糖 / 110码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园+樱桃狮子 / 100码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园+樱桃狮子 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵太阳 / 100码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园+彩虹熊猫 / 100码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "椰林狮宝 / 90码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "彩虹熊猫 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棒棒糖+苹安纳福 / 110码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "熊猫吃竹+汽车派对 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "糖果乐园 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "海底世界 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "海洋乐园+熊猫吃竹 / 110码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "彩虹熊猫 / 90码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙乐园 / 100码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "汽车派对+云朵太阳 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "海洋乐园+熊猫吃竹 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "熊猫吃竹+汽车派对 / 100码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "莓有烦恼 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棒棒糖+luck草莓 / 100码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "熊猫竹林 / 100码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹安纳福 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "汽车派对+云朵太阳 / 110码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园 / 90码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵太阳 / 90码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "汽车派对+棒棒糖 / 110码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "糖果乐园 / 90码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "汽车派对 / 100码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园+彩虹熊猫 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "椰林狮宝 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "鸟语花香 / 110码",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.07,
+     "vendidos": 21386,
+     "recompra": 65,
+     "proveedor": "晋州市伊莎服饰有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}

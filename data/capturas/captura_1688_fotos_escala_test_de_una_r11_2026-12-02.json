@@ -1,0 +1,7673 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "costo_usd": 0.0532,
+ "pedidos": 2,
+ "errores": [],
+ "busquedas": {
+  "collar gato airtag elastizado": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "996710020577",
+     "titulo": "现货新品狗狗战术定位项圈户外尼龙牵引绳大狗脖圈军犬颈圈大型",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01uJ46gK2AX9b8NflcH_!!2219151938212-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.884,
+     "precio_cny": 0.5,
+     "precio_max_cny": 26,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "迷彩（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其胸背 / XL",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深卡其布色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩胸背 / XL",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深卡其布色（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深卡其布色（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红胸背 / L",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红胸背 / M",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色胸背 / XL",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿胸背 / XL",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿胸背 / L",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿胸背 / M",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / XL",
+       "precio_cny": 0.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红胸背 / XL",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / L",
+       "precio_cny": 0.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / M",
+       "precio_cny": 0.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其胸背 / L",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.17,
+     "vendidos": 37377,
+     "recompra": 66,
+     "proveedor": "东莞市泽荣馨科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1083896678689",
+     "titulo": "海岛系列宠物项圈内置AirTag保护壳防水耐磨D扣防丢定位狗狗项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01xNFISYZJm8J21stE_!!2200772034647-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 1.255,
+     "precio_cny": 15,
+     "precio_max_cny": 15,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 15
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "海屿 / s",
+       "precio_cny": 15,
+       "peso_kg": 0.065,
+       "vendidos": null
+      },
+      {
+       "nombre": "暮时 / xl",
+       "precio_cny": 15,
+       "peso_kg": 0.081,
+       "vendidos": null
+      },
+      {
+       "nombre": "朝阳 / xl",
+       "precio_cny": 15,
+       "peso_kg": 0.081,
+       "vendidos": null
+      },
+      {
+       "nombre": "海屿 / m",
+       "precio_cny": 15,
+       "peso_kg": 0.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "海屿 / l",
+       "precio_cny": 15,
+       "peso_kg": 0.074,
+       "vendidos": null
+      },
+      {
+       "nombre": "逐浪 / xl",
+       "precio_cny": 15,
+       "peso_kg": 0.081,
+       "vendidos": null
+      },
+      {
+       "nombre": "海屿 / xl",
+       "precio_cny": 15,
+       "peso_kg": 0.081,
+       "vendidos": null
+      },
+      {
+       "nombre": "朝阳 / m",
+       "precio_cny": 15,
+       "peso_kg": 0.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "暮时 / s",
+       "precio_cny": 15,
+       "peso_kg": 0.065,
+       "vendidos": null
+      },
+      {
+       "nombre": "朝阳 / l",
+       "precio_cny": 15,
+       "peso_kg": 0.074,
+       "vendidos": null
+      },
+      {
+       "nombre": "朝阳 / s",
+       "precio_cny": 15,
+       "peso_kg": 0.065,
+       "vendidos": null
+      },
+      {
+       "nombre": "逐浪 / s",
+       "precio_cny": 15,
+       "peso_kg": 0.065,
+       "vendidos": null
+      },
+      {
+       "nombre": "暮时 / m",
+       "precio_cny": 15,
+       "peso_kg": 0.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "暮时 / l",
+       "precio_cny": 15,
+       "peso_kg": 0.074,
+       "vendidos": null
+      },
+      {
+       "nombre": "逐浪 / m",
+       "precio_cny": 15,
+       "peso_kg": 0.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "逐浪 / l",
+       "precio_cny": 15,
+       "peso_kg": 0.074,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.081,
+     "vendidos": 353,
+     "recompra": 60,
+     "proveedor": "义乌市悍途宠物用品有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1038133300929",
+     "titulo": "宠物跨境airtag猫项圈可伸缩猫项圈防走丢可装定位追踪器壳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01gnkQzP1YBfe31xG8z_!!2222224323021-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.26,
+     "precio_cny": 8.57,
+     "precio_max_cny": 8.57,
+     "pedido_minimo": 10,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 10,
+       "precio_cny": 8.57
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蓝色 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "柠檬黄 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.021,
+     "vendidos": 360,
+     "recompra": 70,
+     "proveedor": "广州星宝科技有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1082152741080",
+     "titulo": "新款防丢失猫咪定位项圈反光猫咪追踪项圈适用Airtag宠物项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN019VZlEP7eOtF1chua_!!2220518942293-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.932,
+     "precio_cny": 2.99,
+     "precio_max_cny": 7.69,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 2.99
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉色+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色脚印+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色弹力项圈+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色脚印+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色脚印+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 2.99,
+       "peso_kg": 0.012,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝色弹力项圈+硅胶套(不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色弹力项圈+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.021,
+     "vendidos": 2,
+     "recompra": 72,
+     "proveedor": "东莞市虎门星语宠物用品厂（个体工商户）",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "896450547012",
+     "titulo": "狗狗定位项圈追踪器保护套小中大型狗脖圈宠物追踪防丢项圈牵引绳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01sim0h126x1RJwnV6w_!!2214874717727-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.895,
+     "precio_cny": 13.6,
+     "precio_max_cny": 25,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 13.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹果系统定位器 / XL",
+       "precio_cny": 25,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹果系统定位器 / M",
+       "precio_cny": 25,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹果系统定位器 / L",
+       "precio_cny": 25,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "桃色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹果系统定位器 / S",
+       "precio_cny": 25,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "桃色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "桃色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "桃色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.097,
+     "vendidos": 1603,
+     "recompra": 49,
+     "proveedor": "东莞市嘻哈宠物用品有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "840277387525",
+     "titulo": "现货定位项圈适用苹果Airtag追踪器保护套狗狗训练项圈尼龙宠物",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01NmtJZR1vfCCywX97J_!!2218320536199-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.895,
+     "precio_cny": 0.1,
+     "precio_max_cny": 12.3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "螺丝刀 / S",
+       "precio_cny": 0.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "螺丝刀 / L",
+       "precio_cny": 0.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "螺丝刀 / M",
+       "precio_cny": 0.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "螺丝刀 / XL",
+       "precio_cny": 0.1,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 303,
+     "recompra": 62,
+     "proveedor": "东莞市亿达兴宠物用品有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "658801805714",
+     "titulo": "亚马逊适用于苹果Airtag狗项圈airtag保护套宠物项圈防走丢",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN0150Afy71RenT7u0wnO_!!2310032137-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.977,
+     "precio_cny": 14.8,
+     "precio_max_cny": 15.8,
+     "pedido_minimo": 1,
+     "unidad": "条",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 15.8
+      },
+      {
+       "desde": 500,
+       "precio_cny": 15
+      },
+      {
+       "desde": 2000,
+       "precio_cny": 14.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "银色带防水盖 / 【M】带防水盖款38-50CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "产品不配定位器 / L:41-52*2.5CM   92g",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "产品不配定位器 / 【XS】带防水盖款23-35CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色 / M:38-43*2.5CM    88g",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "芭比粉带防水盖 / 【S】带防水盖款28-40CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "产品不配定位器 / S:32-38*2CM   85g",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色 / L:41-52*2.5CM   92g",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝色带防水盖 / 【L】带防水盖款48-60CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色带防水盖 / 【XS】带防水盖款23-35CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝色带防水盖 / 【M】带防水盖款38-50CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色带防水盖 / 【S】带防水盖款28-40CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "产品不配定位器 / 【S】带防水盖款28-40CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "酒红色带防水盖 / 【M】带防水盖款38-50CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝色带防水盖 / 【XS】带防水盖款23-35CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "芭比粉带防水盖 / 【XS】带防水盖款23-35CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "樱花色带防水盖 / 【S】带防水盖款28-40CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色带防水盖 / 【XS】带防水盖款23-35CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色带防水盖 / 【S】带防水盖款28-40CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / S:32-38*2CM   85g",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色带防水盖 / M:38-43*2.5CM    88g",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色带防水盖 / 【M】带防水盖款38-50CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "酒红色带防水盖 / 【S】带防水盖款28-40CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "芭比粉带防水盖 / S:32-38*2CM   85g",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "酒红色带防水盖 / 【XS】带防水盖款23-35CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝色带防水盖 / 【S】带防水盖款28-40CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色带防水盖 / 【L】带防水盖款48-60CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / S:32-38*2CM   85g",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色带防水盖 / 【L】带防水盖款48-60CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色带防水盖 / 【S】带防水盖款28-40CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色带防水盖 / 【M】带防水盖款38-50CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "产品不配定位器 / M:38-43*2.5CM    88g",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "芭比粉带防水盖 / 【M】带防水盖款38-50CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "芭比粉带防水盖 / L:41-52*2.5CM   92g",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色带防水盖 / 【M】带防水盖款38-50CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色带防水盖 / 【XS】带防水盖款23-35CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色带防水盖 / 【L】带防水盖款48-60CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "樱花色带防水盖 / 【M】带防水盖款38-50CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色带防水盖 / 【S】带防水盖款28-40CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "芭比粉带防水盖 / 【L】带防水盖款48-60CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色带防水盖 / 【M】带防水盖款38-50CM",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 37533,
+     "recompra": 64,
+     "proveedor": "东莞市明尔塑胶电子有限公司",
+     "antiguedad": 12,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "853045373060",
+     "titulo": "适用于AirTag定位器狗带尼龙可调节大小防挣脱宠物项圈宠物防丢",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01nzNIoN26x1W5eOaAP_!!2214874717727-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.884,
+     "precio_cny": 0.2,
+     "precio_max_cny": 25.6,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "军绿色 / L",
+       "precio_cny": 25.6,
+       "peso_kg": 0.171,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / L",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿色 / M",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅黄色 / M",
+       "precio_cny": 25.6,
+       "peso_kg": 0.165,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅黄色 / L",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / L",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / M",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / XL",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / M",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / XL",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅黄色 / XL",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / XL",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / M",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / L",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / M",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / XL",
+       "precio_cny": 0.2,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / L",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿色 / XL",
+       "precio_cny": 25.6,
+       "peso_kg": 0.176,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / L",
+       "precio_cny": 0.2,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / M",
+       "precio_cny": 0.2,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / XL",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.176,
+     "vendidos": 65,
+     "recompra": 49,
+     "proveedor": "东莞市嘻哈宠物用品有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "745632312248",
+     "titulo": "亚马逊热销AirTag保护套狗项圈反光防水防丢airtag保护套宠物项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ZqjF1A2EQ3jAuaQKb_!!2210393818738-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 1.141,
+     "precio_cny": 8.5,
+     "precio_max_cny": 15,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 8.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "深蓝（不含定位器） / XS.35-28cm",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "酒红（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / XS.35-28cm",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "酒红（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮粉（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色（不含定位器） / XS.35-28cm",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / XS.35-28cm",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮粉（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色（不含定位器） / XS.35-28cm",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮粉（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "酒红（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "酒红（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮粉（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.085,
+     "vendidos": 28139,
+     "recompra": 67,
+     "proveedor": "东莞市菲元电子科技有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1081981987049",
+     "titulo": "亚马逊热销AirTag狗项圈反光防水透明盖airtag定位器防丢宠物颈圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01H6XxzRY6NPG3SFoQ_!!2216908741257-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 1.091,
+     "precio_cny": 0.2,
+     "precio_max_cny": 13.99,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "孔雀蓝 / XXL 3CM(45-70CM)（不含定位器）",
+       "precio_cny": 13.99,
+       "peso_kg": 0.095,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / XXL 3CM(45-70CM)（不含定位器）",
+       "precio_cny": 13.99,
+       "peso_kg": 0.095,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / S 2.5CM(30-40CM)（不含定位器）",
+       "precio_cny": 9.9,
+       "peso_kg": 0.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "孔雀蓝 / M 2.5CM(35-50CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.073,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色 / XL 2.5CM(45-70CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.083,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / M 2.5CM(35-50CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.073,
+       "vendidos": null
+      },
+      {
+       "nombre": "定位器套 / M 2.5CM(35-50CM)（不含定位器）",
+       "precio_cny": 0.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / XXL 3CM(45-70CM)（不含定位器）",
+       "precio_cny": 13.99,
+       "peso_kg": 0.095,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / S 2.5CM(30-40CM)（不含定位器）",
+       "precio_cny": 9.9,
+       "peso_kg": 0.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "孔雀蓝 / S 2.5CM(30-40CM)（不含定位器）",
+       "precio_cny": 9.9,
+       "peso_kg": 0.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / S 2.5CM(30-40CM)（不含定位器）",
+       "precio_cny": 9.9,
+       "peso_kg": 0.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / M 2.5CM(35-50CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.073,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / S 2.5CM(30-40CM)（不含定位器）",
+       "precio_cny": 9.9,
+       "peso_kg": 0.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / L 2.5CM(40-60CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.078,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / M 2.5CM(35-50CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.073,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / XL 2.5CM(45-70CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.083,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / XL 2.5CM(45-70CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.083,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / S 2.5CM(30-40CM)（不含定位器）",
+       "precio_cny": 9.9,
+       "peso_kg": 0.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / M 2.5CM(35-50CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.073,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / XXL 3CM(45-70CM)（不含定位器）",
+       "precio_cny": 13.99,
+       "peso_kg": 0.095,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / XXL 3CM(45-70CM)（不含定位器）",
+       "precio_cny": 13.99,
+       "peso_kg": 0.095,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / M 2.5CM(35-50CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.073,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / XL 2.5CM(45-70CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.083,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / XL 2.5CM(45-70CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.083,
+       "vendidos": null
+      },
+      {
+       "nombre": "定位器套 / XL 2.5CM(45-70CM)（不含定位器）",
+       "precio_cny": 0.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / M 2.5CM(35-50CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.073,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / L 2.5CM(40-60CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.078,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色 / L 2.5CM(40-60CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.078,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / XL 2.5CM(45-70CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.083,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / M 2.5CM(35-50CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.073,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / L 2.5CM(40-60CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.078,
+       "vendidos": null
+      },
+      {
+       "nombre": "定位器套 / XXL 3CM(45-70CM)（不含定位器）",
+       "precio_cny": 0.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / S 2.5CM(30-40CM)（不含定位器）",
+       "precio_cny": 9.9,
+       "peso_kg": 0.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / L 2.5CM(40-60CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.078,
+       "vendidos": null
+      },
+      {
+       "nombre": "孔雀蓝 / L 2.5CM(40-60CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.078,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / XL 2.5CM(45-70CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.083,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / M 2.5CM(35-50CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.073,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / M 2.5CM(35-50CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.073,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色 / S 2.5CM(30-40CM)（不含定位器）",
+       "precio_cny": 9.9,
+       "peso_kg": 0.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / XL 2.5CM(45-70CM)（不含定位器）",
+       "precio_cny": 12.99,
+       "peso_kg": 0.083,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.095,
+     "vendidos": 5006,
+     "recompra": 57,
+     "proveedor": "东莞市东坑三只羊宠物用品厂(个体工商户)",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "675954547421",
+     "titulo": "新款专利宠物Airtag猫咪项圈防丢失可定位追踪反光铃铛小猫脖颈圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Cs6qpY1qiKjxtyqTD_!!3942465529-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.103,
+     "precio_cny": 3.92,
+     "precio_max_cny": 32.8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.92
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "红(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "配套智能定位器(不含项圈)",
+       "precio_cny": 22.96,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "配套范围定位器(不含项圈)",
+       "precio_cny": 8.75,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.025,
+     "vendidos": 445086,
+     "recompra": 59,
+     "proveedor": "宠创优品(广州)供应链有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "857615383207",
+     "titulo": "现货适用宠物Airtag猫咪项圈防丢失智能可定位追踪小猫反光铃铛圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Cs6qpY1qiKjxtyqTD_!!3942465529-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.103,
+     "precio_cny": 6.3,
+     "precio_max_cny": 37.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "红(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "范围定位(不含项圈)",
+       "precio_cny": 19.5,
+       "peso_kg": 0.019,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "智能定位(不含项圈)",
+       "precio_cny": 37.5,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.03,
+     "vendidos": 79043,
+     "recompra": 48,
+     "proveedor": "艾马逊宠物用品（广州）有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1052822443868",
+     "titulo": "严选宠物猫咪定位器项圈适用于iOS防水AppleFindMy追踪器反光项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016VTfph2QxXK1chua_!!2218558722561-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.534,
+     "precio_cny": 6,
+     "precio_max_cny": 34.79,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "脚印项圈红色+红色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色小鱼硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色新爪硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色新爪硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色脚印硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色小鱼硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝色+天蓝色脚印硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈红色+红色小鱼硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色小鱼硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈红色+红色新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝+天蓝新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色脚印硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色新爪硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈宝蓝色+宝蓝色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈红色+红色小鱼硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈荧光绿+荧光绿脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色小鱼硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色小鱼硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色小鱼硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色新爪硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈荧光绿+荧光绿脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色新爪硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝+天蓝新爪硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色小鱼硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色脚印硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝+天蓝小鱼硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色脚印硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈薄荷绿+薄荷绿脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色新爪硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黑色+黑色小鱼硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 27142,
+     "recompra": 61,
+     "proveedor": "东莞市智乐佳科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "961956635003",
+     "titulo": "跨境宠物定位器套装项圈Airtag追踪器防丢猫咪铃铛防走丢",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01M7wiTPW9Y7C32pKq_!!3942465529-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.2,
+     "precio_cny": 17.5,
+     "precio_max_cny": 38.5,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 17.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.08,
+     "vendidos": 6068,
+     "recompra": 59,
+     "proveedor": "宠创优品(广州)供应链有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "955715670005",
+     "titulo": "亚马逊爆款airtag硅胶套猫项圈安全扣猫咪项圈宠物项圈现货批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Fnn0P31CAMn8Oh3YS_!!2216584260040-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.063,
+     "precio_cny": 0.1,
+     "precio_max_cny": 5.8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.6,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "项圈包装袋 / 1.0*19-32",
+       "precio_cny": 0.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "午蓝色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "石灰色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅紫色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色脚印反光项圈+PU套（不含定位器） 其它颜色备注 / 1.0*19-32",
+       "precio_cny": 5.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "咖啡色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅紫色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅绿色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈+皮套（不含定位器） 其它颜色备注 / 1.0*19-32",
+       "precio_cny": 5.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅天蓝硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.015,
+     "vendidos": 2678,
+     "recompra": 66,
+     "proveedor": "东莞市泽荣馨科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "770396288671",
+     "titulo": "现货反光宠物定位项圈适用Airtag宠物追踪器防丢失猫咪定位项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01mKYtuK1bPMFN5ufmu_!!2216742383457-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.051,
+     "precio_cny": 3.85,
+     "precio_max_cny": 4.3,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.3
+      },
+      {
+       "desde": 100,
+       "precio_cny": 4
+      },
+      {
+       "desde": 500,
+       "precio_cny": 3.85
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "反光黑色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光浅蓝",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光橙色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光粉红色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光红色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光黄色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光紫色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 26445,
+     "recompra": 77,
+     "proveedor": "东莞市瑞兴宠物用品科技有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1036067963904",
+     "titulo": "2026新款Airtag 反光猫项圈带铃铛猫咪防丢器宠物项圈ios 追踪器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN012OthMdfqwBK1chua_!!2216362695926-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.534,
+     "precio_cny": 4.2,
+     "precio_max_cny": 5.95,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "薄荷绿项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 5.4,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 5.4,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鱼硅胶项圈-黄色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 5.4,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鱼硅胶项圈-粉色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 5.4,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 5.4,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 5.4,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫头硅胶项圈-橘色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光橙色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光天蓝色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 5.4,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鱼硅胶项圈-橘色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鱼硅胶项圈-黑色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫头硅胶项圈-粉色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫头硅胶项圈-黑色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫头硅胶项圈-黄色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光黑色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 5.4,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光黄色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光草绿色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光紫色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫头硅胶项圈-蓝色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光宝蓝色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鱼硅胶项圈-红色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鱼硅胶项圈-紫色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "小鱼硅胶项圈-蓝色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 5.4,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光红色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫头硅胶项圈-红色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫头硅胶项圈-紫色 / 不含追踪器",
+       "precio_cny": 5.95,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光深绿色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光荧光绿项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 5.4,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光粉色项圈+硅胶套 / 不含追踪器",
+       "precio_cny": 4.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 1075,
+     "recompra": 46,
+     "proveedor": "义乌市皮得宝宠物用品厂",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "827273575955",
+     "titulo": "反光宠物定位项圈适用Airtag追踪器防丢失猫咪套专用防走丢高可视",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01FZ7RRM1x58Ep7VVbb_!!2218462886391-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.063,
+     "precio_cny": 5.5,
+     "precio_max_cny": 6,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6
+      },
+      {
+       "desde": 100,
+       "precio_cny": 5.8
+      },
+      {
+       "desde": 1000,
+       "precio_cny": 5.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.02,
+     "vendidos": 1447,
+     "recompra": 48,
+     "proveedor": "东莞市荣宇家居用品有限公司",
+     "antiguedad": 3,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "872249866545",
+     "titulo": "跨境宠物用品定位器项圈Airtag追踪器防丢猫咪铃防走丢防丢铃铛",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN018QPYy92AX9WDE7D3l_!!2219151938212-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.051,
+     "precio_cny": 0.1,
+     "precio_max_cny": 4.88,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.88
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "螺丝刀 / 1.0cm*（20-30cm)",
+       "precio_cny": 0.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.019,
+     "vendidos": 6204,
+     "recompra": 66,
+     "proveedor": "东莞市泽荣馨科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1065172989375",
+     "titulo": "狗狗防丢定位器findtag对接api宠物定位器gps猫宠物追踪器防丢器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01DFkeoI1DDrdEOpfCv_!!2220913130183-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.107,
+     "precio_cny": 25,
+     "precio_max_cny": 55,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 25
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "AK08苹果款黑色（全球定位）",
+       "precio_cny": 25,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "AK08B通用款红色（全球定位）",
+       "precio_cny": 55,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "AK08B苹果款红色（全球定位）",
+       "precio_cny": 25,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "AK08B通用款黑色（全球定位）",
+       "precio_cny": 55,
+       "peso_kg": 0.045,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.045,
+     "vendidos": 24,
+     "recompra": 52,
+     "proveedor": "惠州市艾卡科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  },
+  "babero manga larga impermeable": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "771009607756",
+     "titulo": "安旦婴儿围兜宝宝吃饭罩衣儿童四季防水饭兜防油防脏污围嘴反穿衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01xPhFeK2AN4lLJowM0_!!2210477678190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 0.814,
+     "precio_cny": 16,
+     "precio_max_cny": 19,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 16
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "彼得兔-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "秋日彼得兔-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "考拉胖塔塔-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "极地大冒险-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "秋日彼得兔-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹园熊猫-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "极地大冒险-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "极地大冒险-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "喵星花园-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "喵星花园-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "秋日彼得兔-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "秋日彼得兔-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡皮巴拉没烦恼-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "彼得兔-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "喵星花园-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹园熊猫-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "彼得兔-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹园熊猫-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡皮巴拉没烦恼-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "极地大冒险-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡皮巴拉没烦恼-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "彼得兔-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "考拉胖塔塔-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹园熊猫-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "考拉胖塔塔-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "喵星花园-防污围兜 / 均码（推荐3个月-3岁）",
+       "precio_cny": 16,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "考拉胖塔塔-防污罩衣 / S码（推荐80-90码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡皮巴拉没烦恼-防污罩衣 / L码（推荐100-110码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小熊猫-防污罩衣 / M码（推荐90-100码）",
+       "precio_cny": 19,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 8680,
+     "recompra": 80,
+     "proveedor": "绍兴安旦纺织品有限公司",
+     "antiguedad": 6,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1016111807996",
+     "titulo": "bibado围兜宝宝吃饭罩衣婴儿防水防脏一体式辅食衣儿童围嘴饭兜冬",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Dags3O1qpCuQjJZzF_!!1925545544-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.084,
+     "precio_cny": 128.26,
+     "precio_max_cny": 128.3,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 128.26
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小猪佩奇 欧盟CE认证，妈妈放心 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙咆哮-短袖款 2026年新品 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "童话美食家-短袖款 2026年新品 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "挖掘机-短袖款 2026年新品 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "塞伦盖蒂意面-短袖款 2026年新品 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小猪乔治 欧盟CE认证，妈妈放心 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "追逐彩虹 欧盟CE认证，妈妈放心 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "盖伦盖蒂意面 欧盟CE认证，妈妈放心 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "植物丛林小兔 欧盟CE认证，妈妈放心 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙咆哮 欧盟CE认证，妈妈放心 / 均码6M-36M 6个月-3岁",
+       "precio_cny": 128.26,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 12,
+     "recompra": 43,
+     "proveedor": "福州泽思远贸易有限公司",
+     "antiguedad": 13,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "981117701061",
+     "titulo": "ins韩版宝宝戒尿训练裤纯棉纱布尿裤学习裤婴儿防水尿布兜隔尿裤",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Cl7PTC1moVonHHVpI_!!2220883955001-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 0.929,
+     "precio_cny": 7.69,
+     "precio_max_cny": 8.99,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 8.99
+      },
+      {
+       "desde": 20,
+       "precio_cny": 8.29
+      },
+      {
+       "desde": 100,
+       "precio_cny": 7.69
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "纯棉学习裤-松鼠果子 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-粉郁金香 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透气学习裤-滑板恐龙 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-红围巾熊 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-单个柠檬 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-大头企鹅 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透气学习裤-星月熊 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-郁香小熊 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-小樱桃 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-咖色豹纹 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-太空动物 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-小波点 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-蓝条花熊 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-宝宝熊 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-敲鼓小熊 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-迷你小熊 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-星空浣熊 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-母子熊猫 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-缤纷花语 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透气学习裤-古飞机 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透气学习裤-北欧汽车 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-粉玫瑰 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-米底萌兔 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-棕色彩虹 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-米底桃心 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-白底桃心 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-两棵樱桃 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-戴帽咖熊 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-满印熊猫 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-星球小熊 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-粉色花朵 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-三只恐龙 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-粉色花朵 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-绘画恐龙 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-敲鼓小熊 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "透气学习裤-滑板恐龙 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-红围巾熊 / 80码(15斤以内)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-太空动物 / 90码(15-23斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "纯棉学习裤-单个松鼠 / 100码(23-28斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "泡泡学习裤-小波点 / 110码(28-35斤)",
+       "precio_cny": 8.99,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.06,
+     "vendidos": 8529,
+     "recompra": 76,
+     "proveedor": "常州一鸣制衣有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "980368780562",
+     "titulo": "新生儿纱布爬服婴儿纯棉保暖衣服男女宝宝夹棉连体衣秋冬可穿哈衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01y60GZ11FeXsTmBr8x_!!2210976640512-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.05,
+     "precio_cny": 55,
+     "precio_max_cny": 64,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 64
+      },
+      {
+       "desde": 20,
+       "precio_cny": 59
+      },
+      {
+       "desde": 50,
+       "precio_cny": 55
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】花开藤蔓 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】花开藤蔓 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】花开藤蔓 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】云舟之梦 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】云舟之梦 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】云舟之梦 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】奶狗布丁 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】奶狗布丁 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】田园牧歌 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】花开藤蔓 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】云舟之梦 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】田园牧歌 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】花开藤蔓 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】奶狗布丁 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】云舟之梦 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】田园牧歌 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】奶狗布丁 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】奶狗布丁 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】田园牧歌 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】田园牧歌 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 64,
+       "peso_kg": 0.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 690,
+     "recompra": 65,
+     "proveedor": "安阳叁豫服饰有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "989886182031",
+     "titulo": "婴儿外套春秋冬款夹棉宝宝棉衣男童衣服女童棉服冬装棉袄儿童上衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01IxZlh21FeXt1jLtrv_!!2210976640512-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.23,
+     "precio_cny": 27.9,
+     "precio_max_cny": 31.9,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 31.9
+      },
+      {
+       "desde": 20,
+       "precio_cny": 29.9
+      },
+      {
+       "desde": 50,
+       "precio_cny": 27.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】太空幻想 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】银河巡游 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑妃影 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】浆果蔓语 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】天鹅湖畔 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】天鹅湖畔 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑青影 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】云舟织梦 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】云舟织梦 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】银河巡游 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】海域流光 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】海域流光 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】浆果蔓语 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】绒耳密语 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】银河巡游 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑青影 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】银河巡游 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】银河巡游 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】海域流光 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】天鹅湖畔 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】海域流光 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑青影 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】浆果蔓语 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】天鹅湖畔 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】太空幻想 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】绒耳密语 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】云舟织梦 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】海域流光 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】太空幻想 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】浆果蔓语 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】太空幻想 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】天鹅湖畔 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑妃影 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑青影 / 66码（推荐身高：60-68cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑妃影 / 73码（推荐身高：68-75cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】浆果蔓语 / 90码（推荐身高：85-95cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】绒耳密语 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑妃影 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】柔斑青影 / 80码（推荐身高：75-85cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g纯棉芯填充【 冬季加厚5-15°】绒耳密语 / 100码（推荐身高：95-105cm）",
+       "precio_cny": 31.9,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 2024,
+     "recompra": 65,
+     "proveedor": "安阳叁豫服饰有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "976763043195",
+     "titulo": "2件装包屁衣婴儿秋冬睡衣春秋长袖三角哈衣纯棉打底衣宝宝爬服",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01KUQs4S1SJYjV8ukJE_!!2216828052226-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.033,
+     "precio_cny": 22,
+     "precio_max_cny": 22,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 22
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "偏开包屁衣【木马小猪+小鸭一家】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+城堡小熊】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小象+小鸭一家】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+小象】 / 90码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小鸭一家】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+木马小猪】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+木马小猪】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+小鸭一家】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+小鸭一家】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+小象】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小象】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+小鸭一家】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+城堡小熊】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+城堡小熊】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【木马小猪+小鸭一家】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣自选2件 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小鸭一家】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+木马小猪】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小象+小鸭一家】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+小鸭一家】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+木马小猪】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+小鸭一家】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小鸭一家】 / 90码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+城堡小熊】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+木马小猪】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小象】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+城堡小熊】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣自选2件 / 90码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【木马小猪+小鸭一家】 / 90码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+木马小猪】 / 90码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣自选2件 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小鸭一家】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+小鸭一家】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+小象】 / 80码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+木马小猪】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+城堡小熊】 / 90码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+木马小猪】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小熊+城堡小熊】 / 66码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【小兔+小象】 / 73码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣【城堡小熊+木马小猪】 / 59码",
+       "precio_cny": 22,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 1995,
+     "recompra": 70,
+     "proveedor": "安阳相辉制衣有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "743973057037",
+     "titulo": "四季款儿童睡袋加棉一体式保暖防踢被儿童竹棉连体拉链款分腿睡袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01XJz4JB2JsWXKcSv5q_!!2216545319477-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.015,
+     "precio_cny": 108,
+     "precio_max_cny": 138,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 108
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "槿紫欢乐谷四层睡袋（建议室温22-26度） / 120cm（建议身高120以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "红蘑菇四层睡袋（建议室温22-26度） / 90cm（建议身高90以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿熊猫四层睡袋（建议室温22-26度） / 80cm（建议身高80以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "花仙子六层睡袋（建议室温20-24度） / 100cm（建议身高100以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "青岚谷精灵六层睡袋（建议室温20-24度） / 120cm（建议身高120以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "快乐农场薄夹棉140克睡袋（建议室温15-20度） / 80cm（建议身高80以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "草莓庄园六层睡袋（建议室温20-24度） / 100cm（建议身高100以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "草莓庄园薄夹棉140克睡袋（建议室温15-20度） / 110cm（建议身高110以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "春日乐游四层睡袋（建议室温22-26度） / 90cm（建议身高90以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "白熊猫六层睡袋（建议室温20-24度） / 100cm（建议身高100以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿熊猫四层睡袋（建议室温22-26度） / 110cm（建议身高110以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "蘑菇乐园薄夹棉140克睡袋（建议室温15-20度） / 120cm（建议身高120以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "快乐农场四层睡袋（建议室温22-26度） / 80cm（建议身高80以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "草莓庄园薄夹棉140克睡袋（建议室温15-20度） / 80cm（建议身高80以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "红蘑菇六层睡袋（建议室温20-24度） / 90cm（建议身高90以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "草莓庄园六层睡袋（建议室温20-24度） / 110cm（建议身高110以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "快乐农场六层睡袋（建议室温20-24度） / 80cm（建议身高80以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿熊猫六层睡袋（建议室温20-24度） / 80cm（建议身高80以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "春日乐游六层睡袋（建议室温20-24度） / 90cm（建议身高90以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "彼得兔四层睡袋（建议室温22-26度） / 80cm（建议身高80以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿熊猫六层睡袋（建议室温20-24度） / 120cm（建议身高120以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "草莓庄园薄夹棉140克睡袋（建议室温15-20度） / 100cm（建议身高100以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "花仙子六层睡袋（建议室温20-24度） / 110cm（建议身高110以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "雪青欢乐谷六层睡袋（建议室温20-24度） / 80cm（建议身高80以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿熊猫四层睡袋（建议室温22-26度） / 100cm（建议身高100以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "花仙子六层睡袋（建议室温20-24度） / 80cm（建议身高80以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "春日乐游六层睡袋（建议室温20-24度） / 120cm（建议身高120以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "彼得兔薄夹棉140克睡袋（建议室温15-20度） / 90cm（建议身高90以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫河马薄夹棉140睡袋（建议室温15-20度） / 90cm（建议身高90以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "青岚谷精灵四层睡袋（建议室温22-26度） / 100cm（建议身高100以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿熊猫薄夹棉140睡袋（建议室温15-20度） / 90cm（建议身高90以内）",
+       "precio_cny": 138,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "雪青欢乐谷四层睡袋（建议室温22-26度） / 80cm（建议身高80以内）",
+       "precio_cny": 108,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "青岚谷精灵六层睡袋（建议室温20-24度） / 110cm（建议身高110以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "快乐农场六层睡袋（建议室温20-24度） / 100cm（建议身高100以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "彼得兔六层睡袋（建议室温20-24度） / 80cm（建议身高80以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫瑰派对六层睡袋（建议室温20-24度） / 100cm（建议身高100以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "青岚谷精灵六层睡袋（建议室温20-24度） / 100cm（建议身高100以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "草莓庄园六层睡袋（建议室温20-24度） / 120cm（建议身高120以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉鹿六层睡袋（建议室温20-24度） / 80cm（建议身高80以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "白熊猫六层睡袋（建议室温20-24度） / 90cm（建议身高90以内）",
+       "precio_cny": 128,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 438,
+     "recompra": 44,
+     "proveedor": "莱阳市贝贝龙卷风商贸有限公司",
+     "antiguedad": 4,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "670706943793",
+     "titulo": "安旦婴幼儿四六层竹棉纱布儿童睡袋春秋款大童防踢被四季宝宝睡袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01PMr3OJ2AN4rmGFAEC_!!2210477678190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.055,
+     "precio_cny": 93,
+     "precio_max_cny": 110,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 93
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "四层寻梦环游记-推荐室温24-26℃ / L码（身高95-110cm）",
+       "precio_cny": 93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-蝴蝶飞飞-推荐室温22-25℃ / L码（身高95-110cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层喵星花园-推荐室温20-24℃ / S码（身高65-80cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四层竹园熊猫-推荐室温24-26℃ / XXL码（身高125-135cm）",
+       "precio_cny": 93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款SheepSheep（羊年限定款） / XXL码（身高125-135cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层飞行日记-推荐室温20-24℃ / XXL码（身高125-135cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层秋日彼得兔-推荐室温20-24℃ / XXL码（身高125-135cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款青雾杉 / M码（身高80-95cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层小熊猫-推荐室温20-24℃ / L码（身高95-110cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款踏雪鹿 / S码（身高65-80cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款星眠兔 / XXL码（身高125-135cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层丛林派对-推荐室温20-24℃ / S码（身高65-80cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-小羊咩咩-推荐室温22-25℃ / S码（身高65-80cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四层秋日彼得兔-推荐室温24-26℃ / M码（身高80-95cm）",
+       "precio_cny": 93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款雪屋汪（圣诞限定款） / L码（身高95-110cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层卡皮巴拉没烦恼-推荐室温20-24℃ / S码（身高65-80cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层秋收（侧拼款）-推荐室温20-24℃ / S码（身高65-80cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层葡萄园-推荐室温20-24℃ / L码（身高95-110cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层彼得兔-推荐室温20-24℃ / XL码（身高110-125cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层小熊猫-推荐室温20-24℃ / XL码（身高110-125cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-狮与帝王花-推荐室温22-25℃ / M码（身高80-95cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-刺猬茸茸-推荐室温22-25℃ / XXL码（身高125-135cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款青雾杉 / XXL码（身高125-135cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款星眠兔 / XL码（身高110-125cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-狮与帝王花-推荐室温22-25℃ / XXL码（身高125-135cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-非洲漫游曲-推荐室温22-25℃ / XL码（身高110-125cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-热情火烈鸟-推荐室温22-25℃ / XL码（身高110-125cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层飞行日记-推荐室温20-24℃ / L码（身高95-110cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款雪屋汪（圣诞限定款） / S码（身高65-80cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款青雾杉 / XL码（身高110-125cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-狮与帝王花-推荐室温22-25℃ / L码（身高95-110cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四层秋日彼得兔-推荐室温24-26℃ / XL码（身高110-125cm）",
+       "precio_cny": 93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-小羊咩咩-推荐室温22-25℃ / XL码（身高110-125cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层花丛萌兔-推荐室温20-24℃ / L码（身高95-110cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-蝴蝶飞飞-推荐室温22-25℃ / S码（身高65-80cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款SheepSheep（羊年限定款） / M码（身高80-95cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层寻梦环游记-推荐室温20-24℃ / XXL码（身高125-135cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层冰川企鹅（侧拼款）-推荐室温20-24℃ / L码（身高95-110cm）",
+       "precio_cny": 104,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "六层侧拼-新款野莓集 / XXL码（身高125-135cm）",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "前六后四-蝴蝶飞飞-推荐室温22-25℃ / XL码（身高110-125cm）",
+       "precio_cny": 108,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.423,
+     "vendidos": 106693,
+     "recompra": 80,
+     "proveedor": "绍兴安旦纺织品有限公司",
+     "antiguedad": 6,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "747231497419",
+     "titulo": "婴儿包屁衣春秋冬季长袖三角全棉无骨连体衣男女宝宝护肚哈衣爬服",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01uJHi5V1SJYjwtPcjT_!!2216828052226-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.033,
+     "precio_cny": 11.5,
+     "precio_max_cny": 11.9,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 11.9
+      },
+      {
+       "desde": 100,
+       "precio_cny": 11.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "包屁衣-黄色 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小松鼠 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-白色小狗 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-紫果小熊 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-星梦鲸鱼 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小兔 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小鸭一家 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-蓝色 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-木马小猪 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小象 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-白色小狗 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-蓝色小狗 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-平安喜乐 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小象 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-黄色小狗 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-蓝色 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-粉色 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-粉色小狗 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-白色 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小兔 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-木马小猪 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小熊 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小松鼠 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-城堡小熊 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-粉色 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-紫果小熊 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-木马小猪 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-城堡小熊 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-黄色小狗 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-粉色 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-星梦鲸鱼 / 73码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-云端飞行乐园 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-粉色小狗 / 90码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小鸭一家 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-黄色 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "包屁衣-蓝色 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小熊 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-平安喜乐 / 80码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-小象 / 59码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "偏开包屁衣-粉色小狗 / 66码",
+       "precio_cny": 11.9,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.01,
+     "vendidos": 5651,
+     "recompra": 70,
+     "proveedor": "安阳相辉制衣有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "974645518983",
+     "titulo": "婴儿恒温睡袋秋冬140克220克夹棉宝宝分腿睡衣婴幼儿姜暖恒温睡袋",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01QsODio1EbVdLwm6Ej_!!2207602700370-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_804015-MLA117154485080_102026-F.jpg",
+     "parecido": 1.077,
+     "precio_cny": 89,
+     "precio_max_cny": 119,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 89
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "140g象语乐趣 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g萌兔花园 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "60g彩虹游乐场 / 90（衣长79建议身高85-95cm）",
+       "precio_cny": 89,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g松果趣游 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "60g桃绒团团 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 89,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "60g松果趣游 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 89,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "60g桃绒团团 / 110（衣长93建议身高100-110cm）",
+       "precio_cny": 89,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g星空小屋 / 110（衣长93建议身高100-110cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g松果趣游 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "60g萌兔花园 / 80（衣长72建议身高75-85cm）",
+       "precio_cny": 89,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "60g萌兔花园 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 89,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g蓝鲸护航记 / 90（衣长79建议身高85-95cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g萌兔花园 / 90（衣长79建议身高85-95cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g森林旺仔 / 80（衣长72建议身高75-85cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g象语乐趣 / 110（衣长93建议身高100-110cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "60g小熊乐园 / 110（衣长93建议身高100-110cm）",
+       "precio_cny": 89,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g松果趣游 / 80（衣长72建议身高75-85cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g森林旺仔 / 110（衣长93建议身高100-110cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g蓝鲸护航记 / 80（衣长72建议身高75-85cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g绒兔泡泡 / 80（衣长72建议身高75-85cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g绒兔泡泡 / 80（衣长72建议身高75-85cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "60g萌兔花园 / 110（衣长93建议身高100-110cm）",
+       "precio_cny": 89,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g小熊乐园 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g蓝鲸护航记 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g萌兔花园 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g小熊乐园 / 110（衣长93建议身高100-110cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g萌兔花园 / 80（衣长72建议身高75-85cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g森林旺仔 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "60g彩虹游乐场 / 80（衣长72建议身高75-85cm）",
+       "precio_cny": 89,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g蓝鲸护航记 / 80（衣长72建议身高75-85cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g绒兔泡泡 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g星空小屋 / 90（衣长79建议身高85-95cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "60g小熊乐园 / 90（衣长79建议身高85-95cm）",
+       "precio_cny": 89,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g象语乐趣 / 90（衣长79建议身高85-95cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g萌兔花园 / 80（衣长72建议身高75-85cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g蓝鲸护航记 / 100（衣长86建议身高90-100cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g小熊乐园 / 80（衣长72建议身高75-85cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "60g蓝鲸护航记 / 90（衣长79建议身高85-95cm）",
+       "precio_cny": 89,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "140g星空小屋 / 80（衣长72建议身高75-85cm）",
+       "precio_cny": 99,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "220g萌兔花园 / 110（衣长93建议身高100-110cm）",
+       "precio_cny": 119,
+       "peso_kg": 0.6,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.6,
+     "vendidos": 2365,
+     "recompra": 46,
+     "proveedor": "安阳市跃信服装有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "971157389153",
+     "titulo": "宝宝吃饭罩衣防水儿童围兜宝宝吃饭围嘴反穿衣防水婴幼儿园饭兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tBTUIu1ikbyXDC8V3_!!3231934451-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.096,
+     "precio_cny": 5.5,
+     "precio_max_cny": 13.2,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "花印 粉满花 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "青花熊+粉满花 / 90(建议0-2岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长嘟嘟车队 / 110(建议4-5岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+花印萝卜 / 90(建议0-2岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 粉 / 100(建议2-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 绿 / 100(建议2-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 粉 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长熊猫甜点 / 110(建议4-5岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 线条 / 110(建议4-5岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 蓝虹狮 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+粉满花 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印萝卜+青花熊 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 粉满花 / 110(建议4-5岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 萝卜 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖D女款 / 100(建议2-4岁)",
+       "precio_cny": 5.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 绿恐龙 / 100(建议2-4岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl熊猫和狗 / 100(建议2-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 米汽车 / 110(建议4-5岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 线条 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+粉满花 / 90(建议0-2岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 粉角兽 / 90(建议0-2岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 米兰 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 蓝虹狮 / 100(建议2-4岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "青花熊+粉满花 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 青花熊 / 110(建议4-5岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长小狗派对 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 蓝 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl桔子熊 / 90(建议0-2岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 顽皮狗 / 90(建议0-2岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长小狗派对 / 100(建议2-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 顽皮狗 / 100(建议2-4岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+青花熊 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长小狗派对 / 110(建议4-5岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 米兰 / 100(建议2-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl小宇宙 / 100(建议2-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝虹狮+花印萝卜 / 110(建议4-5岁)",
+       "precio_cny": 13.2,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl兔熊狗 / 90(建议0-2岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl小宇宙 / 110(建议4-5岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl恐龙鸭 / 100(建议2-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 粉可熊 / 110(建议4-5岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 10192,
+     "recompra": 72,
+     "proveedor": "河北金恰服饰有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "959891163026",
+     "titulo": "宝宝罩衣吃饭儿童防水反穿衣围兜宝宝吃饭围嘴超软防水婴儿饭兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01q5I2vW2JuoZh8vF2k_!!2207851339482-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.044,
+     "precio_cny": 5.5,
+     "precio_max_cny": 14,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "云边狮趣+云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游（无袖） / 100【建议2-4岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游（无袖） / 110【建议4-5岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣（无袖） / 110【建议4-5岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝（无袖） / 90【建议0-2岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云边狮趣 / 110【建议4-5岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云边狮趣 / 90【建议0-2岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+蔬果派对 / 90【建议0-2岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣 / 90【建议0-2岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对（无袖） / 110【建议4-5岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+蔬果派对 / 110【建议4-5岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游 / 100【建议2-4岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对+云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+蔬果派对 / 90【建议0-2岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游 / 110【建议4-5岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣（无袖） / 90【建议0-2岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对+云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游（无袖） / 90【建议0-2岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云边狮趣 / 100【建议2-4岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对 / 100【建议2-4岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对 / 110【建议4-5岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+蔬果派对 / 110【建议4-5岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对（无袖） / 90【建议0-2岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣 / 100【建议2-4岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对（无袖） / 100【建议2-4岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+蔬果派对 / 100【建议2-4岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对 / 90【建议0-2岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游 / 90【建议0-2岁】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对+云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝（无袖） / 100【建议2-4岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+蔬果派对 / 100【建议2-4岁】",
+       "precio_cny": 14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣（无袖） / 100【建议2-4岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝（无袖） / 110【建议4-5岁】",
+       "precio_cny": 5.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.13,
+     "vendidos": 86641,
+     "recompra": 65,
+     "proveedor": "晋州市伊莎服饰有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1085390114678",
+     "titulo": "婴儿衣服宝宝罩衣四季长袖防水围兜防脏防污儿童饭兜幼儿园围裙",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01KPP8Lh6ArjF1chua_!!2211048734226-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.044,
+     "precio_cny": 12.8,
+     "precio_max_cny": 19.8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 12.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "云边狮趣+云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云边狮趣 / 110【建议4-5岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云边狮趣 / 90【建议0-2岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+蔬果派对 / 90【建议0-2岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣 / 90【建议0-2岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+蔬果派对 / 110【建议4-5岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游 / 100【建议2-4岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对+云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+蔬果派对 / 90【建议0-2岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游 / 110【建议4-5岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝 / 110【建议4-5岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对+云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云边狮趣 / 100【建议2-4岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对 / 100【建议2-4岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对 / 110【建议4-5岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+蔬果派对 / 110【建议4-5岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣 / 100【建议2-4岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+蔬果派对 / 100【建议2-4岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对 / 90【建议0-2岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游+云朵萌宝 / 100【建议2-4岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "碎花漫游 / 90【建议0-2岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蔬果派对+云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣+蔬果派对 / 100【建议2-4岁】",
+       "precio_cny": 19.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云边狮趣 / 110【建议4-5岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵萌宝 / 90【建议0-2岁】",
+       "precio_cny": 12.8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.15,
+     "vendidos": 60,
+     "recompra": 56,
+     "proveedor": "安阳禧贝服饰有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "972440672652",
+     "titulo": "儿童罩衣宝宝长袖防水反穿护衣婴幼儿园辅食饭兜吃饭围兜外穿薄款",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01hQ2KCh1ikbyyOhDvF_!!3231934451-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.119,
+     "precio_cny": 5.5,
+     "precio_max_cny": 13.8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "花印 粉满花 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长甜美爱心 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 顽皮狗 / 100(建议2-3岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 萝卜 / 100(建议2-3岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 萝卜 / 110(建议3-4岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长甜美爱心 / 100(建议2-3岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "（两件装）米汽车+顽皮狗 / 110(建议3-4岁)",
+       "precio_cny": 13.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 粉 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl小宇宙 / 100(建议2-3岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 蓝虹狮 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 粉角兽 / 100(建议2-3岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "（两件装）蓝可熊+米汽车 / 90(建议0-2岁)",
+       "precio_cny": 13.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 绿恐龙 / 110(建议3-4岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "花印 萝卜 / 90(建议0-2岁)",
+       "precio_cny": 6.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl小宇宙 / 110(建议3-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "（两件装）米汽车+顽皮狗 / 100(建议2-3岁)",
+       "precio_cny": 13.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 粉 / 100(建议2-3岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 线条 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 粉角兽 / 90(建议0-2岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "（两件装）顽皮狗+粉角兽 / 110(建议3-4岁)",
+       "precio_cny": 13.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长熊熊心愿 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长软萌心朵 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 米兰 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl兔熊狗 / 110(建议3-4岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖E女款 / 110(建议3-4岁)",
+       "precio_cny": 5.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长熊猫甜点 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "（两件装）蓝可熊+顽皮狗 / 90(建议0-2岁)",
+       "precio_cny": 13.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长小狗派对 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 蓝 / 90(建议0-2岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 粉 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 绿 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl桔子熊 / 90(建议0-2岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌印 顽皮狗 / 90(建议0-2岁)",
+       "precio_cny": 6.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 绿 / 100(建议2-3岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长嘟嘟车队 / 100(建议2-3岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长嘟嘟车队 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "四季长袖E男款 / 90(建议0-2岁)",
+       "precio_cny": 5.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "6813kl兔熊狗 / 90(建议0-2岁)",
+       "precio_cny": 6.98,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "（两件装）蓝可熊+米汽车 / 100(建议2-3岁)",
+       "precio_cny": 13.8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "687长几何 线条 / 110(建议3-4岁)",
+       "precio_cny": 6.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 4510,
+     "recompra": 72,
+     "proveedor": "河北金恰服饰有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1002754533112",
+     "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01wFxhK21T5eL9PlwVO_!!2212374502331-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.494,
+     "precio_cny": 6.9,
+     "precio_max_cny": 6.9,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "LS长袖防水小象 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水粉色小熊 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小汽车 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水独角兽 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水恐龙 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水粉色小熊 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水蓝色小熊 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水蓝色小熊 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小象 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水粉色小熊 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水独角兽 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小汽车 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小狗 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小汽车 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水独角兽 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水恐龙 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水蓝色小熊 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水恐龙 / 110码（3-4岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小象 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小狗 / 90码（0-2岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "LS长袖防水小狗 / 100码（2-3岁）",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 4382,
+     "recompra": 71,
+     "proveedor": "晋州市沐芽服装店(个体工商户)",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1070561634339",
+     "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01sDLPPP2JuoeWFsGjb_!!2207851339482-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.422,
+     "precio_cny": 8,
+     "precio_max_cny": 8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "长袖彩虹熊猫 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖棒棒糖 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫吃竹 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖汽车派对 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖海洋乐园 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫吃竹 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖樱桃狮子 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖樱桃狮子 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖海洋乐园 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖海洋乐园 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖樱桃狮子 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖luck草莓 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖兔揽草莓 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖汽车派对 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖luck草莓 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖luck草莓 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖棒棒糖 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖云朵太阳 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖汽车派对 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖云朵太阳 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖彩虹熊猫 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖彩虹熊猫 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫竹林 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖兔揽草莓 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫竹林 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖兔揽草莓 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖恐龙乐园 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖云朵太阳 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖棒棒糖 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫吃竹 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖熊猫竹林 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖恐龙乐园 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖恐龙乐园 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖苹安纳福 / 90码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖苹安纳福 / 100码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "长袖苹安纳福 / 110码",
+       "precio_cny": 8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.06,
+     "vendidos": 4910,
+     "recompra": 65,
+     "proveedor": "晋州市伊莎服饰有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "968173087045",
+     "titulo": "儿童罩衣男宝宝吃饭防水防脏反穿衣女孩长袖薄款围裙婴儿围兜外穿",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01FtxEIAGDhKK1chua_!!3369346964-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.457,
+     "precio_cny": 6.5,
+     "precio_max_cny": 6.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "反转兜森林【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜彩虹【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜咖狮【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜恐龙【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜兔子【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜工程车【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜橙子【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜森林【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜蓝龙【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜恐龙【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜兔子【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜橙子【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜恐龙【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜咖狮【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜橙子【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜蓝龙【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜咖狮【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜工程车【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜彩虹【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜森林【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜蓝龙【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜工程车【长袖】B-4 / 90码【建议0-2周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜兔子【长袖】B-4 / 110码【建议3-4周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "反转兜彩虹【长袖】B-4 / 100码【建议2-3周岁】",
+       "precio_cny": 6.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 7045,
+     "recompra": 72,
+     "proveedor": "晋州市晴文商贸有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "968670646919",
+     "titulo": "宝宝罩衣秋冬外穿儿童吃饭防水防脏幼儿园护衣女孩吃饭辅食围兜",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01k4LcKT21JZHt6B6Uz_!!3369346964-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.044,
+     "precio_cny": 6.88,
+     "precio_max_cny": 6.88,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.88
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "花季【长袖暗扣】B-5 / 100码【建议2-3周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "萝卜【长袖暗扣】B-5 / 110码【建议3-4周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "花季【长袖暗扣】B-5 / 90码【建议0-2周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌狮【长袖暗扣】B-5 / 90码【建议0-2周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝熊【长袖暗扣】B-5 / 110码【建议3-4周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "萝卜【长袖暗扣】B-5 / 90码【建议0-2周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "花季【长袖暗扣】B-5 / 110码【建议3-4周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌狮【长袖暗扣】B-5 / 100码【建议2-3周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝熊【长袖暗扣】B-5 / 100码【建议2-3周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "萌狮【长袖暗扣】B-5 / 110码【建议3-4周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "萝卜【长袖暗扣】B-5 / 100码【建议2-3周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝熊【长袖暗扣】B-5 / 90码【建议0-2周岁】",
+       "precio_cny": 6.88,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 5165,
+     "recompra": 72,
+     "proveedor": "晋州市晴文商贸有限公司",
+     "antiguedad": 10,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "970137847207",
+     "titulo": "一体式餐椅罩衣宝宝吃饭围兜防水儿童辅食围饭兜自主进食防脏神器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01UglbE6ZhH8K2vH2e_!!2220541251000-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.592,
+     "precio_cny": 10.8,
+     "precio_max_cny": 10.8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 10.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "咖萝卜面包【餐椅罩衣/收纳袋款】 / 均码【建议4个月-6岁】",
+       "precio_cny": 10.8,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝动物乐园【餐椅罩衣/收纳袋款】 / 均码【建议4个月-6岁】",
+       "precio_cny": 10.8,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色小汽车【餐椅罩衣/收纳袋款】 / 均码【建议4个月-6岁】",
+       "precio_cny": 10.8,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉草莓兔子【餐椅罩衣/收纳袋款】 / 均码【建议4个月-6岁】",
+       "precio_cny": 10.8,
+       "peso_kg": 0.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "白彩虹狮子【餐椅罩衣/收纳袋款】 / 均码【建议4个月-6岁】",
+       "precio_cny": 10.8,
+       "peso_kg": 0.38,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.38,
+     "vendidos": 5275,
+     "recompra": 58,
+     "proveedor": "晋州市铭宇服装厂（个体工商户）",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1029792811096",
+     "titulo": "宝宝罩衣防磨脖婴儿辅食围兜多功能卡通儿童饭兜无袖夏薄款罩衫",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN0168bYfs2JuochNha8Y_!!2207851339482-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+     "parecido": 0.513,
+     "precio_cny": 6,
+     "precio_max_cny": 12,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "棒棒糖+苹安纳福 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "汽车派对+棒棒糖 / 100码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹安纳福 / 90码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "汽车派对 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棒棒糖+luck草莓 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "海洋乐园+棒棒糖 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "椰林狮宝 / 100码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "鸟语花香 / 100码",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园+棒棒糖 / 100码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "海洋乐园+棒棒糖 / 110码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园+樱桃狮子 / 100码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园+樱桃狮子 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵太阳 / 100码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园+彩虹熊猫 / 100码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "椰林狮宝 / 90码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "彩虹熊猫 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棒棒糖+苹安纳福 / 110码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "熊猫吃竹+汽车派对 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "糖果乐园 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "海底世界 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "海洋乐园+熊猫吃竹 / 110码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "彩虹熊猫 / 90码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "恐龙乐园 / 100码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "汽车派对+云朵太阳 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "海洋乐园+熊猫吃竹 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "熊猫吃竹+汽车派对 / 100码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "莓有烦恼 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棒棒糖+luck草莓 / 100码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "熊猫竹林 / 100码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹安纳福 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "汽车派对+云朵太阳 / 110码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园 / 90码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "云朵太阳 / 90码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "汽车派对+棒棒糖 / 110码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "糖果乐园 / 90码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "汽车派对 / 100码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹林乐园+彩虹熊猫 / 90码",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "椰林狮宝 / 110码",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "鸟语花香 / 110码",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.07,
+     "vendidos": 21386,
+     "recompra": 65,
+     "proveedor": "晋州市伊莎服饰有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}
