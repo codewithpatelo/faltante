@@ -1,0 +1,563 @@
+{
+ "que": "Claude (Opus 5.5, en la sesión, a mano) re-juzga una muestra de los 'tiene el problema sin resolver' de DeepSeek en C1, corrida 46774052168 (dev). Mide la precisión de los sí del juez de dolor, que es lo que hace pasar una propuesta.",
+ "muestra": "15 de las 79 propuestas que pasaron C1 (semilla 1202) y, de cada una, los 5 textos que DeepSeek dio como ejemplo de 'tiene' (75 textos). Criterio: skills/medir_dolor (mismo trabajo y obstáculo, sin resolver; otra queja no cuenta).",
+ "limites": "Solo precisión, no recall. Un solo juez (Claude). Los ejemplos son los que guarda el programa, no un sorteo dentro de cada propuesta.",
+ "casos": [
+  {
+   "propuesta": "S030.O2b",
+   "enunciado": {
+    "id": "S030.O2b",
+    "trabajo": "Quien guarda la comida en bolsa y sus mascotas la rompen o se sirven solas entre comidas, engordan y además ve que el alimento se humedece o se desperdicia.",
+    "obstaculo": "Que los gatos rompan la bolsa y coman fuera de horario, el sobrepeso por servirse de más y que el alimento se humedezca y se eche a perder.",
+    "que_hace_mal": "El sobrepeso y el desperdicio vienen de que el alimento queda accesible y a la humedad del ambiente; hay comederos de sobra pero nadie atiende el almacenamiento seguro, y las marcas de afuera (Gamma2/Vittles Vault) no se consiguen con stock local."
+   },
+   "desatendidos_segun_deepseek": 9,
+   "textos": [
+    {
+     "id": "E030.o159",
+     "texto": "Excelente! lo bueno te olvidas de estar recargando el alimento a diario, lo no tan bueno , los perros engordan como cerdos.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E030.o167",
+     "texto": "Excelente ,lo único que cae constantemente el alimento si tienen mascotas muy glotonas van a comer mucho jaja.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E030.o199",
+     "texto": "Para un gato capaz es demasiada cantidad de comida que queda en el plato, seria bueno comprar uno más chico o con plato más chico.",
+     "claude_tiene": false
+    },
+    {
+     "id": "E030.p8",
+     "texto": "Hola ,como es el distema ,arriba queda habierto el bidon ?? O tiene una tapa para que no se humedesca la comida ?? Y te || Buen día, el bidón queda abierto no cuenta con tapa.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F022.o14",
+     "texto": "Lo recomiendo, se conecta muy bien, me compré 2,sólo que los utilizo solamente de cámara porque mis gatitos aprendieron a tocar el botón en el frente que les da el alimento. Gustaría que no tenga ese botón. Porque me lo vacian y no me sirve. Se maneja perfectamente por la app, y se programa. No entiendo el sentido de ese botón. Desearía que la marca me de alguna sugerencia o solución para anular el mismo. Así como que la tapa qué se saca para cargar el alimento en el aparato no traba muy bien, también mis gatitos la destraban y se sirven a demanda. Si hubiese sabido esto, no lo compraba, ya que no puedo usarlo para lo que sirve.",
+     "claude_tiene": true
+    }
+   ]
+  },
+  {
+   "propuesta": "S050.O2",
+   "enunciado": {
+    "id": "S050.O2",
+    "trabajo": "personas que aplican el sérum de noche y no quieren esperar media hora a que se absorba antes de apoyar la cara en la almohada",
+    "obstaculo": "tener que esperar media hora o más a que el sérum se absorba antes de acostarse, y que la piel pegajosa se pegue a la funda y se marque o arrastre el producto",
+    "que_hace_mal": "nadie puede (ni quiere) esperar media hora cada noche antes de dormir, pero las marcas solo miran el frasco del sérum y no el momento de la cama; el complemento textil de la rutina no aparece en la góndola del cuidado facial local"
+   },
+   "desatendidos_segun_deepseek": 6,
+   "textos": [
+    {
+     "id": "F068.o13",
+     "texto": "Me gustó mucho, es la primera vez que lo uso. Lo que no me gusta es que tiene fragancia, y la piel queda pegajosa. Pero cumple, si no sos exigente. Recomiendo.",
+     "claude_tiene": false
+    },
+    {
+     "id": "F068.o86",
+     "texto": "Textura: es un serum.\nEfectividad: hidrata demasiado.\nLo malo tenés que estar 30 minutos o más para que se absorba antes de acostarte.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F078.o154",
+     "texto": "En mi opinión y desde mi experiencia me dejo la piel mucho más suave y linda. Eso sí, la deja bastante pegajosa o al menos a mí.",
+     "claude_tiene": false
+    },
+    {
+     "id": "F078.o66",
+     "texto": "Lo uso y tengo 25 años. Es medio pegajoso pero con masajes se absorbe bien, me unificó el tono de piel, tengo por ahí rojeses muy poquito en los cachetes y incluso, me mejoro el acne, tengo uno que otro granito nada en cantidad excesiva. Lo volvería a comprar, lo use como dice el producto día y noche, hace 1 semana aprox. No se usan 3 gotitas como dice el producto. Necesitas como 5. Y si lo colocas en el pecho o cuello queda pegajoso y no se va más.",
+     "claude_tiene": false
+    },
+    {
+     "id": "F078.o73",
+     "texto": "Es un producto que compro habitualmente es bueno y barato. Solo hay que tener tiempo a que se absorva bien, porque sino queda parchado y se pela arriba del maquillaje. Por lo demás deja la piel hermosa y yo soy super alérgica y me funciona bárbaro.",
+     "claude_tiene": true
+    }
+   ]
+  },
+  {
+   "propuesta": "S044.O1",
+   "enunciado": {
+    "id": "S044.O1",
+    "trabajo": "quien ya compró un medidor económico y duda del número que le muestra, sin tener contra qué compararlo",
+    "obstaculo": "la desconfianza de que el número que le da su medidor sea el real y no tener forma de comprobarlo",
+    "que_hace_mal": "necesita confiar en lo que mide, pero el mercado local solo ofrece medidores baratos sin calibración ni trazabilidad; la verificación con patrón existe en metrología industrial y no baja al usuario común"
+   },
+   "desatendidos_segun_deepseek": 28,
+   "textos": [
+    {
+     "id": "E047.o128",
+     "texto": "El producto tiene una calidad \"percibida\" muy buena. Los plásticos son de excelente calidad e impacable terminación. Lamentablemente no pude contrastar sus mediciones pero, aparentemente, no dan nada \"raro\". Estoy muy conforme con mi compra.",
+     "claude_tiene": false
+    },
+    {
+     "id": "E047.p18",
+     "texto": "Tiene certificado de calibración ? || NO TIENE CERTIFICADO DE CALIBRACION ESO LO DEBE HACER EN FORMA PARTICULAR SALUDOS luis unit tienda oficial",
+     "claude_tiene": true
+    },
+    {
+     "id": "F102.o101",
+     "texto": "Quedo muy lindo, parece medir muy bien , me gustó mucho acorde precio.",
+     "claude_tiene": false
+    },
+    {
+     "id": "F102.o11",
+     "texto": "Ya tenía otros dos de la misma marca, por eso adquirí dos más pero veo una diferencia de hasta 10% de humedad entre estos últimos con los anteriores,respecto al clima las mediaciones son casi similares.\nAl no tenés como resetear ni calibrar es cuestión de recordar cuáles miden de más para calcular.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F102.o137",
+     "texto": "Hace lo que dice por el precio que sale, solo no se que tan exacto será.",
+     "claude_tiene": true
+    }
+   ]
+  },
+  {
+   "propuesta": "S022.O1",
+   "enunciado": {
+    "id": "S022.O1",
+    "trabajo": "quienes se protegen e hidratan todas las mañanas, se maquillan encima y tienen piel grasa o mixta, y a media jornada necesitan reaplicar protección sin arruinar el acabado ni sumar capas húmedas",
+    "obstaculo": "el brillo, la sensación grasosa y pegajosa que les dejan la crema y el protector a las pocas horas, el miedo a quedar con la cara blanca y la imposibilidad de reaplicar sobre la base sin reiniciar el maquillaje",
+    "que_hace_mal": "la necesidad de fondo es controlar el sebo y sostener la protección sin agregar humedad ni textura; la góndola local ofrece cremas, geles y sprays, pero casi no hay protectores en polvo, que en otros mercados son el estándar para retocar sobre maquillaje"
+   },
+   "desatendidos_segun_deepseek": 10,
+   "textos": [
+    {
+     "id": "F068.o13",
+     "texto": "Me gustó mucho, es la primera vez que lo uso. Lo que no me gusta es que tiene fragancia, y la piel queda pegajosa. Pero cumple, si no sos exigente. Recomiendo.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F068.o22",
+     "texto": "Muy lindo, te hidrata y suaviza bastante. Te brilla la piel tal cual 4d.",
+     "claude_tiene": false
+    },
+    {
+     "id": "F069.o19",
+     "texto": "La vitamina c tarda mucho en absorber deja la piel un poco más pegajosa.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F079.o163",
+     "texto": "Aroma: sin aroma.\nTextura: crema.\nMuy buena. Para piel grasas a veces puede resultar un poco pesada por la textura.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F079.o181",
+     "texto": "Es el mejor protector solar para pieles oleosas. Recomendado.\nLástima que el precio es alto pero se puede aprovechar descuentos.",
+     "claude_tiene": false
+    }
+   ]
+  },
+  {
+   "propuesta": "S005.O2",
+   "enunciado": {
+    "id": "S005.O2",
+    "trabajo": "quien tiene un sillón que no coincide con el talle nominal de la funda y compra midiendo, porque ya le pasó que lo que llegó no era la medida que decía la publicación.",
+    "obstaculo": "que la medida publicada no coincida con el mueble real y no haya ajuste posible: la funda queda grande y se levanta o hace pliegues, o entra justo y no cierra; las imágenes muestran una medida y el texto otra, así que comprar por medida es una lotería.",
+    "que_hace_mal": "la necesidad de fondo es adaptar algo a la medida particular de un mueble que ya se tiene, cuando la información de medida del mercado es ambigua y el producto viene en talle fijo. Nadie la atiende porque la góndola local clasifica por 'cuerpos' y no por centímetros, y no ofrece ningún mecanismo de ajuste: el que tiene un sillón de 1,6 o un cajón de 31 cm se arregla acomodando la pieza a mano."
+   },
+   "desatendidos_segun_deepseek": 38,
+   "textos": [
+    {
+     "id": "E014.o9",
+     "texto": "Por el precio una ganga ojo que si el cajón es medio bajo no entra de altura. Midan bien.",
+     "claude_tiene": false
+    },
+    {
+     "id": "E014.p5",
+     "texto": "Cuanto mide de alto porq en la descripción dice 8cm y la foto dice 10 || ¡Hola! ¿Cómo estás? El organizador mide 8 cm de alto, tal como figura en la descripción. Las fotos son reales del producto, así que la perspectiva puede jugar un poco, pero la medida oficial es esa. Perfecto para guardar medias, ropa interior y accesorios sin ocupar mucho espacio. Cualquier otra duda o consulta quedamos a disposición. ¡Saludos! El equipo de Kogu Store",
+     "claude_tiene": true
+    },
+    {
+     "id": "E014.p6",
+     "texto": "Mide 32 cm o 31? Porque hay una imagen q dice 31 cm y otra 32... Yo tengo 31 cm de cajón por eso te consulto || Hola Karen, cómo estás? Mide 31cm en su máximo. Debería entrarte justo. En caso de que lo compres y no te entre, siempre podes gestionar la devolución. Saludos! El equipo de KOGU STORE",
+     "claude_tiene": true
+    },
+    {
+     "id": "F125.o10",
+     "texto": "A mi sillon de dos cuerpos le queda un poco grande pero es linda.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F125.o100",
+     "texto": "Lo devolví porque no le quedaba a mi sillon pero se veía de buena calidad lindo acabado y costuras delicadas y me devolvieron el dinero de forma rápida,.",
+     "claude_tiene": true
+    }
+   ]
+  },
+  {
+   "propuesta": "S044.O3b",
+   "enunciado": {
+    "id": "S044.O3b",
+    "trabajo": "Quien controla la temperatura y la humedad de un ambiente de la casa o de un aparato con un termohigrómetro barato y no puede comprobar si el número que ve es el real.",
+    "obstaculo": "la duda de que ese número sea un pico momentáneo de un aparato que mide rápido y con error, y no tener con qué verificarlo.",
+    "que_hace_mal": "la necesidad de fondo es confiar en la medición; el mercado local ofrece termómetros de error no especificado y sensores 'smart' caros, pero no un registrador económico con historial y comparación."
+   },
+   "desatendidos_segun_deepseek": 21,
+   "textos": [
+    {
+     "id": "E047.o128",
+     "texto": "El producto tiene una calidad \"percibida\" muy buena. Los plásticos son de excelente calidad e impacable terminación. Lamentablemente no pude contrastar sus mediciones pero, aparentemente, no dan nada \"raro\". Estoy muy conforme con mi compra.",
+     "claude_tiene": false
+    },
+    {
+     "id": "E047.o25",
+     "texto": "Toma rápido la temperatura tanto que te deja pensar que no sea la temperatura.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F102.o11",
+     "texto": "Ya tenía otros dos de la misma marca, por eso adquirí dos más pero veo una diferencia de hasta 10% de humedad entre estos últimos con los anteriores,respecto al clima las mediaciones son casi similares.\nAl no tenés como resetear ni calibrar es cuestión de recordar cuáles miden de más para calcular.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F102.o135",
+     "texto": "Muy bueno, buena relación precio calidad, no sabria decir que tan presiso es. Anda muy bien.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F102.o137",
+     "texto": "Hace lo que dice por el precio que sale, solo no se que tan exacto será.",
+     "claude_tiene": true
+    }
+   ]
+  },
+  {
+   "propuesta": "S067.O2b",
+   "enunciado": {
+    "id": "S067.O2b",
+    "trabajo": "quien compra una pista o un didáctico para un nene chico y termina con algo fijo, chico y con partes que se traban, no entran en el cuarto o no dejan jugar a gusto",
+    "obstaculo": "que la pista o el juego sea chiquito y no alcance para jugar, que los plásticos se quiebren o se desencastren al usarlos fuerte y que las piezas de abajo no se muevan",
+    "que_hace_mal": "las pistas y los didácticos locales vienen en un tamaño fijo y reducido, con mecanismos frágiles o piezas que el nene no alcanza a mover; nadie ofrece acá el formato de cinta de carretera reposicionable, que en otros mercados ya reemplaza a la pista rígida y convierte cualquier superficie en circuito"
+   },
+   "desatendidos_segun_deepseek": 29,
+   "textos": [
+    {
+     "id": "F041.o152",
+     "texto": "Buen giro y corte de esquina. Bastante suelto, ajustarlo un poco para que esté más estable a la hora de girarlo viene bien. Si se quieren tirar por uno un poco mas caro pero de mejor calidad, recomiendo hacerlo. Pero este cubo para su precio, cumple.",
+     "claude_tiene": false
+    },
+    {
+     "id": "F041.o188",
+     "texto": "Chiquitito pero jugueton!. Tengan en cuenta el tamaño. Fuera de eso me encanta.",
+     "claude_tiene": false
+    },
+    {
+     "id": "F041.o22",
+     "texto": "El cubo es hermoso y además es suuuuper fluido y suave para moverlo. La calidad es un 10 y re copado para el precio que tiene, lo re vale!.\nEl tamaño es lo único, es mas chico de lo que parece en las fotos promocionales, ahí dejo foto comparado a una lapicera. Con manos grandes es algo incómodo.\nSacando eso, me compraría toda la colección porque son re lindos.",
+     "claude_tiene": false
+    },
+    {
+     "id": "F041.o76",
+     "texto": "Muy bueno llegó rápido y es muy fluido al girar lo único a malo a destacar es que se siente un poco suelto como que le falta apretar el tornillo del centro del cubo pero quitando eso la verdad muy buen cubo.",
+     "claude_tiene": false
+    },
+    {
+     "id": "F041.o82",
+     "texto": "Muy buenos materiales y fachero, lo unico es q esta muy suelto tipo como se tuviera aceite adentro.",
+     "claude_tiene": false
+    }
+   ]
+  },
+  {
+   "propuesta": "S025.O3b",
+   "enunciado": {
+    "id": "S025.O3b",
+    "trabajo": "Quien tiene un auto sin repisa plana ni lugar para el teléfono y además lo lleva encima en caminatas o viajes, y necesita engancharlo donde haya un borde o una barra, sin depender del formato del tablero.",
+    "obstaculo": "No tener dónde apoyar el celular en el auto, que la ventosa no agarre en el tablero texturado o curvo, que la rejilla no entre, y no tener dónde colgarlo cuando anda con mochila o bandolera.",
+    "que_hace_mal": "Hay autos y mochilas que ofrecen bordes y barras pero no superficie plana donde pegar nada, y la góndola local sigue ofreciendo solo ventosa o pinza de rejilla específica; la abrazadera multiuso, común en soportes de bicicleta y de estativa, no aparece con stock local y la gente improvisa."
+   },
+   "desatendidos_segun_deepseek": 13,
+   "textos": [
+    {
+     "id": "E063.o25",
+     "texto": "Es funcional, pero difícil de colocar y que ajuste en el tablero.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E063.o82",
+     "texto": "Hay que ver el modelo de la rejilla.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E063.p11",
+     "texto": "Ya tengo uno así. Necesito uno para poner en la rejilla. Tendrás otro modelo que me sirva? || Hola! Serias tan amable de brindar su modelo y año del coche. Para poder asesorarlo. Espero su pronta respuesta.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E063.p9",
+     "texto": "Para el vehículo q lo necesito la rejilla es vertical , no es horizontal como muestra la foto. Sirve igual ? || Hola! Serias tan amable de brindar su modelo y año del coche. Para poder asesorarlo. Espero su pronta respuesta.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E064.o107",
+     "texto": "Cumple. Un poco fragil el agarre del celular. Me convence más fijado en el parabrisas que en el tablero que tiene textura.",
+     "claude_tiene": true
+    }
+   ]
+  },
+  {
+   "propuesta": "S032.O3b",
+   "enunciado": {
+    "id": "S032.O3b",
+    "trabajo": "quien usa la aspiradora de mano o el aparato inalámbrico en el auto o fuera de casa y no puede esperar 3 a 5 horas de carga en casa ni usarlo mientras está enchufado",
+    "obstaculo": "volver a cargar en casa entre 3 y 5 horas, cargar en etapas y quedarse sin batería a mitad de la limpieza del auto o del arreglo personal",
+    "que_hace_mal": "la autonomía real es de 20-30 minutos y la recarga de 3-5 horas, y el auto, que es donde más se usa la aspiradora de mano, casi nunca tiene una toma USB de potencia suficiente (los cargadores de 12V que se ven localmente son de 5V/2A). La electrónica de potencia actual permite cargar a 65-100W desde 12V y esa góndola no está ofrecida localmente."
+   },
+   "desatendidos_segun_deepseek": 20,
+   "textos": [
+    {
+     "id": "E065.o129",
+     "texto": "Le use para aspirar el auto y cumple su función. No dura mucho la batería.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E065.o148",
+     "texto": "Es buenísimo, lo único malo que la batería no dura tanto, para aspirar el auto lo tengo que hacer en 2 veces porque no se puede utilizar mientras está cargando.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E065.o151",
+     "texto": "Práctico para la cama, respaldos, sillones, la bateria dura 20 a 30 min aprox. Pero es muy potente para ser inalambrica. Sinceramente muy conforme y la recomiendo.",
+     "claude_tiene": false
+    },
+    {
+     "id": "E065.o169",
+     "texto": "Muy buena, la batería tarda en cargar pero dura 25 minutos,tiempo de sobra para aspirar el auto y algunos rincones de mí casa.",
+     "claude_tiene": false
+    },
+    {
+     "id": "E065.o21",
+     "texto": "Compré este aparato por un único motivo, mani, mi gata siamesa que larga pelo como si fuera chubaca. Ahora cada vez que me levanto una pasadita a la silla de la pc, al escritorio, al sillon, a todo y estamos.\nHasta la aspiro a ella antes que largue los pelos y está chocha.\nTenes que cargarla unas pares de horas para que ande 30 minutos, pero con eso alcanza.\nTambien la uso para aspirar tierra de los muebles, la ceniza del sahumerio, incluso hasta mosquitos/as jajaja.",
+     "claude_tiene": false
+    }
+   ]
+  },
+  {
+   "propuesta": "S001.O1b",
+   "enunciado": {
+    "id": "S001.O1b",
+    "trabajo": "la persona que arma un mueble, un rack o una estructura en piezas, sola o de a dos, y no tiene cómo mantener las piezas juntas y a escuadra mientras las fija.",
+    "obstaculo": "no poder sostener las piezas derechas y firmes mientras las arma: se mueven, quedan torcidas o levantadas, o se desarman porque le falta una mano extra.",
+    "que_hace_mal": "el armado en solitario de piezas que no encastran justo es el punto que más falla; el mercado vende lo que hay que armar pero no la herramienta para sujetarlo a escuadra, que sí se consigue en ferreterías de otros países."
+   },
+   "desatendidos_segun_deepseek": 18,
+   "textos": [
+    {
+     "id": "F123.o131",
+     "texto": "Al atornillar no queda bien parejo todo, aún probando entre diferentes maderas. Aún así vale la pena por el precio. Vienen los 2 módulos en la compra.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F123.o26",
+     "texto": "Buenos materiales, resistentes, no estaría demás que vinieran con una tapa para la parte trasera, le daría más firmesa.",
+     "claude_tiene": false
+    },
+    {
+     "id": "F123.o33",
+     "texto": "Fácil de armar si tenés un ayudante 😂, la calidad es medio pelo pero safa.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F123.o8",
+     "texto": "La profundidad justa, esta es una tv de 50\". Para que no se muevan las dos l les puse dos clavitos que por supuesto ni se notan, tiene algunos detalles pero si no lo miras de cerca ni se nota, me encanta fue súper fácil armarlo y viene con patitas de goma súper chiquitas que van con clavitos para que no esté en contacto con el suelo.",
+     "claude_tiene": false
+    },
+    {
+     "id": "F124.o11",
+     "texto": "Un poco difícil de armar, pero queda hermoso, los cajones se deslizan super bien, me encantó!.",
+     "claude_tiene": false
+    }
+   ]
+  },
+  {
+   "propuesta": "S054.O2",
+   "enunciado": {
+    "id": "S054.O2",
+    "trabajo": "Quien está en el 9º piso, en el fondo de la casa o en la calle con ruido de ciudad, y no puede depender de que la sirena o el timbre se escuchen desde donde está.",
+    "obstaculo": "que el aviso quede atado a un ambiente fijo y no llegue cuando la persona está en otro piso, lejos o tapado por el ruido de la ciudad.",
+    "que_hace_mal": "El mercado vende alarmas y timbres con receptor fijo de pared y un solo volumen; el aviso personal tipo buscapersonas existe en gastronomía, salud y comercio, pero no en seguridad doméstica local."
+   },
+   "desatendidos_segun_deepseek": 5,
+   "textos": [
+    {
+     "id": "F061.o174",
+     "texto": "No tiene el alcance indicado si lo pones más cerca de la puerta función ien pero a 80 metros no llega el alcance.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F061.o4",
+     "texto": "Divino pero tiene alcance de 40 metros no 100 cómo dice.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F061.o8",
+     "texto": "No lo pude usar porque el pasillo de mi casa es muy largo (terreno a mitad de cuadra) se lo regalé a mi hermana. Funcionar funciona pero a pocos metros.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F084.o13",
+     "texto": "Excelente, la compre para mi motito coquette, fácil de instalar, fácil de utilizar y se escucha super bien, además de que el sensor está muy bien, la tocas un poco y ya suena una alerta, estaría bueno que no se apagara tan rápido la alarma cuando suena, debe durar 30s como mucho pero en caso de que te encuentres lejos estaría bueno que suene más tiempo para darte tiempo a reconocer que es tu alarma la que suena jaja fuera de eso esta buenísima. Lleva 3 pilas qué no vienen incluidas.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F084.o200",
+     "texto": "Funciona bien. Hay mucha diferencia de volumen en los pitidos de funcionamiento a cuando suena la alarma. Es muy baja cuando suena la alarma. Si dormís cerca de la moto o bici, lo vas a escuchar. Ahora, en el quilombo de la ciudad, pasa desapercibido.",
+     "claude_tiene": true
+    }
+   ]
+  },
+  {
+   "propuesta": "S015.O3b",
+   "enunciado": {
+    "id": "S015.O3b",
+    "trabajo": "Personas con hernias cervicales, cirugía de columna o contracturas crónicas que necesitan descomprimir la zona y no pueden ir seguido al kinesiólogo.",
+    "obstaculo": "La sensación de cuello comprimido y el miedo a que la contractura vuelva; la dependencia de turnos profesionales y el dolor que no cede con masajes.",
+    "que_hace_mal": "La tracción cervical es un tratamiento indicado para hernias y contracturas, pero en el mercado local no se ofrece con stock ni con guía clara; la gente improvisa con masajeadores que no descomprimen."
+   },
+   "desatendidos_segun_deepseek": 11,
+   "textos": [
+    {
+     "id": "E055.o172",
+     "texto": "Esta bueno para el que le gusta los masajes. Es relajante, especial si vivís contracturado.",
+     "claude_tiene": false
+    },
+    {
+     "id": "E055.o27",
+     "texto": "La verdad muy bueno. Cuando tengo dolor o molestias en el cuello o la espalda o la cintura un rato con el aparato causa alivio. Por supuesto no es como si vas al masajista.",
+     "claude_tiene": false
+    },
+    {
+     "id": "E056.o1",
+     "texto": "Muy bueno, excelente, lo compre para la tortícolis de mi esposa y ahora no lo quiere usar lo cual me genero tanto estrés que el masajeador lo estoy usando yo.",
+     "claude_tiene": false
+    },
+    {
+     "id": "E056.o103",
+     "texto": "Ya lo tengo hace varios meses y no puedo creer que no se me ocurrió comprármelo antes. Especial para las contracturas crónicas del cuello, no hace milagros pero ayuda mucho. Me estaba doliendo la cabeza todos los días hasta que me acordé del masajeador y si bien no me saca la contractura totalmente, porque por mi trabajo tengo mala postura, me ayuda con el dolor. También lo uso para los dolores lumbares, y también me ayuda mucho. La calidad de los materiales es muy buena, el motor tiene fuerza. Lo vengo usando de forma moderada y está impecable.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E056.o133",
+     "texto": "Me parece muy bueno, te relaja mucho, lo unico q es conveniente no ponerle la velocidad muy alta si no estas muy contracturado por que es medio fuerte, no hay que excederse, pero el producto es muy bueno, la funciom de calor es leve, pero se va sintiendo cada vez mas el calorcito, super recomendado, es una. Buena compra no me arrepiento. Otra cosa buena es q se puede usar en casi cualquier parte fel cuerpo.",
+     "claude_tiene": false
+    }
+   ]
+  },
+  {
+   "propuesta": "S045.O1",
+   "enunciado": {
+    "id": "S045.O1",
+    "trabajo": "bebés de 5 a 16 meses que están dejando la tetina o la mamadera y que rechazan, se frustran o se cansan con los vasos antiderrame de válvula dura",
+    "obstaculo": "la fuerza que hay que hacer para que suba el líquido por el sorbete, y el miedo a que el bebé se atragante, se canse o abandone el vaso",
+    "que_hace_mal": "el problema de fondo no es que el vaso gotee sino que el bebé todavía no sabe succionar, y los antiderrame castigan esa etapa con una válvula que exige más fuerza de la que puede hacer. La góndola local solo ofrece antiderrame con válvula: nadie vende el paso intermedio de flujo asistido que la terapia de alimentación usa para enseñar a tomar con sorbete."
+   },
+   "desatendidos_segun_deepseek": 6,
+   "textos": [
+    {
+     "id": "F056.o1",
+     "texto": "Hermoso!!! el motivo de dinosaurios es divino😍, plástico súper resistente, color llamativo y no pierde líquido.\nMi bebe tiene 5 meses y probé darle leche materna pero no puede tomar porque es muy chiquita y no sabe chupar, pero lo tenemos guardado para más adelante.\nActualización: a 3 meses de comprarlo y viendo como mi bebe le da uso es una decepción, pagar tanto mas avent que supuestamente es primera marca en bebes, y pierde. El antigoteo nose donde se fue, mi bebe lo lleva usando solo 3 meses, lo gira y gotea, no es que lo vuelca o golpea, gotea al darlo vuelta. Muy lindo y todo pero una decepcion, la mamadera si es realmente antigoteo.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F056.o49",
+     "texto": "Me gusta solo que un poco dura la succión para sacar el agua.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F056.o76",
+     "texto": "La calidad es buena pero no tiene la opción de tomar con sorbete solo sin protección para derrames.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F057.o3",
+     "texto": "Lo único a resaltar es que hay que el bebe que lo usa tiene que hacer un poquito de fuerza para que suba el agua. No es como una bombilla común, pero es súper resistente. Me gustó mucho!.",
+     "claude_tiene": true
+    },
+    {
+     "id": "F057.o63",
+     "texto": "Me encantó solo que sale medio poco digamos tiene que succionar mucho por eso modifique la bombilla de adentro un poco pero súper bienn.",
+     "claude_tiene": true
+    }
+   ]
+  },
+  {
+   "propuesta": "S055.O1",
+   "enunciado": {
+    "id": "S055.O1",
+    "trabajo": "quien usa a diario o desde hace años aparatos eléctricos de pelo o masajeadores y ya sufrió que el cable corto, rígido o que no gira, o el enchufe, le hagan incómodo y frágil el uso y teme que se corte o se rompa.",
+    "obstaculo": "el cable corto, rígido o que no gira, que obliga a forzar la posición, y el enchufe que se rompe o se tuerce hasta arruinar el aparato.",
+    "que_hace_mal": "las conexiones (cable y enchufe) son el punto débil de estos aparatos y las piezas no se consiguen ni se pueden cambiar solas; el mercado solo ofrece el aparato completo o repuestos que no llegan, no una solución de conexión flexible que evite tirarlo."
+   },
+   "desatendidos_segun_deepseek": 18,
+   "textos": [
+    {
+     "id": "E056.o16",
+     "texto": "Mi cuello y espalda son de piedra y la verdad me aflojó increiblemente. Eso si, le di un buen rato y me terminó doliendo. Hay que bajarle la intensidad, arranca a toda potencia y con calor, y yo lo bajo y le saco el calor porque es demasiado. La verdad impresionante masajeador. Un poco incomodo tener que tenerlo conectado a la corriente, pero por el cable que no es suuuuuper largo, pero bueno, mejor asi porque si fuese con bateria duraria dos minutos. Son 8 rodillos, solo que 2 altos y 2 bajos, justamente para que al rotar pueda hacer el efecto de una mano (es re loco, parece una mano en serio).",
+     "claude_tiene": true
+    },
+    {
+     "id": "E056.o17",
+     "texto": "Excelente. Muy relajante, una gran compra. Se lo regalé a mi novia que tiene dos hernias en el cuello y le ayudó un montón. Yo lo probé también y es super relajante. Vi en los comentarios antes de comprarlo alguna gente que decía que no daba mucho calor pero no es así, calienta bastante y se siente super relajante. El único tema, eso sí es que tiene un cable muy corto, con lo cual hay que sentarse al lado del enchufe o comprar un adaptador. Pero igualmente super recomendable.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E056.o24",
+     "texto": "Lo elegí para un regalo en base a los comentarios, es cómodo de usar, fácil de transportar, incluye un bolso a medida , y sumado a lo que comentaban el cable para conectar es corto.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E056.o43",
+     "texto": "Es muy bueno, depende la presión q ejerzas para el masaje. Medio corto el cable. Solo funciona enchufado. Pero el lindo, conformes.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E056.o69",
+     "texto": "En aspectos generales muy bueno. Los rodillos pasan por todos los nudos como esperaba. Muy cómodo, practico y fácil de usar.\nEl calor no lo suelo usar, ya que con el tiempo de uso, los músculos se van pre-calentando.\nUn punto es contra es la velocidad. Si bien tiene 3 velocidades, entre la primera y segunda no hay mucha diferencia.\nY para aquellos que prefieran usarlo en cualquier lugar de la casa, les recomiendo comprar el que viene con batería incluida. Este es para conectarlo con un trafo a 220v.",
+     "claude_tiene": false
+    }
+   ]
+  },
+  {
+   "propuesta": "S052.O1",
+   "enunciado": {
+    "id": "S052.O1",
+    "trabajo": "quienes ya compraron la pieza grande donde entra todo —cartuchera, neceser, pouch— y la cargan llena en la mochila o la valija, y adentro se les mezcla y se les golpea todo",
+    "obstaculo": "que lo que llevan adentro quede suelto, se mezcle y se golpee entre sí, y que el contenedor se deforme y termine rompiéndose de lo lleno que va",
+    "que_hace_mal": "la necesidad de fondo es separar y sujetar, no contener: el mercado local vende el contenedor terminado y ninguno trae compartimentos que realmente sujeten, así que la gente sobrecarga una pieza blanda hasta romperla; el accesorio de separación no está en la góndola local"
+   },
+   "desatendidos_segun_deepseek": 10,
+   "textos": [
+    {
+     "id": "E077.o107",
+     "texto": "Si bien es cómodo y práctico, las cosas quedan demasiado sueltas adentro y se desarma lo que ponés.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E077.o174",
+     "texto": "La tela plastica y bastante finita, se rompio al primer viaje.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E077.o8",
+     "texto": "Es hermoso, todo bárbaro, salvo que no queda armado como muestra en la imagen, es blando y más pequeño de lo que se ve en la imagen. Pero es lindo.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E078.o46",
+     "texto": "No está mal de todo pero tiene detallitos de costura no tiene los espacios separados en lo que es toda la base y vino con un olor raro. Pero cumple como producto.",
+     "claude_tiene": true
+    },
+    {
+     "id": "E078.o71",
+     "texto": "Buena, tendría que venir con algo dentro para que no pierda la forma.",
+     "claude_tiene": true
+    }
+   ]
+  }
+ ],
+ "resultado": "Claude coincide en 49 de 75 (65%). Por propuesta: 5 de 5 en 4, 0 de 5 en S067.O2b (reseñas de un cubo Rubik contadas como 'pista para nene'), 1 de 5 en S015.O3b."
+}
