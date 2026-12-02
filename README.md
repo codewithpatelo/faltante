@@ -19,6 +19,15 @@ existe, pero está disperso (Hayek, 1945): lo producen los consumidores todo el 
 compra, cada queja y cada pregunta, como datos sin estructura, repartidos en miles de
 publicaciones y que cambian de una semana a otra. Nadie lo ve entero.
 
+Si ese conocimiento se puede reunir en un solo lugar fue la pregunta del debate del cálculo
+económico (Mises, 1920; Hayek, 1945). El proyecto Cybersyn (Chile, 1971-1973, Stafford Beer)
+intentó hacerlo para un planificador central: una red de télex reportaba indicadores de
+producción de las fábricas a una sala de operaciones, y solo veía lo que cabía en esos
+indicadores. Faltante toma el camino inverso. No reemplaza al empresario ni centraliza la
+decisión: le amplía la vista. Un modelo de lenguaje lee el conocimiento disperso donde está
+escrito, en las palabras de quien lo produjo, y se lo entrega a quien decide y arriesga su
+capital.
+
 Argentina importa bienes de consumo como nunca: USD 5.362 millones en el primer semestre de 2026,
 20,7 % por encima del récord de 2018 y 15,1 % del total importado, la proporción más alta en 22
 años (CEPA). Las compras puerta a puerta ya equivalen a cerca del 40 % de lo que venden los
