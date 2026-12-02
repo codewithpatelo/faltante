@@ -4,10 +4,10 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
-  "tokens_entrada": 114514,
-  "tokens_salida": 5918,
-  "usd": 0.2882,
-  "segundos": 36.7
+  "tokens_entrada": 14167,
+  "tokens_salida": 1527,
+  "usd": 0.0436,
+  "segundos": 9.8
  },
  "costo_competidores": {
   "tokens_entrada": 0,
@@ -727,6 +727,144 @@
     "779138795215": {
      "veredicto": "otro",
      "que_es": "Papel de fibra para envolver flores, hojas sueltas",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg": {
+   "busqueda": "bolsa juguetes baño sopapa",
+   "producto": "Bolsa de red colgante con ventosas para guardar juguetes de baño, un solo bolsillo, con forma de animal",
+   "titulo_ml": "Bolsa Red Baño Juguetes Con Sopapa",
+   "precio_ml": 14899,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1041311502397": {
+     "veredicto": "mismo",
+     "que_es": "Bolsa de red colgante infantil para juguetes de baño, con forma de animal",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1032151443349": {
+     "veredicto": "mismo",
+     "que_es": "Bolsa de red colgante de baño para juguetes con forma de animal, con ventosas",
+     "variante": 4,
+     "unidades": 1
+    },
+    "958739516003": {
+     "veredicto": "mismo",
+     "que_es": "Bolsa de red colgante para juguetes de baño con ventosas, forma de animal",
+     "variante": 1,
+     "unidades": 1
+    },
+    "925871588867": {
+     "veredicto": "otro",
+     "que_es": "Bolsa de red colgante de tela para ropa interior y medias en el armario",
+     "variante": null,
+     "unidades": 1
+    },
+    "1044417869857": {
+     "veredicto": "mismo",
+     "que_es": "Bolsa de red para juguetes de baño con 2 ventosas, forma de pato o dinosaurio",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1064905463816": {
+     "veredicto": "mismo",
+     "que_es": "Bolsa de red colgante para juguetes de baño con ventosas, forma de animal",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1049297195214": {
+     "veredicto": "otro",
+     "que_es": "Organizador colgante de varios compartimentos para ropa interior y medias",
+     "variante": null,
+     "unidades": 1
+    },
+    "733077249673": {
+     "veredicto": "mismo",
+     "que_es": "Bolsa de red colgante para juguetes de baño con ventosas, forma de animal",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1066845843342": {
+     "veredicto": "otro",
+     "que_es": "Surtido de juguetes de baño, con algunas bolsas de red entre las variantes",
+     "variante": null,
+     "unidades": 1
+    },
+    "1060392697800": {
+     "veredicto": "otro",
+     "que_es": "Surtido de juguetes de baño, con algunas bolsas de red entre las variantes",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg": {
+   "busqueda": "bolsa juguetes baño sopapa",
+   "producto": "Bolsa de red colgante con ventosas para guardar juguetes de baño infantiles, diseño panda, una unidad",
+   "titulo_ml": "Bolsa Red Organizador Juguetes De Baño Infantil Con Sopapas",
+   "precio_ml": 9390,
+   "unidades_ml": 1,
+   "ofertas": {
+    "615721129177": {
+     "veredicto": "mismo",
+     "que_es": "bolsa de red con ventosas para juguetes de baño, 40*32cm, varios animales",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1052750907513": {
+     "veredicto": "mismo",
+     "que_es": "bolsa de red colgante para baño con forma de animal (panda en la foto), sin tamaño indicado",
+     "variante": 3,
+     "unidades": 1
+    },
+    "727163867026": {
+     "veredicto": "mismo",
+     "que_es": "bolsa de red con ventosas para juguetes de baño, 35*48cm",
+     "variante": 3,
+     "unidades": 1
+    },
+    "923560533514": {
+     "veredicto": "mismo",
+     "que_es": "bolsa de red colgante para juguetes de baño con ventosas, panda",
+     "variante": 3,
+     "unidades": 1
+    },
+    "694016550292": {
+     "veredicto": "mismo",
+     "que_es": "bolsa de red con ventosas para juguetes de baño, 35*50cm",
+     "variante": 2,
+     "unidades": 1
+    },
+    "624040796401": {
+     "veredicto": "mismo",
+     "que_es": "bolsa de red colgante para juguetes de baño, animales de dibujos",
+     "variante": 3,
+     "unidades": 1
+    },
+    "624274429169": {
+     "veredicto": "mismo",
+     "que_es": "bolsa de red con ventosas para juguetes de baño, 40*32cm",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1035592109771": {
+     "veredicto": "mismo",
+     "que_es": "bolsa de red colgante para baño con forma de animal, panda",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1058518259716": {
+     "veredicto": "mismo",
+     "que_es": "bolsa de red colgante para juguetes de baño, 40*32cm, pato o panda",
+     "variante": 1,
+     "unidades": 1
+    },
+    "591802625243": {
+     "veredicto": "variante",
+     "que_es": "bolsa de red con ventosas para juguetes de baño, pato, rana, tigre y dinosaurio (sin panda)",
      "variante": null,
      "unidades": 1
     }
