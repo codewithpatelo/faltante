@@ -1,0 +1,218 @@
+{
+ "que": "Juicio a ciegas de Patricio (2/12/2026) sobre los dos jueces de harness/emparejar.py. A: ¿la oferta de 1688 es el mismo producto que la publicación de Mercado Libre? (mismo / variante / otro / nose). B: ¿la publicación compite con el producto propuesto? (si / no / nose). La mitad de los casos de cada parte son los que el juez aceptó y la mitad los que rechazó, mezclados (semilla 212, scripts/muestra_jueces.py). No se le mostró la respuesta del juez.",
+ "fuente": "data/evaluacion/emparejar/muestra.json; jueces: fotos claude-sonnet-5-5 (mismo_producto_2), competidores claude-sonnet-5-5 y claude-haiku-5-5 (antes de anotar marca)",
+ "pares": [
+  {
+   "n": 1,
+   "ml": "Cable De Acero Galvanizado Flexible 6x7+1 Ø 3mm X 50m",
+   "oferta_1688": "620124556420",
+   "juez": "mismo",
+   "patricio": "mismo"
+  },
+  {
+   "n": 2,
+   "ml": "Vaso Con Sorbete Philips Avent Scf796 200ml",
+   "oferta_1688": "1079324708371",
+   "juez": "otro",
+   "patricio": "otro"
+  },
+  {
+   "n": 3,
+   "ml": "Funda De Sofá Sillón 1 Cuerpo Elastizada Ajustable Calidad",
+   "oferta_1688": "826913739671",
+   "juez": "mismo",
+   "patricio": "variante"
+  },
+  {
+   "n": 4,
+   "ml": "Grampas Honda Paragolpes Cubre Carter Clip X10",
+   "oferta_1688": "898007649399",
+   "juez": "variante",
+   "patricio": "mismo"
+  },
+  {
+   "n": 5,
+   "ml": "Pulverizador a Presión Lacatus de 2 Litros Manual",
+   "oferta_1688": "631907307468",
+   "juez": "mismo",
+   "patricio": "mismo"
+  },
+  {
+   "n": 6,
+   "ml": "Taladro Atornillador Inalámbrico 18V 10mm Pektra",
+   "oferta_1688": "1092293336450",
+   "juez": "mismo",
+   "patricio": "mismo"
+  },
+  {
+   "n": 7,
+   "ml": "Babero De Silicona Con Bolsillo Premium Regulable",
+   "oferta_1688": "951398413312",
+   "juez": "mismo",
+   "patricio": "mismo"
+  },
+  {
+   "n": 8,
+   "ml": "Duplicadora Copiadora De Llaves Yale Autos Cruz Automatica",
+   "oferta_1688": "707585478099",
+   "juez": "mismo",
+   "patricio": "mismo"
+  },
+  {
+   "n": 9,
+   "ml": "Pistola Para Silicona De Pegar Eléctrica 100w Total",
+   "oferta_1688": "1070639981579",
+   "juez": "variante",
+   "patricio": "mismo"
+  },
+  {
+   "n": 10,
+   "ml": "Bolsa De Tela Red Para Lavar Ropa En El Lavarropas",
+   "oferta_1688": "888124363828",
+   "juez": "mismo",
+   "patricio": "mismo"
+  },
+  {
+   "n": 11,
+   "ml": "Bolsa Funda Estanco Sumergible Celular Camara Selfie 17x9 Cm",
+   "oferta_1688": "903048332657",
+   "juez": "variante",
+   "patricio": "mismo"
+  },
+  {
+   "n": 12,
+   "ml": "Funda De Sofá Sillón 2 Cuerpos Elastizada Ajustable Calidad",
+   "oferta_1688": "1030109128801",
+   "juez": "mismo",
+   "patricio": "variante"
+  },
+  {
+   "n": 13,
+   "ml": "Bolsa Lavadero Acolchado 70x100 100 Unidades",
+   "oferta_1688": "994062133182",
+   "juez": "variante",
+   "patricio": "variante"
+  },
+  {
+   "n": 14,
+   "ml": "Tope Plancha De Goma Eva Adhesivo Recortable Para Muebles",
+   "oferta_1688": "905968800159",
+   "juez": "otro",
+   "patricio": "nose"
+  },
+  {
+   "n": 15,
+   "ml": "Turbante Pelo Microfibra Secado Rapido Toalla Cabello",
+   "oferta_1688": "972169306576",
+   "juez": "otro",
+   "patricio": "variante"
+  },
+  {
+   "n": 16,
+   "ml": "Cambiador Bebé Portatil Plegable Impermeable Y Acolchonado",
+   "oferta_1688": "623061645755",
+   "juez": "otro",
+   "patricio": "variante"
+  }
+ ],
+ "competencia": [
+  {
+   "n": 1,
+   "producto": "Bolsa de compresión con ventana de malla y asa reforzada",
+   "publicacion": "Mumi Cubos De Equipaje 5 Cubos De Compresión Para Viajes Gris",
+   "juez": "si",
+   "patricio": "si"
+  },
+  {
+   "n": 2,
+   "producto": "Calibre digital 150 mm con medición interior, exterior y profundidad",
+   "publicacion": "Calibrador Digital ZULEIKA de 150mm con Pantalla LCD y Estuche Rígido",
+   "juez": "si",
+   "patricio": "si"
+  },
+  {
+   "n": 3,
+   "producto": "Kit de instalación de cubre cárter: tuercas remachables M6/M8",
+   "publicacion": "Tornillo Cabeza Tanque Fijadora M4x8 X 100 Unidades",
+   "juez": "no",
+   "patricio": "no"
+  },
+  {
+   "n": 4,
+   "producto": "Neceser organizador para colgar con 4 bolsillos anchos",
+   "publicacion": "Organizador Colgante Multiuso Con 6 Bolsillos Practico Util",
+   "juez": "no",
+   "patricio": "si"
+  },
+  {
+   "n": 5,
+   "producto": "Cepillo secador alisador iónico 1200W con cable giratorio 360°",
+   "publicacion": "Secador Cepillo Pelo 5 en 1 Iones Negativos Alisar Rizar Volumen",
+   "juez": "si",
+   "patricio": "si"
+  },
+  {
+   "n": 6,
+   "producto": "Individual de silicona con ventosas para la mesita",
+   "publicacion": "Sonajero De Mesa Bimbi Molinito Con Sopapa De 3 A 18 Meses",
+   "juez": "no",
+   "patricio": "no"
+  },
+  {
+   "n": 7,
+   "producto": "Peluche de felpa densa con ojos bordados y costuras reforzadas",
+   "publicacion": "Enterito Osito Bebe Plush Rayado Con Bordado Central",
+   "juez": "no",
+   "patricio": "si"
+  },
+  {
+   "n": 8,
+   "producto": "Estacionamiento de juguete con estructura de ABS reforzado",
+   "publicacion": "Super Estacionamiento Garage 4 Autos Parking Rampa Pista Color Azul",
+   "juez": "si",
+   "patricio": "nose"
+  },
+  {
+   "n": 9,
+   "producto": "Candado de disco con alarma 110 dB para moto o bicicleta",
+   "publicacion": "Traba Disco Con Alarma Lk 03 Candado Mas Recordatorio Wagner",
+   "juez": "si",
+   "patricio": "si"
+  },
+  {
+   "n": 10,
+   "producto": "Antifaz 3D ergonómico con puente nasal y orejeras",
+   "publicacion": "Vincha Antifaz Auricular Infantil - Bonitos Dreams",
+   "juez": "no",
+   "patricio": "no"
+  },
+  {
+   "n": 11,
+   "producto": "Cubre cárter universal de aluminio con orificios múltiples",
+   "publicacion": "Cubre Carter Aluminio Moweel Suzuki Dr 650 Agrobikes",
+   "juez": "si",
+   "patricio": "si"
+  },
+  {
+   "n": 12,
+   "producto": "Cojín para silla de madera con cintas de sujeción",
+   "publicacion": "Silla Interior Madera Asiento Tapizado Modelo Sofia",
+   "juez": "no",
+   "patricio": "no"
+  }
+ ],
+ "resultado": {
+  "A_mismo_o_no": {
+   "acuerdo": "10 de 15",
+   "regla_tonta_siempre_mismo": "9 de 15",
+   "sensibilidad": "6 de 9",
+   "especificidad": "4 de 6",
+   "precision_de_mismo": "6 de 8"
+  },
+  "B": {
+   "acuerdo": "9 de 11",
+   "regla_tonta_siempre_si": "7 de 11",
+   "errores": "2, los dos por decir que no compite"
+  }
+ }
+}
