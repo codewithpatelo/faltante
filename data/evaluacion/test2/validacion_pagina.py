@@ -16,7 +16,7 @@ def foto(f):
 
 
 def caso(c):
-    ml = "".join(f'<figure>{foto(x["foto"])}<figcaption><b>Mercado Libre</b> · ${x["precio"]:,}<br>{E(x["titulo"] or "")}</figcaption></figure>'.replace(",", ".")
+    ml = "".join(f'<figure>{foto(x["foto"])}<figcaption><b>Mercado Libre</b> · ${f"{x['precio'] or 0:,}".replace(",", ".")}<br>{E(x["titulo"] or "")}</figcaption></figure>'
                  for x in c["ml"])
     o = "".join(f'<figure>{foto(x["foto"])}<figcaption><b>1688</b> · ¥{x["precio_cny"]}<br>{E(x["titulo"])}</figcaption></figure>' for x in c["o1688"])
     def pregunta(letra, texto):

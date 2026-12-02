@@ -1,0 +1,42 @@
+{
+ "H1": {
+  "brazo": "un_solo_prompt",
+  "id": "U001.P1"
+ },
+ "H2": {
+  "brazo": "programa",
+  "id": "S027.P3"
+ },
+ "H3": {
+  "brazo": "programa",
+  "id": "S046.P5"
+ },
+ "H4": {
+  "brazo": "programa",
+  "id": "S030.P5"
+ },
+ "H5": {
+  "brazo": "programa",
+  "id": "S011.P2"
+ },
+ "H6": {
+  "brazo": "programa",
+  "id": "S027.P5"
+ },
+ "H7": {
+  "brazo": "programa",
+  "id": "S017.P1"
+ },
+ "H8": {
+  "brazo": "programa",
+  "id": "S048.P2"
+ },
+ "H9": {
+  "brazo": "programa",
+  "id": "S002.P4"
+ },
+ "H10": {
+  "brazo": "programa",
+  "id": "S046.P3"
+ }
+}
