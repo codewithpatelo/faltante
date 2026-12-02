@@ -199,12 +199,12 @@ def emprender(cliente, juez, particion: str, capturas: dict, previo: dict | None
 
 
 if __name__ == "__main__":
-    from harness.correr import busquedas_capturadas
+    from harness.converger import capturas
     particion = sys.argv[1] if len(sys.argv) > 1 else "escala_dev"
     destino = RAIZ / f"data/serendipia/emprender_{particion}.json"
     previo = json.loads(destino.read_text(encoding="utf-8")) if destino.exists() else None
     cliente, juez = clientes()
-    salida = emprender(cliente, juez, particion, busquedas_capturadas(), previo)
+    salida = emprender(cliente, juez, particion, capturas("captura_ml_*.json"), previo)
     destino.write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
     con = [s for s in salida["segmentos"] if s.get("comparten")]
     print(f"{destino.relative_to(RAIZ)}: {salida['costo']}, {salida['grupos_que_cruzan_busquedas']} grupos, "

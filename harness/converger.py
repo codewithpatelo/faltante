@@ -32,8 +32,8 @@ import math
 import statistics
 import sys
 
-from harness import umbrales as U
-from harness.chequeos import margen
+from harness import costo_puesto as U
+from harness.costo_puesto import margen
 from harness.emprender import enunciado
 from harness.voces import RAIZ
 

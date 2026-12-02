@@ -18,7 +18,6 @@ import sys
 import urllib.request
 
 from harness import converger as C
-from harness.equivalencias import juzgar_con_marca
 from harness.modelo import Claude, con_reintento, costo, en_paralelo
 from harness.voces import RAIZ
 
@@ -99,6 +98,27 @@ def juzgar(juez, caso: dict, traza: list) -> dict | None:
             "ofertas": {vistas[o["i"]][0]["id"]: {"veredicto": o["veredicto"], "que_es": o.get("que_es"), "variante": o.get("variante"),
                                                   "unidades": entero(o.get("unidades"))}
                         for o in d["ofertas"]}}
+
+
+SKILL_COMPETIDORES = RAIZ / "skills/juzgar_equivalencia/SKILL.md"
+
+
+def juzgar_con_marca(cliente, que_traer: str, para_que: str, publicaciones: list[dict], traza: list) -> dict[str, str | None]:
+    """Los títulos de `publicaciones` que compiten con lo propuesto, cada uno con su marca reconocida (o None)."""
+    lineas = "\n".join(f"[{i}] {x['titulo']} | ${x.get('precio') or '?'}" for i, x in enumerate(publicaciones))
+    prompt = (f"{SKILL_COMPETIDORES.read_text(encoding='utf-8')}\n\n---\n\nPROPUESTA: {que_traer}\nPARA QUÉ: {para_que}\n\n"
+              f"PUBLICACIONES\n{lineas}\n\nRespondé SOLO con el JSON de la salida.")
+    en_rango = lambda i: isinstance(i, int) and 0 <= i < len(publicaciones)
+
+    def validar(d):
+        filas = d.get("publicaciones") or []
+        if len(filas) != len(publicaciones) or any(not en_rango(x.get("i")) for x in filas):
+            return {"publicaciones": [f"tiene que haber una entrada por cada una de las {len(publicaciones)} publicaciones, con su i"]}
+        return {}
+    d = con_reintento(cliente, prompt, validar, traza, f"equivalencia {que_traer[:30]}")
+    if validar(d):
+        raise ValueError("el juez de competidores no devolvió una entrada por publicación")
+    return {publicaciones[x["i"]]["titulo"]: x.get("marca") or None for x in d["publicaciones"] if x.get("compite") is True}
 
 
 MODELO_DE_COMPETIDORES = "claude-haiku-5-5"   # leer 30 títulos y decir cuáles compiten no necesita visión: 20 veces más barato

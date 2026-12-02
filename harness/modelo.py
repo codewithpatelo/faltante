@@ -151,14 +151,6 @@ class Claude:
                                usage=SimpleNamespace(input_tokens=r.usage.input_tokens, output_tokens=r.usage.output_tokens))
 
 
-def sufijo(modelo: str, juez: str | None = None) -> str:
-    """Para que una corrida con otro modelo no pise los archivos de DeepSeek: nada para DeepSeek Flash,
-    `__<modelo>` para el resto (`divergente_escala_dev_api__claude-opus-5-5.json`), y `__juez-<modelo>`
-    si quien juzgó no es quien propuso (`..._api__juez-claude-sonnet-5-5.json`)."""
-    s = "" if modelo == MODELO else f"__{modelo}"
-    return s + (f"__juez-{juez}" if juez and juez != modelo else "")
-
-
 def costos(trazas: dict[str, list]) -> dict:
     """El costo de una corrida a partir de la traza de cada modelo. Con un solo modelo es `costo`, igual
     que siempre; con dos suma y agrega `por_modelo` (el precio de cada uno es el suyo)."""
@@ -187,12 +179,3 @@ def clientes():
     propone = cliente_llm()
     juzga = cliente_llm(variable="MODELO_JUEZ") if os.environ.get("MODELO_JUEZ") else propone
     return propone, (propone if juzga.modelo == propone.modelo else juzga)
-
-
-def juez_para_rejuzgar(particion: str):
-    """El juez de `--rejuzgar`: el de MODELO_JUEZ. Test se corre una sola vez, con prerregistro: no se re-juzga."""
-    if "test" in particion:
-        raise SystemExit(f"{particion}: test se corre una sola vez, con un prerregistro escrito antes (data/evaluacion/test/)")
-    if not os.environ.get("MODELO_JUEZ"):
-        raise SystemExit("--rejuzgar necesita MODELO_JUEZ=<modelo> (uno que no haya propuesto)")
-    return cliente_llm(variable="MODELO_JUEZ")

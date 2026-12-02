@@ -615,3 +615,55 @@ herramientas compactas no tienen torque", 19 búsquedas), pero se cuelan trabas 
 (la foto, la medida informada) aunque el prompt las prohíbe. **Qué decidimos.** S agrupa las
 tarjetas; N nombra o descarta; T, un llamado aparte, descarta las trabas de compra. Prerregistro y
 juicio en `data/evaluacion/segmentos/`.
+
+## 2026-12-02 — El proceso emprendedor de punta a punta: lienzo, 1688 por imagen y chequeos de importador
+
+**Qué cambió y por qué.** La regla prerregistrada del 1/12 contaba cantidad de propuestas y los
+jueces C1 y C4 no le ganaban a la regla tonta. Patricio pidió rehacer el programa como lo haría un
+importador: grupo identificable con su lienzo de propuesta de valor, productos sustitutos sobre el
+lienzo y chequeos con datos de Mercado Libre y de 1688. El programa anterior (jueces C1 a C6,
+baselines B1 a B4) se borró; queda en el commit b11d196, y los scripts de `data/evaluacion/` que lo
+usan corren con ese commit.
+
+**Qué probamos, qué esperábamos y qué pasó.**
+- *1688 sin cuenta.* El SMS de registro no llegó ni al número argentino ni al chino. La búsqueda
+  por imagen se hace con un actor de Apify. El primero devolvía el precio "desde" de la variante más
+  barata y pedido mínimo 1 en el 87 % de las ofertas: era precio de venta suelta. El segundo
+  (`laptime/1688-scraper`) trae escalones por cantidad, variantes con nombre y peso.
+- *La imagen trae lo parecido, no lo mismo.* Para un destornillador de $74.533 la mediana de las
+  ofertas daba ¥2,05 (puntas sueltas). Se agregó un juez con visión (Claude Sonnet) que dice mismo,
+  variante u otro, y cuál variante coincide.
+- *Los primeros de la búsqueda no son lo propuesto.* "Kit para sujetar fundas" tomaba el precio de
+  las fundas. Se agregó el juez de competidores (el skill de equivalencia que ya existía), que además
+  anota la marca reconocida: esas publicaciones no dan foto ni precio de referencia.
+- *Jueces contra Patricio, a ciegas* (mitad aceptados, mitad rechazados): competidores 9 de 11
+  contra 7 de la regla tonta; fotos 10 de 15 contra 9, con 6 de 8 aciertos en lo que acepta. El de
+  fotos no le gana con claridad; se usa y se declara.
+- *HHI con pocos vendedores.* Con 3 o menos supera 2.500 aunque vendan parejo: no se aplica con
+  menos de 4.
+- *Reseñas.* Pedirlas con fetch en tanda disparó la verificación anti-bot de Mercado Libre; navegando
+  una por una se leen. Es el chequeo más duro: de 12 hipótesis dejó 3.
+- *Capturar el listado.* Dibujar cada búsqueda en un marco oculto tardaba 10 a 30 s y el navegador
+  congelaba la pestaña; leer los datos que la página trae embebidos tarda 2 a 3 s (66 de 68
+  publicaciones idénticas a lo que se ve). Dos pedidos de la misma búsqueda no devuelven los mismos
+  líderes: la suma de vendidos varió de 6.700 a 7.100 y de 14.800 a 21.100.
+
+**Resultado en dev.** 254 productos: 149 descartados por saturación, 20 por proveedor, 74 por
+rentabilidad, 8 sin precio de referencia, 3 hipótesis (carburador PZ19; cinta doble faz, dudosa por
+compararse con la 3M 4950; bebedero de cerámica, mal emparejado con un comedero doble).
+
+**Qué decidimos.** El tipo de cambio sale de API el día de la captura. Los precios se informan en
+pesos. El ranking usa la estimación de tres puntos (PERT) sobre los escenarios de costo y la
+probabilidad de superar el margen de referencia; los riesgos que el modelo de costos no ve se listan
+sin peso.
+
+**Aprendizajes.**
+- Un chequeo que no descarta nada es un dato, no un filtro: la demanda del problema pasa en los 47
+  grupos y el pedido mínimo casi siempre.
+- Antes de correr algo pago, estimar el costo y avisar: se agotaron los créditos de Apify y de
+  Claude sin aviso previo.
+- Cada emparejamiento automático (búsqueda con producto, foto con oferta, variante, marca, unidades)
+  falló al menos una vez; revisar ejemplos reales de cada uno antes de confiar en el número final.
+
+**Pendiente.** Correr test con prerregistro; un baseline que proponga productos sin el lienzo y
+pase por el mismo embudo; posición arancelaria y medidas reales del producto; marcas nacionales.

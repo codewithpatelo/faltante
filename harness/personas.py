@@ -1,5 +1,5 @@
-"""Perfilar a la gente y agruparla en segmentos: quiénes quieren resolver lo mismo y no pueden por
-la misma traba, aunque hayan comprado cosas distintas.
+"""Perfilar a la gente y agruparla: quiénes quieren resolver lo mismo y no pueden por la misma
+traba, aunque hayan comprado cosas distintas.
 
     A  tarjetas  (skills/leer_personas)       el LLM lee las voces de cada producto y anota, por
                                                persona: situación, qué quiere lograr, dolor,
@@ -10,10 +10,9 @@ la misma traba, aunque hayan comprado cosas distintas.
                                                teme), sin el producto ni la ganancia: modelo de
                                                oraciones multilingüe y Ward (como Timoshenko y
                                                Hauser 2019 con las necesidades; BERTopic).
-    N  segmento  (skills/nombrar_segmento)    el LLM lee cada grupo que cruza búsquedas y dice
-                                               "[quiénes] que quieren resolver X, hacen Y, pero
-                                               sufren Z", citando sus voces, o que no comparten un
-                                               problema.
+
+Quiénes son, qué quieren y qué problema tienen (el enunciado y el lienzo de cada grupo) lo arma
+después harness/emprender.py.
 
 Versiones anteriores (BITACORA.md): (1) el LLM definía los grupos por la "situación", que falta
 en el 67% de las tarjetas, y salían por categoría; (2) un paso reescribía cada tarjeta como un
@@ -36,7 +35,6 @@ from harness.modelo import con_reintento, en_paralelo
 from harness.voces import RAIZ, productos, sin_acentos, textos_con_id
 
 SKILL_A = RAIZ / "skills/leer_personas/SKILL.md"
-SKILL_N = RAIZ / "skills/nombrar_segmento/SKILL.md"
 MIN_PALABRAS_OPINION = 8          # decisión: "Excelente, llegó rápido" no cuenta nada de quien lo escribe; las preguntas se leen todas
 VOCES_POR_LLAMADA = 50
 MIN_PERSONAS_POR_BUSQUEDA = 2    # lo que el paso B necesita para proponer: 2 personas de cada una de 2 búsquedas
@@ -148,46 +146,6 @@ def agrupar(tarjetas: dict[str, dict]) -> tuple[list[dict], dict[str, str]]:
     return segmentos, asignaciones
 
 
-# --- N · Quiénes son (LLM) ------------------------------------------------------------------
-
-def linea_de_persona(t: dict, todos: dict) -> str:
-    return f"[{t['id']}] {todos[t['producto']]['busqueda']} | " + " | ".join(f"{c}: {t[c]}" for c in CAMPOS_DEL_SEGMENTO if t.get(c))
-
-
-PARTES = ("quienes", "quieren_resolver", "hacen", "sufren")
-
-
-def frase(s: dict) -> str:
-    return f"{s['quienes']} que quieren resolver {s['quieren_resolver']}, hacen {s['hacen']}, pero sufren {s['sufren']}"
-
-
-def errores_de_nombre(d: dict, miembros: set[str], tarjetas: dict, todos: dict) -> list[str]:
-    """Guardrail del paso N: si comparten, la frase está completa y la sostienen voces del grupo
-    de al menos 2 búsquedas (2 personas en cada una)."""
-    if d.get("comparten") is False:
-        return []
-    errores = [f"falta {p}" for p in PARTES if not str(d.get(p, "")).strip()]
-    citadas = [i for i in dict.fromkeys(d.get("personas") or [])]
-    errores += [f"cita a alguien que no es del grupo: {i}" for i in citadas if i not in miembros]
-    if not cruza_busquedas([todos[tarjetas[i]["producto"]]["busqueda"] for i in citadas if i in miembros]):
-        errores.append(f"tiene que citar al menos {MIN_PERSONAS_POR_BUSQUEDA} personas de cada una de al menos "
-                       f"{MIN_BUSQUEDAS_POR_GRUPO} búsquedas distintas")
-    return errores
-
-
-def nombrar(cliente, segmento: dict, tarjetas: dict, todos: dict, traza: list) -> dict:
-    leidas = segmento["tipicos"][:PERSONAS_EN_EL_MAPA]
-    prompt = (f"{SKILL_N.read_text(encoding='utf-8')}\n\n---\n\nPERSONAS DEL GRUPO ({len(segmento['tipicos'])}; "
-              f"estas son las {len(leidas)} más típicas)\n" + "\n".join(linea_de_persona(tarjetas[i], todos) for i in leidas)
-              + "\n\nRespondé SOLO con el JSON de la salida.")
-    miembros = set(leidas)
-    validar = lambda d: {"segmento": e} if (e := errores_de_nombre(d, miembros, tarjetas, todos)) else {}
-    d = con_reintento(cliente, prompt, validar, traza, f"N {segmento['id']}")
-    if d.get("comparten") is False or errores_de_nombre(d, miembros, tarjetas, todos):
-        return {"comparten": False, "razon": d.get("razon", "no pasó el guardrail")}
-    return {"comparten": True, **{p: d[p] for p in PARTES}, "personas": list(dict.fromkeys(d["personas"]))}
-
-
 def personas_guardadas(particion: str) -> dict | None:
     """Tarjetas y grupos ya calculados de la partición, o None si falta alguno."""
     archivo = RAIZ / f"data/serendipia/personas_{particion}_api.json"
@@ -212,12 +170,7 @@ def personas_de_la_particion(cliente, particion: str, traza: list) -> dict:
     guardado.pop("trabajos", None)
     if guardado.get("agrupacion") != AGRUPACION:
         tarjetas = {t["id"]: t for t in guardado["tarjetas"]}
-        todos = productos()
         segmentos, asignaciones = agrupar(tarjetas)
-        cruzan = [s for s in segmentos if cruza_busquedas([todos[tarjetas[i]["producto"]]["busqueda"] for i in s["tipicos"]])]
-        nombres = en_paralelo(lambda s: nombrar(cliente, s, tarjetas, todos, traza), cruzan)
-        for s, n in zip(cruzan, nombres):
-            s |= n
         guardado |= {"agrupacion": AGRUPACION, "segmentos": segmentos, "asignaciones": asignaciones}
         guardar()
     return guardado
@@ -235,11 +188,6 @@ def eleccion_en_la_busqueda(captura: dict | None) -> dict:
             "dejadas": [fila(p) for p in pubs if p["vendidos"] <= 25 and not p["internacional"]][:ALTERNATIVAS_QUE_VE]}
 
 
-def es_segmento_valido(segmento: dict) -> bool:
-    """Lo nombró el paso N: comparten un problema, con voces de 2 búsquedas."""
-    return segmento.get("comparten") is True
-
-
 def mapa_de_empatia(segmento: dict, miembros: list[dict], todos: dict, capturas: dict) -> dict:
     """Lo que el paso B lee del segmento: quiénes son (la frase del paso N), qué eligen y qué
     dejan pasar, qué ven, y qué dicen, temen y les duele."""
@@ -255,7 +203,7 @@ def mapa_de_empatia(segmento: dict, miembros: list[dict], todos: dict, capturas:
         for pid in list(rondas):
             if rondas[pid] and len(vistas) < PERSONAS_EN_EL_MAPA:
                 vistas.append(rondas[pid].pop(0))
-    return {"segmento": segmento["id"], **{p: segmento.get(p) for p in PARTES},
+    return {"segmento": segmento["id"],
             "personas": len(miembros), "les_sale_mal": sum(map(le_sale_mal, miembros)),
             "compraron": sum(t["eligio"] for t in miembros), "dudan": sum(not t["eligio"] for t in miembros),
             "productos": {pid: {"titulo": todos[pid]["titulo"][:70], "vendidos": todos[pid]["vendidos"],
@@ -263,8 +211,3 @@ def mapa_de_empatia(segmento: dict, miembros: list[dict], todos: dict, capturas:
             "busquedas": {b: eleccion_en_la_busqueda(capturas.get(b)) for b in busquedas},
             "personas_por_busqueda": dict(Counter(todos[t["producto"]]["busqueda"] for t in miembros)),
             "voces": [{"id": t["id"], **{c: t[c] for c in CAMPOS if t[c]}} for t in vistas]}
-
-
-def es_segmento_suficiente(mapa: dict) -> bool:
-    """Tiene la evidencia que el paso B necesita: 2 personas en cada una de 2 búsquedas."""
-    return sum(n >= MIN_PERSONAS_POR_BUSQUEDA for n in mapa["personas_por_busqueda"].values()) >= MIN_BUSQUEDAS_POR_GRUPO

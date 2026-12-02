@@ -1,124 +1,45 @@
-# Corre el programa con el LLM por la API, usando el secreto DEEPSEEK_API_KEY del repo (Actions).
-# Se dispara a mano desde Actions. Los resultados quedan como archivo de la corrida y, completos, en
-# el registro (líneas "RESULTADO <archivo> <json>"), porque el archivo de la corrida no siempre se
-# puede bajar.
+# Corre en Actions los pasos del programa que necesitan claves o salir a internet: los secretos del
+# repo (DEEPSEEK_API_KEY, ANTROPHIC_API_KEY, APIFY_API_TOKEN) no salen de acá. Se dispara a mano.
+# Cada tarea deja su resultado en la rama resultados-<id de la corrida>; de ahí se trae a main.
 name: llm
 on:
   workflow_dispatch:
     inputs:
       particion:
-        description: "Qué productos leer: escala_dev o escala_test (test se corre una sola vez)"
+        description: "Qué productos leer: escala_dev o escala_test (test se corre una sola vez, con prerregistro)"
         default: "escala_dev"
       tarea:
-        description: "emprender (lienzo, productos y restricciones por grupo; deja el resultado en la rama resultados-<id>), guardar (sube a la rama resultados-<id> el archivo de la corrida ARCHIVOS), serendipia (todo el programa), directo (baseline B3, zero-shot de generación), de_una (baseline B4, one-shot de punta a punta) o equivalencias (juzga, para las propuestas guardadas en ARCHIVOS, qué publicaciones son equivalentes)"
-        default: "serendipia"
+        description: "emprender (personas, grupos, lienzo, productos y restricciones), emparejar (qué publicaciones compiten y qué ofertas de 1688 son el mismo producto), proveedores (búsqueda por imagen en 1688), muestra (casos para juzgar a ciegas a los jueces) o imagen (probar la búsqueda con las fotos de ARCHIVOS)"
+        default: "emprender"
       juez:
-        description: "Modelo de los jueces (C1 dolor, C4 equivalencias), de otro proveedor que el que propone, p. ej. claude-sonnet-5-5 (necesita el secreto ANTHROPIC_API_KEY). Vacío: juzga el mismo DeepSeek"
+        description: "Modelo del juez de restricciones, de otro proveedor que el que propone, p. ej. claude-sonnet-5-5. Vacío: el mismo DeepSeek"
         default: ""
       archivos:
-        description: "Para equivalencias: las salidas de la divergencia a juzgar (glob)"
-        default: "data/serendipia/divergente_escala_dev_api.json"
+        description: "Para proveedores: tope de productos (vacío, todos). Para imagen: URLs de fotos separadas por espacio"
+        default: ""
 permissions:
   contents: write
-  actions: read
 jobs:
   correr:
     runs-on: ubuntu-latest
+    env:
+      RAMA: resultados-${{ github.run_id }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Guardar en la rama resultados-<id> el archivo de otra corrida (tarea guardar; ARCHIVOS = id de la corrida)
-        if: inputs.tarea == 'guardar'
-        uses: actions/download-artifact@v4
-        with:
-          run-id: ${{ inputs.archivos }}
-          github-token: ${{ github.token }}
-          path: guardados
-      - name: Subir lo guardado
-        if: inputs.tarea == 'guardar'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b "resultados-${{ inputs.archivos }}"
-          git add -f guardados
-          git commit -m "Resultados de la corrida ${{ inputs.archivos }}"
-          git push origin "resultados-${{ inputs.archivos }}"
-      - name: Probar la búsqueda por imagen en 1688 (tarea imagen; ARCHIVOS = URLs de imágenes separadas por espacio)
+      - run: pip install -r requirements.txt
+      - name: Probar la búsqueda por imagen en 1688
         if: inputs.tarea == 'imagen'
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
           IMAGENES: ${{ inputs.archivos }}
         run: python -m harness.proveedores probar $IMAGENES
-      - run: pip install -r requirements.txt
-        if: inputs.tarea != 'guardar' && inputs.tarea != 'imagen'
-      - name: Proveedores de 1688 por imagen (tarea proveedores; ARCHIVOS = tope de productos, o vacío para todos)
-        if: inputs.tarea == 'proveedores'
-        env:
-          APIFY_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
-          TOPE: ${{ inputs.archivos }}
-        run: |
-          python -m harness.proveedores ${{ inputs.particion }} "$TOPE"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b "resultados-${{ github.run_id }}"
-          git add -f data/capturas/captura_1688_fotos_*.json
-          git commit -m "Proveedores de 1688 por imagen, ${{ inputs.particion }} (corrida ${{ github.run_id }})"
-          git push origin "resultados-${{ github.run_id }}"
-      - name: Emparejar (tarea emparejar; un modelo con visión dice qué ofertas de 1688 son el mismo producto)
-        if: inputs.tarea == 'emparejar'
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTROPHIC_API_KEY }}
-        run: |
-          python -m harness.emparejar ${{ inputs.particion }}
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b "resultados-${{ github.run_id }}"
-          git add -f data/serendipia/emparejados_${{ inputs.particion }}.json
-          git commit -m "Emparejados ${{ inputs.particion }} (corrida ${{ github.run_id }})"
-          git push origin "resultados-${{ github.run_id }}"
-      - name: Muestra para juzgar a ciegas a los jueces de emparejar (tarea muestra)
-        if: inputs.tarea == 'muestra'
-        run: |
-          python scripts/muestra_jueces.py ${{ inputs.particion }}
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b "resultados-${{ github.run_id }}"
-          git add -f data/evaluacion/emparejar/muestra.json
-          git commit -m "Muestra para juzgar a los jueces (corrida ${{ github.run_id }})"
-          git push origin "resultados-${{ github.run_id }}"
-      - run: make test
-        if: inputs.tarea != 'guardar' && inputs.tarea != 'imagen' && inputs.tarea != 'proveedores' && inputs.tarea != 'emparejar' && inputs.tarea != 'muestra'
-      - name: Equivalencias de las propuestas guardadas
-        if: inputs.tarea == 'equivalencias'
-        env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTROPHIC_API_KEY }}
-          MODELO_JUEZ: ${{ inputs.juez }}
-        run: python -m harness.equivalencias ${{ inputs.archivos }}
-      - name: Baseline B3 (zero-shot de generación)
-        if: inputs.tarea == 'directo'
-        env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTROPHIC_API_KEY }}
-          MODELO_JUEZ: ${{ inputs.juez }}
-        run: python -m harness.directo ${{ inputs.particion }} B3
-      - name: Volver a juzgar la prueba de los jueces (prompt viejo y nuevo)
-        if: inputs.tarea == 'prueba_jueces'
-        env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTROPHIC_API_KEY }}
-          MODELO_JUEZ: ${{ inputs.juez }}
-        run: python data/evaluacion/humano/prueba_jueces.py rejuzgar
-      - name: Baseline B4 (one-shot de punta a punta)
-        if: inputs.tarea == 'de_una'
-        env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTROPHIC_API_KEY }}
-          MODELO_JUEZ: ${{ inputs.juez }}
-        run: python -m harness.directo ${{ inputs.particion }} B4
-      - name: Emprender (lienzo, productos y restricciones por grupo)
+      - name: Modelo de oraciones para agrupar personas
+        if: inputs.tarea == 'emprender'
+        run: pip install -r requirements-llm.txt
+      - name: Emprender (personas, grupos, lienzo, productos y restricciones)
         if: inputs.tarea == 'emprender'
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
@@ -126,38 +47,32 @@ jobs:
           MODELO_JUEZ: ${{ inputs.juez }}
         run: |
           python -m harness.emprender ${{ inputs.particion }}
+          git add -f data/serendipia/emprender_${{ inputs.particion }}.json data/serendipia/personas_${{ inputs.particion }}_api.json
+      - name: Emparejar (qué publicaciones compiten y qué ofertas de 1688 son el mismo producto)
+        if: inputs.tarea == 'emparejar'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTROPHIC_API_KEY }}
+        run: |
+          python -m harness.emparejar ${{ inputs.particion }}
+          git add -f data/serendipia/emparejados_${{ inputs.particion }}.json
+      - name: Proveedores de 1688 por imagen
+        if: inputs.tarea == 'proveedores'
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
+          TOPE: ${{ inputs.archivos }}
+        run: |
+          python -m harness.proveedores ${{ inputs.particion }} "$TOPE"
+          git add -f data/capturas/captura_1688_fotos_*.json
+      - name: Muestra para juzgar a ciegas a los jueces de emparejar
+        if: inputs.tarea == 'muestra'
+        run: |
+          python scripts/muestra_jueces.py ${{ inputs.particion }}
+          git add -f data/evaluacion/emparejar/muestra.json
+      - name: Dejar el resultado en la rama de la corrida
+        if: inputs.tarea != 'imagen'
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b "resultados-${{ github.run_id }}"
-          git add -f data/serendipia/emprender_${{ inputs.particion }}.json
-          git commit -m "Emprender ${{ inputs.particion }} (corrida ${{ github.run_id }})"
-          git push origin "resultados-${{ github.run_id }}"
-      - name: Modelo de oraciones para agrupar personas
-        if: inputs.tarea == 'serendipia'
-        run: pip install -r requirements-llm.txt
-      - name: Personas, grupos, segmentos y propuestas con la API, y embudo
-        if: inputs.tarea == 'serendipia'
-        env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTROPHIC_API_KEY }}
-          MODELO_JUEZ: ${{ inputs.juez }}
-        run: make serendipia-api PARTICION=${{ inputs.particion }}
-      - name: Juntar resultados
-        if: always()
-        run: |
-          mkdir -p resultados
-          cp data/serendipia/*_${{ inputs.particion }}_api*.json resultados/ 2>/dev/null || true
-          cp data/evaluacion/humano/prueba_jueces_llm.json resultados/ 2>/dev/null || true
-      - name: Copiar los resultados completos al registro
-        if: always()
-        run: |
-          for f in resultados/*.json; do
-            if [ -f "$f" ]; then
-              echo "RESULTADO $(basename "$f") $(python -c 'import json,sys; print(json.dumps(json.load(open(sys.argv[1])), ensure_ascii=False))' "$f")"
-            fi
-          done
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: resultados-${{ inputs.particion }}
-          path: resultados/
+          git checkout -b "$RAMA"
+          git commit -m "${{ inputs.tarea }} ${{ inputs.particion }} (corrida ${{ github.run_id }})"
+          git push origin "$RAMA"
