@@ -71,7 +71,7 @@ para cuatriciclos de 50 a 125 cc.
 | Productos ancla: los 2 más vendidos de cada búsqueda | dev: 133 de 71 búsquedas; test: 136 de 71, apartados por hash antes de leerlos | `data/escala/` |
 | Opiniones y preguntas | 43.900 textos (dev: 21.745 → 9.205 personas) | mismos archivos |
 | Búsquedas de los productos propuestos | 254, primera página | `data/capturas/captura_ml_emprender_*` |
-| Ofertas de 1688 por imagen | 162 productos, con escalones de precio, variantes y peso | `data/capturas/captura_1688_fotos_*` |
+| Ofertas de 1688 por imagen | 146 productos, con escalones de precio, variantes y peso | `data/capturas/captura_1688_fotos_*` |
 | Reseñas de líderes | 52 publicaciones de los finalistas | `data/capturas/captura_resenas_*` |
 
 Mercado Libre se lee desde un navegador con sesión iniciada (la API devuelve 403); 1688, con un
