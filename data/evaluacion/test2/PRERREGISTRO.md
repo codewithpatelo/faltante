@@ -118,3 +118,15 @@ en pesos.
 **Test.** Permutación unilateral (programa mayor que baseline) sobre la diferencia de medias del
 valor por peso, 100.000 permutaciones con la semilla madre, α = 0,05. Se informa también la
 mediana de cada brazo. Si una corrida no deja ninguna hipótesis, su valor es 0 y cuenta.
+
+## Resultado de las repeticiones (2/12/2026)
+
+Valor por peso (valor ajustado por riesgo / costo de descubrirlo, en pesos), por corrida.
+Programa: 939,7; 240,5; 173,4; 260,0 (media 403,4; mediana 250,3). Un solo prompt: 169,9; 0; 0; 0;
+−421,4; −617,1; 0; 0; 0; 0; −535,0 (media −127,6; mediana 0). Permutación unilateral: p = 0,0007,
+el mínimo posible con 4 contra 11 corridas (1/1.365). La corrida 10 del baseline devolvió JSON
+inválido y cuenta como 0, como estaba previsto. Una búsqueda de Mercado Libre de la corrida 3 del
+programa no se pudo capturar y su producto quedó sin juzgar. El costo de Apify de cinco capturas
+llegó en 0 porque Apify lo contabiliza después; la diferencia con lo que registra su API (USD
+0,40) se repartió entre ellas por cantidad de fotos (`repeticiones.py`). Detalle por corrida en
+`repeticiones.json`.

@@ -710,3 +710,28 @@ diseño fueron humanas; el agente ejecutó.
 
 **Pendiente.** La validación humana a ciegas de las 10 hipótesis (Patricio y Darío); mostrarle
 el resultado a importadores; posición arancelaria y medidas reales.
+
+## 2026-12-02 (noche) — Repeticiones y test estadístico
+
+**Qué probamos.** La medida que definió Patricio: valor de las oportunidades descubiertas, en pesos
+y ajustado por riesgo, contra el costo de descubrirlas. Con una corrida por brazo no había test
+posible, así que corrimos el programa 3 veces más y el único prompt 10 veces más, con semillas
+derivadas del hash del plan prerregistrado, y comparamos con un test de permutación.
+
+**Qué esperábamos.** Que el programa rindiera más por peso, aunque el baseline cuesta 16 veces
+menos por corrida.
+
+**Qué pasó.** Programa: 403 pesos de oportunidad por peso gastado en promedio (mediana 250), entre
+3 y 9 hipótesis por corrida. Único prompt: −128 (mediana 0); 4 hipótesis en 11 corridas, 3 con
+valor esperado negativo, 7 corridas sin ninguna. p = 0,0007. La primera corrida del programa
+(940) fue la mejor; las repeticiones quedaron entre 173 y 260.
+
+**Qué no funcionó en el camino.** El commit que preparaba el baseline para repetirse quedó afuera y
+las primeras 10 corridas salieron con el código viejo; se cancelaron y relanzaron (unos USD 1,80
+perdidos). Apify contabiliza el costo de una corrida después de devolverla y cinco capturas
+guardaron 0; se reconcilió con su API. El tope mensual de Apify (USD 19) no alcanzaba y Patricio
+lo subió a USD 30.
+
+**Qué decidimos.** La tasa por propuesta queda retirada como criterio (enmienda declarada) y la
+comparación se informa en valor por peso. Las ramas de resultados se reemplazaron por una sola que
+acumula y se borra al traer los datos.

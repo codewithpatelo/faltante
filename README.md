@@ -6,8 +6,9 @@ Los compradores escriben cada día en Mercado Libre qué querían lograr y por q
 Esa señal puede indicar qué conviene importar. Faltante la lee con modelos
 de lenguaje, agrupa a las personas por el problema que comparten, propone qué traer de China y
 somete cada propuesta a los seis chequeos que haría un importador experimentado, con datos reales de Mercado Libre y
-1688. En test, 224 propuestas dejaron 9 hipótesis verificadas, a USD 1,13 cada una; de las 6
-recomendaciones del mismo modelo con un único prompt, solo 1 resistió los mismos chequeos.
+1688. En 4 corridas de test dejó en promedio 6 hipótesis verificadas y 403 pesos de oportunidad
+ajustada por riesgo por cada peso gastado en descubrirlas; el mismo modelo con un único prompt, en
+11 corridas, dejó 0,4 hipótesis y valor negativo (p = 0,0007).
 
 ## 1. Problema y usuario
 
@@ -61,28 +62,29 @@ por la ganancia esperada del lote multiplicada por la probabilidad de superar es
 
 ## 4. Hipótesis y evaluación
 
-**Hipótesis** (prerregistrada en `data/evaluacion/test2/`): el workflow con herramientas deja más
-hipótesis válidas que el mismo modelo con un único prompt que recibe el objetivo, los mismos datos
-(535 mil tokens), el proceso descripto y el mismo formato de salida, pero sin herramientas.
-Las 142 búsquedas se partieron por hash en dev y test antes de leerlas; test corrió una vez. Las
-hipótesis de ambos brazos pasan por el mismo embudo y las validan Patricio y Darío a ciegas.
+**Hipótesis** (prerregistrada en `data/evaluacion/test2/`): el workflow con herramientas descubre
+más valor por peso invertido que el mismo modelo con un único prompt que recibe el objetivo, los
+mismos datos (535 mil tokens), el proceso descripto y el mismo formato de salida, pero sin
+herramientas. Las 142 búsquedas se partieron por hash en dev y test antes de leerlas; todo se iteró
+en dev. En test, el programa corrió 4 veces y el único prompt 11, con semillas derivadas del
+prerregistro (`harness/semillas.py`). Las hipótesis de ambos brazos pasan por el mismo embudo.
 
 ## 5. Resultados
 
-La medida que importa es el tamaño de las oportunidades descubiertas, en pesos y ajustado por
-riesgo, contra lo que costó descubrirlas. Para cada hipótesis, el valor es la ganancia esperada
-del primer lote multiplicada por la probabilidad de superar el margen de referencia.
+El valor de cada hipótesis es la ganancia esperada del primer lote multiplicada por la probabilidad
+de superar el margen de referencia; se compara contra el costo de descubrirla.
 
-| Test | Hipótesis | Valor ajustado por riesgo | Costo de descubrirlas | Valor por peso invertido |
-|---|---|---|---|---|
-| **Programa** | 9 | $15,7 millones (USD 9.552) | USD 10,16 | 940 |
-| **Un solo prompt** | 1 | $0,17 millones (USD 100) | USD 0,59 | 170 |
+| Test, media por corrida | Corridas | Hipótesis | Valor ajustado por riesgo | Costo | Valor por peso (mediana) |
+|---|---|---|---|---|---|
+| **Programa** | 4 | 6 | $7,2 millones | USD 11,23 | 403 (250) |
+| **Un solo prompt** | 11 | 0,4 | −$0,2 millones | USD 0,70 | −128 (0) |
 
-El programa descubre 95 veces más valor y rinde 5,5 veces más por peso gastado en descubrirlo. El
-baseline sin verificación recomendó 6 productos y 5 no resistieron los datos: subestimó el costo
-puesto entre 1,5 y 2,3 veces. Leer personas no mostró mejores candidatos que pedirlos de una vez;
-el valor está en la parte convergente. Las 9 incluyen sartén de hierro fundido, cargador USB de
-auto a rosca y abrigo impermeable para perros grandes; la validación humana está en curso.
+El programa dejó entre 3 y 9 hipótesis en cada corrida, siempre con valor positivo. El único prompt
+dejó 4 hipótesis en 11 corridas, 3 de ellas con valor esperado negativo, y 7 corridas sin ninguna.
+La diferencia de valor por peso es significativa (permutación unilateral, p = 0,0007, el mínimo
+posible con 4 contra 11 corridas). Sin herramientas, el modelo subestima el costo puesto entre 1,5
+y 2,3 veces; leer personas no mostró mejores candidatos que pedirlos de una vez, así que el valor
+está en la parte convergente. La validación humana está en curso.
 
 ## 6. Problemas encontrados y cómo los resolvimos
 
@@ -109,7 +111,7 @@ En orden cronológico:
 
 Los jueces acuerdan con una persona en 9 de 11 y 10 de 15 casos (la regla tonta: 7 y 9). El
 arancel no usa posición arancelaria, las medidas las estima el modelo y el tamaño del lote se estima
-con ventas acumuladas, sin saber en cuánto tiempo se hicieron. Hubo una corrida por brazo, y Patricio supo cuál hipótesis era del baseline antes de validar. El próximo paso es probar las primeras
+con ventas acumuladas, sin saber en cuánto tiempo se hicieron. Patricio supo cuál hipótesis era del baseline antes de validar. El próximo paso es probar las primeras
 hipótesis en el mercado con una preventa.
 
 ## Datos, costos y antecedentes
@@ -118,7 +120,7 @@ Productos ancla: dev 133, test 136 (`data/escala/`), con 43.900 opiniones y preg
 ofertas de 1688 y reseñas en `data/capturas/`, capturadas del 5/11 al 2/12/2026. Son páginas
 públicas sin licencia abierta, sin nombres de usuarios; uso académico.
 
-Costo en test: DeepSeek Flash USD 0,97 (propone; el más barato que cumple el formato), Claude Haiku
+Costo de la primera corrida de test: DeepSeek Flash USD 0,97 (propone; el más barato que cumple el formato), Claude Haiku
 USD 0,55 (decide qué publicaciones compiten), Claude Sonnet USD 5,86 (decide con fotos si una oferta
 es el mismo producto) y Apify USD 2,78. Un modelo local no se
 midió. Cada llamada queda trazada con tokens, dólares y segundos.

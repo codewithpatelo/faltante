@@ -7,7 +7,7 @@ repo y qué falta. ✅ cumplido · 🟡 parcial · ❌ falta.
 |---|---|---|
 | **Utilidad real**: usuario identificable | README, "Qué hace y para quién": el importador chico que vende en Mercado Libre | 🟡 falta mostrárselo a 1 o 2 importadores |
 | **IA generativa en el núcleo** | README, "Por qué necesita un modelo de lenguaje": cuatro pasos con LLM y dos jueces; `skills/` | ✅ |
-| **Hipótesis medible contra baseline, partición fija** | `data/evaluacion/test2/PRERREGISTRO.md`; README, "¿Sirve?" | ✅ medido en test: 9 hipótesis verificadas del programa contra 1 del baseline, USD 1,13 cada una. 🟡 falta la validación humana a ciegas |
+| **Hipótesis medible contra baseline, partición fija** | `data/evaluacion/test2/PRERREGISTRO.md`; README, "¿Sirve?" | ✅ 4 corridas del programa contra 11 del baseline en test: 403 contra −128 pesos de oportunidad ajustada por riesgo por peso gastado, permutación p = 0,0007. 🟡 falta la validación humana a ciegas |
 | **Datos verificados** | README, "Datos": fuente, volumen, fecha, cómo se eligieron | ✅ |
 | **Economía**: costo por tarea, latencia, elección de modelo | README, "Costo, latencia y elección de modelo"; cada salida guarda tokens, USD y segundos | ✅ |
 | **Git con trabajo distribuido** | `git log` | 🟡 Patricio: dirección, decisiones y juicios a ciegas; Darío: cliente de Claude como juez y planillas; Nilo y Victoria: planillas del programa anterior |
