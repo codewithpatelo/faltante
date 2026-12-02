@@ -5,11 +5,13 @@ de valor y proponer productos sobre el lienzo) deja más hipótesis de importaci
 pedirle lo mismo al modelo en un solo prompt?
 
 **Brazos.** Los dos proponen con el mismo modelo (DeepSeek Flash) y leen las mismas voces y el
-mismo mercado. Programa: `harness/emprender.py`. Baseline: un solo prompt (`de_una.md`): se le da
-el input (las voces de un producto ancla y lo que se ofrece en su búsqueda) y se le pide el output
-(qué importar, para quién y por qué), sin pasos ni criterios; va uno por producto ancla porque las
-22.155 voces de test no entran en una llamada. Lo que responde es su recomendación final. Las
-recomendaciones de los dos se miden con los mismos datos (`harness/converger.py`), con los mismos jueces
+mismo mercado. Programa: `harness/emprender.py` (un workflow: pasos separados, guardrails y
+herramientas). Baseline: el modelo con un solo prompt (`de_una.md`), en una sola llamada y
+razonando: se le da el objetivo, los mismos datos que lee el programa (las voces de los 136
+productos y lo que se ofrece en sus búsquedas, unos 500 mil tokens), el proceso del programa
+descripto en el prompt y la misma salida. No tiene los datos de 1688 ni las reseñas, que el programa
+busca con herramientas: los estima. Lo que responde es su resultado final. Las hipótesis de los dos
+se miden con los mismos datos (`harness/converger.py`), con los mismos jueces
 (competidores: Claude Haiku; fotos: Claude Sonnet), la misma búsqueda por imagen en 1688 y los
 mismos umbrales.
 
@@ -47,3 +49,10 @@ output, sin criterios.
 
 **Enmienda (2/12, antes de ver ningún resultado).** La medida 2 la hacen Patricio y Darío, no
 Patricio solo.
+
+**Enmienda (2/12, antes de ver ningún resultado).** El baseline pasó de un prompt por producto
+ancla a un único prompt para toda la partición, con el proceso del programa descripto adentro, como
+indicó Patricio: es la comparación de la materia entre un modelo con un prompt y un workflow que
+rinden el mismo examen. Las corridas anteriores del baseline se cancelaron sin mirar su salida.
+La medida 1 se cuenta sobre hipótesis entregadas por cada brazo, no cada 100 productos: el baseline
+entrega solo las que él considera que pasan.
