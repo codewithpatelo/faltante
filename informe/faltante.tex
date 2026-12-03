@@ -152,15 +152,18 @@ La Tabla~\ref{tab:resultados} y la Figura~\ref{fig:resultados} resumen la compar
 
 \begin{table}[t]
 \centering\small
-\begin{tabularx}{\textwidth}{@{}l*{5}{>{\raggedright\arraybackslash}X}@{}}
+\begin{tabular}{@{}lrrrrr@{}}
 \toprule
-& Corridas & Hipótesis, sumando todas las corridas & Valor ajustado por riesgo, media por corrida & Costo, media por corrida & $V$, media por corrida (mediana) \\
+& & \multicolumn{4}{c}{Por corrida} \\
+\cmidrule(l){3-6}
+& Corridas & Hipótesis & Valor ajustado & Costo & $V$ \\
+& & (mín.--máx.) & (media) & (media) & (media; mediana) \\
 \midrule
-Patrón Workflow & 4 & 24 & \$7,2 millones & USD 11,23 & 403 (250) \\
-Patrón One-Shot & 11 & 4 & $-$\$0,2 millones & USD 0,70 & $-128$ (0) \\
+Patrón Workflow & 4 & 3--9 & \$7,2 millones & USD 11,23 & 403; 250 \\
+Patrón One-Shot & 11 & 0--1 & $-$\$0,2 millones & USD 0,70 & $-128$; 0 \\
 \bottomrule
-\end{tabularx}
-\caption{Comparación sobre la partición de test. El valor ajustado por riesgo es el numerador de la Ecuación~1, y $V$, los pesos de valor descubiertos por cada peso gastado. Prueba de permutación unilateral sobre el $V$ de cada corrida: $p=0{,}0007$.}
+\end{tabular}
+\caption{Comparación sobre la partición de test. El valor ajustado es el numerador de la Ecuación~1, y $V$, los pesos de valor descubiertos por cada peso gastado. Prueba de permutación unilateral sobre el $V$ de cada corrida: $p=0{,}0007$.}
 \label{tab:resultados}
 \end{table}
 
