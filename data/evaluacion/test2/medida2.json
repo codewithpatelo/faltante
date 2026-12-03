@@ -1,0 +1,49 @@
+{
+ "jueces": [
+  "patricio"
+ ],
+ "brazos": {
+  "programa": {
+   "hipotesis": 24,
+   "validas": 23,
+   "unanimes": {
+    "si": 23,
+    "no": 0,
+    "nose": 1
+   },
+   "valor_por_peso_validado": [
+    904.9,
+    240.5,
+    173.4,
+    260.0
+   ],
+   "media": 394.7,
+   "mediana": 250.3
+  },
+  "un_solo_prompt": {
+   "hipotesis": 4,
+   "validas": 4,
+   "unanimes": {
+    "si": 4,
+    "no": 0,
+    "nose": 0
+   },
+   "valor_por_peso_validado": [
+    169.9,
+    0.0,
+    0.0,
+    0.0,
+    -421.4,
+    -617.1,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -535.0
+   ],
+   "media": -127.6,
+   "mediana": 0.0
+  }
+ },
+ "p_permutacion_unilateral": 0.0006799932000679993
+}

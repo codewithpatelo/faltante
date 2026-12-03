@@ -135,3 +135,12 @@ llegó en 0 porque Apify lo contabiliza después; la diferencia con lo que regis
 hipótesis a una: «¿lo propuesto, la publicación de Mercado Libre y las ofertas de 1688 son todos el
 mismo producto?». Es la conjunción que la medida 2 ya pedía; las dos preguntas separadas se prestaban
 a interpretaciones distintas entre Patricio y Darío.
+
+## Medida 2 (3/12/2026)
+
+Patricio validó a ciegas las 28 hipótesis de test (24 del programa, 4 del baseline), mezcladas, con
+la pregunta única de la enmienda: si lo propuesto, la publicación de Mercado Libre y las ofertas de
+1688 son el mismo producto. Programa: 23 sí y 1 no sé. Baseline: 4 sí. Con solo las validadas, el
+valor por peso queda en 395 (mediana 250) contra −128 (mediana 0), p = 0,0007 (`medida2.py`,
+`medida2.json`). Patricio conocía de antemano la hipótesis del baseline de la primera corrida.
+
