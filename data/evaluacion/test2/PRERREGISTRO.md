@@ -130,3 +130,8 @@ programa no se pudo capturar y su producto quedó sin juzgar. El costo de Apify 
 llegó en 0 porque Apify lo contabiliza después; la diferencia con lo que registra su API (USD
 0,40) se repartió entre ellas por cantidad de fotos (`repeticiones.py`). Detalle por corrida en
 `repeticiones.json`.
+
+**Enmienda (2/12, antes de ver ninguna respuesta).** La validación humana pasa de dos preguntas por
+hipótesis a una: «¿lo propuesto, la publicación de Mercado Libre y las ofertas de 1688 son todos el
+mismo producto?». Es la conjunción que la medida 2 ya pedía; las dos preguntas separadas se prestaban
+a interpretaciones distintas entre Patricio y Darío.
