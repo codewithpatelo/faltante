@@ -680,7 +680,7 @@ descripto y el mismo formato de salida; sus hipótesis pasan por el mismo embudo
 **Qué pasó.** Programa: 224 productos, 9 hipótesis (4,0 %), USD 10,16. Baseline: 6 hipótesis, 1
 pasa (16,7 %), USD 0,53. Fisher unilateral a favor del programa, p = 0,98. El programa gana en
 número y pierde en tasa y en costo: por la regla prerregistrada no queda demostrado que le gane.
-El baseline subestimó el costo puesto entre 1,5 y 2,3 veces: sin herramientas no puede saber el
+El baseline subestimó el costo puesto entre 1,4 y 2,3 veces en los 4 productos con costo verificado: sin herramientas no puede saber el
 precio de 1688 ni el flete. Las reseñas volvieron a ser el chequeo más duro: de 15 dejaron 9.
 
 **Qué no funcionó en el camino.**

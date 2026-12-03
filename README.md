@@ -6,9 +6,9 @@ Los compradores escriben cada día en Mercado Libre qué querían lograr y por q
 Esa señal puede indicar qué conviene importar. Faltante la lee con modelos
 de lenguaje, agrupa a las personas por el problema que comparten, propone qué traer de China y
 somete cada propuesta a los seis chequeos que haría un importador experimentado, con datos reales de Mercado Libre y
-1688. En 4 corridas de test dejó en promedio 6 hipótesis verificadas y 403 pesos de oportunidad
-ajustada por riesgo por cada peso gastado en descubrirlas; el mismo modelo con un único prompt, en
-11 corridas, dejó 0,4 hipótesis y valor negativo (p = 0,0007).
+1688. En 4 corridas de test, el Patrón Workflow dejó entre 3 y 9 hipótesis verificadas por corrida y
+403 pesos de oportunidad ajustada por riesgo por cada peso gastado en descubrirlas; el mismo modelo
+con el Patrón One-Shot, en 11 corridas, dejó 4 hipótesis en total y valor negativo (p = 0,0007).
 
 ## 1. Problema y usuario
 
@@ -28,8 +28,7 @@ Los compradores votan con las manos cuando escriben una opinión o una pregunta,
 cuando compran una publicación y dejan pasar otras («+N vendidos», precio, reseñas). La primera
 señal dice qué falta; la segunda, si alguien paga por resolverlo. La primera es texto libre
 (43.900 textos) y exige inferir qué intentaba hacer cada persona, algo que antes requería
-analistas humanos (Timoshenko y Hauser, 2019). Hoy un modelo lo hace por centavos (8.585 personas
-por USD 0,97), y otro con visión encuentra en 1688 el mismo producto comparando fotos.
+analistas humanos (Timoshenko y Hauser, 2019). Hoy un modelo lo hace por centavos, y otro con visión encuentra en 1688 el mismo producto comparando fotos.
 
 ## 3. Método
 
@@ -66,13 +65,13 @@ La comparación busca medir cuánto aporta la ingeniería sobre una base mínima
 
 ![¿El problema justifica ingeniería? Arquitectura del Patrón Workflow y del Patrón One-Shot](docs/variantes.svg)
 
-**Hipótesis** (prerregistrada en `data/evaluacion/test2/`): el workflow descubre
-más valor por peso invertido que el mismo modelo con un único prompt que recibe el objetivo, las
+**Hipótesis** (prerregistrada en `data/evaluacion/test2/`): el Patrón Workflow descubre
+más valor por peso invertido que el mismo modelo con el Patrón One-Shot, un único prompt que recibe el objetivo, las
 mismas opiniones, preguntas y búsquedas de Mercado Libre (535 mil tokens), el proceso descripto y
 el mismo formato de salida. Las ofertas de 1688 y las reseñas de los competidores dependen de qué
-producto se proponga, así que no se pueden dar de antemano: el programa las consulta para cada
-propuesta y el único prompt las estima. Las 142 búsquedas se partieron por hash en dev y test antes de leerlas; todo se iteró
-en dev. En test, el programa corrió 4 veces y el único prompt 11, con semillas derivadas del
+producto se proponga, así que no se pueden dar de antemano: el Workflow las consulta para cada
+propuesta y el One-Shot las estima. Las 142 búsquedas se partieron por hash en dev y test antes de leerlas; todo se iteró
+en dev. En test, el Workflow corrió 4 veces y el One-Shot 11, con semillas derivadas del
 prerregistro (`harness/semillas.py`). Las hipótesis de ambos brazos pasan por el mismo embudo.
 
 ## 5. Resultados
@@ -80,16 +79,16 @@ prerregistro (`harness/semillas.py`). Las hipótesis de ambos brazos pasan por e
 El valor de cada hipótesis es la ganancia esperada del primer lote multiplicada por la probabilidad
 de superar el margen de referencia; se compara contra el costo de descubrirla.
 
-| Test, media por corrida | Corridas | Hipótesis | Valor ajustado por riesgo | Costo | Valor por peso (mediana) |
+| Test, por corrida | Corridas | Hipótesis (mín.–máx.) | Valor ajustado por riesgo (media) | Costo (media) | Valor por peso (media; mediana) |
 |---|---|---|---|---|---|
-| **Programa** | 4 | 6 | $7,2 millones | USD 11,23 | 403 (250) |
-| **Un solo prompt** | 11 | 0,4 | −$0,2 millones | USD 0,70 | −128 (0) |
+| **Patrón Workflow** | 4 | 3–9 | $7,2 millones | USD 11,23 | 403; 250 |
+| **Patrón One-Shot** | 11 | 0–1 | −$0,2 millones | USD 0,70 | −128; 0 |
 
-El programa dejó entre 3 y 9 hipótesis en cada corrida, siempre con valor positivo. El único prompt
+El Workflow dejó entre 3 y 9 hipótesis en cada corrida, siempre con valor positivo. El One-Shot
 dejó 4 hipótesis en 11 corridas, 3 de ellas con valor esperado negativo, y 7 corridas sin ninguna.
 La diferencia de valor por peso es significativa (permutación unilateral, p = 0,0007, el mínimo
-posible con 4 contra 11 corridas). Con un único prompt, el modelo subestima el costo puesto entre 1,5
-y 2,3 veces; leer personas no mostró mejores candidatos que pedirlos de una vez, así que el valor
+posible con 4 contra 11 corridas). Con el One-Shot, el modelo subestimó el costo puesto en 17 de 21
+productos, con una mediana de 1,5 veces (`data/evaluacion/test2/costo_estimado.py`); leer personas no mostró mejores candidatos que pedirlos de una vez, así que el valor
 está en la parte convergente. La validación humana está en curso.
 
 ## 6. Problemas encontrados y cómo los resolvimos
@@ -103,7 +102,7 @@ En orden cronológico:
   ciegas, contra 8 del criterio de DeepSeek, y las propuestas que sobrevivían bajaron de 16,7 a 8,7
   por corrida. Desde entonces quien propone nunca juzga.
 - **16 al 19/11.** El programa anterior le ganaba a reglas sin LLM pero no al modelo solo. Lo
-  reemplazamos por este proceso; el relato completo está en `BITACORA.md`.
+  reemplazamos por este proceso.
 - **2/12.** 1688 solo permite buscar por imagen con una cuenta verificada con un teléfono chino. Lo
   resolvimos con un actor de Apify que busca sin cuenta.
 - **2/12.** Ese primer actor devolvía el precio de venta suelta (pedido mínimo 1 en el 87 % de las
@@ -117,8 +116,8 @@ En orden cronológico:
 
 Los jueces acuerdan con una persona en 9 de 11 y 10 de 15 casos (la regla tonta: 7 y 9). El
 arancel no usa posición arancelaria, las medidas las estima el modelo y el tamaño del lote se estima
-con ventas acumuladas, sin saber en cuánto tiempo se hicieron. Patricio supo cuál hipótesis era del baseline antes de validar. El próximo paso es probar una variante
-intermedia entre el workflow y el único prompt: un agente ReAct con las mismas herramientas, el
+con ventas acumuladas, sin saber en cuánto tiempo se hicieron. Patricio supo cuál hipótesis era del One-Shot antes de validar. El próximo paso es probar una variante
+intermedia entre el Workflow y el One-Shot: un agente ReAct con las mismas tools, el
 mismo objetivo, el mismo embudo y la misma entrada y salida.
 
 ## Datos, costos y antecedentes
