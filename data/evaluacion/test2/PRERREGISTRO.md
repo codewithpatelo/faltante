@@ -138,9 +138,10 @@ a interpretaciones distintas entre Patricio y Darío.
 
 ## Medida 2 (3/12/2026)
 
-Patricio validó a ciegas las 28 hipótesis de test (24 del programa, 4 del baseline), mezcladas, con
-la pregunta única de la enmienda: si lo propuesto, la publicación de Mercado Libre y las ofertas de
-1688 son el mismo producto. Programa: 23 sí y 1 no sé. Baseline: 4 sí. Con solo las validadas, el
-valor por peso queda en 395 (mediana 250) contra −128 (mediana 0), p = 0,0007 (`medida2.py`,
-`medida2.json`). Patricio conocía de antemano la hipótesis del baseline de la primera corrida.
-
+Patricio y Darío validaron por separado y a ciegas las 28 hipótesis de test (24 del programa, 4 del
+baseline), mezcladas, con la pregunta única de la enmienda: si lo propuesto, la publicación de
+Mercado Libre y las ofertas de 1688 son el mismo producto. Una hipótesis vale si los dos marcan que
+sí. Coincidieron en 25 de 28. Programa: 21 válidas (Darío marcó que no en H9, H16 y H26; Patricio,
+no sé en H26). Baseline: 4 válidas. Con solo las validadas, el valor por peso queda en 327 (mediana
+250) contra −128 (mediana 0), p = 0,0007 (`medida2.py`, `medida2.json`). Patricio conocía de
+antemano la hipótesis del baseline de la primera corrida.

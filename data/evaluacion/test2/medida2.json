@@ -1,23 +1,24 @@
 {
  "jueces": [
+  "dario",
   "patricio"
  ],
  "brazos": {
   "programa": {
    "hipotesis": 24,
-   "validas": 23,
+   "validas": 21,
    "unanimes": {
-    "si": 23,
+    "si": 21,
     "no": 0,
-    "nose": 1
+    "nose": 0
    },
    "valor_por_peso_validado": [
-    904.9,
+    635.2,
     240.5,
     173.4,
     260.0
    ],
-   "media": 394.7,
+   "media": 327.3,
    "mediana": 250.3
   },
   "un_solo_prompt": {
@@ -45,5 +46,7 @@
    "mediana": 0.0
   }
  },
- "p_permutacion_unilateral": 0.0006799932000679993
+ "p_permutacion_unilateral": 0.0006799932000679993,
+ "coinciden": 25,
+ "casos": 28
 }

@@ -89,11 +89,11 @@ dejó 4 hipótesis en 11 corridas, 3 de ellas con valor esperado negativo, y 7 c
 La diferencia de valor por peso es significativa (permutación unilateral, p = 0,0007, el mínimo
 posible con 4 contra 11 corridas). Con el One-Shot, el modelo subestimó el costo puesto en 17 de 21
 productos, con una mediana de 1,5 veces (`data/evaluacion/test2/costo_estimado.py`); leer personas no mostró mejores candidatos que pedirlos de una vez, así que el valor
-está en la parte convergente. Patricio validó a ciegas las 28 hipótesis, mezcladas: marcó como el mismo
-producto lo propuesto, la publicación de Mercado Libre y las ofertas de 1688 en 23 de 24 del Workflow
-y en las 4 del One-Shot (en la restante, las fotos no alcanzaron). Contando solo las validadas, el
-Workflow descubre 395 pesos por peso gastado y el One-Shot −128 (p = 0,0007;
-`data/evaluacion/test2/medida2.py`).
+está en la parte convergente. Patricio y Darío validaron por separado y a ciegas las 28 hipótesis,
+mezcladas: una vale si los dos marcan como el mismo producto lo propuesto, la publicación de Mercado
+Libre y las ofertas de 1688. Coincidieron en 25 de 28; quedaron válidas 21 de 24 del Workflow y las
+4 del One-Shot. Contando solo las validadas, el Workflow descubre 327 pesos por peso gastado y el
+One-Shot −128 (p = 0,0007; `data/evaluacion/test2/medida2.py`).
 
 ## 6. Problemas encontrados y cómo los resolvimos
 
