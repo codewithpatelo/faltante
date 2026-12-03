@@ -57,10 +57,16 @@ texto(32, 150, "Agente ReAct", 22, 700)
 texto(32, 174, "el camino no lo fija el código: el modelo elige la próxima tool en cada vuelta", 15, color=TENUE)
 
 # instrucciones y modelo (columna izquierda)
-caja(32, 196, 230, 196, "prompt", "Instrucciones", ["el objetivo", "los mismos 4 skills", "el mismo formato", "de salida"], igual=True)
-caja(32, 410, 230, 96, "llm", "Modelo (por API)", ["DeepSeek Flash"], ("ds",), igual=True)
-flecha([(262, 300), (288, 300)])
-flecha([(262, 458), (288, 458)])
+caja(32, 196, 230, 228, "prompt", "Instrucciones", ["el objetivo", "el mismo formato de salida"])
+# los skills, módulo propio dentro de las instrucciones
+o.append('<rect x="44" y="284" width="206" height="128" rx="10" fill="#1A1233" stroke="#A78BFA" stroke-width="1.5"/>')
+texto(56, 305, "Skills (los mismos 4)", 15, 700)
+for i, sk in enumerate(["leer_personas", "armar_lienzo", "proponer_productos", "chequear_restricciones"]):
+    o.append(f'<text x="56" y="{326 + i * 18}" font-size="13" fill="#D8C8FF" font-family="Menlo, monospace">{sk}</text>')
+texto(240, 402, "= Workflow", 13, 700, IGUAL, "end")
+caja(32, 436, 230, 76, "llm", "Modelo (por API)", ["DeepSeek Flash"], ("ds",), igual=True)
+flecha([(262, 310), (288, 310)])
+flecha([(262, 474), (288, 474)])
 
 # el bucle cognitivo, con los pasos ReAct adentro
 bx, by, bw, bh = 290, 196, 360, 310
