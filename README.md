@@ -152,3 +152,14 @@ prompts · `data/` datos y evaluaciones · `BITACORA.md` desarrollo.
 Usamos Claude Opus 5.5, a través de Claude Code, como asistente de código y de redacción. La
 dirección y las decisiones de diseño fueron del equipo. Todos los resultados son responsabilidad
 del equipo y se verificaron con el código del repositorio.
+
+## Demo
+
+`demo/demo.py` muestra el Patrón Workflow paso a paso sobre un grupo de la partición de test.
+
+    python demo/demo.py                          # reproduce la corrida 1 de test (sin claves)
+    python demo/demo.py --modo vivo --grupo S046 # corre el Workflow en vivo
+
+El modo en vivo necesita `DEEPSEEK_API_KEY`, `ANTHROPIC_API_KEY` y `APIFY_TOKEN`; Mercado Libre usa las
+capturas guardadas. Video: `demo/faltante_demo.mp4`.
+
