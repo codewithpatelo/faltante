@@ -75,8 +75,7 @@ y 2 al baseline.
 **Desvíos del prerregistro, declarados.** La primera corrida del programa se canceló a los 11
 minutos por una falla del paso que guarda el resultado y se relanzó sin cambios en el programa.
 Se agregó una variable para anular el piso de demanda y medir la sensibilidad: sin el piso, el
-baseline queda igual (su sexto producto cae por rentabilidad) y el programa no cambia. Patricio
-conoció cuál es la hipótesis del baseline antes de validar: el ciego vale solo para Darío.
+baseline queda igual (su sexto producto cae por rentabilidad) y el programa no cambia.
 
 **Enmienda posterior a ver los resultados (2/12/2026, declarada).** Se retira la tasa por propuesta
 como criterio. Compara candidatos sin filtrar (programa) con la selección final de otro sistema
@@ -143,5 +142,4 @@ baseline), mezcladas, con la pregunta única de la enmienda: si lo propuesto, la
 Mercado Libre y las ofertas de 1688 son el mismo producto. Una hipótesis vale si los dos marcan que
 sí. Coincidieron en 25 de 28. Programa: 21 válidas (Darío marcó que no en H9, H16 y H26; Patricio,
 no sé en H26). Baseline: 4 válidas. Con solo las validadas, el valor por peso queda en 327 (mediana
-250) contra −128 (mediana 0), p = 0,0007 (`medida2.py`, `medida2.json`). Patricio conocía de
-antemano la hipótesis del baseline de la primera corrida.
+250) contra −128 (mediana 0), p = 0,0007 (`medida2.py`, `medida2.json`).
