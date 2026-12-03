@@ -12,6 +12,7 @@
 \usepackage{tabularx}
 \usepackage{amsmath}
 \usepackage{caption}
+\usepackage{float}
 \usepackage[numbers,sort&compress]{natbib}
 \usepackage[hidelinks]{hyperref}
 \usepackage{xcolor}
@@ -84,7 +85,7 @@ Elegimos 142 búsquedas de Mercado Libre y las partimos en desarrollo y test por
 
 ¿Cómo encuentra un importador experimentado qué traer? Primero abre posibilidades y después intenta matarlas, empezando por el supuesto fatal más barato de verificar. Faltante sigue ese orden (Figura~\ref{fig:arquitectura}).
 
-\begin{figure}[t]
+\begin{figure}[H]
 \centering
 \includegraphics[width=0.8\textwidth]{figuras/arquitectura.pdf}
 \caption{El proceso de Faltante. La parte divergente abre del texto a los productos; la convergente aplica los seis chequeos de un importador, de lo más barato a lo más caro de verificar. Las cantidades son de la primera corrida de test.}
@@ -93,7 +94,7 @@ Elegimos 142 búsquedas de Mercado Libre y las partimos en desarrollo y test por
 
 En la parte divergente, el modelo lee cada opinión o pregunta como una persona y anota qué quiere lograr, qué le duele y qué ganaría. Cada anotación debe citar el texto original, y el código rechaza las citas que no existen. Las personas se agrupan por el problema que comparten, no por el producto que compraron: así un grupo puede juntar a quien compró una funda y a quien compró un soporte. Cada grupo recibe su lienzo de propuesta de valor \citep{osterwalder2014} y, sobre ese lienzo, de 3 a 6 productos sustitutos de al menos dos categorías (Figura~\ref{fig:lienzo}). En la primera corrida de test, 8.585 personas formaron 67 grupos; los 62 que reúnen personas de al menos dos búsquedas dieron 43 lienzos y 224 productos.
 
-\begin{figure}[t]
+\begin{figure}[H]
 \centering
 \includegraphics[width=0.8\textwidth]{figuras/lienzo_ejemplo.pdf}
 \caption{Lienzo de propuesta de valor de un grupo de desarrollo (73 personas de 18 búsquedas). A la izquierda, el mapa de valor; a la derecha, el perfil del nicho.}
@@ -102,7 +103,7 @@ En la parte divergente, el modelo lee cada opinión o pregunta como una persona 
 
 En la parte convergente, cada producto pasa los seis chequeos de la Tabla~\ref{tab:embudo}. Ningún umbral está puesto a dedo: cada uno viene de una práctica o de una norma publicada. ¿Por qué estos seis y no otros? Porque son los supuestos que, si fallan, matan la idea por sí solos, y porque se pueden verificar con datos públicos. El margen se calcula con el costo puesto en Argentina: precio del escalón de cantidad del proveedor, flete, arancel, tasa de estadística, comisión, impuestos, publicidad y devoluciones. Todo se valúa al dólar y al yuan del día, consultados por API, y en tres escenarios.
 
-\begin{table}[t]
+\begin{table}[H]
 \centering\small
 \begin{tabularx}{\textwidth}{@{}clX@{}}
 \toprule
@@ -124,7 +125,7 @@ En la parte convergente, cada producto pasa los seis chequeos de la Tabla~\ref{t
 
 La Figura~\ref{fig:variantes} muestra las dos variantes con la misma plantilla de agente: lo que entra del entorno, el núcleo con su planificación y su modelo, las instrucciones, las herramientas, la memoria y lo que devuelve.
 
-\begin{figure}[t]
+\begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{figuras/variantes.pdf}
 \caption{Arquitectura de las dos variantes comparadas. Lo punteado en gris es lo que el One-Shot no tiene. Los jueces son agentes aparte, con su propio modelo y su propio skill, y no saben quién propuso.}
@@ -150,7 +151,7 @@ La hipótesis es que el Patrón Workflow descubre más valor por peso invertido 
 
 La Tabla~\ref{tab:resultados} y la Figura~\ref{fig:resultados} resumen la comparación. El Workflow dejó entre 3 y 9 hipótesis por corrida, siempre con valor positivo. El One-Shot dejó 4 hipótesis en 11 corridas, 3 de ellas con valor esperado negativo, y 7 corridas sin ninguna. La diferencia de valor por peso es significativa ($p=0{,}0007$), y ese valor es el mínimo posible con 4 corridas contra 11 ($1/1.365$).
 
-\begin{table}[t]
+\begin{table}[H]
 \centering\small
 \begin{tabular}{@{}lrrrrr@{}}
 \toprule
@@ -167,7 +168,7 @@ Patrón One-Shot & 11 & 0--1 & $-$\$0,2 millones & USD 0,70 & $-128$; 0 \\
 \label{tab:resultados}
 \end{table}
 
-\begin{figure}[t]
+\begin{figure}[H]
 \centering
 \includegraphics[width=0.6\textwidth]{figuras/resultados.pdf}
 \caption{Valor por peso de cada corrida. Las barras marcan la media de cada variante.}
