@@ -83,14 +83,14 @@ Elegimos 142 búsquedas de Mercado Libre y las partimos en desarrollo y test por
 
 \subsection{Proceso divergente y convergente}
 
-¿Cómo encuentra un importador experimentado qué traer? Primero abre posibilidades y después intenta matarlas, empezando por el supuesto fatal más barato de verificar. Faltante sigue ese orden (Figura~\ref{fig:arquitectura}).
-
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.8\textwidth]{figuras/arquitectura.pdf}
 \caption{El proceso de Faltante. La parte divergente abre del texto a los productos; la convergente aplica los seis chequeos de un importador, de lo más barato a lo más caro de verificar. Las cantidades son de la primera corrida de test.}
 \label{fig:arquitectura}
 \end{figure}
+
+¿Cómo encuentra un importador experimentado qué traer? Primero abre posibilidades y después intenta matarlas, empezando por el supuesto fatal más barato de verificar. Faltante sigue ese orden (Figura~\ref{fig:arquitectura}).
 
 En la parte divergente, el modelo lee cada opinión o pregunta como una persona y anota qué quiere lograr, qué le duele y qué ganaría. Cada anotación debe citar el texto original, y el código rechaza las citas que no existen. Las personas se agrupan por el problema que comparten, no por el producto que compraron: así un grupo puede juntar a quien compró una funda y a quien compró un soporte. Cada grupo recibe su lienzo de propuesta de valor \citep{osterwalder2014} y, sobre ese lienzo, de 3 a 6 productos sustitutos de al menos dos categorías (Figura~\ref{fig:lienzo}). En la primera corrida de test, 8.585 personas formaron 67 grupos; los 62 que reúnen personas de al menos dos búsquedas dieron 43 lienzos y 224 productos.
 
@@ -100,8 +100,6 @@ En la parte divergente, el modelo lee cada opinión o pregunta como una persona 
 \caption{Lienzo de propuesta de valor de un grupo de desarrollo (73 personas de 18 búsquedas). A la izquierda, el mapa de valor; a la derecha, el perfil del nicho.}
 \label{fig:lienzo}
 \end{figure}
-
-En la parte convergente, cada producto pasa los seis chequeos de la Tabla~\ref{tab:embudo}. Ningún umbral está puesto a dedo: cada uno viene de una práctica o de una norma publicada. ¿Por qué estos seis y no otros? Porque son los supuestos que, si fallan, matan la idea por sí solos, y porque se pueden verificar con datos públicos. El margen se calcula con el costo puesto en Argentina: precio del escalón de cantidad del proveedor, flete, arancel, tasa de estadística, comisión, impuestos, publicidad y devoluciones. Todo se valúa al dólar y al yuan del día, consultados por API, y en tres escenarios.
 
 \begin{table}[H]
 \centering\small
@@ -120,6 +118,8 @@ En la parte convergente, cada producto pasa los seis chequeos de la Tabla~\ref{t
 \caption{Los seis chequeos de la parte convergente, de lo más barato a lo más caro de verificar.}
 \label{tab:embudo}
 \end{table}
+
+En la parte convergente, cada producto pasa los seis chequeos de la Tabla~\ref{tab:embudo}. Ningún umbral está puesto a dedo: cada uno viene de una práctica o de una norma publicada. ¿Por qué estos seis y no otros? Porque son los supuestos que, si fallan, matan la idea por sí solos, y porque se pueden verificar con datos públicos. El margen se calcula con el costo puesto en Argentina: precio del escalón de cantidad del proveedor, flete, arancel, tasa de estadística, comisión, impuestos, publicidad y devoluciones. Todo se valúa al dólar y al yuan del día, consultados por API, y en tres escenarios.
 
 \subsection{Arquitectura agéntica de las dos variantes}
 
@@ -149,8 +149,6 @@ La hipótesis es que el Patrón Workflow descubre más valor por peso invertido 
 % =====================================================================
 \section{Resultados}\label{sec:resultados}
 
-La Tabla~\ref{tab:resultados} y la Figura~\ref{fig:resultados} resumen la comparación. El Workflow dejó entre 3 y 9 hipótesis por corrida, siempre con valor positivo. El One-Shot dejó 4 hipótesis en 11 corridas, 3 de ellas con valor esperado negativo, y 7 corridas sin ninguna. La diferencia de valor por peso es significativa ($p=0{,}0007$), y ese valor es el mínimo posible con 4 corridas contra 11 ($1/1.365$).
-
 \begin{table}[H]
 \centering\small
 \begin{tabular}{@{}lrrrrr@{}}
@@ -174,6 +172,8 @@ Patrón One-Shot & 11 & 0--1 & $-$\$0,2 millones & USD 0,70 & $-128$; 0 \\
 \caption{Valor por peso de cada corrida. Las barras marcan la media de cada variante.}
 \label{fig:resultados}
 \end{figure}
+
+La Tabla~\ref{tab:resultados} y la Figura~\ref{fig:resultados} resumen la comparación. El Workflow dejó entre 3 y 9 hipótesis por corrida, siempre con valor positivo. El One-Shot dejó 4 hipótesis en 11 corridas, 3 de ellas con valor esperado negativo, y 7 corridas sin ninguna. La diferencia de valor por peso es significativa ($p=0{,}0007$), y ese valor es el mínimo posible con 4 corridas contra 11 ($1/1.365$).
 
 Para ver dónde muere cada idea, tomamos la primera corrida de cada variante. De los 224 productos que propuso el Workflow, 123 cayeron por saturación o por falta de vendedores locales, 15 porque no aparecían en 1688 y 77 por rentabilidad; quedaron 9 hipótesis. De los 6 productos que propuso el One-Shot, 3 cayeron por rentabilidad, uno por saturación y uno por demanda; quedó 1. El embudo hizo lo que se esperaba de él: descartar casi todo. El chequeo de reseñas fue el más duro de la primera corrida: de 15 productos que llegaron hasta ahí, dejó pasar 9.
 
