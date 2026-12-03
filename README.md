@@ -143,3 +143,9 @@ make setup && make todo     # pruebas, embudo y tablero, sin red (o docker build
 
 Los pasos con claves corren en GitHub Actions (workflow `llm`). `harness/` programa · `skills/`
 prompts · `data/` datos y evaluaciones · `BITACORA.md` desarrollo.
+
+## Uso de asistentes de IA
+
+Usamos Claude Opus 5.5, a través de Claude Code, como asistente de código y de redacción. La
+dirección y las decisiones de diseño fueron del equipo. Todos los resultados son responsabilidad
+del equipo y se verificaron con el código del repositorio.
