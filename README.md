@@ -149,8 +149,21 @@ jueces calibrados contra humanos, y herramientas vía HTTP.
 make setup && make todo     # pruebas, embudo y tablero, sin red (o docker build y docker run)
 ```
 
-Los pasos con claves corren en GitHub Actions (workflow `llm`). `harness/` programa · `skills/`
-prompts · `data/` datos y evaluaciones · `BITACORA.md` desarrollo.
+Los pasos con claves corren en GitHub Actions (workflow `llm`).
+
+```
+harness/            el programa: pasos del Workflow, modelos, herramientas y jueces
+skills/             los 4 skills del Workflow y los 2 de los jueces
+tests/              pruebas (make test)
+data/capturas/      datos crudos de Mercado Libre, 1688 y reseñas
+data/escala/        productos, opiniones y preguntas, partidos en dev y test
+data/serendipia/    salidas de cada corrida: lienzos, productos e hipótesis
+data/evaluacion/    prerregistros y evaluaciones; test2/ tiene la comparación final
+data/archivo/       pruebas de datos y pilotos de octubre y noviembre
+scripts/            tablero; captura/ junta datos en el navegador; figuras/ dibuja los diagramas
+demo/  docs/  informe/
+BITACORA.md         el desarrollo, día por día
+```
 
 ## Uso de asistentes de IA
 

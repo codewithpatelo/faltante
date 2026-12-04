@@ -1,12 +1,12 @@
 """Une productos (pies), opiniones y preguntas (manos) en un solo archivo por producto.
 
-    python scripts/unir_voces.py 2026-11-05  ->  data/voces/corpus_<fecha>.json
+    python scripts/captura/unir_voces.py 2026-11-05  ->  data/voces/corpus_<fecha>.json
 """
 import json
 import sys
 from pathlib import Path
 
-D = Path(__file__).resolve().parent.parent / "data/voces"
+D = Path(__file__).resolve().parents[2] / "data/voces"
 f = sys.argv[1] if len(sys.argv) > 1 else "2026-11-05"
 prods = json.loads((D / f"productos_{f}.json").read_text(encoding="utf-8"))["productos"]
 ops = json.loads((D / f"opiniones_{f}.json").read_text(encoding="utf-8"))["productos"]

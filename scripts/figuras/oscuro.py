@@ -1,7 +1,7 @@
 """Versión en tema oscuro de un diagrama de docs/ (para las diapositivas): cambia cada color claro u
 oscuro por su par del tema oscuro de la presentación. Escribe <nombre>_oscuro.svg al lado.
 
-    python scripts/oscuro.py docs/arquitectura.svg docs/lienzo_ejemplo.svg docs/variantes.svg
+    python scripts/figuras/oscuro.py docs/arquitectura.svg docs/lienzo_ejemplo.svg docs/variantes.svg
 """
 import re
 import sys

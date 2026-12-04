@@ -1,7 +1,7 @@
 """El lienzo de propuesta de valor de un producto, dibujado como el de Strategyzer (mapa de valor
 cuadrado a la izquierda, perfil del cliente circular a la derecha), en SVG para el README.
 
-    python scripts/lienzo_svg.py escala_dev S019.P2 docs/lienzo_ejemplo.svg
+    python scripts/figuras/lienzo_svg.py escala_dev S019.P2 docs/lienzo_ejemplo.svg
 """
 import html
 import json
@@ -9,7 +9,7 @@ import sys
 import textwrap
 from pathlib import Path
 
-RAIZ = Path(__file__).resolve().parent.parent
+RAIZ = Path(__file__).resolve().parents[2]
 ITEMS = 2           # ítems por zona: los que entran sin tocar los bordes
 ANCHO = {"producto": 20, "alivia": 38, "crea": 38, "gains": 22, "pains": 24, "jobs": 19}   # caracteres por renglón de cada zona
 

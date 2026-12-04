@@ -1,8 +1,8 @@
 """Elige los productos ancla de cada búsqueda: los 2 más elegidos (más "+N vendidos") con
 stock local, sin publicidades. Esos son los productos cuyas voces se leen.
 
-    python scripts/elegir_anclas.py data/capturas/captura_ml_escala_<fecha>.json <fecha>
-      deja data/escala/anclas_<fecha>.json e imprime las URLs para scripts/voces_ml.js
+    python scripts/captura/elegir_anclas.py data/capturas/captura_ml_escala_<fecha>.json <fecha>
+      deja data/escala/anclas_<fecha>.json e imprime las URLs para scripts/captura/voces_ml.js
 """
 
 import json
@@ -29,7 +29,7 @@ def anclas(captura: dict) -> list[dict]:
 if __name__ == "__main__":
     from pathlib import Path
     elegidas = anclas(json.loads(open(sys.argv[1], encoding="utf-8").read()))
-    destino = Path(__file__).resolve().parent.parent / f"data/escala/anclas_{sys.argv[2]}.json"
+    destino = Path(__file__).resolve().parents[2] / f"data/escala/anclas_{sys.argv[2]}.json"
     destino.write_text(json.dumps(elegidas, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps([a["url"] for a in elegidas], ensure_ascii=False))
     print(f"{len(elegidas)} productos ancla -> {destino}", file=sys.stderr)

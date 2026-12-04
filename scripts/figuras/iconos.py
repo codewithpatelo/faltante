@@ -6,7 +6,7 @@ ICO={"ml":"#c98a00","f":"#b45309","ap":"#1f7a4d","ds":"#1d4ed8","cl":"#6d28d9","
 LOGOS={"ml":"mercadolibre","f":"1688","ap":"apify","ds":"deepseek","cl":"claude"}
 def logo(k):
     for ext,tipo in ((".svg","image/svg+xml"),(".png","image/png")):
-        f=Path(__file__).resolve().parent.parent/"docs/logos"/(LOGOS.get(k,"-")+ext)
+        f=Path(__file__).resolve().parents[2]/"docs/logos"/(LOGOS.get(k,"-")+ext)
         if f.exists():
             return f"data:{tipo};base64,"+base64.b64encode(f.read_bytes()).decode()
 def icono(k,x,y,s=16):

@@ -45,13 +45,13 @@ Si no las resuelve, el LLM no aporta sobre la heurística.
 ## 2026-10-29 — Prueba mínima de datos (la que faltaba)
 
 **Qué probamos:** obtener de verdad, sin credenciales y desde código, los datos que el
-sistema necesita. Criterios fijados antes de mirar: `data/prueba_datos/CRITERIOS.md`.
+sistema necesita. Criterios fijados antes de mirar: `data/archivo/prueba_datos/CRITERIOS.md`.
 **Qué esperábamos:** habíamos diseñado el harness asumiendo que los datos se conseguían.
 **Qué pasó:** el precio exterior se consigue (Tiendamia, Amazon). La oferta local en
 Mercado Libre, que es la verificación central, no: 403 en todos los intentos. Los "más
 vendidos" de Mercado Libre responden la mitad de las veces. El ranking de Tiendamia
 necesita navegador. Además, Mercado Libre ya vende por Compra Internacional los
-repuestos que suponíamos faltantes. Detalle en `data/prueba_datos/RESULTADOS.md`.
+repuestos que suponíamos faltantes. Detalle en `data/archivo/prueba_datos/RESULTADOS.md`.
 **Qué decidimos:** no-go para el diseño actual hasta repetir la prueba con un token de
 Mercado Libre. Error de proceso que reconocemos: construimos el harness antes de probar
 los datos.
@@ -69,7 +69,7 @@ definir de dónde salen candidatos donde la ausencia sea plausible antes de segu
 ## 2026-10-29 — La señal no es "falta", es "solo llega por cross-border"
 
 **Qué probamos:** 6 búsquedas en Mercado Libre de productos del ranking de más vendidos
-de Amazon (Home & Kitchen). Datos en `data/prueba_datos/amazon_vs_ml_2026-10-29.json`.
+de Amazon (Home & Kitchen). Datos en `data/archivo/prueba_datos/amazon_vs_ml_2026-10-29.json`.
 **Qué pasó:** ninguno falta, pero en los que la búsqueda encuentra el producto correcto,
 la oferta es casi toda Compra Internacional: Owala FreeSip 43 de 48 publicaciones, cortina
 Barossa 40 de 52. Llegan hoy o mañana solo 4. Y en 3 de 6 búsquedas Mercado Libre devuelve
@@ -82,7 +82,7 @@ saber si dos publicaciones son el mismo producto, que es donde la búsqueda fall
 
 **Qué probamos:** separar las ventas ("+N vendidos" visibles en el listado) entre
 publicaciones de Compra Internacional y publicaciones locales, en 6 productos. Datos en
-`data/prueba_datos/votos_pies_ml_2026-10-29.json`. Tiendamia ya no publica ranking.
+`data/archivo/prueba_datos/votos_pies_ml_2026-10-29.json`. Tiendamia ya no publica ranking.
 **Qué pasó:** la oferta es mayormente internacional (27 a 43 publicaciones por página),
 pero casi no vende: 0 a 4 publicaciones internacionales con ventas, contra 2 a 11 locales.
 En los 6 productos, las ventas visibles se concentran en un puñado de publicaciones locales.
@@ -94,7 +94,7 @@ pasa a ser: demanda probada (ventas) concentrada en pocos vendedores locales.
 
 **Qué probamos:** top 30 de Amazon en Cocina → 23 con marca → búsqueda en Mercado Libre →
 emparejamiento → clasificación. El paso LLM lo hizo Claude en el chat (sin API key).
-Datos en `data/mvp/`.
+Datos en `data/archivo/mvp/`.
 **Qué pasó:** 17 de 23 no se venden en Mercado Libre con stock local, y la demanda de la
 búsqueda la toman sustitutos locales; 4 ya se venden; 1 dudoso; 1 sin demanda visible. El
 baseline "menciona la marca" acertó 4 de 15 publicaciones con ventas (6 si se cuentan
@@ -111,7 +111,7 @@ significaba demanda insatisfecha. Lo desafiamos con cuatro explicaciones que com
 precio, espera, preferencia por otras opciones y falta de demanda. Las sumamos al harness
 como skills (`chequear_*`) con una política de diagnóstico, y las corrimos sobre una foto
 nueva de las 23 búsquedas (1.372 publicaciones, todos los precios). Datos y resultados en
-`data/diagnostico/`.
+`data/archivo/diagnostico/`.
 **Qué pasó:** 16 de 23 no compiten en precio (cuestan 2,3 a 8 veces lo que se vende);
 4 ya se venden acá; 1 sin demanda; 2 candidatos a probar. De 387 publicaciones
 internacionales de estos productos, ninguna tiene ventas visibles (verificamos que el
@@ -128,7 +128,7 @@ sustitutos (hoy entra ruido como la cinta Gorilla Tape) y comparar contra gama p
 
 **Qué probamos:** (1) la API de Mercado Libre sin token desde una conexión hogareña, no desde
 la nube; (2) repetir la captura de las 23 búsquedas una semana después, ahora con un script
-reutilizable (`scripts/captura_ml.js`) que guarda los títulos, y emparejar con reglas
+reutilizable (`scripts/captura/captura_ml.js`) que guarda los títulos, y emparejar con reglas
 (`scripts/emparejar.py`).
 **Qué esperábamos:** que el 403 de la búsqueda fuera por la IP de la nube; que la foto nueva
 pudiera cambiar las conclusiones.
@@ -149,13 +149,13 @@ paso: emparejamiento con LLM contra estas reglas, empezando por los errores cono
 
 **Qué probamos:** sacar un token válido con la app tp-iaa (authorization_code) y repetir las
 llamadas. El usuario cargó el código y la Secret Key en su navegador; guardamos solo códigos
-de respuesta en `data/prueba_datos/api_con_token_2026-11-05.json`.
+de respuesta en `data/archivo/prueba_datos/api_con_token_2026-11-05.json`.
 **Qué esperábamos:** que con token la búsqueda respondiera.
 **Qué pasó:** el token es válido (`/users/me` responde 200), pero búsqueda por texto, por
 categoría, más vendidos, catálogo y tendencias dan 403 "At least one policy returned
 UNAUTHORIZED". Están cerradas por política para una app no certificada, con o sin token.
 **Qué decidimos:** la API de búsqueda queda descartada como fuente. La fuente es la captura
-desde el navegador (`scripts/captura_ml.js`), declarada como limitación.
+desde el navegador (`scripts/captura/captura_ml.js`), declarada como limitación.
 
 ## 2026-11-05 — Reencuadre: leer los votos, no contarlos (piloto divergente)
 
@@ -188,7 +188,7 @@ las hipótesis (sostenida, no obvia, accionable) para tener los primeros juicios
 ## 2026-11-05 — H3 refutada como oportunidad; divergente con API y planilla de juicios
 
 **Qué probamos:** capturamos "lonchera eléctrica", "vianda eléctrica" y "lunchera eléctrica
-calienta comida" (`data/divergente/h3_lonchera_electrica_2026-11-05.json`).
+calienta comida" (`data/archivo/divergente/h3_lonchera_electrica_2026-11-05.json`).
 **Qué pasó:** la necesidad existe (unas 4.500 ventas visibles; 34 de 53 locales venden),
 pero está repartida entre muchos vendedores locales a ~$48k (ninguna publicación pasa +500)
 y lo internacional cuesta 1,4 a 2,3 veces más y casi no vende. Necesidad confirmada,
@@ -222,7 +222,7 @@ productos de test sin mirar. Pendiente: etiquetas del grupo y corrida con la API
 
 **Qué probamos:** buscar lo que precio, espera, preferencia y demanda NO explican (residuos:
 publicaciones caras que venden mucho), y leer para qué dicen usarlas los compradores
-(`scripts/voces_ml.js`, conteos y citas en `data/voces/`).
+(`scripts/captura/voces_ml.js`, conteos y citas en `data/voces/`).
 **Qué esperábamos:** prácticas locales escondidas (asado, carlitos, negocios chicos).
 **Qué pasó:** de tres hipótesis situadas, dos cayeron con las opiniones: la sopladora no se
 compra para el asado (1 de 175; 25 de 175 hablan del auto) y el afilador tampoco (0 de 111).

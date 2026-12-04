@@ -1,1 +1,1 @@
-Logos opcionales para scripts/arquitectura_svg.py: mercadolibre, 1688, deepseek y claude (.png o .svg).
+Logos opcionales para scripts/figuras/arquitectura_svg.py: mercadolibre, 1688, deepseek y claude (.png o .svg).

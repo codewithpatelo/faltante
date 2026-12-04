@@ -73,7 +73,7 @@
   const fecha = new Date().toISOString().slice(0, 10);
   const salida = {
     fecha,
-    fuente: "primera página de listado.mercadolibre.com.ar, navegador con sesión iniciada (scripts/captura_ml.js)",
+    fuente: "primera página de listado.mercadolibre.com.ar, navegador con sesión iniciada (scripts/captura/captura_ml.js)",
     busquedas: {},
   };
   const pendientes = [...BUSQUEDAS];

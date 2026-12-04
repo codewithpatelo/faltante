@@ -1,7 +1,7 @@
-"""Une lo que juntó scripts/voces_ml.js (opiniones y preguntas) con los productos ancla
-elegidos por scripts/elegir_anclas.py, en un corpus que lee el programa.
+"""Une lo que juntó scripts/captura/voces_ml.js (opiniones y preguntas) con los productos ancla
+elegidos por scripts/captura/elegir_anclas.py, en un corpus que lee el programa.
 
-    python scripts/unir_escala.py 2026-11-05 [PREFIJO]
+    python scripts/captura/unir_escala.py 2026-11-05 [PREFIJO]
       lee   data/escala/anclas_<fecha>.json, opiniones_<fecha>*.json, preguntas_<fecha>*.json
       deja  data/escala/corpus_<fecha>.json   (productos E001, E002, ...; con otro PREFIJO, F001, ...
                                                para que no choquen con los de otra fecha)
@@ -18,7 +18,7 @@ import json
 import sys
 from pathlib import Path
 
-CARPETA = Path(__file__).resolve().parent.parent / "data/escala"
+CARPETA = Path(__file__).resolve().parents[2] / "data/escala"
 
 
 def particiones(busquedas: set[str]) -> dict[str, str]:

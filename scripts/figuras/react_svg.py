@@ -2,7 +2,7 @@
 la misma plantilla de agente que docs/variantes.svg. Marca qué queda igual que en el Patrón Workflow:
 así se ve qué se ablaciona (el código que fija el camino) y qué no.
 
-    python scripts/react_svg.py
+    python scripts/figuras/react_svg.py
 """
 import html
 from pathlib import Path
@@ -112,4 +112,4 @@ flecha([(1040, 210), (1040, 170)])
 # leyenda
 texto(W - 16, H - 14, "= Workflow: igual que en el Patrón Workflow", 13, 700, IGUAL, "end")
 o.append("</svg>")
-Path(__file__).resolve().parent.parent.joinpath("docs/react.svg").write_text("\n".join(o), encoding="utf-8")
+Path(__file__).resolve().parents[2].joinpath("docs/react.svg").write_text("\n".join(o), encoding="utf-8")

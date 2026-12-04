@@ -12,7 +12,7 @@
 //        window.__vocesItems = [...los "item" de opiniones_<fecha>.json...];
 //      pegá este archivo y Enter. Descarga preguntas_<fecha>.json.
 //
-// Guardá los dos en data/voces/ y corré: python scripts/unir_voces.py <fecha>
+// Guardá los dos en data/voces/ y corré: python scripts/captura/unir_voces.py <fecha>
 // Tarda ~30 s por producto en la pasada 1 y ~5 s en la 2. El avance queda en window.__voces.
 
 (async () => {
@@ -105,7 +105,7 @@
       catch (e) { window.__voces.productos.push({ url, error: String(e).slice(0, 120) }); }
       window.__voces.hechas++;
     }
-    descargar(`opiniones_${fecha}.json`, { fecha, como: "scripts/voces_ml.js, pasada 1", productos: window.__voces.productos });
+    descargar(`opiniones_${fecha}.json`, { fecha, como: "scripts/captura/voces_ml.js, pasada 1", productos: window.__voces.productos });
   } else if (location.hostname === "articulo.mercadolibre.com.ar") {
     const items = window.__vocesItems || [];
     if (!items.length) return console.error("[voces] Definí antes window.__vocesItems = [\"MLA...\"]");
@@ -115,7 +115,7 @@
       catch (e) { window.__voces.productos.push({ item, error: String(e).slice(0, 120) }); }
       window.__voces.hechas++;
     }
-    descargar(`preguntas_${fecha}.json`, { fecha, como: "scripts/voces_ml.js, pasada 2", productos: window.__voces.productos });
+    descargar(`preguntas_${fecha}.json`, { fecha, como: "scripts/captura/voces_ml.js, pasada 2", productos: window.__voces.productos });
   } else {
     console.error("[voces] Abrí www.mercadolibre.com.ar (opiniones) o articulo.mercadolibre.com.ar (preguntas).");
   }

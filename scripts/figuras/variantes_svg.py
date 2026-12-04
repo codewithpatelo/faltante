@@ -2,7 +2,7 @@
 plantilla de agente: entorno que entra, núcleo (planificación y modelo), instrucciones, herramientas,
 memoria y salida. Lo que un patrón no tiene queda punteado.
 
-    python scripts/variantes_svg.py
+    python scripts/figuras/variantes_svg.py
 """
 import html
 from pathlib import Path
@@ -120,4 +120,4 @@ o[0] = o[0].replace(f'viewBox="0 0 {W} {H}"', f'viewBox="0 0 {W} {H + ALTO}"')
 o[2] = f'<rect width="{W}" height="{H + ALTO}" fill="#fff"/>'
 o.insert(3, f'<text x="{W / 2}" y="34" text-anchor="middle" font-size="24" font-weight="700">{E(TITULO)}</text><g transform="translate(0,{ALTO})">')
 o.append("</g></svg>")
-Path(__file__).resolve().parent.parent.joinpath("docs/variantes.svg").write_text("\n".join(o), encoding="utf-8")
+Path(__file__).resolve().parents[2].joinpath("docs/variantes.svg").write_text("\n".join(o), encoding="utf-8")

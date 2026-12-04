@@ -3,7 +3,7 @@ Los íconos son genéricos (bolsa, fábrica, chip, código). Para usar logos pro
 un PNG o SVG por fuente con estos nombres: mercadolibre, 1688, deepseek, claude (p. ej.
 docs/logos/claude.png) y volvé a correrlo: cada archivo que encuentre reemplaza su ícono.
 
-    python scripts/arquitectura_svg.py
+    python scripts/figuras/arquitectura_svg.py
 """
 import html
 from pathlib import Path
