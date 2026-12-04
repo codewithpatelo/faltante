@@ -7,7 +7,7 @@ repo.
 |---|---|---|
 | **Utilidad real**: usuario identificable | README, "Qué hace y para quién": el importador chico que vende en Mercado Libre | ✅ |
 | **IA generativa en el núcleo** | README, "Por qué necesita un modelo de lenguaje": cuatro pasos con LLM y dos jueces; `skills/` | ✅ |
-| **Hipótesis medible contra baseline, partición fija** | `data/evaluacion/test2/PRERREGISTRO.md`; README, "¿Sirve?" | ✅ 4 corridas del programa contra 11 del Patrón One-Shot en test: 403 contra −128 pesos de oportunidad ajustada por riesgo por peso gastado, permutación p = 0,0007. Dos jueces humanos validaron 25 de las 28 hipótesis; contando solo esas, 327 contra −128, p = 0,0007 (`medida2.py`) |
+| **Hipótesis medible contra baseline, partición fija** | `data/evaluacion/test2/PRERREGISTRO.md`; README, "¿Sirve?" | ✅ 4 corridas del Patrón Workflow contra 11 del Patrón One-Shot en test: 403 contra −128 pesos de oportunidad ajustada por riesgo por peso gastado, permutación p = 0,0007. Dos jueces humanos validaron 25 de las 28 hipótesis; contando solo esas, 327 contra −128, p = 0,0007 (`medida2.py`) |
 | **Datos verificados** | README, "Datos": fuente, volumen, fecha, cómo se eligieron | ✅ |
 | **Economía**: costo por tarea, latencia, elección de modelo | README, "Costo, latencia y elección de modelo"; cada salida guarda tokens, USD y segundos | ✅ |
 | **Git con trabajo distribuido** | `git log` | ✅ Patricio: sistematizaba las discusiones del equipo en Meet y WhatsApp en pedidos a Claude; Darío: cliente de Claude como juez y planillas; Nilo y Victoria: planillas del programa anterior |
