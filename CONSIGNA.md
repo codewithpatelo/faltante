@@ -10,7 +10,7 @@ repo y qué falta. ✅ cumplido · 🟡 parcial · ❌ falta.
 | **Hipótesis medible contra baseline, partición fija** | `data/evaluacion/test2/PRERREGISTRO.md`; README, "¿Sirve?" | ✅ 4 corridas del programa contra 11 del baseline en test: 403 contra −128 pesos de oportunidad ajustada por riesgo por peso gastado, permutación p = 0,0007. 🟡 falta la validación humana a ciegas |
 | **Datos verificados** | README, "Datos": fuente, volumen, fecha, cómo se eligieron | ✅ |
 | **Economía**: costo por tarea, latencia, elección de modelo | README, "Costo, latencia y elección de modelo"; cada salida guarda tokens, USD y segundos | ✅ |
-| **Git con trabajo distribuido** | `git log` | Historial en `git log` |
+| **Git con trabajo distribuido** | `git log` | 🟡 Patricio: sistematizaba las discusiones del equipo en Meet y WhatsApp en pedidos a Claude; Darío: cliente de Claude como juez y planillas; Nilo y Victoria: planillas del programa anterior |
 | **Antecedentes** (mercado y literatura) | Abajo; resumen en el README | ✅ |
 | **≥ 2 áreas en profundidad** | README, "Áreas trabajadas en profundidad" | ✅ |
 | **Repo replicable** con README, Makefile, skills y reglas | `make setup test converger tablero` desde un clon limpio; `skills/`, `AGENTS.md` | ✅ |
