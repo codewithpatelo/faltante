@@ -10,3 +10,4 @@ informe/*.fdb_latexmk
 informe/*.fls
 informe/*.log
 informe/*.out
+tablero_*.html
