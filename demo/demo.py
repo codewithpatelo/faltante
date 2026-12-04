@@ -61,6 +61,13 @@ def eventos_lienzo(lienzo: dict, espera: int) -> list[dict]:
             for k in ("jobs", "pains", "gains") for x in lienzo.get(k, [])[:5]]
 
 
+def evento_mapa(lienzo: dict, prods: list[dict], espera: int) -> dict:
+    """El otro lado del lienzo: qué dolores alivian y qué ganancias crean los productos propuestos."""
+    texto = lambda k, i: (lienzo[k][i]["texto"] if isinstance(lienzo[k][i], dict) else lienzo[k][i]) if 0 <= i < len(lienzo[k]) else None  # noqa: E731
+    uno = lambda k, campo: list(dict.fromkeys(t for p in prods for i in p.get(campo) or [] if (t := texto(k, i))))  # noqa: E731
+    return ev("mapa", espera, alivia=uno("pains", "alivia"), crea=uno("gains", "crea"))
+
+
 def eventos_embudo(p: dict, r: dict, hipotesis: str | None, fotos: list | None, espera: int) -> list[dict]:
     """Los chequeos de un producto: pasa los anteriores al que lo detuvo y muere ahí, o queda como hipótesis."""
     out = [ev("foco", espera, id=p["id"])]
@@ -109,7 +116,8 @@ def reproducir(grupo: str):
     yield ev("costo", 0, usd=cc["deepseek"] * .9)
     for p in seg["productos"]:
         yield ev("producto", 520, id=p["id"], producto=p["producto"], categoria=p.get("categoria"))
-    yield ev("paso", 1200, i=4, titulo="¿Se puede traer?", sub="skills/chequear_restricciones · otra llamada, que no sabe para quién son")
+    yield evento_mapa(seg["lienzo"], seg["productos"], 600)
+    yield ev("paso", 3000, i=4, titulo="¿Se puede traer?", sub="skills/chequear_restricciones · otra llamada, que no sabe para quién son")
     yield ev("costo", 0, usd=cc["deepseek"])
     for p in seg["productos"]:
         rg = (p.get("restriccion") or {}).get("regimen") or "—"
@@ -199,6 +207,7 @@ def en_vivo(grupo: str):
     yield gasto()
     for p in prods:
         yield ev("producto", id=p["id"], producto=p["producto"], categoria=p.get("categoria"))
+    yield evento_mapa(lz["lienzo"], prods, 0)
 
     # R · restricciones
     yield ev("paso", i=4, titulo="¿Se puede traer?", sub="skills/chequear_restricciones · en vivo, no sabe para quién son")
