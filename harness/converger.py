@@ -56,9 +56,25 @@ FOTOS_POR_PRODUCTO = 2          # las fotos de los dos líderes: una sola puede 
 # (U.UNIDADES_MAX_PRIMER_LOTE). SUPUESTO: Mercado Libre no dice en cuánto tiempo se vendieron.
 
 
-def capturas(patron: str) -> dict:
+# Lo que vio cada corrida guardada: las capturas que existían cuando corrió (y, si cambiaron después, sus
+# emparejamientos). Así una corrida vieja se reproduce igual aunque se agreguen capturas. Una corrida que
+# no está usa todo lo que hay.
+VIO = RAIZ / "data/serendipia/capturas_por_corrida.json"
+
+
+def vio(corrida: str | None) -> dict:
+    return json.loads(VIO.read_text(encoding="utf-8")).get(corrida, {}) if corrida and VIO.exists() else {}
+
+
+def archivos(patron: str, corrida: str | None = None) -> list:
+    todos = sorted((RAIZ / "data/capturas").glob(patron))
+    vistas = vio(corrida).get("capturas")
+    return [f for f in todos if f.name in vistas] if vistas else todos
+
+
+def capturas(patron: str, corrida: str | None = None) -> dict:
     juntas = {}
-    for f in sorted((RAIZ / "data/capturas").glob(patron)):
+    for f in archivos(patron, corrida):
         juntas.update(json.loads(f.read_text(encoding="utf-8"))["busquedas"])
     return juntas
 
@@ -107,10 +123,10 @@ def fotos_de(lid: list[dict]) -> list[str]:
     return [en_jpg(x["imagen"]) for x in lid if (x.get("imagen") or "").startswith("http")][:FOTOS_POR_PRODUCTO]
 
 
-def capturas_1688() -> dict:
+def capturas_1688(corrida: str | None = None) -> dict:
     """Las búsquedas por imagen, juntando las fotos y ofertas de una misma búsqueda capturadas en días distintos."""
     juntas = {}
-    for f in sorted((RAIZ / "data/capturas").glob("captura_1688_fotos_*.json")):
+    for f in archivos("captura_1688_fotos_*.json", corrida):
         for b, c in json.loads(f.read_text(encoding="utf-8"))["busquedas"].items():
             j = juntas.setdefault(b, {"fuente": "imagen", "imagenes": [], "ofertas": []})
             j["imagenes"] += [i for i in c["imagenes"] if i not in j["imagenes"]]
@@ -338,13 +354,15 @@ def resumen(c: dict) -> str:
 
 if __name__ == "__main__":
     particion = sys.argv[1] if len(sys.argv) > 1 else "escala_dev"
+    # con otro piso de demanda (análisis de sensibilidad) la salida va aparte y no pisa la corrida
+    corrida = particion + ("" if DEMANDA_MINIMA == 3000 else f"_piso{DEMANDA_MINIMA}")
     emprendido = json.loads((RAIZ / f"data/serendipia/emprender_{particion}.json").read_text(encoding="utf-8"))
-    resenas = {u: n for f in sorted((RAIZ / "data/capturas").glob("captura_resenas_*.json"))
+    resenas = {u: n for f in archivos("captura_resenas_*.json", corrida)
                for u, n in json.loads(f.read_text(encoding="utf-8"))["resenas"].items()}
-    emparejados = f"data/serendipia/emparejados_{particion}.json"
-    c = converger(emprendido, capturas("captura_ml_*.json"), capturas_1688(), cambios(particion), guardado(emparejados, "fotos"), resenas or None,
-                  guardado(emparejados, "competidores") or None)
-    (RAIZ / f"data/serendipia/hipotesis_{particion}.json").write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8")
+    emparejados = "data/serendipia/" + vio(corrida).get("emparejados", f"emparejados_{particion}.json")
+    c = converger(emprendido, capturas("captura_ml_*.json", corrida), capturas_1688(corrida), cambios(particion),
+                  guardado(emparejados, "fotos"), resenas or None, guardado(emparejados, "competidores") or None)
+    (RAIZ / f"data/serendipia/hipotesis_{corrida}.json").write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8")
     print(resumen(c))
     for n, h in enumerate(c["ranking"], 1):
         print(f"{n}. [{h['puntaje']:,}] {h['hipotesis']}")

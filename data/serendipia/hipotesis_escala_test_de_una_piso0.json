@@ -1,0 +1,1522 @@
+{
+ "particion": "escala_test_de_una",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1645,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T14:00:00.000Z"
+ },
+ "ranking": [
+  {
+   "id": "U001.P1",
+   "grupo": "U001",
+   "puntaje": 165194,
+   "hipotesis": "Conviene importar 500 unidades de «Collar elástico anti-ahorque ancho 12 mm con cápsula cerrada a rosca y junta (estanca) compatible AirTag 1 y Moto Tag, broche de liberación rápida y regulador 18-30 cm» de 1688 (≈ $1,168 cada una en origen, $3,076 puesta en Argentina; p. ej. oferta 891416073177, desde 1 unidades) y venderlo a ≈ $14,160 en Mercado Libre a Dueños de gatos con salida al exterior que los rastrean con un localizador tipo AirTag o Moto Tag que quiere saber dónde anda el gato sin que el collar lo lastime ni se le caiga el localizador pero los collares porta AirTag que se venden dejan el tag expuesto y sin traba (se sale), son anchos y rígidos, no tienen broche de liberación y no aceptan localizadores que no son AirTag. Ganancia esperada del lote: $345,917 sobre $1,538,000 invertidos (22.5%); probabilidad de superar el margen de referencia: 48%."
+  }
+ ],
+ "grupos": [
+  {
+   "id": "U001",
+   "enunciado": "Dueños de gatos con salida al exterior que los rastrean con un localizador tipo AirTag o Moto Tag que quiere saber dónde anda el gato sin que el collar lo lastime ni se le caiga el localizador pero los collares porta AirTag que se venden dejan el tag expuesto y sin traba (se sale), son anchos y rígidos, no tienen broche de liberación y no aceptan localizadores que no son AirTag",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 6500,
+   "productos": [
+    {
+     "id": "U001.P1",
+     "producto": "Collar elástico anti-ahorque ancho 12 mm con cápsula cerrada a rosca y junta (estanca) compatible AirTag 1 y Moto Tag, broche de liberación rápida y regulador 18-30 cm",
+     "busqueda_ml": "collar gato porta airtag",
+     "estado": "hipótesis",
+     "en": null,
+     "motivo": "margen neto base 7.3%; lote de 500",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 6500,
+       "hhi": 1124,
+       "precio_mediano": 12239,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": 479,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 14160,
+       "publicaciones_halladas": [
+        "Collar Para Gatos Elastizado Anti Ahorque Con Porta Airtag Color Negro Elástico Tamaño del collar S",
+        "Collar Reflactante Para Gato Con Porta Airtag"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 11,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 6.0,
+         "lote": 6.0,
+         "mejor": 6.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "1052822443868",
+         "titulo": "严选宠物猫咪定位器项圈适用于iOS防水AppleFindMy追踪器反光项圈",
+         "proveedor": "东莞市智乐佳科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 27142,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 1,
+         "chico": 4.75,
+         "lote": 4.75,
+         "mejor": 4.75,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "854767973922",
+         "titulo": "跨境适用Airtag保护套猫项圈猫爪印夜反光安全扣猫咪项圈宠物项圈",
+         "proveedor": "深圳市英扬塑料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 4491,
+         "peso_kg": 0.015
+        },
+        {
+         "minimo": 1,
+         "chico": 3.92,
+         "lote": 3.92,
+         "mejor": 3.92,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "675954547421",
+         "titulo": "新款专利宠物Airtag猫咪项圈防丢失可定位追踪反光铃铛小猫脖颈圈",
+         "proveedor": "宠创优品(广州)供应链有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 445086,
+         "peso_kg": 0.025
+        },
+        {
+         "minimo": 1,
+         "chico": 6.3,
+         "lote": 6.3,
+         "mejor": 6.3,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "857615383207",
+         "titulo": "现货适用宠物Airtag猫咪项圈防丢失智能可定位追踪小猫反光铃铛圈",
+         "proveedor": "艾马逊宠物用品（广州）有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 79043,
+         "peso_kg": 0.03
+        },
+        {
+         "minimo": 1,
+         "chico": 6.18,
+         "lote": 6.18,
+         "mejor": 6.18,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "669461007315",
+         "titulo": "方格Airtag猫咪项圈尼龙宠物饰品Airtag防丢Airtag铃铛颈圈",
+         "proveedor": "深圳市宝安区方格家居贸易商行",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 119021,
+         "peso_kg": 0.05
+        },
+        {
+         "minimo": 2,
+         "chico": 3.8,
+         "lote": 3.8,
+         "mejor": 3.8,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "669386865275",
+         "titulo": "跨境宠物定位器保护套带铃铛可调节反光织带猫项圈airtag保护壳",
+         "proveedor": "深圳市英扬塑料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 106545,
+         "peso_kg": 0.015
+        },
+        {
+         "minimo": 1,
+         "chico": 3.6,
+         "lote": 3.6,
+         "mejor": 3.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "891416073177",
+         "titulo": "现货2025爆款适用于Airtag追踪器保护套防丢失宠物定位迷你防走丢",
+         "proveedor": "东莞市泽荣馨科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 56569,
+         "peso_kg": 0.015
+        },
+        {
+         "minimo": 1,
+         "chico": 4.5,
+         "lote": 4.5,
+         "mejor": 4.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "853764565188",
+         "titulo": "跨境Airtag猫咪项圈铃铛反光可调节脖圈定位防丢失追踪宠物项圈",
+         "proveedor": "深圳市腾创翔硅胶塑料制品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 2847,
+         "peso_kg": 0.014
+        },
+        {
+         "minimo": 1,
+         "chico": 4.41,
+         "lote": 4.41,
+         "mejor": 4.41,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "995523596053",
+         "titulo": "跨境Airtag 猫项圈鱼骨反光猫项圈 Airtag硅胶套定位项圈宠物项圈",
+         "proveedor": "深圳市英扬塑料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 4502,
+         "peso_kg": 0.02
+        },
+        {
+         "minimo": 10,
+         "chico": 8.57,
+         "lote": 8.57,
+         "mejor": 8.57,
+         "escalon": 10,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+         "id": "1038133300929",
+         "titulo": "宠物跨境airtag猫项圈可伸缩猫项圈防走丢可装定位追踪器壳",
+         "proveedor": "广州星宝科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 360,
+         "peso_kg": 0.021
+        },
+        {
+         "minimo": 2,
+         "chico": 7.69,
+         "lote": 7.69,
+         "mejor": 7.69,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+         "id": "1082152741080",
+         "titulo": "新款防丢失猫咪定位项圈反光猫咪追踪项圈适用Airtag宠物项圈",
+         "proveedor": "东莞市虎门星语宠物用品厂（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 2,
+         "peso_kg": 0.021
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.54,
+        0.71,
+        1.28
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 3.6,
+        "lote": 3.6,
+        "mejor": 3.6,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+        "id": "891416073177",
+        "titulo": "现货2025爆款适用于Airtag追踪器保护套防丢失宠物定位迷你防走丢",
+        "proveedor": "东莞市泽荣馨科技有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 2,
+        "vendidos": 56569,
+        "peso_kg": 0.015
+       }
+      },
+      "margen": {
+       "precio_ars": 14160,
+       "lote": 500,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 5046,
+         "costo_puesto_ars": 2731,
+         "margen_neto_pct": 16.3
+        },
+        "base": {
+         "ingreso_neto_ars": 4104,
+         "costo_puesto_ars": 3076,
+         "margen_neto_pct": 7.3
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 2363,
+         "costo_puesto_ars": 4639,
+         "margen_neto_pct": -16.1
+        }
+       },
+       "fob_maximo_usd": 0.86
+      },
+      "oportunidad": {
+       "lote": 500,
+       "fob_ars": 1168,
+       "costo_puesto_ars": 3076,
+       "precio_ars": 14160,
+       "ganancia_por_unidad_ars": {
+        "optimista": 2315,
+        "base": 1028,
+        "pesimista": -2276
+       },
+       "ganancia_esperada_del_lote_ars": 345917,
+       "inversion_ars": 1538000,
+       "retorno_esperado_pct": 22.5,
+       "probabilidad_de_superar_el_piso": 0.48,
+       "puntaje": 165194,
+       "riesgos": []
+      }
+     },
+     "hipotesis": "Conviene importar 500 unidades de «Collar elástico anti-ahorque ancho 12 mm con cápsula cerrada a rosca y junta (estanca) compatible AirTag 1 y Moto Tag, broche de liberación rápida y regulador 18-30 cm» de 1688 (≈ $1,168 cada una en origen, $3,076 puesta en Argentina; p. ej. oferta 891416073177, desde 1 unidades) y venderlo a ≈ $14,160 en Mercado Libre a Dueños de gatos con salida al exterior que los rastrean con un localizador tipo AirTag o Moto Tag que quiere saber dónde anda el gato sin que el collar lo lastime ni se le caiga el localizador pero los collares porta AirTag que se venden dejan el tag expuesto y sin traba (se sale), son anchos y rígidos, no tienen broche de liberación y no aceptan localizadores que no son AirTag. Ganancia esperada del lote: $345,917 sobre $1,538,000 invertidos (22.5%); probabilidad de superar el margen de referencia: 48%."
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 6500"
+  },
+  {
+   "id": "U002",
+   "enunciado": "Personas que entrenan fuerza en casa o hacen rehabilitación de hombro y rodilla y necesitan progresar cargas sin comprar pesas que quiere reemplazar las poleas del gym en el living y subir de 5 a 25 kg de resistencia sin comprar mancuernas pero los kits que se venden traen 5 bandas del mismo diámetro (no hay diferencia real entre colores), los agarres de velcro se descosen a los 5 usos y la tobillera se abre al tirar",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 41000,
+   "productos": [
+    {
+     "id": "U002.P1",
+     "producto": "Set de 5 bandas tubulares de látex natural con resistencia real impresa (5/10/15/20/25 kg), 2 mangos acolchados con mosquetón de acero, 2 tobilleras de neopreno con doble velcro cosido y anclaje de puerta metálico forrado",
+     "busqueda_ml": "kit bandas elasticas resistencia entrenamiento",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base 0.5% a $32,753 (referencia del sector: 5.2%); costo puesto $12,453",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 41000,
+       "hhi": 1969,
+       "precio_mediano": 10057,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 32753,
+       "publicaciones_halladas": [
+        "Kit X5 Bandas Elasticas Resistencia Entrenamiento Gym Alpina"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 3,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 22.52,
+         "lote": 22.52,
+         "mejor": 22.52,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+         "id": "1053796682458",
+         "titulo": "健身弹力带引体向上阻力带力量训练弹力绳男女瑜伽伸展辅助拉力带",
+         "proveedor": "义乌市小圈体育用品商行",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 2859,
+         "peso_kg": 0.95
+        },
+        {
+         "minimo": 1,
+         "chico": 19.2,
+         "lote": 19.2,
+         "mejor": 19.2,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+         "id": "734850080643",
+         "titulo": "健身弹力带引体向上阻力带力量训练弹力绳男女瑜伽伸展辅助拉力带",
+         "proveedor": "义乌市昪跃体育用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 5,
+         "vendidos": 830245,
+         "peso_kg": 1.675
+        },
+        {
+         "minimo": 1,
+         "chico": 24.99,
+         "lote": 24.99,
+         "mejor": 24.99,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+         "id": "1063200600835",
+         "titulo": "弹力带瑜伽拉力带4.0mmTPE阻力带居家引体向上男女健身训练拉力绳",
+         "proveedor": "金华市坤铭体育用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 68165,
+         "peso_kg": 1.1
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        2.88,
+        3.37,
+        3.74
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 19.2,
+        "lote": 19.2,
+        "mejor": 19.2,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_876239-MLA100565175704_122025-F.jpg",
+        "id": "734850080643",
+        "titulo": "健身弹力带引体向上阻力带力量训练弹力绳男女瑜伽伸展辅助拉力带",
+        "proveedor": "义乌市昪跃体育用品有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 5,
+        "vendidos": 830245,
+        "peso_kg": 1.675
+       }
+      },
+      "margen": {
+       "precio_ars": 32753,
+       "lote": 1000,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 14790,
+         "costo_puesto_ars": 11466,
+         "margen_neto_pct": 10.1
+        },
+        "base": {
+         "ingreso_neto_ars": 12612,
+         "costo_puesto_ars": 12453,
+         "margen_neto_pct": 0.5
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 8091,
+         "costo_puesto_ars": 14476,
+         "margen_neto_pct": -19.5
+        }
+       },
+       "fob_maximo_usd": 2.61
+      },
+      "oportunidad": {
+       "lote": 1000,
+       "fob_ars": 5544,
+       "costo_puesto_ars": 12453,
+       "precio_ars": 32753,
+       "ganancia_por_unidad_ars": {
+        "optimista": 3324,
+        "base": 159,
+        "pesimista": -6385
+       },
+       "ganancia_esperada_del_lote_ars": -404167,
+       "inversion_ars": 12453000,
+       "retorno_esperado_pct": -3.2,
+       "probabilidad_de_superar_el_piso": 0.1,
+       "puntaje": -39105,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 41000"
+  },
+  {
+   "id": "U003",
+   "enunciado": "Dueños de gatos que ya tienen el sillón rayado y probaron el rascador adhesivo que quiere tapar la esquina del sillón y que el gato rasque ahí, sin que se despegue a los dos meses pero el autoadhesivo se despega de los bordes en pocas semanas (sobre todo sobre tela anti-desgarro), los ganchitos se salen con el tirón y el sisal es fino y se deshilacha",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 14800,
+   "productos": [
+    {
+     "id": "U003.P1",
+     "producto": "Rascador autoadhesivo 100x45 cm de sisal denso 400 g/m² con adhesivo acrílico de alta resistencia, más 8 pitones metálicos de refuerzo, arandelas y guía de corte",
+     "busqueda_ml": "rascador autoadhesivo para gatos",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 4738 (> 2500); los 2 primeros tienen el 74%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 14800,
+       "hhi": 4738,
+       "precio_mediano": 16495,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 14800"
+  },
+  {
+   "id": "U004",
+   "enunciado": "Padres de bebés de 6 a 24 meses que dan de comer solos (BLW) y no quieren lavar ropa todos los días que quiere que el bebé coma solo sin mojarse la ropa, con un babero que sirva hasta los 2 años y se lave en 10 segundos pero los 'pintorcitos impermeables' que se venden son de tela fina que se traspasa (los líquidos pasan al body), el cuello queda enorme y la comida entra igual, el abrojo se gasta y a los 12 meses ya no les cierra",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 7500,
+   "productos": [
+    {
+     "id": "U004.P1",
+     "producto": "Pintorcito (babero manga larga) de PU laminado 100% impermeable con bolsillo 3D rígido, puños elásticos ajustables, cuello regulable en 3 posiciones y botones a presión en vez de abrojo, en dos talles (6-18 m y 18 m-3 a)",
+     "busqueda_ml": "pintorcito babero manga larga impermeable",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -19.4% a $11,859 (referencia del sector: 5.2%); costo puesto $5,346",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 7500,
+       "hhi": 1111,
+       "precio_mediano": 14654,
+       "vendidos_del_lider_tipico": 750,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 11859,
+       "publicaciones_halladas": [
+        "Pintorcito Babero Manga Larga Impermeable",
+        "Babero Pintorcito Manga Larga Impermeable 1 A 4 Años"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 16,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 14.0,
+         "lote": 14.0,
+         "mejor": 14.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "959891163026",
+         "titulo": "宝宝罩衣吃饭儿童防水反穿衣围兜宝宝吃饭围嘴超软防水婴儿饭兜",
+         "proveedor": "晋州市伊莎服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 86641,
+         "peso_kg": 0.13
+        },
+        {
+         "minimo": 1,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "971157389153",
+         "titulo": "宝宝吃饭罩衣防水儿童围兜宝宝吃饭围嘴反穿衣防水婴幼儿园饭兜",
+         "proveedor": "河北金恰服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 10192,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 1,
+         "chico": 8.0,
+         "lote": 8.0,
+         "mejor": 8.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1070561634339",
+         "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+         "proveedor": "晋州市伊莎服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 4910,
+         "peso_kg": 0.06
+        },
+        {
+         "minimo": 1,
+         "chico": 19.8,
+         "lote": 19.8,
+         "mejor": 19.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1085390114678",
+         "titulo": "婴儿衣服宝宝罩衣四季长袖防水围兜防脏防污儿童饭兜幼儿园围裙",
+         "proveedor": "安阳禧贝服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 60,
+         "peso_kg": 0.15
+        },
+        {
+         "minimo": 1,
+         "chico": 6.9,
+         "lote": 6.9,
+         "mejor": 6.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1002754533112",
+         "titulo": "儿童罩衣宝宝吃饭围兜饭兜防水防脏男女宝长袖围裙婴儿反穿衣护衣",
+         "proveedor": "晋州市沐芽服装店(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 4382,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 6.6,
+         "lote": 6.6,
+         "mejor": 6.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "972440672652",
+         "titulo": "儿童罩衣宝宝长袖防水反穿护衣婴幼儿园辅食饭兜吃饭围兜外穿薄款",
+         "proveedor": "河北金恰服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 4510,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 8.0,
+         "lote": 8.0,
+         "mejor": 8.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "1073789830641",
+         "titulo": "宝宝吃饭围兜儿童防水罩衣婴儿辅食饭兜反穿衣幼儿园长袖防脏围裙",
+         "proveedor": "晋州市伊莎服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 1235,
+         "peso_kg": 0.06
+        },
+        {
+         "minimo": 1,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833435-MLA117503911046_102026-F.jpg",
+         "id": "969977428719",
+         "titulo": "宝宝围兜吃饭罩衣围裙防水防脏幼儿园婴儿辅食反穿衣儿童饭兜护衣",
+         "proveedor": "晋州市牛兮兮服装厂",
+         "tipo": "生产加工",
+         "antiguedad": 4,
+         "vendidos": 21316,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 5.2,
+         "lote": 5.2,
+         "mejor": 5.2,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "569685523999",
+         "titulo": "雪欧妮宝宝罩衣儿童防水吃饭衣婴幼儿卡通反穿衣韩风倒褂免洗围兜",
+         "proveedor": "益阳市俏恬恬服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 10714,
+         "peso_kg": 0.03
+        },
+        {
+         "minimo": 1,
+         "chico": 5.0,
+         "lote": 5.0,
+         "mejor": 5.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "845768815960",
+         "titulo": "秋冬宝宝一体K饭衣儿童反穿衣带兜罩衣清新满印吃饭反穿衣画画衣",
+         "proveedor": "曹县安蔡楼镇贝依母婴用品厂(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 40360,
+         "peso_kg": 0.036
+        },
+        {
+         "minimo": 1,
+         "chico": 6.9,
+         "lote": 6.145,
+         "mejor": 5.39,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "961078075853",
+         "titulo": "新品婴儿反穿衣宝宝饭衣新生儿防水罩衣男女童卡通吃饭衣围嘴围兜",
+         "proveedor": "曹县贝多服饰店（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 182353,
+         "peso_kg": 0.036
+        },
+        {
+         "minimo": 1,
+         "chico": 4.7,
+         "lote": 4.7,
+         "mejor": 4.7,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "868104146718",
+         "titulo": "外贸工厂加工反穿衣防水宝宝罩衣婴儿童免洗吃饭衣围兜围嘴画画衣",
+         "proveedor": "曹县多罗服饰店(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 148917,
+         "peso_kg": 0.036
+        },
+        {
+         "minimo": 1,
+         "chico": 4.9,
+         "lote": 4.9,
+         "mejor": 4.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "961075583751",
+         "titulo": "新生儿反穿衣婴儿印花罩衣男女童吃饭衣倒挂宝宝免洗罩衣围兜",
+         "proveedor": "曹县贝多服饰店（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 138091,
+         "peso_kg": 0.032
+        },
+        {
+         "minimo": 1,
+         "chico": 4.9,
+         "lote": 4.9,
+         "mejor": 4.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "868893326683",
+         "titulo": "婴儿罩衣儿童防水吃饭衣宝宝卡通反穿衣INS风倒挂男女童免洗围兜",
+         "proveedor": "曹县阿妮娅服装工作室",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 65467,
+         "peso_kg": 0.036
+        },
+        {
+         "minimo": 1,
+         "chico": 6.5,
+         "lote": 6.5,
+         "mejor": 6.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "969982520623",
+         "titulo": "新款宝宝防水罩衣幼儿园吃饭长袖护衣儿童薄款防污反穿衣婴儿饭兜",
+         "proveedor": "晋州市晴文商贸有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 8922,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 4.9,
+         "lote": 4.5,
+         "mejor": 4.5,
+         "escalon": 120,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+         "id": "584337796321",
+         "titulo": "外贸工厂加工罩衣反穿衣防水宝宝婴儿童免洗吃饭衣围兜围嘴画画衣",
+         "proveedor": "苍南青城服饰有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 13,
+         "vendidos": 34308,
+         "peso_kg": 0.06
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.67,
+        0.97,
+        2.97
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 4.9,
+        "lote": 4.5,
+        "mejor": 4.5,
+        "escalon": 120,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_984048-MLA76322315994_052024-F.jpg",
+        "id": "584337796321",
+        "titulo": "外贸工厂加工罩衣反穿衣防水宝宝婴儿童免洗吃饭衣围兜围嘴画画衣",
+        "proveedor": "苍南青城服饰有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 13,
+        "vendidos": 34308,
+        "peso_kg": 0.06
+       }
+      },
+      "margen": {
+       "precio_ars": 11859,
+       "lote": 750,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 3840,
+         "costo_puesto_ars": 4738,
+         "margen_neto_pct": -7.6
+        },
+        "base": {
+         "ingreso_neto_ars": 3051,
+         "costo_puesto_ars": 5346,
+         "margen_neto_pct": -19.4
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 1654,
+         "costo_puesto_ars": 10331,
+         "margen_neto_pct": -73.2
+        }
+       },
+       "fob_maximo_usd": -0.47
+      },
+      "oportunidad": {
+       "lote": 750,
+       "fob_ars": 1596,
+       "costo_puesto_ars": 5346,
+       "precio_ars": 11859,
+       "ganancia_por_unidad_ars": {
+        "optimista": -898,
+        "base": -2295,
+        "pesimista": -8677
+       },
+       "ganancia_esperada_del_lote_ars": -2344375,
+       "inversion_ars": 4009500,
+       "retorno_esperado_pct": -58.5,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": -4578,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 7500"
+  },
+  {
+   "id": "U005",
+   "enunciado": "Personas que alquilan o quieren renovar la cocina sin obra y forran mesadas y muebles con vinilo que quiere cambiar la cara de la mesada y los muebles de cocina en un fin de semana y por poco dinero pero el vinilo que se vende es muy fino (0,2 mm), se marca con la uña, no resiste una olla caliente, se despega en los bordes de la bacha y al colocarlo quedan burbujas y pliegues",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 18000,
+   "productos": [
+    {
+     "id": "U005.P1",
+     "producto": "Vinilo PVC símil mármol de 0,45 mm de espesor con laminado transparente anti-rayas y adhesivo acrílico reposicionable, en rollo de 90 cm x 5 m, resistente a 60 °C",
+     "busqueda_ml": "vinilo simil marmol mesada cocina",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -49.6% a $19,694 (referencia del sector: 5.2%); costo puesto $16,401",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 18000,
+       "hhi": 1790,
+       "precio_mediano": 21163,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 19694,
+       "publicaciones_halladas": [
+        "Vinilo Autoadhesivo Pvc Símil Mármol 60cm X 2m Rollo",
+        "Vinilo Autoadhesivo Pvc Símil Mármol 60cm X 10m Rollo"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 13,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 3.5,
+         "lote": 3.5,
+         "mejor": 3.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_869296-MLA82393695577_022025-F.jpg",
+         "id": "1038727499708",
+         "titulo": "厨房防油污贴纸灶台防水防潮防油贴墙贴家用墙面装饰自粘墙纸壁纸",
+         "proveedor": "宿迁亦瑶材料科技有限公司",
+         "tipo": null,
+         "antiguedad": 1,
+         "vendidos": 2609,
+         "peso_kg": 0.63
+        },
+        {
+         "minimo": 2,
+         "chico": 3.16,
+         "lote": 3.16,
+         "mejor": 3.16,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_869296-MLA82393695577_022025-F.jpg",
+         "id": "994214044208",
+         "titulo": "防油厨房贴纸加厚大理石纹防油污防高温耐磨灶台台面桌子茶几贴纸",
+         "proveedor": "温州市膜契装饰材料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 11454,
+         "peso_kg": 0.662
+        },
+        {
+         "minimo": 1,
+         "chico": 3.36,
+         "lote": 3.36,
+         "mejor": 3.36,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_869296-MLA82393695577_022025-F.jpg",
+         "id": "953166593739",
+         "titulo": "厨房防油贴纸防水自粘墙纸灶台面保护垫橱柜桌面大理石贴膜耐高温",
+         "proveedor": "杭州一路发严选电子商务有限公司",
+         "tipo": "经销批发",
+         "antiguedad": 3,
+         "vendidos": 453,
+         "peso_kg": 1
+        },
+        {
+         "minimo": 1000,
+         "chico": 3.0,
+         "lote": 3.0,
+         "mejor": 3.0,
+         "escalon": 1000,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_869296-MLA82393695577_022025-F.jpg",
+         "id": "1062122336344",
+         "titulo": "厨房防油贴纸家用耐高温加厚专用铝箔纸自粘橱柜防水防潮防污墙纸",
+         "proveedor": "温州乾艺装饰材料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 9394,
+         "peso_kg": 0.542
+        },
+        {
+         "minimo": 1,
+         "chico": 3.3,
+         "lote": 3.3,
+         "mejor": 3.3,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_869296-MLA82393695577_022025-F.jpg",
+         "id": "963038251517",
+         "titulo": "批发墙壁贴纸壁纸墙纸自粘防水防潮加厚仿瓷砖墙贴厨房防油遮丑贴",
+         "proveedor": "温州膜法装饰材料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 3763,
+         "peso_kg": 0.665
+        },
+        {
+         "minimo": 1,
+         "chico": 13.8,
+         "lote": 13.8,
+         "mejor": 13.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_721976-MLA101900428405_122025-F.jpg",
+         "id": "1053756932308",
+         "titulo": "厨房防油贴纸防水自粘墙纸灶台面保护垫橱柜桌面大理石贴膜厨房贴",
+         "proveedor": "宿迁楚汐家居有限公司",
+         "tipo": null,
+         "antiguedad": 3,
+         "vendidos": 10452,
+         "peso_kg": 0.63
+        },
+        {
+         "minimo": 1,
+         "chico": 13.78,
+         "lote": 13.78,
+         "mejor": 13.78,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_721976-MLA101900428405_122025-F.jpg",
+         "id": "838739544035",
+         "titulo": "仿大理石贴纸防水防油贴纸灶台耐高温橱柜翻新墙纸墙贴大理石台面",
+         "proveedor": "泗阳县城厢街道寒韵百货经营部(个体工商户)",
+         "tipo": null,
+         "antiguedad": 3,
+         "vendidos": 32436,
+         "peso_kg": 0.5
+        },
+        {
+         "minimo": 1,
+         "chico": 13.3,
+         "lote": 13.3,
+         "mejor": 13.3,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_721976-MLA101900428405_122025-F.jpg",
+         "id": "1049136031637",
+         "titulo": "厨房防油贴纸防火耐高温墙贴防水防潮橱柜墙纸自粘台面锡箔纸灶台",
+         "proveedor": "浙江皓镧薄膜科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 8,
+         "vendidos": 18064,
+         "peso_kg": 0.25
+        },
+        {
+         "minimo": 1,
+         "chico": 13.8,
+         "lote": 13.8,
+         "mejor": 13.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_721976-MLA101900428405_122025-F.jpg",
+         "id": "897662456970",
+         "titulo": "厨房贴纸防油耐高温灶台台面墙纸自粘家用加厚耐脏防水墙贴批发",
+         "proveedor": "温州乐昕装饰材料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 8427,
+         "peso_kg": 0.65
+        },
+        {
+         "minimo": 2,
+         "chico": 13.1,
+         "lote": 13.1,
+         "mejor": 13.1,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_721976-MLA101900428405_122025-F.jpg",
+         "id": "858256976437",
+         "titulo": "厨房防油贴纸无胶静电灶台瓷砖防油烟墙贴橱柜厨房防油防水的贴纸",
+         "proveedor": "丽水悦品塑料制品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 14268,
+         "peso_kg": 2
+        },
+        {
+         "minimo": 1,
+         "chico": 12.31,
+         "lote": 12.31,
+         "mejor": 12.31,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_721976-MLA101900428405_122025-F.jpg",
+         "id": "855275393263",
+         "titulo": "厨房防油贴纸防水自粘墙纸灶台面保护垫橱柜桌面大理石贴膜耐高温",
+         "proveedor": "宿迁楚汐家居有限公司",
+         "tipo": null,
+         "antiguedad": 3,
+         "vendidos": 13914,
+         "peso_kg": 1
+        },
+        {
+         "minimo": 2,
+         "chico": 20.8,
+         "lote": 20.8,
+         "mejor": 20.8,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_721976-MLA101900428405_122025-F.jpg",
+         "id": "647379217034",
+         "titulo": "厨房贴纸防水防油自粘墙贴灶台台面瓷砖橱柜子桌面翻新大理石贴纸",
+         "proveedor": "众铖(湖北)装饰材料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 271764,
+         "peso_kg": 1
+        },
+        {
+         "minimo": 1,
+         "chico": 20.8,
+         "lote": 20.8,
+         "mejor": 20.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_721976-MLA101900428405_122025-F.jpg",
+         "id": "1056848331420",
+         "titulo": "厨房防油贴纸防火耐高温墙贴灶台台面瓷砖翻新橱柜加厚大理石贴膜",
+         "proveedor": "湖北省兆格装饰材料有限公司",
+         "tipo": null,
+         "antiguedad": 2,
+         "vendidos": 37097,
+         "peso_kg": 1.5
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.45,
+        1.96,
+        3.12
+       ],
+       "ejemplo": {
+        "minimo": 1000,
+        "chico": 3.0,
+        "lote": 3.0,
+        "mejor": 3.0,
+        "escalon": 1000,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_869296-MLA82393695577_022025-F.jpg",
+        "id": "1062122336344",
+        "titulo": "厨房防油贴纸家用耐高温加厚专用铝箔纸自粘橱柜防水防潮防污墙纸",
+        "proveedor": "温州乾艺装饰材料有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 1,
+        "vendidos": 9394,
+        "peso_kg": 0.542
+       }
+      },
+      "margen": {
+       "precio_ars": 19694,
+       "lote": 1000,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 7946,
+         "costo_puesto_ars": 13341,
+         "margen_neto_pct": -27.4
+        },
+        "base": {
+         "ingreso_neto_ars": 6636,
+         "costo_puesto_ars": 16401,
+         "margen_neto_pct": -49.6
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 4068,
+         "costo_puesto_ars": 20283,
+         "margen_neto_pct": -82.3
+        }
+       },
+       "fob_maximo_usd": -3.37
+      },
+      "oportunidad": {
+       "lote": 1000,
+       "fob_ars": 3224,
+       "costo_puesto_ars": 16401,
+       "precio_ars": 19694,
+       "ganancia_por_unidad_ars": {
+        "optimista": -5395,
+        "base": -9765,
+        "pesimista": -16215
+       },
+       "ganancia_esperada_del_lote_ars": -10111667,
+       "inversion_ars": 16401000,
+       "retorno_esperado_pct": -61.7,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": 0,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 18000"
+  },
+  {
+   "id": "U006",
+   "enunciado": "Padres de nenes de 1 a 5 años que tienen la bañera llena de juguetes y todo termina en el piso que quiere guardar los juguetes de baño colgados en el azulejo, que escurran y no críen hongos pero las ventosas que traen no se adhieren al azulejo ni a la bañera (se caen con el peso), no hay repuesto de ventosa y las costuras de las tiras se abren",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 925,
+   "productos": [
+    {
+     "id": "U006.P1",
+     "producto": "Bolsa organizadora de juguetes de baño de malla de poliéster 45x35 cm con 2 ventosas de silicona de 55 mm con pestaña de vacío, 2 discos adhesivos 3M VHB de repuesto y tiras cosidas con refuerzo en X",
+     "busqueda_ml": "bolsa juguetes baño sopapa",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -52.1% a $12,144 (referencia del sector: 5.2%); costo puesto $9,508",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 925,
+       "hhi": 1059,
+       "precio_mediano": 12250,
+       "vendidos_del_lider_tipico": 100,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 12144,
+       "publicaciones_halladas": [
+        "Bolsa Red Baño Juguetes Con Sopapa",
+        "Bolsa Red Organizador Juguetes De Baño Infantil Con Sopapas"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 15,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 3.04,
+         "lote": 3.04,
+         "mejor": 3.04,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+         "id": "1041311502397",
+         "titulo": "儿童浴室卡通网格挂袋洗澡玩具悬挂收纳袋浴缸澡堂杂物整理 网 袋",
+         "proveedor": "东阳市森澜贸易有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 499,
+         "peso_kg": 0.045
+        },
+        {
+         "minimo": 1,
+         "chico": 4.8,
+         "lote": 4.8,
+         "mejor": 4.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+         "id": "1032151443349",
+         "titulo": "卡通浴室收纳袋挂袋洗澡玩具宝宝戏水玩具收纳袋内衣内裤收纳网兜",
+         "proveedor": "广州贝森特玩具商行(个人独资)",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 5019,
+         "peso_kg": 0.05
+        },
+        {
+         "minimo": 1,
+         "chico": 2.35,
+         "lote": 2.35,
+         "mejor": 2.35,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+         "id": "958739516003",
+         "titulo": "儿童洗澡玩具收纳网袋玩具兜防水沥干卡通萌鸭宝宝浴室带吸盘挂袋",
+         "proveedor": "义乌市金杰家居用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 27088,
+         "peso_kg": 0.037
+        },
+        {
+         "minimo": 1,
+         "chico": 4.8,
+         "lote": 4.8,
+         "mejor": 4.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+         "id": "1044417869857",
+         "titulo": "一件起批萌鸭儿童玩具收纳网厨房收纳袋宝宝浴室吸盘挂袋厂家直销",
+         "proveedor": "汕头市澄海区简悦玩具厂（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 179,
+         "peso_kg": 0.05
+        },
+        {
+         "minimo": 2,
+         "chico": 2.0,
+         "lote": 2.0,
+         "mejor": 2.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+         "id": "1064905463816",
+         "titulo": "儿童洗澡玩具收纳网袋玩具兜防水沥干卡通萌鸭宝宝浴室带吸盘挂袋",
+         "proveedor": "义乌市青舟供应链有限公司",
+         "tipo": "经销批发",
+         "antiguedad": 3,
+         "vendidos": 4548,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 1,
+         "chico": 2.35,
+         "lote": 2.35,
+         "mejor": 2.35,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+         "id": "733077249673",
+         "titulo": "儿童洗澡玩具收纳网袋玩具兜防水沥干卡通萌鸭宝宝浴室带吸盘挂袋",
+         "proveedor": "金华市朴玥日用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 386697,
+         "peso_kg": 0.09
+        },
+        {
+         "minimo": 1,
+         "chico": 4.5,
+         "lote": 4.5,
+         "mejor": 4.3,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+         "id": "615721129177",
+         "titulo": "浴室收纳袋洗澡玩具杂物收纳袋儿童浴室戏水吸盘便携纱网收纳挂袋",
+         "proveedor": "义乌市酷适日用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 10,
+         "vendidos": 200606,
+         "peso_kg": 0.04
+        },
+        {
+         "minimo": 1,
+         "chico": 4.0,
+         "lote": 3.2,
+         "mejor": 3.2,
+         "escalon": 5,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+         "id": "1052750907513",
+         "titulo": "新款卡通浴室卧室带儿童浴室杂物收纳挂袋简约可爱透气洗浴品挂袋",
+         "proveedor": "武汉市正凯腾宇环境服务有限责任公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 168,
+         "peso_kg": 0.04
+        },
+        {
+         "minimo": 2,
+         "chico": 4.2,
+         "lote": 4.2,
+         "mejor": 4.09,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+         "id": "727163867026",
+         "titulo": "儿童浴室卡通杂物收纳挂袋洗澡戏水玩具收纳网袋浴室带吸盘挂袋",
+         "proveedor": "义乌市新胜日用品厂",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 205555,
+         "peso_kg": 0.08
+        },
+        {
+         "minimo": 1,
+         "chico": 4.5,
+         "lote": 4.5,
+         "mejor": 4.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+         "id": "923560533514",
+         "titulo": "儿童浴室卡通杂物收纳挂袋洗澡戏水玩具收纳网袋浴室带吸盘挂袋",
+         "proveedor": "义乌市甄喜日用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 4,
+         "vendidos": 124,
+         "peso_kg": 0.04
+        },
+        {
+         "minimo": 2,
+         "chico": 5.2,
+         "lote": 5.2,
+         "mejor": 4.8,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+         "id": "694016550292",
+         "titulo": "新款卡通浴室卧室带儿童浴室杂物收纳挂袋简约可爱透气洗浴品挂袋",
+         "proveedor": "义乌市斯波瑞家居用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 13,
+         "vendidos": 252770,
+         "peso_kg": 0.036
+        },
+        {
+         "minimo": 2,
+         "chico": 5.0,
+         "lote": 5.0,
+         "mejor": 4.5,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+         "id": "624040796401",
+         "titulo": "源头工厂亚马逊小孩戏水玩具储物挂篮宝宝洗浴用品收纳袋卡通萌趣",
+         "proveedor": "义乌市美旋日用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 8,
+         "vendidos": 53246,
+         "peso_kg": 0.04
+        },
+        {
+         "minimo": 2,
+         "chico": 4.5,
+         "lote": 4.5,
+         "mejor": 4.5,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+         "id": "624274429169",
+         "titulo": "儿童卡通黄鸭子青蛙洗澡戏水玩具收纳袋浴室吸盘收纳挂袋储物挂篮",
+         "proveedor": "义乌市金杰家居用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 28494,
+         "peso_kg": 0.035
+        },
+        {
+         "minimo": 2,
+         "chico": 4.5,
+         "lote": 4.5,
+         "mejor": 4.5,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+         "id": "1035592109771",
+         "titulo": "新款卡通浴室卧室带儿童浴室杂物收纳挂袋简约可爱透气洗浴品挂袋",
+         "proveedor": "义乌市甄喜日用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 4,
+         "vendidos": 17,
+         "peso_kg": 0.04
+        },
+        {
+         "minimo": 1,
+         "chico": 2.5,
+         "lote": 2.5,
+         "mejor": 2.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_985507-MLA116502783025_082026-F.jpg",
+         "id": "1058518259716",
+         "titulo": "清仓处理亚马逊小孩戏水玩具储物挂篮宝宝洗浴用品收纳袋卡通萌趣",
+         "proveedor": "金华风迈电子商务有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 8,
+         "vendidos": 64,
+         "peso_kg": 0.3
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.3,
+        0.67,
+        0.78
+       ],
+       "ejemplo": {
+        "minimo": 2,
+        "chico": 2.0,
+        "lote": 2.0,
+        "mejor": 2.0,
+        "escalon": 2,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_638115-MLA107598506612_032026-F.jpg",
+        "id": "1064905463816",
+        "titulo": "儿童洗澡玩具收纳网袋玩具兜防水沥干卡通萌鸭宝宝浴室带吸盘挂袋",
+        "proveedor": "义乌市青舟供应链有限公司",
+        "tipo": "经销批发",
+        "antiguedad": 3,
+        "vendidos": 4548,
+        "peso_kg": 0.1
+       }
+      },
+      "margen": {
+       "precio_ars": 12144,
+       "lote": 100,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 3989,
+         "costo_puesto_ars": 8768,
+         "margen_neto_pct": -39.3
+        },
+        "base": {
+         "ingreso_neto_ars": 3182,
+         "costo_puesto_ars": 9508,
+         "margen_neto_pct": -52.1
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 1742,
+         "costo_puesto_ars": 10429,
+         "margen_neto_pct": -71.5
+        }
+       },
+       "fob_maximo_usd": -2.77
+      },
+      "oportunidad": {
+       "lote": 100,
+       "fob_ars": 1102,
+       "costo_puesto_ars": 9508,
+       "precio_ars": 12144,
+       "ganancia_por_unidad_ars": {
+        "optimista": -4779,
+        "base": -6326,
+        "pesimista": -8687
+       },
+       "ganancia_esperada_del_lote_ars": -646167,
+       "inversion_ars": 950800,
+       "retorno_esperado_pct": -68.0,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": 0,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 925"
+  }
+ ]
+}
