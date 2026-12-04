@@ -700,8 +700,8 @@ queda, con su origen explicado; el resultado no depende de él. El costo de Apif
 API. El README se reordenó según los requisitos de la consigna y muestra el lienzo como diagrama
 de Strategyzer.
 
-**Cómo usamos asistentes de IA.** Casi todo el código lo escribió un agente (Claude Code) dirigido
-por Patricio, con las reglas de `AGENTS.md`. Lo que funcionó: pedirle la causa raíz, prerregistrar
+**Cómo usamos asistentes de IA.** Casi todo el código lo escribió un agente (Claude Code),
+con las reglas de `AGENTS.md`. Lo que funcionó: pedirle la causa raíz, prerregistrar
 antes de correr y hacerle comparar cada juez con la regla tonta. Lo que hubo que corregirle:
 inventaba bloqueantes en vez de buscar alternativas (el SMS de 1688, las reseñas, el costo de
 Apify), no leía el material de la materia antes de diseñar (el baseline), gastaba créditos sin

@@ -6,9 +6,11 @@ Los compradores escriben cada día en Mercado Libre qué querían lograr y por q
 Esa señal puede indicar qué conviene importar. Faltante la lee con modelos
 de lenguaje, agrupa a las personas por el problema que comparten, propone qué traer de China y
 somete cada propuesta a los seis chequeos que haría un importador experimentado, con datos reales de Mercado Libre y
-1688. En 4 corridas de test, el Patrón Workflow dejó entre 3 y 9 hipótesis verificadas por corrida y
-403 pesos de oportunidad ajustada por riesgo por cada peso gastado en descubrirlas; el mismo modelo
-con el Patrón One-Shot, en 11 corridas, dejó 4 hipótesis en total y valor negativo (p = 0,0007).
+1688. Comparamos dos variantes: el Patrón Workflow encadena diez pasos con guardrails, herramientas
+y jueces independientes; el Patrón One-Shot le da al mismo modelo un único prompt que describe el
+mismo proceso. En 4 corridas sobre la partición de test, el Workflow dejó entre 3 y 9 hipótesis
+verificadas por corrida y 403 pesos de oportunidad ajustada por riesgo por cada peso gastado en
+descubrirlas; el One-Shot, en 11 corridas, dejó 4 hipótesis en total y valor negativo (p = 0,0007).
 
 [![Demo del Patrón Workflow](docs/demo.gif)](demo/faltante_demo.mp4)
 
