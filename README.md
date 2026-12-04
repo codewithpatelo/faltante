@@ -124,8 +124,7 @@ En orden cronológico:
 
 ## 7. Limitaciones y próximos pasos
 
-Los jueces acuerdan con una persona en 9 de 11 y 10 de 15 casos (la regla tonta: 7 y 9). El
-arancel no usa posición arancelaria, las medidas las estima el modelo y el tamaño del lote se estima
+El arancel es fijo (20 % o 35 %), no el de cada producto; las medidas las estima el modelo y el tamaño del lote se estima
 con ventas acumuladas, sin saber en cuánto tiempo se hicieron. El próximo paso podría ser probar una variante
 intermedia entre el Workflow y el One-Shot: un agente ReAct con las mismas tools, el
 mismo objetivo, el mismo embudo y la misma entrada y salida.

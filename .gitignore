@@ -3,3 +3,10 @@ out_ml/
 .pytest_cache/
 __pycache__/
 demo/faltante_demo.html
+informe/*.aux
+informe/*.bbl
+informe/*.blg
+informe/*.fdb_latexmk
+informe/*.fls
+informe/*.log
+informe/*.out
