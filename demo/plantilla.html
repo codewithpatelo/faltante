@@ -52,17 +52,19 @@ aside h3{margin:0 0 4px;font:600 12px "JetBrains Mono",ui-monospace,monospace;co
 .sec h6,.cuadro h6{margin:0 0 6px;font:600 12px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.04em}
 .it{font-size:11.5px;line-height:1.3;margin-bottom:5px;padding:4px 7px;border-radius:7px;background:#0C1120;animation:in .4s both}
 .flecha{font:28px Inter,system-ui,sans-serif;color:#C4CBE0}
+#nav{display:flex;gap:6px;align-items:center}#nav select{flex:1;min-width:0;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:8px;font:13px Inter,system-ui,sans-serif}
+#nav button{background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:10px;width:34px;height:36px;font:18px Inter,system-ui,sans-serif;cursor:pointer}#nav button:hover,#nav select:hover{border-color:var(--blue)}
 footer{position:fixed;left:28px;bottom:10px;font:11px "JetBrains Mono",ui-monospace,monospace;color:#4a5677}
 </style></head><body>
 <header><h1>Falt<b>ante</b></h1><span class="tag">Patrón Workflow</span><span class="tag" id="modo"></span><div class="sp"></div>
 <div class="costo"><small>costo de la corrida</small><span id="usd">USD 0,00</span></div></header>
 <div id="pipe"></div>
-<main><aside><h3>LA CORRIDA</h3><div id="embudo"></div><h3 style="margin-top:10px">ESTE GRUPO</h3><div id="local"></div></aside>
+<main><aside><h3>LA CORRIDA</h3><div id="embudo"></div><h3 style="margin-top:10px">ESTE GRUPO</h3><div id="nav"><button id="ant" title="grupo anterior">‹</button><select id="sel"></select><button id="sig" title="grupo siguiente">›</button></div><div id="local"></div></aside>
 <section id="escena"><h2 id="titulo"></h2><p id="sub"></p><div id="cuerpo"></div></section></main>
 <footer id="pie"></footer>
 <script>const D=/*DATOS*/null;</script>
 <script>
-const V=+(new URLSearchParams(location.search).get('v')||1), dormir=ms=>new Promise(r=>setTimeout(r,ms/V));
+const V=+(new URLSearchParams(location.search).get('v')||1);let turno=0;const dormir=ms=>{const t=turno;return new Promise((r,x)=>setTimeout(()=>t===turno?r():x('cortado'),ms/V))};
 const $=s=>document.querySelector(s), el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
 const fmt=n=>n==null?'—':Math.round(n).toLocaleString('es-AR'), pesos=n=>'$'+fmt(n), esc=s=>(s||'').toString().replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const PASOS=[['Leer personas','DeepSeek · skill','llm'],['Agrupar','código','cod'],['Lienzo','DeepSeek · skill','llm'],['Proponer','DeepSeek · skill','llm'],
@@ -76,6 +78,8 @@ const C=D.corrida;
 $('#modo').textContent=D.modo==='vivo'?'en vivo':'corrida 1 de test';
 $('#pie').textContent=D.modo==='vivo'?'Mercado Libre: capturas guardadas (se capturó con un navegador)':'Datos y salidas de la corrida 1 de test, 2/12/2026';
 let gasto=0,anim=null,card={},vivos=0,hips=0,grilla=null,lienzo=null;
+const reiniciar=()=>{turno++;gasto=0;card={};vivos=0;hips=0;grilla=null;lienzo=null;H._hip=[];$('#usd').textContent='USD 0,00';$('#cuerpo').innerHTML='';escena('','');
+ document.querySelectorAll('.n').forEach(n=>n.classList.remove('on','ok'));for(let i=0;i<5;i++)$('#l'+i).textContent='—'};
 const costo=async usd=>{const ini=gasto,n=20;for(let k=1;k<=n;k++){gasto=ini+(usd-ini)*k/n;$('#usd').textContent='USD '+gasto.toFixed(2).replace('.',',');await dormir(40)}};
 const escena=(t,s)=>{$('#titulo').textContent=t;$('#sub').textContent=s};
 const cuerpo=()=>{const c=$('#cuerpo');c.innerHTML='';return c};
@@ -117,8 +121,13 @@ const H={
  error(e){escena('Se cortó la corrida',e.texto)}
 };
 const aplicar=async e=>{const r=H[e.tipo]&&H[e.tipo](e);if(r&&r.then)await r};
-async function reproducir(){for(const e of D.eventos){await dormir(e.espera||0);await aplicar(e)}}
+async function reproducir(id){reiniciar();try{for(const e of D.eventos[id]){await dormir(e.espera||0);await aplicar(e)}}catch(x){if(x!=='cortado')throw x}}
+const sel=$('#sel'),ids=D.grupos.map(g=>g.id);
+D.grupos.forEach(g=>sel.append(Object.assign(el('option'),{value:g.id,textContent:`${g.id} · ${g.hipotesis} hip. · ${g.titulo.replace(/^Un grupo identificable de /,'').slice(0,60)}`})));
+const ir=id=>{if(!D.eventos||!D.eventos[id])return;sel.value=id;try{history.replaceState(null,'','#'+id)}catch(e){}reproducir(id)};
+sel.onchange=()=>ir(sel.value);
+$('#ant').onclick=()=>ir(ids[(ids.indexOf(sel.value)-1+ids.length)%ids.length]);$('#sig').onclick=()=>ir(ids[(ids.indexOf(sel.value)+1)%ids.length]);
 function enVivo(){let cadena=Promise.resolve();const s=new EventSource('/eventos');
  s.onmessage=m=>{const e=JSON.parse(m.data);cadena=cadena.then(()=>aplicar(e)).then(()=>dormir(250))};s.addEventListener('cierre',()=>s.close())}
-D.modo==='vivo'?enVivo():reproducir();
+if(D.modo==='vivo'){$('#nav').innerHTML=`<span class="tag">${D.inicial}</span>`;enVivo()}else ir(ids.includes(location.hash.slice(1))?location.hash.slice(1):D.inicial);
 </script></body></html>

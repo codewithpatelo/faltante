@@ -10,7 +10,7 @@ Dos modos:
                             APIFY_TOKEN. Mercado Libre se capturó con un navegador: usa las capturas guardadas, y
                             un producto cuya búsqueda no está capturada queda en «falta dato», como en el Workflow.
 
-    python demo/demo.py                       # reproducir, grupo S046
+    python demo/demo.py                       # reproducir; se navega por los 43 grupos
     python demo/demo.py --modo vivo --grupo S046
 """
 import argparse
@@ -290,8 +290,17 @@ def en_vivo(grupo: str):
 
 # --- Servir ---------------------------------------------------------------------------------------
 
-def pagina(modo: str, eventos: list | None) -> str:
-    datos = {"modo": modo, "corrida": corrida_resumen(), "eventos": eventos}
+def grupos_con_productos() -> list[dict]:
+    """Los grupos de la corrida 1 de test que llegaron a proponer productos, con sus hipótesis."""
+    emp, hip = leer(f"emprender_{PART}.json"), leer(f"hipotesis_{PART}.json")
+    por_id = {g["id"]: g for g in hip["grupos"]}
+    return [{"id": s["id"], "titulo": por_id[s["id"]]["enunciado"], "personas": s["personas_del_grupo"],
+             "hipotesis": sum(p["estado"] == "hipótesis" for p in por_id[s["id"]]["productos"])}
+            for s in emp["segmentos"] if s.get("productos") and s["id"] in por_id]
+
+
+def pagina(modo: str, eventos: dict | None, inicial: str, grupos: list | None = None) -> str:
+    datos = {"modo": modo, "corrida": corrida_resumen(), "eventos": eventos, "inicial": inicial, "grupos": grupos or []}
     return PLANTILLA.read_text(encoding="utf-8").replace("/*DATOS*/null", json.dumps(datos, ensure_ascii=False))
 
 
@@ -305,7 +314,7 @@ def servir_en_vivo(grupo: str, puerto: int):
         except Exception as e:                                  # se muestra en la página en vez de morir en silencio
             cola.put(ev("error", texto=f"{type(e).__name__}: {str(e)[:300]}"))
         cola.put(None)
-    html = pagina("vivo", None).encode("utf-8")
+    html = pagina("vivo", None, grupo).encode("utf-8")
 
     class H(BaseHTTPRequestHandler):
         def log_message(self, *a):
@@ -344,8 +353,10 @@ def main():
     if x.modo == "vivo":
         servir_en_vivo(x.grupo, x.puerto)
         return
-    Path(x.salida).write_text(pagina("reproducir", list(reproducir(x.grupo))), encoding="utf-8")
-    print(f"{x.salida}: grupo {x.grupo}, corrida 1 de test")
+    grupos = grupos_con_productos()
+    eventos = {g["id"]: list(reproducir(g["id"])) for g in grupos}
+    Path(x.salida).write_text(pagina("reproducir", eventos, x.grupo, grupos), encoding="utf-8")
+    print(f"{x.salida}: {len(grupos)} grupos de la corrida 1 de test; arranca en {x.grupo}")
     if not x.no_abrir:
         webbrowser.open(Path(x.salida).resolve().as_uri())
 

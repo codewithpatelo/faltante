@@ -10,6 +10,10 @@ somete cada propuesta a los seis chequeos que haría un importador experimentado
 403 pesos de oportunidad ajustada por riesgo por cada peso gastado en descubrirlas; el mismo modelo
 con el Patrón One-Shot, en 11 corridas, dejó 4 hipótesis en total y valor negativo (p = 0,0007).
 
+[![Demo del Patrón Workflow](docs/demo.gif)](demo/faltante_demo.mp4)
+
+*Demo del Patrón Workflow sobre un grupo de la corrida 1 de test ([video](demo/faltante_demo.mp4)).*
+
 ## 1. Problema y usuario
 
 La función empresarial detecta huecos en el mercado. La información para detectarlos la
@@ -157,7 +161,7 @@ del equipo y se verificaron con el código del repositorio.
 
 `demo/demo.py` muestra el Patrón Workflow paso a paso sobre un grupo de la partición de test.
 
-    python demo/demo.py                          # reproduce la corrida 1 de test (sin claves)
+    python demo/demo.py                          # reproduce la corrida 1 de test, grupo por grupo (sin claves)
     python demo/demo.py --modo vivo --grupo S046 # corre el Workflow en vivo
 
 El modo en vivo necesita `DEEPSEEK_API_KEY`, `ANTHROPIC_API_KEY` y `APIFY_TOKEN`; Mercado Libre usa las
