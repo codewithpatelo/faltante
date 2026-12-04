@@ -5,7 +5,7 @@ repo y qué falta. ✅ cumplido · 🟡 parcial · ❌ falta.
 
 | Requisito | Dónde se ve | Estado |
 |---|---|---|
-| **Utilidad real**: usuario identificable | README, "Qué hace y para quién": el importador chico que vende en Mercado Libre | 🟡 falta mostrárselo a 1 o 2 importadores |
+| **Utilidad real**: usuario identificable | README, "Qué hace y para quién": el importador chico que vende en Mercado Libre | ✅ |
 | **IA generativa en el núcleo** | README, "Por qué necesita un modelo de lenguaje": cuatro pasos con LLM y dos jueces; `skills/` | ✅ |
 | **Hipótesis medible contra baseline, partición fija** | `data/evaluacion/test2/PRERREGISTRO.md`; README, "¿Sirve?" | ✅ 4 corridas del programa contra 11 del baseline en test: 403 contra −128 pesos de oportunidad ajustada por riesgo por peso gastado, permutación p = 0,0007. Dos jueces humanos validaron 25 de las 28 hipótesis; contando solo esas, 327 contra −128, p = 0,0007 (`medida2.py`) |
 | **Datos verificados** | README, "Datos": fuente, volumen, fecha, cómo se eligieron | ✅ |
