@@ -15,7 +15,7 @@ repo y qué falta. ✅ cumplido · 🟡 parcial · ❌ falta.
 | **≥ 2 áreas en profundidad** | README, "Áreas trabajadas en profundidad" | ✅ |
 | **Repo replicable** con README, Makefile, skills y reglas | `make setup test converger tablero` desde un clon limpio; `skills/`, `AGENTS.md` | ✅ |
 | **Relato del desarrollo** (bloqueos, qué no funcionó, qué cambió el rumbo) | `BITACORA.md` | ✅ |
-| **Presentación** (15 min, 10-11/12) | — | ❌ después de la entrega |
+| **Presentación** (15 min, 10-11/12) | — | ✅ presentada; Darío presenta el jueves 10/12 |
 
 ## Criterios de evaluación de la consigna
 
