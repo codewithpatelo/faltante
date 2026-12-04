@@ -24,8 +24,8 @@ repo.
 | Problema, utilidad e hipótesis | 15 % | README: usuario, tarea, hipótesis prerregistrada |
 | Diseño del sistema y uso de LLMs | 25 % | README: proceso, diagrama y áreas; `skills/` (contratos), `harness/modelo.py` (errores y reintento) |
 | Evaluación, evidencia y costos | 25 % | Patrón One-Shot medido en test por el mismo embudo; fallas analizadas en "Qué tan confiable es"; costo y latencia por paso |
-| Ingeniería y trabajo en equipo | 10 % | `make todo` o Docker; `git log` |
-| Exposición y defensa | 25 % | `BITACORA.md` como base del relato |
+| Ingeniería y trabajo en equipo | 10 % | `make todo` o Docker desde un clon limpio reproducen cada corrida idéntica; 25 pruebas (`make test`); GitHub Actions corre los pasos con LLM; `git log` |
+| Exposición y defensa | 25 % | Diapositivas y demo del Patrón Workflow (video en el README); `BITACORA.md` |
 
 Áreas de la lista elegidas: orquestación, evaluación y uso de herramientas (más skills y
 observabilidad); detalle en el README.
