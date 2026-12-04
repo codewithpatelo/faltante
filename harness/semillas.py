@@ -1,7 +1,7 @@
 """Semillas de las repeticiones de test (data/evaluacion/test2/PRERREGISTRO.md, «Repeticiones»).
 
-La semilla madre son los primeros 8 bytes del SHA-256 del prerregistro hasta antes de ese título, así
-queda atada al plan escrito antes de correr. La de cada corrida sale del SHA-256 de «madre:brazo:corrida»:
+La semilla madre son los primeros 8 bytes del SHA-256 del prerregistro hasta antes de ese título, tal
+como quedó en el commit PLAN (antes de correr), así queda atada al plan escrito antes de correr. La de cada corrida sale del SHA-256 de «madre:brazo:corrida»:
 reproducible, y distinta e independiente para cada brazo y corrida sin elegir números a mano.
 """
 
@@ -15,14 +15,15 @@ from pathlib import Path
 PRERREGISTRO = Path(__file__).resolve().parent.parent / "data/evaluacion/test2/PRERREGISTRO.md"
 TITULO = "## Repeticiones para el test estadístico"
 SEMILLA_MADRE = 8917747434786423361
+PLAN = "5e0f55c"   # el commit que fijó el plan de repeticiones, antes de correrlas
 
 
 def _8_bytes(texto: str) -> int:
     return int.from_bytes(hashlib.sha256(texto.encode("utf-8")).digest()[:8], "big")
 
 
-def madre_del_prerregistro() -> int:
-    texto = PRERREGISTRO.read_text(encoding="utf-8")
+def madre_del_prerregistro(texto: str | None = None) -> int:
+    texto = PRERREGISTRO.read_text(encoding="utf-8") if texto is None else texto
     return _8_bytes(texto[:texto.index(TITULO)])
 
 

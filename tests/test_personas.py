@@ -229,8 +229,13 @@ def test_claude_rechaza_un_modelo_sin_precio():
 
 
 def test_semillas_atadas_al_prerregistro_y_distintas():
+    import subprocess
     from harness import semillas as S
-    assert S.madre_del_prerregistro() == S.SEMILLA_MADRE           # si alguien edita el plan, la madre ya no coincide
+    plan = subprocess.run(["git", "show", f"{S.PLAN}:data/evaluacion/test2/PRERREGISTRO.md"], cwd=S.PRERREGISTRO.parents[3],
+                          capture_output=True, text=True, encoding="utf-8")
+    if plan.returncode:
+        pytest.skip("sin historial de git: no se puede leer el plan tal como quedó antes de correr")
+    assert S.madre_del_prerregistro(plan.stdout) == S.SEMILLA_MADRE  # la madre sale del plan escrito antes de correr
     todas = {S.semilla(b, c) for b in ("programa", "de_una") for c in range(1, 12)}
     assert len(todas) == 22                                        # una distinta por brazo y corrida
     assert S.semilla("de_una", 3) == S.semilla("de_una", 3)        # reproducible

@@ -63,9 +63,12 @@ def capturas(patron: str) -> dict:
     return juntas
 
 
-def cambios() -> dict | None:
-    """Los tipos de cambio (yuanes y pesos por dólar) de la captura de 1688 más reciente: salen de API ese día."""
-    todos = [json.loads(f.read_text(encoding="utf-8")).get("cambios") for f in sorted((RAIZ / "data/capturas").glob("captura_1688_fotos_*.json"))]
+def cambios(particion: str = "*") -> dict | None:
+    """Los tipos de cambio (yuanes y pesos por dólar) de la captura de 1688 más reciente de esa partición (la de
+    esa corrida), que salen de API ese día; sin partición o si no hay captura propia, la más reciente de todas."""
+    propias = sorted((RAIZ / "data/capturas").glob(f"captura_1688_fotos_{particion}_2*.json"))
+    todos = [json.loads(f.read_text(encoding="utf-8")).get("cambios")
+             for f in propias or sorted((RAIZ / "data/capturas").glob("captura_1688_fotos_*.json"))]
     return next((c for c in reversed(todos) if c), None)
 
 
@@ -339,7 +342,7 @@ if __name__ == "__main__":
     resenas = {u: n for f in sorted((RAIZ / "data/capturas").glob("captura_resenas_*.json"))
                for u, n in json.loads(f.read_text(encoding="utf-8"))["resenas"].items()}
     emparejados = f"data/serendipia/emparejados_{particion}.json"
-    c = converger(emprendido, capturas("captura_ml_*.json"), capturas_1688(), cambios(), guardado(emparejados, "fotos"), resenas or None,
+    c = converger(emprendido, capturas("captura_ml_*.json"), capturas_1688(), cambios(particion), guardado(emparejados, "fotos"), resenas or None,
                   guardado(emparejados, "competidores") or None)
     (RAIZ / f"data/serendipia/hipotesis_{particion}.json").write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8")
     print(resumen(c))
