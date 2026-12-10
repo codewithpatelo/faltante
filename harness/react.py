@@ -4,18 +4,19 @@ camino lo elige el modelo. En cada vuelta razona, pide una herramienta, ve el re
 los pasos) y el Patrón One-Shot (data/evaluacion/test2/de_una.py: una sola llamada); diagrama en docs/react.svg.
 
 Recibe lo mismo que el One-Shot (el objetivo, el proceso descripto y el formato de salida de de_una.md), pero
-no recibe los datos en el prompt: los lee con herramientas cuando quiere, y además puede consultar 1688, el
-tipo de cambio y el margen, que el One-Shot tiene que estimar. Las herramientas son funciones del programa que
+no recibe los datos en el prompt: los lee con herramientas cuando quiere, y además puede consultar lo que depende
+del producto que elige y el One-Shot tiene que estimar: las ofertas de 1688 y las reseñas de los líderes. Las
+herramientas de afuera son las mismas que las del Workflow (1688 por imagen y tipo de cambio, docs/react.svg); el
+margen no es una herramienta: lo calculan los filtros, como en el Workflow. Las herramientas son funciones del programa que
 ya existen; ninguna juzga. Lo que entrega pasa después por los mismos filtros (harness/converger.py), con los
 mismos jueces, como las hipótesis de los otros dos brazos: quien propone no mide.
 
     leer_skill         los 4 skills del Workflow, por si quiere seguir uno
     listar_busquedas   las búsquedas de la partición y sus productos ancla
     leer_voces         opiniones y preguntas de un producto ancla (harness/personas.py, como el One-Shot)
-    ver_busqueda_ml    lo que se ofrece en una búsqueda capturada de Mercado Libre
+    ver_busqueda_ml    lo que se ofrece en una búsqueda capturada de Mercado Libre, con las reseñas capturadas
     buscar_1688        ofertas de 1688 parecidas a la foto de los líderes de una búsqueda capturada (Apify)
     tipo_de_cambio     yuanes y pesos por dólar de la captura de 1688 de la partición
-    calcular_margen    margen neto con el modelo de costos del programa (harness/costo_puesto.py)
     entregar           cierra la corrida; el código valida el formato y, si falla, devuelve los errores
 
 Topes a la vista, abajo. Al llegar a uno, el agente tiene VUELTAS_PARA_ENTREGAR vueltas para entregar; si no
@@ -35,7 +36,6 @@ import sys
 import time
 
 from harness import converger as C
-from harness import costo_puesto as U
 from harness import semillas as S
 from harness.emprender import CHINO, NECESARIOS, REGIMENES, al_formato_del_programa
 from harness.modelo import RespuestaCortada, cliente_llm, costo, costos
@@ -73,20 +73,15 @@ ESQUEMAS = [
                            "precio, vendidos y cuántas voces tiene) y si su listado está capturado."),
     _f("leer_voces", "Las opiniones (o) y preguntas (p) de un producto ancla, con su id para citarlas.",
        {"producto": TXT}, ("producto",)),
-    _f("ver_busqueda_ml", "Lo que hoy se ofrece en una búsqueda de Mercado Libre capturada: título, precio, «+N vendidos» "
-                          "y si llega por Compra Internacional. Solo búsquedas capturadas; una búsqueda nueva se puede "
-                          "proponer igual y se captura después de la corrida.", {"busqueda": TXT}, ("busqueda",)),
+    _f("ver_busqueda_ml", "Lo que hoy se ofrece en una búsqueda de Mercado Libre capturada: título, precio, «+N vendidos», "
+                          "si llega por Compra Internacional y cuántas reseñas tiene (null si no se capturaron). Solo "
+                          "búsquedas capturadas; una búsqueda nueva se puede proponer igual y se captura después de la corrida.",
+       {"busqueda": TXT}, ("busqueda",)),
     _f("buscar_1688", "Busca en 1688 por imagen, con la foto de los líderes de una búsqueda de Mercado Libre capturada. "
                       "Devuelve las ofertas parecidas: precio en yuanes, pedido mínimo, escalones por cantidad, peso. "
                       "Parecido no es igual: puede traer repuestos o versiones más simples. Cuesta dinero (Apify) y "
                       f"tiene un tope de {MAX_FOTOS_1688} fotos por corrida.", {"busqueda": TXT}, ("busqueda",)),
     _f("tipo_de_cambio", "Yuanes y pesos (oficial, venta) por dólar."),
-    _f("calcular_margen", "Margen neto de vender en Mercado Libre algo comprado en 1688, con el modelo de costos del "
-                          "programa (flete, arancel, tasa de estadística, comisión, impuestos, publicidad y devoluciones), "
-                          "en tres escenarios, y si el base supera el margen de referencia del sector.",
-       {"precio_ml_ars": NUM, "fob_usd": NUM, "largo_cm": NUM, "ancho_cm": NUM, "alto_cm": NUM,
-        "lote": {"type": "integer", "description": "unidades del primer lote (opcional)"}},
-       ("precio_ml_ars", "fob_usd", "largo_cm", "ancho_cm", "alto_cm")),
     _f("entregar", "Termina la corrida con las hipótesis que pasan todos los descartes, en el formato de <salida>. "
                    "Una lista vacía es una respuesta válida.",
        {"hipotesis": {"type": "array", "items": {"type": "object"}}}, ("hipotesis",)),
@@ -96,8 +91,8 @@ HERRAMIENTAS_Y_FUENTES = f"""<fuentes>
 No tenés los datos en este mensaje: los leés con herramientas, cuando y cuanto quieras. Empezá por
 listar_busquedas. Por cada producto de Mercado Libre hay opiniones de quienes lo compraron (ids que empiezan
 con "o") y preguntas de quienes dudan (ids que empiezan con "p"): son los votos con las manos. Lo que hoy se
-ofrece en cada búsqueda, con precio y «+N vendidos», son los votos con los pies. Podés consultar 1688, el
-tipo de cambio y el margen con el modelo de costos. Cada vuelta y cada búsqueda en 1688 cuestan: tenés como
+ofrece en cada búsqueda, con precio, «+N vendidos» y reseñas, son los votos con los pies. Podés consultar
+1688 y el tipo de cambio. Cada vuelta y cada búsqueda en 1688 cuestan: tenés como
 mucho {MAX_VUELTAS} vueltas y {MAX_FOTOS_1688} fotos en 1688.
 </fuentes>"""
 
@@ -146,9 +141,9 @@ class Herramientas:
     """Lo que el agente puede hacer, sobre funciones del programa. `buscar` es proveedores.buscar (se inyecta
     para probar sin Apify); `cambio`, el tipo de cambio de la partición."""
 
-    def __init__(self, particion: str, ml: dict, cambio: dict | None, buscar=None):
+    def __init__(self, particion: str, ml: dict, cambio: dict | None, buscar=None, resenas: dict | None = None):
         from harness import proveedores as P
-        self.particion, self.ml, self.cambio = particion, ml, cambio
+        self.particion, self.ml, self.cambio, self.resenas = particion, ml, cambio, resenas or {}
         self.buscar, self.oferta = buscar or P.buscar, P.oferta
         self.productos = productos(particion)
         self.fotos_usadas, self.en_1688, self.entregado = 0, {}, None
@@ -198,7 +193,8 @@ class Herramientas:
     def ver_busqueda_ml(self, busqueda: str):
         pubs = self._captura(busqueda).get("publicaciones", [])[:PUBLICACIONES_QUE_VE]
         return [{"titulo": x["titulo"], "precio": x.get("precio"), "vendidos": x.get("vendidos", 0),
-                 "compra_internacional": bool(x.get("internacional"))} for x in pubs if x.get("titulo")]
+                 "compra_internacional": bool(x.get("internacional")), "resenas": self.resenas.get(x.get("url"))}
+                for x in pubs if x.get("titulo")]
 
     def buscar_1688(self, busqueda: str):
         if busqueda in self.en_1688:
@@ -218,16 +214,6 @@ class Herramientas:
         if not self.cambio:
             raise Rechazo("no hay tipo de cambio guardado para esta partición")
         return {k: self.cambio[k] for k in ("cny_por_usd", "ars_por_usd")}
-
-    def calcular_margen(self, precio_ml_ars: float, fob_usd: float, largo_cm: float, ancho_cm: float, alto_cm: float, lote: int | None = None):
-        if not self.cambio:
-            raise Rechazo("no hay tipo de cambio guardado para esta partición")
-        if min(precio_ml_ars, fob_usd, largo_cm, ancho_cm, alto_cm) <= 0 or (lote is not None and lote < 1):
-            raise Rechazo("precio, FOB, medidas y lote tienen que ser positivos")
-        volumen = max(largo_cm * ancho_cm * alto_cm / 1e6, 1e-4)
-        mg = U.margen({"fob": [fob_usd] * 3, "die": list(C.ARANCEL), "volumen_m3": volumen}, precio_ml_ars, self.cambio["ars_por_usd"], lote)
-        return {**mg, "margen_de_referencia_pct": round(U.MIN_MARGEN_NETO * 100, 2),
-                "supera_la_referencia": mg["escenarios"]["base"]["margen_neto_pct"] >= U.MIN_MARGEN_NETO * 100}
 
     def entregar(self, hipotesis):
         errores = errores_de_entrega(hipotesis)
@@ -281,7 +267,7 @@ def main():
     particion = sys.argv[1] if len(sys.argv) > 1 else "escala_dev"
     if particion == "escala_test" and not PRERREGISTRO_DE_TEST.exists():
         sys.exit(f"test se corre una sola vez y con prerregistro: falta {PRERREGISTRO_DE_TEST}")
-    h = Herramientas(particion, C.capturas("captura_ml_*.json"), C.cambios(particion))
+    h = Herramientas(particion, C.capturas("captura_ml_*.json"), C.cambios(particion), resenas=C.resenas_capturadas())
     salida = react(cliente_llm(), particion, h)
     destino = RAIZ / DESTINO.format(particion=particion, sufijo=S.sufijo())
     destino.write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")

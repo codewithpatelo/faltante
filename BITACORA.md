@@ -741,8 +741,8 @@ acumula y se borra al traer los datos.
 **Qué probamos.** Escribir la variante intermedia que el README dejaba como próximo paso: un agente
 ReAct (`harness/react.py`) con el objetivo, el proceso y la salida del One-Shot (`de_una.md`), pero
 que lee los datos con herramientas en vez de recibirlos en el prompt: las voces crudas (como el
-One-Shot), las búsquedas capturadas de Mercado Libre, 1688 por imagen, el tipo de cambio y el
-margen del modelo de costos. Ninguna herramienta juzga; lo que entrega pasa por los mismos
+One-Shot), las búsquedas capturadas de Mercado Libre con las reseñas de cada publicación, 1688 por
+imagen y el tipo de cambio. Ninguna herramienta juzga; lo que entrega pasa por los mismos
 filtros. Partimos del agente que se borró el 5/11 (`git show cad44ca:harness/agente.py`): el bucle
 y el rechazo de llamadas mal hechas sirvieron; las herramientas y el modelo, no.
 
@@ -757,7 +757,14 @@ rechaza lo que no se puede medir y el agente corrige; una llamada mal hecha no c
 los topes de vueltas, de gasto y de fotos cortan; test no corre sin prerregistro. Rompimos a
 propósito cada guardrail y en cada caso falló una prueba. No se corrió con el modelo de verdad.
 
-**Qué decidimos.** El agente lee voces crudas. Presupuesto del experimento, unos USD 100: por
+**Qué decidimos.** Contrastado con la presentación y el informe (lámina 17, sección 7): se
+agregaron las reseñas, que el diseño pone en la entrada y que el informe señala como parte de lo
+que hay que consultar, y se sacó una herramienta de margen que el diseño no tiene («mismas tools»):
+el margen lo calculan los filtros, como en el Workflow. Queda por decidir si el verificador, que
+hoy revisa en código que cada hipótesis se pueda medir, pasa a ser un juez de otro proveedor que
+mire si se cumplió el objetivo, como dibuja el diagrama. Se declaran en el prerregistro: el agente
+recibe el proceso escrito del One-Shot, y el tipo de cambio es el guardado de la partición (el
+mismo que usan los filtros), no el del día. El agente lee voces crudas. Presupuesto del experimento, unos USD 100: por
 corrida, hasta USD 8 de modelo y 240 fotos de 1688 (unos USD 3; Apify cobra ~USD 0,013 por foto,
 lo caro del Workflow fue el juez de fotos, Claude Sonnet). Lo que el agente busca en 1688 queda en
 su trayectoria, no en `data/capturas/`, para no cambiar lo que leen las corridas ya hechas. El

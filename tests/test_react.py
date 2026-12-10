@@ -72,7 +72,7 @@ def test_el_verificador_rechaza_lo_que_no_se_puede_medir_y_el_agente_tiene_otra_
 def test_una_llamada_mal_hecha_vuelve_como_error_y_no_corta_la_corrida(h):
     malas = [("no_existe", {}), ("leer_voces", "{no es json"), ("leer_voces", {"producto": "ZZ"}), ("leer_voces", {}),
              ("ver_busqueda_ml", {"busqueda": "sin capturar"}), ("leer_skill", {"nombre": "mismo_producto"}),   # un skill de juez: no
-             ("calcular_margen", {"precio_ml_ars": 30000, "fob_usd": -1, "largo_cm": 1, "ancho_cm": 1, "alto_cm": 1})]
+             ("calcular_margen", {"precio_ml_ars": 30000, "fob_usd": 1}), ("buscar_1688", {"busqueda": "sin capturar"})]
     salida = R.react(Falso([malas, [("entregar", {"hipotesis": []})]]), "escala_dev", h)
     assert [t["error"] for t in salida["trayectoria"]] == [True] * len(malas) + [False]
     assert salida["termino"] == "entregó" and salida["segmentos"] == []
@@ -106,10 +106,13 @@ def test_1688_cuesta_fotos_y_no_se_paga_dos_veces_la_misma_busqueda(h, monkeypat
     assert error and "fotos" in resultado and len(h.buscadas) == 1
 
 
-def test_el_margen_es_el_del_modelo_de_costos_del_programa(h):
-    barato, _ = h.despachar("calcular_margen", json.dumps({"precio_ml_ars": 30000, "fob_usd": 1, "largo_cm": 10, "ancho_cm": 5, "alto_cm": 3}))
-    caro, _ = h.despachar("calcular_margen", json.dumps({"precio_ml_ars": 30000, "fob_usd": 15, "largo_cm": 10, "ancho_cm": 5, "alto_cm": 3}))
-    assert json.loads(barato)["supera_la_referencia"] and not json.loads(caro)["supera_la_referencia"]
+def test_ve_las_resenas_capturadas_y_tiene_las_mismas_tools_de_afuera_que_el_workflow(monkeypatch):
+    monkeypatch.setattr(R, "productos", lambda particion: PRODUCTOS)
+    h = R.Herramientas("escala_dev", ML, CAMBIO, buscar=lambda fotos: [], resenas={"u0": 820})
+    vistas = json.loads(h.despachar("ver_busqueda_ml", json.dumps({"busqueda": "guia angulo"}))[0])
+    assert [v["resenas"] for v in vistas] == [820, None, None]                 # la que no se capturó no se inventa
+    assert {e["function"]["name"] for e in R.ESQUEMAS} == {"leer_skill", "listar_busquedas", "leer_voces", "ver_busqueda_ml",
+                                                           "buscar_1688", "tipo_de_cambio", "entregar"}   # el margen lo calculan los filtros
 
 
 def test_las_instrucciones_son_las_del_one_shot_con_las_herramientas_en_lugar_de_los_datos():

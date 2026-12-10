@@ -79,6 +79,12 @@ def capturas(patron: str, corrida: str | None = None) -> dict:
     return juntas
 
 
+def resenas_capturadas(corrida: str | None = None) -> dict:
+    """URL de una publicación de Mercado Libre -> cuántas reseñas tiene, de las capturas de reseñas de los líderes."""
+    return {u: n for f in archivos("captura_resenas_*.json", corrida)
+            for u, n in json.loads(f.read_text(encoding="utf-8"))["resenas"].items()}
+
+
 def cambios(particion: str = "*") -> dict | None:
     """Los tipos de cambio (yuanes y pesos por dólar) de la captura de 1688 más reciente de esa partición (la de
     esa corrida), que salen de API ese día; sin partición o si no hay captura propia, la más reciente de todas."""
@@ -357,8 +363,7 @@ if __name__ == "__main__":
     # con otro piso de demanda (análisis de sensibilidad) la salida va aparte y no pisa la corrida
     corrida = particion + ("" if DEMANDA_MINIMA == 3000 else f"_piso{DEMANDA_MINIMA}")
     emprendido = json.loads((RAIZ / f"data/serendipia/emprender_{particion}.json").read_text(encoding="utf-8"))
-    resenas = {u: n for f in archivos("captura_resenas_*.json", corrida)
-               for u, n in json.loads(f.read_text(encoding="utf-8"))["resenas"].items()}
+    resenas = resenas_capturadas(corrida)
     emparejados = "data/serendipia/" + vio(corrida).get("emparejados", f"emparejados_{particion}.json")
     c = converger(emprendido, capturas("captura_ml_*.json", corrida), capturas_1688(corrida), cambios(particion),
                   guardado(emparejados, "fotos"), resenas or None, guardado(emparejados, "competidores") or None)
