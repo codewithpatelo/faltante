@@ -1,0 +1,50 @@
+{
+ "version": "mismo_producto_3",
+ "version_competidores": "competidores_con_marca_1",
+ "juez": "claude-sonnet-5-5",
+ "juez_de_competidores": "claude-haiku-5-5",
+ "costo": {
+  "tokens_entrada": 0,
+  "tokens_salida": 0,
+  "usd": 0.0,
+  "segundos": 0
+ },
+ "costo_competidores": {
+  "tokens_entrada": 3069,
+  "tokens_salida": 4032,
+  "usd": 0.0023,
+  "segundos": 14.3
+ },
+ "competidores": {
+  "R001.P1": {
+   "Torquimetro Digital Encastre 1/2 1.5 - 200nm Crossmaster 9936126": null,
+   "Torquimetro Digital Bremen 1/2 Cubo 10-200nm 1/4 3/8 8209": null,
+   "Torquimetro Digital 1/2 Crossmaster 9936138 3-200nm Color Amarillo": null,
+   "Torquimetro Digital Encastre 1/2 + Adap Encastre 1/4 3/8": null,
+   "Torquimetro Digital Encastre 1/2 200nm Crossmaster 9936126": null,
+   "Torquimetro Digital 1/2 10 A 200 N·m Adap 1/4 3/8 Bremen": null,
+   "Torquimetro Digital Con Sonido Encastre De 1/2 De 0 A 20 Kg": null,
+   "Torquimetro 1/2 Con Pantalla Led Torquimetro Digital": null,
+   "Torquimetro Digital Encastre 1/2  200nm Crossmaster 9936126": null,
+   "Torquimetro Digital torque adapter Profesional 1/4 3/8 1/2 Ruhlmann Ru40501": null,
+   "Torquimetro Digital 1/2  20 A 200nm Mlat Torque Certificado": null,
+   "Torquimetro Digital Encastre 1/2  10-200 Crossmaster 9936126": null,
+   "Torquímetro Zafe Crossmaster 9936138 1/2  Estuche": null,
+   "Torquimetro Digital 1/2  Profesional 10-200 Nm Lcd Luqstoff": null,
+   "Torquimetro Digital 1/2 Cubo 10-200nm Adap 1/4 3/8 + Pilas": null,
+   "Torquimetro Torque 1/2 1/4 3/8 20kg Digital Cubo Encastre": null,
+   "Torquimetro Digital 1/2 Crossmaster 9936138 3-200nm": null,
+   "Torquímetro Digital-1/2  3/8  1/4  De 0-20kg/6-200n.m Sonido": null,
+   "Torquimetro Digital Bremen 1/2 Cubo 10 - 200 Nm  8209": null,
+   "Torquímetro Digital Con Ángulo Goniómetro 1/2 10-200nm Hc": null,
+   "Torquímetro Digital PATAGONIA TOOLS K-200 Pantalla LCD Encastre 1/2\", 1/4\" y 3/8\" 200Nm": null,
+   "Torquimetro Digital Profesional  1/2  10-200 Nm L5824": null,
+   "Torquimetro Digital Torque Mecanica 20-200nm 1/2 Pulgada": null,
+   "Torquímetro Digital Enc1/2  10-200nm + Adaptador Crossmaster": null,
+   "Kit Bremen: Torquimetro Digital 1/2 Cubo 10-200nm + Juego Sondas Galgas Milimetricas 20 Pz Dgm": null,
+   "Torquímetro Digital Cubo 1/2 10-200nm Con Adaptador Bremen Azul": null
+  }
+ },
+ "fotos": {},
+ "costo_acumulado_usd": 0.0023
+}
