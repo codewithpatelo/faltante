@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 188962,
+  "tokens_salida": 7689,
+  "usd": 0.4548,
+  "segundos": 74.0
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 11646,
-  "tokens_salida": 15593,
-  "usd": 0.009,
-  "segundos": 61.1
  },
  "competidores": {
   "R001.P1": {
@@ -118,6 +118,283 @@
    "Fuente Bebedera Automatica Para Gato Con Luz. Catit Pixi. Color Blanco": "Catit"
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.009
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_693458-MLA100072088117_122025-F.jpg": {
+   "busqueda": "bebedero fuente gato",
+   "producto": "Fuente de agua recirculante eléctrica para mascotas, 2.4 L, cuerpo blanco con bandeja de acero inoxidable, bomba, luz LED y ventana de nivel, con adaptador de corriente",
+   "titulo_ml": "Fuente De Agua Recirculante Gadnic 2.4 L 5v Tres Modos Bomba Silenciosa Luz Led Para Gatos Y Perros",
+   "precio_ml": 70799,
+   "unidades_ml": 1,
+   "ofertas": {
+    "970294468218": {
+     "veredicto": "mismo",
+     "que_es": "Fuente de agua 'flor' para mascotas, versiones estándar y de gama alta, con enchufe",
+     "variante": 3,
+     "unidades": 1
+    },
+    "867153750638": {
+     "veredicto": "mismo",
+     "que_es": "Fuente de agua para mascotas de 2.4 L, redonda, de acero inoxidable, con enchufe y otras versiones",
+     "variante": 8,
+     "unidades": 1
+    },
+    "992397011223": {
+     "veredicto": "otro",
+     "que_es": "Filtro de espuma de repuesto para fuente de mascotas",
+     "variante": null,
+     "unidades": 1
+    },
+    "946541319610": {
+     "veredicto": "mismo",
+     "que_es": "Fuente de agua para mascotas de 2.4 L, redonda, de acero inoxidable, con luz LED",
+     "variante": 18,
+     "unidades": 1
+    },
+    "999353405483": {
+     "veredicto": "otro",
+     "que_es": "Filtros de carbón activado de repuesto para fuente de mascotas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1075787357496": {
+     "veredicto": "otro",
+     "que_es": "Filtros de repuesto para fuente de mascotas",
+     "variante": null,
+     "unidades": 1
+    },
+    "962558939587": {
+     "veredicto": "mismo",
+     "que_es": "Fuente de agua de 2.4 L con LED y corte por falta de agua; también vende filtros",
+     "variante": 23,
+     "unidades": 1
+    },
+    "906124740373": {
+     "veredicto": "variante",
+     "que_es": "Fuente de acero inoxidable de 3.2 L, de otro diseño (sin la flor)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1044804206774": {
+     "veredicto": "mismo",
+     "que_es": "Fuente de agua 'flor' de 2.4 L con bandeja de acero; también vende filtros",
+     "variante": 7,
+     "unidades": 1
+    },
+    "961637658056": {
+     "veredicto": "variante",
+     "que_es": "Fuente de acero inoxidable de 3.2 L, de otro diseño (sin la flor)",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_828470-MLA90148204291_082025-F.jpg": {
+   "busqueda": "bebedero fuente gato",
+   "producto": "Fuente de agua eléctrica para mascotas con filtro, base blanca con ventana azul, tazón de acero inoxidable y surtidor en forma de flor (aprox. 2.5 L)",
+   "titulo_ml": "Bebedero Gatos Perro Fuente Agua Filtro Recipiente Mascota",
+   "precio_ml": 44999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "950694192632": {
+     "veredicto": "mismo",
+     "que_es": "Fuente de agua para mascotas con flor, 2.5L, varias versiones",
+     "variante": 4,
+     "unidades": 1
+    },
+    "846900929728": {
+     "veredicto": "otro",
+     "que_es": "Filtros de espuma de repuesto para fuente de agua",
+     "variante": null,
+     "unidades": 1
+    },
+    "798778651396": {
+     "veredicto": "mismo",
+     "que_es": "Fuente de agua para mascotas con flor, 2.5L, varias versiones",
+     "variante": 4,
+     "unidades": 1
+    },
+    "1049639175017": {
+     "veredicto": "variante",
+     "que_es": "Fuente de agua para mascotas con surtidor de varios caños, 2.5L acero inoxidable",
+     "variante": null,
+     "unidades": 1
+    },
+    "1073324175563": {
+     "veredicto": "otro",
+     "que_es": "Filtro de repuesto para fuente de agua",
+     "variante": null,
+     "unidades": 1
+    },
+    "1006478350642": {
+     "veredicto": "variante",
+     "que_es": "Fuente de agua para mascotas 2.5L, versiones con USB y adaptador",
+     "variante": null,
+     "unidades": 1
+    },
+    "1005823685878": {
+     "veredicto": "variante",
+     "que_es": "Fuente de agua para mascotas con surtidor de varios caños, varias versiones",
+     "variante": null,
+     "unidades": 1
+    },
+    "1062736896284": {
+     "veredicto": "mismo",
+     "que_es": "Fuente de agua para mascotas con flor, varias versiones con USB",
+     "variante": 11,
+     "unidades": 1
+    },
+    "932118372201": {
+     "veredicto": "mismo",
+     "que_es": "Fuente de agua para mascotas 2.5L con carbón activado, varias versiones",
+     "variante": 32,
+     "unidades": 1
+    },
+    "1039153582522": {
+     "veredicto": "mismo",
+     "que_es": "Fuente de agua para mascotas con flor, varias versiones",
+     "variante": 4,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_676781-MLA116093692624_092026-F.jpg": {
+   "busqueda": "cambiador portatil",
+   "producto": "Cambiador/colchoneta plegable impermeable para bebés con estampado, una pieza",
+   "titulo_ml": "Cambiador Para Bebes Impermeable Estampa nena",
+   "precio_ml": 9961,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1010472218857": {
+     "veredicto": "otro",
+     "que_es": "sábana ajustable/ropa de cama de gasa doble capa",
+     "variante": null,
+     "unidades": 1
+    },
+    "1037687571469": {
+     "veredicto": "otro",
+     "que_es": "edredón de relleno (de soja) para cama",
+     "variante": null,
+     "unidades": 1
+    },
+    "1092963204825": {
+     "veredicto": "otro",
+     "que_es": "edredón de relleno de algodón de Xinjiang",
+     "variante": null,
+     "unidades": 1
+    },
+    "1074929684673": {
+     "veredicto": "otro",
+     "que_es": "edredón de primavera-otoño de gasa doble capa",
+     "variante": null,
+     "unidades": 1
+    },
+    "897278517310": {
+     "veredicto": "otro",
+     "que_es": "edredón fino de verano con relleno de algodón",
+     "variante": null,
+     "unidades": 1
+    },
+    "1056683982208": {
+     "veredicto": "otro",
+     "que_es": "sábana ajustable y fundas de almohada de gasa doble capa",
+     "variante": null,
+     "unidades": 1
+    },
+    "1092680922014": {
+     "veredicto": "otro",
+     "que_es": "edredón de algodón de Xinjiang (verano, otoño, invierno)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1013264721475": {
+     "veredicto": "otro",
+     "que_es": "sábana y fundas de almohada de gasa doble capa",
+     "variante": null,
+     "unidades": 1
+    },
+    "1067597285661": {
+     "veredicto": "otro",
+     "que_es": "juego de sábana ajustable y fundas de almohada de gasa doble capa",
+     "variante": null,
+     "unidades": 1
+    },
+    "931117564314": {
+     "veredicto": "otro",
+     "que_es": "sábana de gasa doble capa, juego de cama",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_886430-MLA116089101304_092026-F.jpg": {
+   "busqueda": "cambiador portatil",
+   "producto": "Cambiador de bebé impermeable plegable con estampa, unisex (colchoneta acolchada para cambiar pañales)",
+   "titulo_ml": "Cambiador Para Bebes Impermeable Estampa Unisex",
+   "precio_ml": 9961,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1061470893666": {
+     "veredicto": "otro",
+     "que_es": "almohada cervical de alforfón, con opción de calefacción",
+     "variante": null,
+     "unidades": 1
+    },
+    "905797181737": {
+     "veredicto": "otro",
+     "que_es": "edredón de algodón para niños, invierno",
+     "variante": null,
+     "unidades": 1
+    },
+    "942929643685": {
+     "veredicto": "otro",
+     "que_es": "juego de sábanas y funda nórdica de 4 piezas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1064489711106": {
+     "veredicto": "otro",
+     "que_es": "almohada cervical de alforfón con calefacción",
+     "variante": null,
+     "unidades": 1
+    },
+    "1083969277734": {
+     "veredicto": "otro",
+     "que_es": "edredón acolchado de primavera-otoño e invierno",
+     "variante": null,
+     "unidades": 1
+    },
+    "1059398783530": {
+     "veredicto": "otro",
+     "que_es": "colcha de verano de algodón tejido para niños",
+     "variante": null,
+     "unidades": 1
+    },
+    "922535621425": {
+     "veredicto": "otro",
+     "que_es": "colcha de verano de bambú para bebés",
+     "variante": null,
+     "unidades": 1
+    },
+    "820940355236": {
+     "veredicto": "otro",
+     "que_es": "edredón de fibra de soja para niños, varias estaciones",
+     "variante": null,
+     "unidades": 1
+    },
+    "1028813669034": {
+     "veredicto": "otro",
+     "que_es": "colcha de verano de algodón y lino",
+     "variante": null,
+     "unidades": 1
+    },
+    "1055408219869": {
+     "veredicto": "otro",
+     "que_es": "sábana ajustable con fundas de almohada",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.4638
 }
