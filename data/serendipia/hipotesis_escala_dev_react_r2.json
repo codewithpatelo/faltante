@@ -1,0 +1,45 @@
+{
+ "particion": "escala_dev_react_r2",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "R001",
+   "enunciado": "Dueños de casa, PH o local que dejan la propiedad sola muchas horas y refuerzan por su cuenta portones, puertas de calle, persianas y ventanas corredizas (y motociclistas/ciclistas urbanos que dejan el vehículo en la vereda) que quiere Que nadie pueda abrir el portón, la persiana, la ventana o mover la moto sin que se entere, y enterarse en el momento en que alguien lo intenta pero Las trabas y candados baratos se fuerzan o se traban con la primera lluvia y no avisan a nadie; y las alarmas con instalación eléctrica no las pueden poner porque la casa es alquilada, el vehículo está en garantía o el portón no tiene 220 V",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 41000,
+   "productos": [
+    {
+     "id": "R001.P1",
+     "producto": "Alarma antirrobo inalámbrica a pilas (3 AAA) con sensor de vibración/movimiento y control remoto, sirena 110-115 dB, dos niveles de aviso (pitido de advertencia y sirena de 30 s) y ajuste de sensibilidad, sin cableado",
+     "busqueda_ml": "alarma inalambrica antirrobo con control remoto",
+     "estado": "falta dato",
+     "en": "4 proveedor",
+     "motivo": "falta buscarlo por imagen en 1688",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "tramite",
+       "organismo": "ENACOM",
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 41000,
+       "hhi": 1969,
+       "precio_mediano": 27098,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 41000"
+  }
+ ]
+}

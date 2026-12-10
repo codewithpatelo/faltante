@@ -1,0 +1,110 @@
+{
+ "particion": "escala_dev_react_r4",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "R001",
+   "enunciado": "Gente que tiene el sillón del living gastado, manchado o lleno de pelos (por mascotas y chicos), alquila o no puede comprar muebles nuevos, y decora con poco presupuesto que quiere volver a tener un living lindo y limpio, y proteger lo que ya tiene, sin gastar en un mueble nuevo pero el tapizado está viejo, manchado o con pelos y las fundas genéricas que consigue no calzan, se achican al lavar y no traen instrucciones para colocarlas",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 9500,
+   "productos": [
+    {
+     "id": "R001.P1",
+     "producto": "Funda cubre sillón elastizada de pana/plush, universal 3 cuerpos hasta 230 cm, con faldón que cubre hasta el piso, 4 varillas de ajuste y tarjeta/video QR de colocación incluido; tela pre-lavada (no encoge)",
+     "busqueda_ml": "funda de sillón elastizada 3 cuerpos",
+     "estado": "falta dato",
+     "en": "4 proveedor",
+     "motivo": "falta buscarlo por imagen en 1688",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 9500,
+       "hhi": 1025,
+       "precio_mediano": 57599,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 9500"
+  },
+  {
+   "id": "R002",
+   "enunciado": "Gente que pasa 8 a 12 horas por día frente a la computadora (home office, oficina, estudio) y arrastra contracturas cervicales, dolor de cabeza y mal dormir que quiere trabajar y dormir sin dolor de cuello, sin depender del kinesiólogo ni de turnos de masaje pero la postura frente a la pantalla y almohadas que no sostienen el cuello le dejan contracturas crónicas y mareos, y las almohadas que prueba no se adaptan a su forma de dormir",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 68000,
+   "productos": [
+    {
+     "id": "R002.P1",
+     "producto": "Almohada cervical viscoelástica ergonómica de doble altura (diseño mariposa, con apoyo de brazos y canal para el cuello) con funda de tela tipo ice-silk desmontable + una funda de repuesto incluida en el pack",
+     "busqueda_ml": "almohada cervical viscoelastica",
+     "estado": "falta dato",
+     "en": "4 proveedor",
+     "motivo": "falta buscarlo por imagen en 1688",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 68000,
+       "hhi": 1358,
+       "precio_mediano": 29543,
+       "vendidos_del_lider_tipico": 10000,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 68000"
+  },
+  {
+   "id": "R003",
+   "enunciado": "Dueños de gatos y perros chicos que trabajan muchas horas o viajan y dejan a la mascota sola en un departamento que quiere irse tranquilo sabiendo que la mascota tiene agua limpia a mano todo el día, sin molestar a vecinos ni familiares pero los gatos no toman agua de un recipiente quieto y se deshidratan, el agua se ensucia y hay que cambiarla varias veces por día, y los bebederos eléctricos que probó hacen ruido, se tapan o los filtros no se consiguen",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 14000,
+   "productos": [
+    {
+     "id": "R003.P1",
+     "producto": "Fuente de agua recirculante de acero inoxidable 2,4 L con bomba USB 5 V ultrasilenciosa, sensor de nivel con apagado automático, luz LED con interruptor y pack de 3 filtros de repuesto incluidos",
+     "busqueda_ml": "fuente de agua para gatos",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "el líder típico tiene 1883 reseñas (≥ 500)",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 14000,
+       "hhi": 1735,
+       "precio_mediano": 41093,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": 1883
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 14000"
+  }
+ ]
+}

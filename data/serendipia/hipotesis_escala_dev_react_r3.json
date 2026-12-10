@@ -1,0 +1,142 @@
+{
+ "particion": "escala_dev_react_r3",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "R001",
+   "enunciado": "Dueños de mascotas que viven en departamentos chicos y pasan muchas horas afuera: tienen uno o varios gatos y perros adentro, y son ellos los que aspiran, sacan pelos del sillón y se ocupan solos de la comida y el agua que quiere Convivir con sus animales sin que el pelo, la tierra y las piedritas invadan la casa, y que coman y tomen agua aunque estén trabajando o de viaje pero Cada aparato que compran resuelve a medias: la aspiradora de mano se queda sin batería, no consiguen los filtros de repuesto y las telas juntan más pelo del que sacan, así que terminan limpiando a mano varias veces por día",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 72000,
+   "productos": [
+    {
+     "id": "R001.P1",
+     "producto": "Aspiradora de mano inalámbrica recargable con filtro HEPA lavable y 2 filtros de repuesto incluidos, cargador USB-C de 2A y pico rinconero + cepillo",
+     "busqueda_ml": "aspiradora de mano inalambrica filtro lavable",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 5077 (> 2500); los 2 primeros tienen el 83%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 72000,
+       "hhi": 5077,
+       "precio_mediano": 108014,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 72000"
+  },
+  {
+   "id": "R002",
+   "enunciado": "Dueños de mascotas que viven en departamentos chicos y pasan muchas horas afuera: tienen uno o varios gatos y perros adentro, y son ellos los que aspiran, sacan pelos del sillón y se ocupan solos de la comida y el agua que quiere Convivir con sus animales sin que el pelo, la tierra y las piedritas invadan la casa, y que coman y tomen agua aunque estén trabajando o de viaje pero Cada aparato que compran resuelve a medias: la aspiradora de mano se queda sin batería, no consiguen los filtros de repuesto y las telas juntan más pelo del que sacan, así que terminan limpiando a mano varias veces por día",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 2250,
+   "productos": [
+    {
+     "id": "R002.P1",
+     "producto": "Funda cubre sillón elastizada 2 cuerpos con cara exterior anti-pelusa (trama lisa, pelo de mascota no se engancha) y cara interior impermeable, con elástico en los cuatro lados y broches de fijación",
+     "busqueda_ml": "funda cubre sillon antipelos mascotas",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 2612 (> 2500); los 2 primeros tienen el 67%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 2250,
+       "hhi": 2612,
+       "precio_mediano": 36995,
+       "vendidos_del_lider_tipico": 100,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "descartado en 2 demanda: los líderes de sus productos vendieron 2250 (< 3000)"
+  },
+  {
+   "id": "R003",
+   "enunciado": "Personas que trabajan entre 8 y 12 horas por día frente a una notebook en su casa o en una oficina chica, que ya arrastran contracturas cervicales, mareos y dolor de cabeza, y que además cosen, estudian o dan clase en el mismo escritorio que quiere Terminar la jornada sin dolor de cuello, de hombros y de espalda, y dormir de corrido sin amanecer contracturado pero El escritorio no está a la altura de la vista y lo que compraron para aliviarse se queda corto: el soporte se les desarma o se les corre, la almohada no tiene funda de repuesto ni se adapta a su cuello, y no tienen tiempo ni plata para ir al kinesiólogo todas las semanas",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 77000,
+   "productos": [
+    {
+     "id": "R003.P1",
+     "producto": "Almohada cervical viscoelástica ergonómica con doble altura y dos fundas lavables (una puesta y una de repuesto), en funda de algodón con cierre",
+     "busqueda_ml": "almohada cervical viscoelastica con funda",
+     "estado": "falta dato",
+     "en": "4 proveedor",
+     "motivo": "falta buscarlo por imagen en 1688",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 77000,
+       "hhi": 1226,
+       "precio_mediano": 21439,
+       "vendidos_del_lider_tipico": 10000,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 77000"
+  },
+  {
+   "id": "R004",
+   "enunciado": "Personas que trabajan entre 8 y 12 horas por día frente a una notebook en su casa o en una oficina chica, que ya arrastran contracturas cervicales, mareos y dolor de cabeza, y que además cosen, estudian o dan clase en el mismo escritorio que quiere Terminar la jornada sin dolor de cuello, de hombros y de espalda, y dormir de corrido sin amanecer contracturado pero El escritorio no está a la altura de la vista y lo que compraron para aliviarse se queda corto: el soporte se les desarma o se les corre, la almohada no tiene funda de repuesto ni se adapta a su cuello, y no tienen tiempo ni plata para ir al kinesiólogo todas las semanas",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 63000,
+   "productos": [
+    {
+     "id": "R004.P1",
+     "producto": "Soporte de notebook de aluminio plegable, 6 niveles con traba a presión y topes de goma atornillados (no pegados), con funda de transporte y ancho ampliado para 17\"",
+     "busqueda_ml": "soporte notebook aluminio plegable reforzado",
+     "estado": "falta dato",
+     "en": "4 proveedor",
+     "motivo": "falta buscarlo por imagen en 1688",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 63000,
+       "hhi": 1393,
+       "precio_mediano": 12495,
+       "vendidos_del_lider_tipico": 7500,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 63000"
+  }
+ ]
+}
