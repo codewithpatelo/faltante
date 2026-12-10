@@ -155,3 +155,12 @@ def test_la_marca_no_da_precio_de_referencia_y_el_pack_se_lleva_a_lo_que_vende_m
     # Mercado Libre vende el pack de 10 y 1688 la unidad: el costo de lo que se vende es 10 veces el de la unidad
     pack = {FOTO: {"unidades_ml": 10, "ofertas": {"1": {"veredicto": "mismo", "variante": 1, "unidades": 1}, "2": {"veredicto": "otro"}}}}
     assert converge(juicios=pack)["evidencia"]["proveedor_1688"]["fob_usd"][1] == round(10 * 32 / 7, 2)
+
+
+def test_proveedores_sin_nada_pendiente_no_busca_ni_guarda_una_captura_vacia(monkeypatch, tmp_path):
+    from harness import proveedores as P
+    monkeypatch.setattr(P, "pendientes", lambda particion: {})
+    monkeypatch.setattr(P, "RAIZ", tmp_path)
+    monkeypatch.setattr(P, "buscar", lambda *a, **k: pytest.fail("no debería llamar a Apify"))
+    (tmp_path / "data/capturas").mkdir(parents=True)
+    assert P.capturar("escala_dev_x") == {} and not list((tmp_path / "data/capturas").iterdir())

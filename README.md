@@ -153,7 +153,7 @@ jueces calibrados contra humanos, y herramientas vía HTTP.
 make setup && make todo     # pruebas, embudo y tablero, sin red (o docker build y docker run)
 ```
 
-Los pasos con claves corren en GitHub Actions (workflow `llm`).
+Los pasos con claves corren en GitHub Actions (workflow `llm`). Después de capturar a mano las búsquedas de Mercado Libre, la tarea `medir` corre seguidos emparejar, proveedores, emparejar y los filtros.
 
 ```
 harness/            el programa: pasos del Workflow, el agente ReAct, modelos, herramientas y jueces

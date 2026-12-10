@@ -121,6 +121,9 @@ def pendientes(particion: str) -> dict[str, list[str]]:
 
 def capturar(particion: str, tope: int | None = None) -> dict:
     faltan = dict(list(pendientes(particion).items())[:tope])
+    if not faltan:                                  # nada que buscar: no se guarda una captura vacía
+        print("nada pendiente para buscar en 1688")
+        return {}
     de = {foto: b for b, fotos in faltan.items() for foto in fotos}
     fotos = list(de)
     lotes = [fotos[i:i + IMAGENES_POR_LLAMADA] for i in range(0, len(fotos), IMAGENES_POR_LLAMADA)]

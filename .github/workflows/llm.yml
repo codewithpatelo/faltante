@@ -9,7 +9,7 @@ on:
         description: "Qué productos leer: escala_dev o escala_test (test se corre una sola vez, con prerregistro)"
         default: "escala_dev"
       tarea:
-        description: "emprender (personas, grupos, lienzo, productos y restricciones), emparejar (qué publicaciones compiten y qué ofertas de 1688 son el mismo producto), proveedores (búsqueda por imagen en 1688), muestra (casos para juzgar a ciegas a los jueces), react (el agente ReAct) o imagen (probar la búsqueda con las fotos de ARCHIVOS)"
+        description: "emprender (personas, grupos, lienzo, productos y restricciones), emparejar (qué publicaciones compiten y qué ofertas de 1688 son el mismo producto), proveedores (búsqueda por imagen en 1688), medir (emparejar, proveedores, emparejar y filtros seguidos, después de capturar Mercado Libre), muestra (casos para juzgar a ciegas a los jueces), react (el agente ReAct) o imagen (probar la búsqueda con las fotos de ARCHIVOS)"
         default: "emprender"
       juez:
         description: "Modelo del juez de restricciones, de otro proveedor que el que propone, p. ej. claude-sonnet-5-5. Vacío: el mismo DeepSeek"
@@ -57,20 +57,28 @@ jobs:
           python -m harness.emprender ${{ inputs.particion }}
           git add -f data/serendipia/emprender_${{ inputs.particion }}$SUF.json data/serendipia/personas_${{ inputs.particion }}_api.json
       - name: Emparejar (qué publicaciones compiten y qué ofertas de 1688 son el mismo producto)
-        if: inputs.tarea == 'emparejar'
+        if: inputs.tarea == 'emparejar' || inputs.tarea == 'medir'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTROPHIC_API_KEY }}
         run: |
           python -m harness.emparejar ${{ inputs.particion }}
           git add -f data/serendipia/emparejados_${{ inputs.particion }}.json
       - name: Proveedores de 1688 por imagen
-        if: inputs.tarea == 'proveedores'
+        if: inputs.tarea == 'proveedores' || inputs.tarea == 'medir'
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
           TOPE: ${{ inputs.archivos }}
         run: |
           python -m harness.proveedores ${{ inputs.particion }} "$TOPE"
           git add -f data/capturas/captura_1688_fotos_*.json
+      - name: Medir, segunda parte (juzgar las ofertas de 1688 que trajo proveedores y correr los filtros)
+        if: inputs.tarea == 'medir'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTROPHIC_API_KEY }}
+        run: |
+          python -m harness.emparejar ${{ inputs.particion }}
+          python -m harness.converger ${{ inputs.particion }}
+          git add -f data/serendipia/emparejados_${{ inputs.particion }}.json data/serendipia/hipotesis_${{ inputs.particion }}*.json
       - name: Costo de Apify (lo que cobró cada corrida, de su API)
         if: inputs.tarea == 'costo_apify'
         env:
