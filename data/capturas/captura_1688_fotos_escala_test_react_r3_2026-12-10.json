@@ -1,0 +1,3912 @@
+{
+ "fecha": "2026-12-10",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.68555,
+  "ars_por_usd": 1655,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-10T15:05:00.000Z"
+ },
+ "costo_usd": 0,
+ "pedidos": 1,
+ "errores": [],
+ "busquedas": {
+  "repuesto bomba filtro fuente bebedero": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_713452-MLA116500400396_092026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_888107-MLA95395606758_102025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "821275922141",
+     "titulo": "亚马逊热销宠物饮水机滤芯喂水器活性炭过滤棉配件猫狗喷泉过滤器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Rniw0AgbE5F0duAX_!!2218117710749-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_713452-MLA116500400396_092026-F.jpg",
+     "parecido": 0.897,
+     "precio_cny": 0.35,
+     "precio_max_cny": 3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.35
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小花方形滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道+方形海绵 / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "二代VEKEN滤芯 / 一个装",
+       "precio_cny": 1.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "VEKEN-001滤芯 / 一个装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "半月滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW-2滤芯 / 一个装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF040/120/160/350滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-002滤芯 / 一个装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫头滤芯 / 一个装",
+       "precio_cny": 3,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF190滤芯（直径10.5cm） / 一个装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "PiXi滤芯（8.4cm） / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF050/060蓝白滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF340/380滤芯 / 一个装",
+       "precio_cny": 1.7,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666黑白滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT006滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道黑棉 / 一个装",
+       "precio_cny": 0.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花饮水机水泵黑棉 / 一个装",
+       "precio_cny": 0.65,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666蓝白滤芯 / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形滤芯（直径12.5cm） / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "3.5x2.8x1cm海绵 / 一个装",
+       "precio_cny": 0.4,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "PL滤芯 / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF180滤芯（直径10.5cm） / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT008滤芯 / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF020黑白滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯14cm外径 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW-1滤芯 / 一个装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF110滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "10.5cm滤芯 / 一个装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF080/090/240/250滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT200滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "凸点跑道（1+1） / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-001滤芯 / 一个装",
+       "precio_cny": 0.88,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "XS滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "DP滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯（1+1） / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道单滤芯 / 一个装",
+       "precio_cny": 0.7,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT999滤芯 / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "铲型滤芯 / 一个装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF410滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF140滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.015,
+     "vendidos": 253562,
+     "recompra": 39,
+     "proveedor": "江西省丰泰宠物用品有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "988880267467",
+     "titulo": "宠物滤芯圆形滤芯宠物饮水机圆形滤芯猫咪喂水器过滤棉滤网滤水滤",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01czPjT21uUNLg6THeX_!!2221042906040-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_713452-MLA116500400396_092026-F.jpg",
+     "parecido": 0.786,
+     "precio_cny": 0.9,
+     "precio_max_cny": 1.3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "白色 / 过滤芯",
+       "precio_cny": 0.9,
+       "peso_kg": 0.009,
+       "vendidos": null
+      },
+      {
+       "nombre": "滤芯加海绵 / 过滤芯",
+       "precio_cny": 1.3,
+       "peso_kg": 0.012,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.012,
+     "vendidos": 103079,
+     "recompra": 53,
+     "proveedor": "惠州市奇帕电子科技有限公司",
+     "antiguedad": 2,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "966024767769",
+     "titulo": "宠物饮水机滤芯猫咪饮水机过滤棉多重过滤毛发椰壳霍曼饮水机滤芯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN012HhMyY1iML3Sxs3Am_!!2220146684398-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_713452-MLA116500400396_092026-F.jpg",
+     "parecido": 0.924,
+     "precio_cny": 0.49,
+     "precio_max_cny": 1.5,
+     "pedido_minimo": 30,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 30,
+       "precio_cny": 0.49
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1+1P6宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.27,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "四格宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 0.96,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "1+1霍曼宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.47,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "P6宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.08,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "霍曼宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.27,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小甜橙宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 0.84,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "1+1跑道款滤芯 / 磨砂袋包装",
+       "precio_cny": 0.96,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.14,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "p9宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.16,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "月牙款宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.08,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "饭盒款宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 0.98,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "免费寄样 / 磨砂袋包装",
+       "precio_cny": 0.49,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "两格宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 0.78,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "椭圆款宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "veken宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.23,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "（7.9 3.6*0.8cm）宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 0.67,
+       "peso_kg": 0.002,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款不锈钢宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.16,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "（12*3.4*cm）宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "铲子款宠物饮水机滤芯 / 磨砂袋包装",
+       "precio_cny": 1.32,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.014,
+     "vendidos": 44573,
+     "recompra": 38,
+     "proveedor": "东莞市小皓电子科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "670403332209",
+     "titulo": "亚马逊热卖宠物饮水机滤芯圆形弧形棉猫咪饮水器过滤棉芯厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tIZ2hK1bxi1aOjVTc_!!2213423523532-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_713452-MLA116500400396_092026-F.jpg",
+     "parecido": 0.888,
+     "precio_cny": 0.35,
+     "precio_max_cny": 3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.35
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小花方形滤芯 / 一个装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花水泵棉 / 一个装",
+       "precio_cny": 0.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "VK滤芯 / 一个装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "半月滤芯 / 一个装",
+       "precio_cny": 0.98,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形滤芯 / 一个装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-002滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "3.5x2.8x1cm黑棉 / 一个装",
+       "precio_cny": 0.4,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF340/380滤芯 / 一个装",
+       "precio_cny": 1.7,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666黑白滤芯 / 一个装",
+       "precio_cny": 1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT006滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "PIXI滤芯 / 一个装",
+       "precio_cny": 1.08,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW001滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT007/008滤芯 / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "小P一代滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666蓝白滤芯 / 一个装",
+       "precio_cny": 3,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "PL滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF020黑白滤芯 / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT200/300滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形14cm / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯+方形海绵 / 一个装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF110滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "月亮岛滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "10.5cm单独滤芯 / 一个装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF040滤芯 / 一个装",
+       "precio_cny": 2.48,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-001滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW002滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "DP滤芯 / 一个装",
+       "precio_cny": 1.65,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF080滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯（1+1） / 一个装",
+       "precio_cny": 1.18,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF060蓝白滤芯 / 一个装",
+       "precio_cny": 0.95,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "梯形滤芯 / 一个装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT999滤芯 / 一个装",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "铲型滤芯 / 一个装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF140滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道海绵 / 一个装",
+       "precio_cny": 0.6,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道单个滤芯 / 一个装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF410滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF150滤芯 / 一个装",
+       "precio_cny": 2.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF170滤芯 / 一个装",
+       "precio_cny": 1.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF180滤芯 / 一个装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.015,
+     "vendidos": 905102,
+     "recompra": 53,
+     "proveedor": "东莞市源水净化科技有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "998871125066",
+     "titulo": "亚马逊热销宠物饮水机滤芯过滤棉片活性炭树脂过滤棉厂家批发直销",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01FfiaTI1XQUpNVJzRa_!!2218731642918-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_713452-MLA116500400396_092026-F.jpg",
+     "parecido": 0.864,
+     "precio_cny": 0.9,
+     "precio_max_cny": 1.8,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "16*5.6cm / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "6.8*3.4cm / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "8*5.2cm / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "10.5*3cm / 独立包装",
+       "precio_cny": 1.25,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "13*6cm / 独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "11.4*4.3cm / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "16.5*8.5cm / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "9.8*5cm / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形12.6*12.6cm / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "veken / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "10.2*10.2 / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "11*2.5cm / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "8.5*8.5cm / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "9.8*5.8cm / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "10.3*4.3cm / 独立包装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "21*5.7cm / 独立包装",
+       "precio_cny": 1.8,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "3.4*7.6cm / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "5.5*5.5cm / 独立包装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "veken10*10cm / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "13.8*13.8cm / 独立包装",
+       "precio_cny": 1.7,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "12.4*3.6cm / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "7*4cm / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "方形12.6*12.6cm / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "7.6*7.6cm / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "9.4*6.5cm / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "DF30黑白海绵 / 独立包装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.001,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.001,
+     "vendidos": 123714,
+     "recompra": 45,
+     "proveedor": "深圳市康滤净化科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1057043247917",
+     "titulo": "亚马逊爆款宠物饮水机滤芯猫喷泉过滤器喂水器活性炭滤芯厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01fbDqSE27mJuF9WtT5_!!2208135747839-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_713452-MLA116500400396_092026-F.jpg",
+     "parecido": 0.864,
+     "precio_cny": 0.9,
+     "precio_max_cny": 1.9,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小两格滤芯 / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "Petlibro滤芯 / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小佩MAX滤芯 / 独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配DF10.DF30 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢滤芯 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "helloleiboo滤芯 / 独立包装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配WF050 / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小圆滤芯 / 独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "8.5cm小圆滤芯 / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配WF220 / 独立包装",
+       "precio_cny": 0.9,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配DPWFP6 / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配PLWF008 / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "凹形四格滤芯 / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢X型滤芯 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "AK款 / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "六边形滤芯 / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "Oneisall滤芯 / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形风车滤芯两件套 / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "SIBAYS&Kastty滤芯 / 独立包装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "铲子滤芯 / 独立包装",
+       "precio_cny": 1.45,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "13.8cm滤芯 / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道款滤芯 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配PLWF002 / 独立包装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "14cm纯棉款 / 独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "两格滤芯 / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "U形滤芯 / 独立包装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形12.6cm / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配Petlibro / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "凹槽圆形 / 独立包装",
+       "precio_cny": 1.45,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "17*4.2cm黑白海绵 / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "陶瓷滤芯 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配PET / 独立包装",
+       "precio_cny": 1.6,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢跑道款 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "V形蓝白滤芯 / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配Veken / 独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形12.6cm / 独立包装",
+       "precio_cny": 1.3,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配WF300 / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "霍曼二代滤芯 / 独立包装",
+       "precio_cny": 1.4,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "罗马柱滤芯 / 独立包装",
+       "precio_cny": 1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "方形滤芯 / 独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.001,
+     "vendidos": 199815,
+     "recompra": 53,
+     "proveedor": "深圳市光明区亿达净化材料制品商店",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "813349714548",
+     "titulo": "宠物饮水机滤芯合集适配多款猫咪饮水器多重过滤毛发过滤棉活性炭",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN018rn4vQ1HP5kB4pM1V_!!2218117710749-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_713452-MLA116500400396_092026-F.jpg",
+     "parecido": 0.888,
+     "precio_cny": 4.65,
+     "precio_max_cny": 12.85,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.65
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "WF150滤芯4个装 / 4个装",
+       "precio_cny": 10.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF140滤芯4个装 / 4个装",
+       "precio_cny": 6.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF050/060黑白滤芯4个装 / 4个装",
+       "precio_cny": 4.85,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF130滤芯4个装 / 4个装",
+       "precio_cny": 10.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT008滤芯4个装 / 4个装",
+       "precio_cny": 10.72,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF080滤芯4个装 / 4个装",
+       "precio_cny": 10.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF020滤芯4个装 / 4个装",
+       "precio_cny": 4.85,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF190滤芯4个装 / 4个装",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯4个装 / 4个装",
+       "precio_cny": 5.75,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫头滤芯4个装 / 4个装",
+       "precio_cny": 12.15,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF110滤芯4个装 / 4个装",
+       "precio_cny": 6.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF180滤芯4个装 / 4个装",
+       "precio_cny": 6.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT006滤芯4个装 / 4个装",
+       "precio_cny": 6.85,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT999滤芯4个装 / 4个装",
+       "precio_cny": 11.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT200滤芯4个装 / 4个装",
+       "precio_cny": 6.85,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF050/060蓝白滤芯4个装 / 4个装",
+       "precio_cny": 4.65,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT060黑白滤芯4个装 / 4个装",
+       "precio_cny": 4.85,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666黑白滤芯4个装 / 4个装",
+       "precio_cny": 4.85,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF170滤芯4个装 / 4个装",
+       "precio_cny": 6.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "VEKEN滤芯4个装 / 4个装",
+       "precio_cny": 6.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF040滤芯4个装 / 4个装",
+       "precio_cny": 10.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666胶壳滤芯4个装 / 4个装",
+       "precio_cny": 12.85,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "PIXI滤芯4个装 / 4个装",
+       "precio_cny": 4.76,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 8075,
+     "recompra": 39,
+     "proveedor": "江西省丰泰宠物用品有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1083330600526",
+     "titulo": "宠物饮水机滤芯猫咪喷泉过滤器喂水器活性炭过滤棉猫狗饮水器配件",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01hRHqyjlzT3H1chua_!!2223046227864-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_713452-MLA116500400396_092026-F.jpg",
+     "parecido": 0.888,
+     "precio_cny": 1,
+     "precio_max_cny": 2.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "HM滤芯 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "XCH滤芯 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "长款行单个装 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666升级ABS滤芯单个装 / 单个PP袋",
+       "precio_cny": 2.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "PLWF滤芯 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "060黑白滤芯单个装 / 单个PP袋",
+       "precio_cny": 1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF250滤芯单个装 / 单个PP袋",
+       "precio_cny": 2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小铲子滤芯 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "_PIXI滤芯单个装 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形滤芯单个装 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形滤芯单个装 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF150滤芯单个装 / 单个PP袋",
+       "precio_cny": 2.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯单个装 / 单个PP袋",
+       "precio_cny": 1.2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形2件套 / 单个PP袋",
+       "precio_cny": 1.4,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小清泉滤芯 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF160滤芯单个装 / 单个PP袋",
+       "precio_cny": 2.5,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道凸点款 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝白月牙滤芯单个装. / 单个PP袋",
+       "precio_cny": 1,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF180滤芯单个装 / 单个PP袋",
+       "precio_cny": 2,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "小甜橙滤芯 / 单个PP袋",
+       "precio_cny": 1.3,
+       "peso_kg": 0.01,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.01,
+     "vendidos": 31894,
+     "recompra": 32,
+     "proveedor": "东莞市宠鼎智科技有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1056920933659",
+     "titulo": "亚马逊爆款宠物饮水机滤芯猫喂水器活性炭过滤器多款适配厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01WAg2wl1vkEiIc3MSI_!!2222554066210-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_713452-MLA116500400396_092026-F.jpg",
+     "parecido": 0.864,
+     "precio_cny": 0.95,
+     "precio_max_cny": 3.55,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 0.95
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "Pixi 8.5X8.5cm",
+       "precio_cny": 1.21,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Veken滤芯",
+       "precio_cny": 1.4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW2 11.3X4.3cm",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝白对角款",
+       "precio_cny": 1.37,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "适配小佩纯棉款 14cm",
+       "precio_cny": 1.32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XCHO 6.5cm",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "四格",
+       "precio_cny": 1.27,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW1 10.3X4.3cm",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道款 7.6X4.3cm",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形 12.6cm",
+       "precio_cny": 1.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铲子滤芯",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑白月牙款",
+       "precio_cny": 1.37,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "花纹圆形海绵+10.5cm",
+       "precio_cny": 2.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小甜橙 11.4X4.5cm",
+       "precio_cny": 0.98,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "花纹方形海绵+10.5cm",
+       "precio_cny": 2.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形2件套装10.5cm",
+       "precio_cny": 1.65,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "适用于petkit二三五六代",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝白月牙款 WF050/060",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形12.6cm",
+       "precio_cny": 1.42,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "U型（含海绵）",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "凸点款",
+       "precio_cny": 1.21,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑白海绵款",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "花纹C形海绵+10.5cm",
+       "precio_cny": 2.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "Petlibro滤芯",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 1319,
+     "recompra": 46,
+     "proveedor": "东阳市奥汀宠物用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "981166081144",
+     "titulo": "宠物饮水机滤芯猫咪饮水器多重过滤毛发过滤棉活性炭适配多款",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01kOnUeC1oWJJEavuUK_!!2218746905232-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_713452-MLA116500400396_092026-F.jpg",
+     "parecido": 0.888,
+     "precio_cny": 0.95,
+     "precio_max_cny": 3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.95
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "PIXI滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.08,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT200/FT300滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF200滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT006无纺布滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666黑白滤芯单个装 / 单个独立包装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF070滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花圆形滤芯（直径12.5cm） / 单个独立包装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW-1滤芯 / 单个独立包装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT008滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT009滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF020滤芯单个装 / 单个独立包装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF050/060黑白滤芯单个装 / 单个独立包装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "跑道滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF120/WF040/WF350滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF190滤芯单个装 / 单个独立包装",
+       "precio_cny": 2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF140滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF180/FT333滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF150滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "CW-2滤芯 / 单个独立包装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "VEKEN-001滤芯 / 单个独立包装",
+       "precio_cny": 1.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "XTC-002滤芯 / 单个独立包装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT666/FT888升级ABS滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF080/WF090滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫妈妈滤芯单个装 / 单个独立包装",
+       "precio_cny": 0.98,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT902滤芯单个装 / 单个独立包装",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形滤芯 / 单个独立包装",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF050/060蓝白滤芯单个装 / 单个独立包装",
+       "precio_cny": 0.95,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "FT999/FT500ABS单个滤芯 / 单个独立包装",
+       "precio_cny": 2.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF110滤芯单个装 / 单个独立包装",
+       "precio_cny": 1.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF130滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WF300滤芯单个装 / 单个独立包装",
+       "precio_cny": 2.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.007,
+     "vendidos": 117322,
+     "recompra": 47,
+     "proveedor": "东莞市最派特科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "970294468218",
+     "titulo": "宠光宠物小花自动饮水机猫狗喂水器宠物喝水喂水机",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01MpQ4qo1JWXPS9Jdjt_!!2220600231036-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_888107-MLA95395606758_102025-F.jpg",
+     "parecido": 0.438,
+     "precio_cny": 10,
+     "precio_max_cny": 65,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 10
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "小花新款蓝色高配版 / 日规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花新款蓝色标准版 / 英规插头",
+       "precio_cny": 49,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花橙色/含垫子（视窗版）USB / 英规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花不锈钢高配版 / 英规插头",
+       "precio_cny": 65,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花垫子蓝色 / 欧规插头",
+       "precio_cny": 10,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花不锈钢标准版 / 日规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花灰色高配版 / 欧规插头",
+       "precio_cny": 58,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花灰色高配版 / 美规插头",
+       "precio_cny": 58,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花灰色高配版 / 日规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花灰色标准版 / 英规插头",
+       "precio_cny": 49,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花橙色/含垫子（视窗版）USB / 国标插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花不锈钢标准版 / 美规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花新款蓝色标准版 / 国标插头",
+       "precio_cny": 49,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花蓝色/含垫子（视窗版）USB / 美规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花蓝色/含垫子（视窗版）USB / 欧规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花绿色/含垫子（视窗版）USB / 英规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花绿色/含垫子（视窗版）USB / 国标插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花绿色/含垫子（视窗版）USB / 欧规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花灰色高配版 / 国标插头",
+       "precio_cny": 58,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花新款蓝色高配版 / 国标插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花灰色标准版 / 日规插头",
+       "precio_cny": 49,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花不锈钢高配版 / 国标插头",
+       "precio_cny": 65,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花垫子蓝色 / 美规插头",
+       "precio_cny": 10,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花新款蓝色标准版 / 日规插头",
+       "precio_cny": 49,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花橙色/含垫子（视窗版）USB / 日规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花新款蓝色高配版 / 英规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花灰色标准版 / 美规插头",
+       "precio_cny": 49,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花不锈钢标准版 / 英规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花蓝色/含垫子（视窗版）USB / 英规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花绿色/含垫子（视窗版）USB / 日规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形视窗含垫子 / 英规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花方形视窗含垫子 / 国标插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花绿色/含垫子（视窗版）USB / 美规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花不锈钢标准版 / 国标插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花灰色标准版 / 欧规插头",
+       "precio_cny": 49,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花橙色/含垫子（视窗版）USB / 美规插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花新款蓝色标准版 / 美规插头",
+       "precio_cny": 49,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花蓝色/含垫子（视窗版）USB / 国标插头",
+       "precio_cny": 59,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花灰色高配版 / 英规插头",
+       "precio_cny": 58,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花不锈钢高配版 / 日规插头",
+       "precio_cny": 65,
+       "peso_kg": 0.001,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.001,
+     "vendidos": 126,
+     "recompra": 46,
+     "proveedor": "惠州市共造物宠物用品有限公司",
+     "antiguedad": 2,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "867153750638",
+     "titulo": "304宠物不锈钢智能饮水机2.5L银翼喷泉猫咪饮水机多重过滤出水",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01JtW3Uv1hEiican6KQ_!!2212734404246-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_888107-MLA95395606758_102025-F.jpg",
+     "parecido": 0.385,
+     "precio_cny": 38,
+     "precio_max_cny": 81,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 38
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "3L方形炫彩半钢-绿色 / 无插头",
+       "precio_cny": 56,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-透明 / 澳规插头",
+       "precio_cny": 60,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L椭圆不锈钢-灰色 / 国标插头",
+       "precio_cny": 60,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-蓝色 / 美规插头",
+       "precio_cny": 47,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-蓝色 / 欧规插头",
+       "precio_cny": 47,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形塑胶-蓝色 / 英规插头",
+       "precio_cny": 53,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-绿色 / 国标插头",
+       "precio_cny": 60,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-透明 / 日规插头",
+       "precio_cny": 60,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 英规插头",
+       "precio_cny": 60,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-绿色 / 国标插头",
+       "precio_cny": 47,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-蓝色 / 澳规插头",
+       "precio_cny": 47,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-绿色 / 无插头",
+       "precio_cny": 44,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-灰色 / 无插头",
+       "precio_cny": 56,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L不锈钢银翼 / 欧规插头",
+       "precio_cny": 81,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-灰色 / 无插头",
+       "precio_cny": 38,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-绿色 / 韩规插头",
+       "precio_cny": 60,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L不锈钢银翼 / 英规插头",
+       "precio_cny": 81,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-绿色 / 日规插头",
+       "precio_cny": 60,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 欧规插头",
+       "precio_cny": 60,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-蓝色 / 韩规插头",
+       "precio_cny": 43.5,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-绿色 / 韩规插头",
+       "precio_cny": 47,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-橙色 / 澳规插头",
+       "precio_cny": 47,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-蓝色 / 无插头",
+       "precio_cny": 44,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L椭圆不锈钢-灰色 / 无插头",
+       "precio_cny": 56,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-蓝色 / 澳规插头",
+       "precio_cny": 43.5,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-橙色 / 无插头",
+       "precio_cny": 56,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L塑胶 / 英规插头",
+       "precio_cny": 53,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 无插头",
+       "precio_cny": 56,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-橙色 / 韩规插头",
+       "precio_cny": 47,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-灰色 / 韩规插头",
+       "precio_cny": 43.5,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L椭圆不锈钢-蓝色 / 韩规插头",
+       "precio_cny": 60,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-橙色 / 国标插头",
+       "precio_cny": 43.5,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-透明 / 无插头",
+       "precio_cny": 56,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 日规插头",
+       "precio_cny": 60,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-蓝色 / 日规插头",
+       "precio_cny": 47,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L不锈钢银翼 / 日规插头",
+       "precio_cny": 81,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-橙色 / 无插头",
+       "precio_cny": 38,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形塑胶-灰色 / 欧规插头",
+       "precio_cny": 53,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-灰色 / 国标插头",
+       "precio_cny": 43.5,
+       "peso_kg": 0.83,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-橙色 / 英规插头",
+       "precio_cny": 60,
+       "peso_kg": 0.83,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.83,
+     "vendidos": 3669,
+     "recompra": 41,
+     "proveedor": "佛山贝纷科技有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "946541319610",
+     "titulo": "跨境2.4L宠物猫饮水机静小花宠物喂水器缺水断电LED灯猫咪饮水器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN014reoa21Qcg3GT7kcm_!!2220123131997-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_888107-MLA95395606758_102025-F.jpg",
+     "parecido": 0.385,
+     "precio_cny": 13,
+     "precio_max_cny": 80,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 13
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 不带电源-仅USB接口",
+       "precio_cny": 55,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L椭圆不锈钢-蓝色 / 欧规电源+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花硅胶地垫 / 日规电源+USB接口",
+       "precio_cny": 13,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-青色 / 英规电源+USB接口",
+       "precio_cny": 39,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-绿色 / 中国电源+USB接口",
+       "precio_cny": 45,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L 方形炫彩半钢-灰色 / 日规电源+USB接口",
+       "precio_cny": 55,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L钻石视窗 / 欧规电源+USB接口",
+       "precio_cny": 62,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-橙色 / 不带电源-仅USB接口",
+       "precio_cny": 40,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-橙色 / 美规电源+USB接口",
+       "precio_cny": 45,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.2L半钢圆形 / 欧规电源+USB接口",
+       "precio_cny": 59,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-蓝色 / 英规电源+USB接口",
+       "precio_cny": 45,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.2L半钢圆形 / 美规电源+USB接口",
+       "precio_cny": 59,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-青色 / 中国电源+USB接口",
+       "precio_cny": 39,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-橙色 / 日规电源+USB接口",
+       "precio_cny": 45,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L钻石视窗 / 中国电源+USB接口",
+       "precio_cny": 62,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L椭圆不锈钢-蓝色 / 美规电源+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 中国电源+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L椭圆不锈钢-蓝色 / 韩规电源+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 欧规电源+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-蓝色 / 韩规电源+USB接口",
+       "precio_cny": 45,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.2L半钢圆形 / 日规电源+USB接口",
+       "precio_cny": 59,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L钻石视窗 / 韩规电源+USB接口",
+       "precio_cny": 62,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花硅胶地垫 / 不带电源-仅USB接口",
+       "precio_cny": 13,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L塑胶 / 韩规电源+USB接口",
+       "precio_cny": 52,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.2L半钢圆形 / 中国电源+USB接口",
+       "precio_cny": 59,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-蓝色 / 不带电源-仅USB接口",
+       "precio_cny": 40,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-橙色 / 欧规电源+USB接口",
+       "precio_cny": 45,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 英规电源+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L塑胶 / 中国电源+USB接口",
+       "precio_cny": 52,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形塑胶-灰色 / 日规电源+USB接口",
+       "precio_cny": 50,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L塑胶 / 英规电源+USB接口",
+       "precio_cny": 52,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 韩规电源+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-绿色 / 美规电源+USB接口",
+       "precio_cny": 45,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-青色 / 日规电源+USB接口",
+       "precio_cny": 39,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-青色 / 不带电源-仅USB接口",
+       "precio_cny": 34,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花硅胶地垫 / 美规电源+USB接口",
+       "precio_cny": 13,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L钻石视窗 / 英规电源+USB接口",
+       "precio_cny": 62,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-橙色 / 中国电源+USB接口",
+       "precio_cny": 45,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L 方形炫彩半钢-灰色 / 美规电源+USB接口",
+       "precio_cny": 55,
+       "peso_kg": 0.81,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L钻石视窗 / 不带电源-仅USB接口",
+       "precio_cny": 57,
+       "peso_kg": 0.81,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.81,
+     "vendidos": 883,
+     "recompra": 44,
+     "proveedor": "中山市极扬电器有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "999353405483",
+     "titulo": "适用猫狗小花饮水机过滤片圆形宠物智能饮水器过滤棉片活性炭滤芯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01gcP0md1zsG4rszFon_!!2221202846769-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_888107-MLA95395606758_102025-F.jpg",
+     "parecido": 0.336,
+     "precio_cny": 1.8,
+     "precio_max_cny": 1.9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.9
+      },
+      {
+       "desde": 10,
+       "precio_cny": 1.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1片装",
+       "precio_cny": 1.9,
+       "peso_kg": 0.025,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.025,
+     "vendidos": 954,
+     "recompra": 45,
+     "proveedor": "深圳市旭远宠物科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1007765736782",
+     "titulo": "厂家直供2.4L圆形宠物饮水机多重过滤自动循环净化活水猫狗喂水器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01LMAItz2M0QhPpwBxj_!!2221314839765-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_888107-MLA95395606758_102025-F.jpg",
+     "parecido": 0.385,
+     "precio_cny": 2.5,
+     "precio_max_cny": 60,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "圆形滤芯4片【盒装】 / 韩规适配器+USB接口",
+       "precio_cny": 10,
+       "peso_kg": 0.072,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-湖蓝 / 日规适配器+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯4片【盒装】 / 无适配器-仅USB接口",
+       "precio_cny": 10,
+       "peso_kg": 0.072,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 英规适配器+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-湖蓝 / 澳规适配器+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯12片【盒装】 / 韩规适配器+USB接口",
+       "precio_cny": 30,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形塑胶-灰色 / 中规适配器+USB接口",
+       "precio_cny": 50,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 无适配器-仅USB接口",
+       "precio_cny": 55,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-湖蓝 / 无适配器-仅USB接口",
+       "precio_cny": 55,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-湖蓝 / 韩规适配器+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形塑胶-蓝色 / 中规适配器+USB接口",
+       "precio_cny": 50,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 韩规适配器+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯16片【盒装】 / 欧规适配器+USB接口",
+       "precio_cny": 40,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 日规适配器+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯1片【散装放机内】 / 美规适配器+USB接口",
+       "precio_cny": 2.5,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯6片【盒装】 / 日规适配器+USB接口",
+       "precio_cny": 15,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯12片【盒装】 / 日规适配器+USB接口",
+       "precio_cny": 30,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯2片【盒装】 / 英规适配器+USB接口",
+       "precio_cny": 5,
+       "peso_kg": 0.041,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯12片【盒装】 / 英规适配器+USB接口",
+       "precio_cny": 30,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯2片【盒装】 / 韩规适配器+USB接口",
+       "precio_cny": 5,
+       "peso_kg": 0.041,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯4片【盒装】 / 澳规适配器+USB接口",
+       "precio_cny": 10,
+       "peso_kg": 0.072,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯4片【盒装】 / 美规适配器+USB接口",
+       "precio_cny": 10,
+       "peso_kg": 0.072,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯8片【盒装】 / 中规适配器+USB接口",
+       "precio_cny": 20,
+       "peso_kg": 0.121,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯2片【盒装】 / 日规适配器+USB接口",
+       "precio_cny": 5,
+       "peso_kg": 0.041,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯10片【盒装】 / 韩规适配器+USB接口",
+       "precio_cny": 25,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯16片【盒装】 / 美规适配器+USB接口",
+       "precio_cny": 40,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯16片【盒装】 / 中规适配器+USB接口",
+       "precio_cny": 40,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形塑胶-蓝色 / 欧规适配器+USB接口",
+       "precio_cny": 50,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形塑胶-灰色 / 欧规适配器+USB接口",
+       "precio_cny": 50,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 中规适配器+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯1片【散装放机内】 / 澳规适配器+USB接口",
+       "precio_cny": 2.5,
+       "peso_kg": 0.008,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯10片【盒装】 / 澳规适配器+USB接口",
+       "precio_cny": 25,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯10片【盒装】 / 日规适配器+USB接口",
+       "precio_cny": 25,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯6片【盒装】 / 无适配器-仅USB接口",
+       "precio_cny": 15,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯12片【盒装】 / 澳规适配器+USB接口",
+       "precio_cny": 30,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯16片【盒装】 / 无适配器-仅USB接口",
+       "precio_cny": 40,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形塑胶-蓝色 / 美规适配器+USB接口",
+       "precio_cny": 50,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯10片【盒装】 / 英规适配器+USB接口",
+       "precio_cny": 25,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 美规适配器+USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.65,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯8片【盒装】 / 日规适配器+USB接口",
+       "precio_cny": 20,
+       "peso_kg": 0.121,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.65,
+     "vendidos": 328,
+     "recompra": 58,
+     "proveedor": "东莞市萌宠之源科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1044804206774",
+     "titulo": "2.4L小花猫咪饮水机 不锈钢托盘自动循环宠物饮水器 跨境专供亚马",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01CuG4oY2AbjaX6Uka4_!!2222222828222-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_888107-MLA95395606758_102025-F.jpg",
+     "parecido": 0.336,
+     "precio_cny": 10,
+     "precio_max_cny": 60,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 10
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "圆形滤芯+16片装 / 无适配器-USB接口",
+       "precio_cny": 32,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯+12片装 / 带适配器（下单备注））",
+       "precio_cny": 26,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯+4片装 / 带适配器（下单备注））",
+       "precio_cny": 10,
+       "peso_kg": 0.072,
+       "vendidos": null
+      },
+      {
+       "nombre": "塑胶+蓝色 / 无适配器-USB接口",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯+8片装 / 带适配器（下单备注））",
+       "precio_cny": 18,
+       "peso_kg": 0.121,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢盘+蓝色 / 带适配器（下单备注））",
+       "precio_cny": 60,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯+8片装 / 无适配器-USB接口",
+       "precio_cny": 18,
+       "peso_kg": 0.121,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢盘+灰色 / 带适配器（下单备注））",
+       "precio_cny": 60,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "塑胶+灰色 / 无适配器-USB接口",
+       "precio_cny": 45,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯+6片装 / 带适配器（下单备注））",
+       "precio_cny": 14,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "塑胶+灰色 / 带适配器（下单备注））",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢盘+灰色 / 无适配器-USB接口",
+       "precio_cny": 50,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "不锈钢盘+蓝色 / 无适配器-USB接口",
+       "precio_cny": 60,
+       "peso_kg": 0.78,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯+10片装 / 带适配器（下单备注））",
+       "precio_cny": 22,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯+16片装 / 带适配器（下单备注））",
+       "precio_cny": 32,
+       "peso_kg": 0.21,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯+6片装 / 无适配器-USB接口",
+       "precio_cny": 14,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯+10片装 / 无适配器-USB接口",
+       "precio_cny": 22,
+       "peso_kg": 0.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "塑胶+蓝色 / 带适配器（下单备注））",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯+4片装 / 无适配器-USB接口",
+       "precio_cny": 10,
+       "peso_kg": 0.072,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯+12片装 / 无适配器-USB接口",
+       "precio_cny": 26,
+       "peso_kg": 0.19,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.78,
+     "vendidos": 7,
+     "recompra": 19,
+     "proveedor": "陕西淼萌贸易有限公司",
+     "antiguedad": 1,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "950694192632",
+     "titulo": "跨境爆款2.5L小花宠物饮水机循环带滤芯净化水质不锈刚猫咪喂水器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01PqhazG1Qcg1CTbZAj_!!2220123131997-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_888107-MLA95395606758_102025-F.jpg",
+     "parecido": 0.385,
+     "precio_cny": 13,
+     "precio_max_cny": 80,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 13
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "2.5L不锈钢银翼 / 日规",
+       "precio_cny": 80,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L钻石视窗 / 不带适配器",
+       "precio_cny": 57,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L不锈钢银翼 / 欧规",
+       "precio_cny": 80,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 不带适配器",
+       "precio_cny": 55,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L不锈钢银翼 / 不带适配器",
+       "precio_cny": 75,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-灰色 / 英规",
+       "precio_cny": 39,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-灰色 / 澳规",
+       "precio_cny": 39,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-灰色 / 美规",
+       "precio_cny": 55,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-灰色 / 不带适配器",
+       "precio_cny": 50,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-灰色 / 澳规",
+       "precio_cny": 55,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.2L半钢圆形 / 日规",
+       "precio_cny": 60,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形塑胶-灰色 / 国标",
+       "precio_cny": 50,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-灰色 / 英规",
+       "precio_cny": 55,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L椭圆不锈钢-蓝色 / 国标",
+       "precio_cny": 60,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L塑胶 / 国标",
+       "precio_cny": 52,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.2L半钢圆形 / 不带适配器",
+       "precio_cny": 55,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-灰色 / 美规",
+       "precio_cny": 39,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-灰色 / 日规",
+       "precio_cny": 39,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L圆形不锈钢-灰色 / 日规",
+       "precio_cny": 60,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-灰色 / 欧规",
+       "precio_cny": 39,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-灰色 / 韩规",
+       "precio_cny": 39,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L塑胶 / 日规",
+       "precio_cny": 52,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.6L圆形塑胶-橙色 / 国标",
+       "precio_cny": 46,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2L梦幻岛-灰色 / 不带适配器",
+       "precio_cny": 35,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L塑胶 / 欧规",
+       "precio_cny": 52,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L钻石视窗 / 国标",
+       "precio_cny": 62,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L塑胶 / 韩规",
+       "precio_cny": 52,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花硅胶地垫 / 不带适配器",
+       "precio_cny": 13,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花硅胶地垫 / 韩规",
+       "precio_cny": 13,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L椭圆不锈钢-蓝色 / 不带适配器",
+       "precio_cny": 55,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L不锈钢银翼 / 英规",
+       "precio_cny": 80,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L不锈钢银翼 / 澳规",
+       "precio_cny": 80,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-灰色 / 日规",
+       "precio_cny": 55,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.5L不锈钢银翼 / 韩规",
+       "precio_cny": 80,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-灰色 / 欧规",
+       "precio_cny": 55,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花硅胶地垫 / 澳规",
+       "precio_cny": 13,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花硅胶地垫 / 欧规",
+       "precio_cny": 13,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "3L方形炫彩半钢-灰色 / 韩规",
+       "precio_cny": 55,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花硅胶地垫 / 日规",
+       "precio_cny": 13,
+       "peso_kg": 0.89,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花硅胶地垫 / 英规",
+       "precio_cny": 13,
+       "peso_kg": 0.89,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.89,
+     "vendidos": 419,
+     "recompra": 44,
+     "proveedor": "中山市极扬电器有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1025670637578",
+     "titulo": "工厂直供小花智能宠物饮水机猫咪狗狗LED灯喂水器缺水断电保护",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01qyDWwN1wLKm4yK4nI_!!2221726086291-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_888107-MLA95395606758_102025-F.jpg",
+     "parecido": 0.336,
+     "precio_cny": 10,
+     "precio_max_cny": 60,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 10
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机灰色 / 韩规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机蓝色 / 欧规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机灰色 / 美规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机蓝色 / 日规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机蓝色 / 无适配器-USB接口",
+       "precio_cny": 45,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机灰色 / 澳规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机灰色 / 中规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机灰色 / 欧规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机灰色 / 英规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机灰色 / 日规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机蓝色 / 中规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机蓝色 / 澳规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机蓝色 / 无适配器-USB接口",
+       "precio_cny": 55,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形小花滤芯+U棉【8+4】 / 中性包装",
+       "precio_cny": 22,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机蓝色 / 英规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机灰色 / 日规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机蓝色 / 美规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机蓝色 / 韩规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机灰色 / 欧规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机蓝色 / 韩规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形小花滤芯4片装 / 中性包装",
+       "precio_cny": 10,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形小花滤芯6片装 / 中性包装",
+       "precio_cny": 15,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形小花滤芯8片装 / 中性包装",
+       "precio_cny": 20,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机灰色 / 无适配器-USB接口",
+       "precio_cny": 45,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机蓝色 / 日规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机蓝色 / 欧规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机灰色 / 美规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机灰色 / 韩规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机蓝色 / 中规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形小花滤芯16片装 / 中性包装",
+       "precio_cny": 35,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机灰色 / 英规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机灰色 / 澳规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L塑胶小花饮水机灰色 / 中规",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机蓝色 / 美规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机蓝色 / 英规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机灰色 / 无适配器-USB接口",
+       "precio_cny": 55,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "2.4L不锈钢盘小花饮水机蓝色 / 澳规",
+       "precio_cny": 60,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形小花滤芯10片装 / 中性包装",
+       "precio_cny": 25,
+       "peso_kg": 0.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形小花滤芯12片装 / 中性包装",
+       "precio_cny": 30,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形小花滤芯+U棉【4+2】 / 中性包装",
+       "precio_cny": 12,
+       "peso_kg": 0.023,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.68,
+     "vendidos": 1885,
+     "recompra": 59,
+     "proveedor": "深圳市捷迅联电子科技有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "992397011223",
+     "titulo": "亚马逊爆款滤芯新款滤芯宠物饮水机滤芯不锈钢猫咪饮水机滤芯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01EhclaZ1uUNLEAXKOm_!!2221042906040-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_888107-MLA95395606758_102025-F.jpg",
+     "parecido": 0.38,
+     "precio_cny": 0.28,
+     "precio_max_cny": 0.28,
+     "pedido_minimo": 500,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 500,
+       "precio_cny": 0.28
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色 / 单个装",
+       "precio_cny": 0.28,
+       "peso_kg": 0.002,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.002,
+     "vendidos": 171757,
+     "recompra": 53,
+     "proveedor": "惠州市奇帕电子科技有限公司",
+     "antiguedad": 2,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "962558939587",
+     "titulo": "亚马逊爆款2.4L宠物饮水机猫咪喂水器缺水断电LED智能饮水机",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tDYWwY1cBRtCDMjjS_!!2220274683562-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_888107-MLA95395606758_102025-F.jpg",
+     "parecido": 0.429,
+     "precio_cny": 15,
+     "precio_max_cny": 80,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 15
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "圆形滤芯滤片8片装 / 无适配器（USB款）",
+       "precio_cny": 20,
+       "peso_kg": 0.108,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯滤片6片装 / 无适配器（USB款）",
+       "precio_cny": 15,
+       "peso_kg": 0.108,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色塑胶标准款 / 无适配器（USB款）",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色塑胶标准款 / 无适配器（USB款）",
+       "precio_cny": 50,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色不锈钢缺水断电款 / 无适配器（USB款）",
+       "precio_cny": 60,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯滤片12片装 / 带适配器（下单备注）",
+       "precio_cny": 30,
+       "peso_kg": 0.108,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色塑胶缺水断电款 / 带适配器（下单备注）",
+       "precio_cny": 58,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色不锈钢缺水断电款 / 无适配器（USB款）",
+       "precio_cny": 60,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯滤片10片装 / 带适配器（下单备注）",
+       "precio_cny": 25,
+       "peso_kg": 0.108,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯滤片10片装 / 无适配器（USB款）",
+       "precio_cny": 25,
+       "peso_kg": 0.108,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花全钢饮水机 / 无适配器（USB款）",
+       "precio_cny": 75,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色塑胶标准款 / 带适配器（下单备注）",
+       "precio_cny": 55,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯滤片8片装 / 带适配器（下单备注）",
+       "precio_cny": 20,
+       "peso_kg": 0.108,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯滤片12片装 / 无适配器（USB款）",
+       "precio_cny": 30,
+       "peso_kg": 0.108,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色塑胶缺水断电款 / 无适配器（USB款）",
+       "precio_cny": 53,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色塑胶缺水断电款 / 无适配器（USB款）",
+       "precio_cny": 53,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色不锈钢缺水断电款 / 带适配器（下单备注）",
+       "precio_cny": 65,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形滤芯滤片6片装 / 带适配器（下单备注）",
+       "precio_cny": 15,
+       "peso_kg": 0.108,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色塑胶标准款 / 带适配器（下单备注）",
+       "precio_cny": 55,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "小花全钢饮水机 / 带适配器（下单备注）",
+       "precio_cny": 80,
+       "peso_kg": 0.68,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色不锈钢标准款 / 无适配器（USB款）",
+       "precio_cny": 60,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色不锈钢缺水断电款 / 带适配器（下单备注）",
+       "precio_cny": 65,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色不锈钢标准款 / 无适配器（USB款）",
+       "precio_cny": 60,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色不锈钢标准款 / 带适配器（下单备注）",
+       "precio_cny": 65,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色不锈钢标准款 / 带适配器（下单备注）",
+       "precio_cny": 65,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色塑胶缺水断电款 / 带适配器（下单备注）",
+       "precio_cny": 58,
+       "peso_kg": 0.68,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.75,
+     "vendidos": 917,
+     "recompra": 55,
+     "proveedor": "深圳市欧森美宠物智能科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}
