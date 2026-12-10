@@ -118,6 +118,17 @@ def test_ve_las_resenas_capturadas_y_tiene_las_mismas_tools_de_afuera_que_el_wor
                                                            "buscar_1688", "tipo_de_cambio", "entregar"}   # el margen lo calculan los filtros
 
 
+def test_avisa_que_busquedas_tienen_foto_y_sin_foto_no_gasta_en_1688(monkeypatch):
+    sin_foto = {"publicaciones": [{**x, "imagen": None} for x in ML["guia angulo"]["publicaciones"]]}
+    monkeypatch.setattr(R, "productos", lambda particion: {**PRODUCTOS, "PY": {**PRODUCTOS["PX"], "busqueda": "sin foto"}})
+    buscadas = []
+    h = R.Herramientas("escala_dev", {**ML, "sin foto": sin_foto}, CAMBIO, buscar=lambda fotos: buscadas.append(fotos) or [])
+    lista = {b["busqueda"]: b["con_foto"] for b in json.loads(h.despachar("listar_busquedas", "{}")[0])}
+    assert lista == {"guia angulo": True, "sin foto": False}
+    resultado, error = h.despachar("buscar_1688", json.dumps({"busqueda": "sin foto"}))
+    assert error and "después" in resultado and buscadas == [] and h.fotos_usadas == 0
+
+
 def test_las_instrucciones_son_las_del_one_shot_con_las_herramientas_en_lugar_de_los_datos():
     texto, one_shot = R.instrucciones(), R.PROMPT_ONE_SHOT.read_text(encoding="utf-8")
     for etiqueta in ("objetivo", "proceso"):

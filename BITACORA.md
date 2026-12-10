@@ -736,7 +736,7 @@ lo subió a USD 30.
 comparación se informa en valor por peso. Las ramas de resultados se reemplazaron por una sola que
 acumula y se borra al traer los datos.
 
-## 2026-12-10 — El agente ReAct, escrito y probado sin red
+## 2026-12-10 — El agente ReAct: escrito, probado sin red y un piloto en dev
 
 **Qué probamos.** Escribir la variante intermedia que el README dejaba como próximo paso: un agente
 ReAct (`harness/react.py`) con el objetivo, el proceso y la salida del One-Shot (`de_una.md`), pero
@@ -780,5 +780,20 @@ corrida que lo leyera todo pasaría el contexto que el One-Shot probó (535 mil)
 guardar nada. Se agregó un tope de contexto (450 mil tokens: al pasarlo se le pide entregar) y, si
 la API falla a mitad, la corrida guarda su trayectoria y su gasto con el error. De dev solo 7
 publicaciones tienen reseñas capturadas (se capturaron las de los líderes que llegaban al final),
-así que el agente casi siempre las verá vacías. Falta: pilotos en dev y el prerregistro de test
+así que el agente casi siempre las verá vacías.
+
+Piloto en dev (corrida 1, `data/serendipia/emprender_escala_dev_react.json`): entregó en 17 vueltas
+por USD 0,54 de modelo y 0 de Apify. Leyó los 4 skills y las voces de 16 productos, pidió el tipo
+de cambio y entregó 3 hipótesis medibles (fuente de agua a batería para gatos, almohada cervical de
+doble altura, mopa centrífuga a pedal). Las 28 búsquedas en 1688 fallaron: la herramienta usa la
+foto de los líderes de Mercado Libre, y ninguna de las 71 búsquedas de dev tiene imágenes en su
+captura. Error nuestro: la prueba usaba una captura con fotos. Así, los costos los estimó sin
+1688, como el One-Shot. El Workflow no tiene este problema porque busca en 1688 en los filtros,
+sobre sus búsquedas propuestas, una vez capturadas a mano. Decidimos que el agente quede igual: en
+la corrida busca en 1688 solo lo que tiene foto (`listar_busquedas` dice `con_foto`, y el rechazo
+explica que la verificación se hace después), y lo demás lo verifican los filtros tras capturar sus
+búsquedas, como en el Workflow. Descartamos buscar en 1688 por texto con Apify: no sabemos si el
+actor lo permite y cambiaría la comparación. Una prueba nueva: lista una búsqueda sin foto y no
+gasta fotos en ella; si `con_foto` diera siempre verdadero, falla. Falta: capturar las 3 búsquedas
+del piloto y correr los filtros, más pilotos en dev y el prerregistro de test
 (`data/evaluacion/test3/`).

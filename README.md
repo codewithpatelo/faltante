@@ -127,8 +127,10 @@ En orden cronológico:
 El arancel es fijo (20 % o 35 %), no el de cada producto; las medidas las estima el modelo y el tamaño del lote se estima
 con ventas acumuladas, sin saber en cuánto tiempo se hicieron. El próximo paso es medir una variante
 intermedia entre el Workflow y el One-Shot: un agente ReAct con las mismas tools, el
-mismo objetivo, el mismo embudo y la misma entrada y salida. Está escrito (`harness/react.py`) y probado sin red;
-falta correrlo en dev y, con su prerregistro, en test.
+mismo objetivo, el mismo embudo y la misma entrada y salida. Está escrito (`harness/react.py`) y
+tuvo un piloto en dev (`data/serendipia/emprender_escala_dev_react.json`): entregó 3 hipótesis por USD 0,54. En 1688
+solo puede buscar las búsquedas con foto de los líderes, y en dev no hay ninguna, así que ahí 1688 se verifica después,
+como en el Workflow. Falta capturar sus búsquedas, más pilotos y, con su prerregistro, test.
 
 ## Datos, costos y antecedentes
 

@@ -73,14 +73,17 @@ ESQUEMAS = [
     _f("leer_skill", "Las instrucciones de uno de los pasos del proceso, como las sigue el Workflow.",
        {"nombre": {"type": "string", "enum": list(SKILLS)}}, ("nombre",)),
     _f("listar_busquedas", "Las búsquedas de Mercado Libre de los datos, cada una con sus productos ancla (id, título, "
-                           "precio, vendidos y cuántas voces tiene) y si su listado está capturado."),
+                           "precio, vendidos y cuántas voces tiene), si su listado está capturado y si tiene foto de los líderes "
+                           "(sin foto no se puede buscar en 1688 durante la corrida)."),
     _f("leer_voces", "Las opiniones (o) y preguntas (p) de un producto ancla, con su id para citarlas.",
        {"producto": TXT}, ("producto",)),
     _f("ver_busqueda_ml", "Lo que hoy se ofrece en una búsqueda de Mercado Libre capturada: título, precio, «+N vendidos», "
                           "si llega por Compra Internacional y cuántas reseñas tiene (null si no se capturaron). Solo "
                           "búsquedas capturadas; una búsqueda nueva se puede proponer igual y se captura después de la corrida.",
        {"busqueda": TXT}, ("busqueda",)),
-    _f("buscar_1688", "Busca en 1688 por imagen, con la foto de los líderes de una búsqueda de Mercado Libre capturada. "
+    _f("buscar_1688", "Busca en 1688 por imagen, con la foto de los líderes de una búsqueda de Mercado Libre capturada "
+                      "con foto (con_foto en listar_busquedas); sin foto, la verificación en 1688 se hace después de la "
+                      "corrida, como en el Workflow. "
                       "Devuelve las ofertas parecidas: precio en yuanes, pedido mínimo, escalones por cantidad, peso. "
                       "Parecido no es igual: puede traer repuestos o versiones más simples. Cuesta dinero (Apify) y "
                       f"tiene un tope de {MAX_FOTOS_1688} fotos por corrida.", {"busqueda": TXT}, ("busqueda",)),
@@ -184,7 +187,8 @@ class Herramientas:
         for pid, p in self.productos.items():
             por_busqueda.setdefault(p["busqueda"], []).append(
                 {"id": pid, "titulo": p["titulo"], "precio": p["precio"], "vendidos": p["vendidos"], "voces": len(voces_a_leer(p))})
-        lista = [{"busqueda": b, "capturada": b in self.ml, "productos": ps} for b, ps in por_busqueda.items()]
+        lista = [{"busqueda": b, "capturada": b in self.ml, "con_foto": self._con_foto(b), "productos": ps}
+                 for b, ps in por_busqueda.items()]
         if S.corrida() > 1:                          # repeticiones: lo mismo en otro orden, como el One-Shot (harness/semillas.py)
             lista = S.azar("react").sample(lista, len(lista))
         return lista
@@ -200,6 +204,10 @@ class Herramientas:
             raise Rechazo(f"«{busqueda}» no está capturada; podés proponerla igual: se captura después de la corrida")
         return captura
 
+    def _con_foto(self, busqueda: str) -> bool:
+        captura = self.ml.get(busqueda)
+        return bool(captura and not captura.get("error") and C.fotos_de(C.lideres(captura)))
+
     def ver_busqueda_ml(self, busqueda: str):
         pubs = self._captura(busqueda).get("publicaciones", [])[:PUBLICACIONES_QUE_VE]
         return [{"titulo": x["titulo"], "precio": x.get("precio"), "vendidos": x.get("vendidos", 0),
@@ -211,7 +219,8 @@ class Herramientas:
             return self.en_1688[busqueda]
         fotos = C.fotos_de(C.lideres(self._captura(busqueda)))
         if not fotos:
-            raise Rechazo(f"los líderes de «{busqueda}» no tienen foto")
+            raise Rechazo(f"los líderes de «{busqueda}» no tienen foto; ninguna búsqueda con con_foto=false se puede "
+                          "buscar en 1688 durante la corrida: la verificación en 1688 se hace después, como en el Workflow")
         if self.fotos_usadas + len(fotos) > MAX_FOTOS_1688:
             raise Rechazo(f"se terminaron las fotos para 1688 ({self.fotos_usadas} de {MAX_FOTOS_1688})")
         self.fotos_usadas += len(fotos)
