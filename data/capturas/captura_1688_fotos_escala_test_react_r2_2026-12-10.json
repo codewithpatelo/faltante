@@ -1,0 +1,2598 @@
+{
+ "fecha": "2026-12-10",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.68555,
+  "ars_por_usd": 1655,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-10T15:05:00.000Z"
+ },
+ "costo_usd": 0,
+ "pedidos": 1,
+ "errores": [],
+ "busquedas": {
+  "collar gato porta airtag impermeable": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "857615383207",
+     "titulo": "现货适用宠物Airtag猫咪项圈防丢失智能可定位追踪小猫反光铃铛圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Cs6qpY1qiKjxtyqTD_!!3942465529-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.103,
+     "precio_cny": 6.3,
+     "precio_max_cny": 37.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "红(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "范围定位(不含项圈)",
+       "precio_cny": 19.5,
+       "peso_kg": 0.019,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "智能定位(不含项圈)",
+       "precio_cny": 37.5,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.03,
+     "vendidos": 79765,
+     "recompra": 50,
+     "proveedor": "艾马逊宠物用品（广州）有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "961956635003",
+     "titulo": "跨境宠物定位器套装项圈Airtag追踪器防丢猫咪铃铛防走丢",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01M7wiTPW9Y7C32pKq_!!3942465529-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.2,
+     "precio_cny": 17.5,
+     "precio_max_cny": 38.5,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 17.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.08,
+     "vendidos": 6207,
+     "recompra": 57,
+     "proveedor": "宠创优品(广州)供应链有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "872249866545",
+     "titulo": "跨境宠物用品定位器项圈Airtag追踪器防丢猫咪铃防走丢防丢铃铛",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN018QPYy92AX9WDE7D3l_!!2219151938212-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.051,
+     "precio_cny": 0.1,
+     "precio_max_cny": 4.88,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.88
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "螺丝刀 / 1.0cm*（20-30cm)",
+       "precio_cny": 0.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.019,
+     "vendidos": 6206,
+     "recompra": 67,
+     "proveedor": "东莞市泽荣馨科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "958964567633",
+     "titulo": "哇噢反光宠物定位项圈适用Airtag宠物追踪器防丢失猫咪定位项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01M3xZoP1UmzNk9KgSk_!!2218558722561-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.051,
+     "precio_cny": 4.3,
+     "precio_max_cny": 29,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "反光项圈蓝色+蓝色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈红色+红色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈橙色+橙色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黄色+黄色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈红色+红色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈红色+红色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈橙色+橙色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈紫色+紫色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈橙色+橙色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈橙色+橙色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈紫色+紫色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈蓝色+蓝色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈蓝色+蓝色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈红色+红色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黄色+黄色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈蓝色+蓝色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黄色+黄色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈紫色+紫色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 16.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈紫色+紫色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黄色+黄色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 21150,
+     "recompra": 61,
+     "proveedor": "东莞市智乐佳科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1065172989375",
+     "titulo": "狗狗防丢定位器findtag对接api宠物定位器gps猫宠物追踪器防丢器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ZkAEPq1DDrdEf3OP9_!!2220913130183-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.107,
+     "precio_cny": 25,
+     "precio_max_cny": 55,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 25
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "AK08苹果款黑色（全球定位）",
+       "precio_cny": 25,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "AK08B通用款红色（全球定位）",
+       "precio_cny": 55,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "AK08B苹果款红色（全球定位）",
+       "precio_cny": 25,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "AK08B通用款黑色（全球定位）",
+       "precio_cny": 55,
+       "peso_kg": 0.045,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.045,
+     "vendidos": 25,
+     "recompra": 52,
+     "proveedor": "惠州市艾卡科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "770396288671",
+     "titulo": "现货反光宠物定位项圈适用Airtag宠物追踪器防丢失猫咪定位项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01eS6Jn41bPMFmlKlHf_!!2216742383457-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.051,
+     "precio_cny": 3.85,
+     "precio_max_cny": 4.3,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.3
+      },
+      {
+       "desde": 100,
+       "precio_cny": 4
+      },
+      {
+       "desde": 500,
+       "precio_cny": 3.85
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "反光黑色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光浅蓝",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光橙色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光粉红色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光红色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光黄色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光紫色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 26557,
+     "recompra": 76,
+     "proveedor": "东莞市瑞兴宠物用品科技有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "955715670005",
+     "titulo": "亚马逊爆款airtag硅胶套猫项圈安全扣猫咪项圈宠物项圈现货批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Fnn0P31CAMn8Oh3YS_!!2216584260040-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.063,
+     "precio_cny": 0.1,
+     "precio_max_cny": 5.8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.6,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "项圈包装袋 / 1.0*19-32",
+       "precio_cny": 0.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "午蓝色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "石灰色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅紫色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色脚印反光项圈+PU套（不含定位器） 其它颜色备注 / 1.0*19-32",
+       "precio_cny": 5.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "咖啡色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅紫色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅绿色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈+皮套（不含定位器） 其它颜色备注 / 1.0*19-32",
+       "precio_cny": 5.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅天蓝硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.015,
+     "vendidos": 2680,
+     "recompra": 67,
+     "proveedor": "东莞市泽荣馨科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1054375814064",
+     "titulo": "跨境宠物定位器蓝牙猫定位项圈狗定位器挂脖防走丢手机寻物猫狗",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01kA4O981daTBOO3Mip_!!2215581413752-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.103,
+     "precio_cny": 30.62,
+     "precio_max_cny": 31.9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 30.62
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "安卓苹果共享宠物定位器+粉色项圈",
+       "precio_cny": 30.62,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "安卓苹果共享宠物定位器+黑色项圈",
+       "precio_cny": 30.62,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "安卓苹果共享宠物定位器+蓝色项圈",
+       "precio_cny": 30.62,
+       "peso_kg": 0.036,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.036,
+     "vendidos": 358,
+     "recompra": 57,
+     "proveedor": "义乌市亦出宠物用品有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "827273575955",
+     "titulo": "反光宠物定位项圈适用Airtag追踪器防丢失猫咪套专用防走丢高可视",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01FZ7RRM1x58Ep7VVbb_!!2218462886391-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.063,
+     "precio_cny": 5.5,
+     "precio_max_cny": 6,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6
+      },
+      {
+       "desde": 100,
+       "precio_cny": 5.8
+      },
+      {
+       "desde": 1000,
+       "precio_cny": 5.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色",
+       "precio_cny": 6,
+       "peso_kg": 0.02,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.02,
+     "vendidos": 1447,
+     "recompra": 48,
+     "proveedor": "东莞市荣宇家居用品有限公司",
+     "antiguedad": 3,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "889215688276",
+     "titulo": "跨境爆款AirTag防丢器适用于苹果查找findmy定位器itag宠物追踪器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01U59CeR1TI0xO376rr_!!3328832358-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.103,
+     "precio_cny": 2.5,
+     "precio_max_cny": 21,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 2.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "防水保护套(无定位器)",
+       "precio_cny": 4.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "JHX07苹果iOS白色定位器",
+       "precio_cny": 12.5,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "iOS黑色定位器+磁吸保护套",
+       "precio_cny": 20,
+       "peso_kg": 0.037,
+       "vendidos": null
+      },
+      {
+       "nombre": "FindMy无需安装APP红色ios全球定位款",
+       "precio_cny": 20,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "星星月亮项圈（无定位器））",
+       "precio_cny": 8.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "iOS定位球+磁吸套+钥匙扣保护套",
+       "precio_cny": 21,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "FindMy无需安装APP黄色ios全球定位款",
+       "precio_cny": 20,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "三丝项圈（无定位器）",
+       "precio_cny": 7.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "F10白色（苹果专用）",
+       "precio_cny": 16,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "JHX07苹果iOS黑色定位器",
+       "precio_cny": 12.5,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "F10黑色(苹果专用）",
+       "precio_cny": 16,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "FindMy无需安装APP天蓝ios全球定位款",
+       "precio_cny": 20,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FindMy无需安装APP粉色ios全球定位款",
+       "precio_cny": 20,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈（无定位器）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "圆形保护套",
+       "precio_cny": 2.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FindMy无需安装APP白色ios全球定位款",
+       "precio_cny": 20,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "FindMy无需安装APP黑色ios全球定位款",
+       "precio_cny": 20,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "iOS定位球+挂式猫爪保护套",
+       "precio_cny": 18,
+       "peso_kg": 0.038,
+       "vendidos": null
+      },
+      {
+       "nombre": "皮反光项圈（无定位器）",
+       "precio_cny": 5.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈（无定位器）",
+       "precio_cny": 5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "iOS白色定位器+磁吸保护套",
+       "precio_cny": 20,
+       "peso_kg": 0.037,
+       "vendidos": null
+      },
+      {
+       "nombre": "骨头款保护套（无定位器）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.038,
+     "vendidos": 2939,
+     "recompra": 64,
+     "proveedor": "深圳市盛弘佳科技有限公司",
+     "antiguedad": 6,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1052822443868",
+     "titulo": "严选宠物猫咪定位器项圈适用于iOS防水AppleFindMy追踪器反光项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016VTfph2QxXK1chua_!!2218558722561-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+     "parecido": 0.603,
+     "precio_cny": 6,
+     "precio_max_cny": 34.79,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "脚印项圈红色+红色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色小鱼硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色新爪硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色新爪硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色脚印硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色小鱼硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝色+天蓝色脚印硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈红色+红色小鱼硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色小鱼硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈红色+红色新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝+天蓝新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色脚印硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色新爪硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈宝蓝色+宝蓝色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈红色+红色小鱼硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈荧光绿+荧光绿脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色小鱼硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色小鱼硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色小鱼硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色新爪硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈荧光绿+荧光绿脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色新爪硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝+天蓝新爪硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色小鱼硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色脚印硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝+天蓝小鱼硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色脚印硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈薄荷绿+薄荷绿脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色新爪硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黑色+黑色小鱼硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 27285,
+     "recompra": 61,
+     "proveedor": "东莞市智乐佳科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "854767973922",
+     "titulo": "跨境适用Airtag保护套猫项圈猫爪印夜反光安全扣猫咪项圈宠物项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01hDdCqs28560f3hEP0_!!2212375137880-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+     "parecido": 0.322,
+     "precio_cny": 3,
+     "precio_max_cny": 5.5,
+     "pedido_minimo": 1,
+     "unidad": "袋",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉色猫爪项圈+AirTag 保护套（不含定位器 / airtag保护套/壳",
+       "precio_cny": 5.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色猫爪项圈+AirTag 保护套（不含定位器 / airtag保护套/壳",
+       "precio_cny": 5.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅绿猫爪项圈+AirTag 保护套（不含定位器 / airtag保护套/壳",
+       "precio_cny": 5.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色猫爪项圈+AirTag 保护套（不含定位器 / airtag保护套/壳",
+       "precio_cny": 5.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色猫爪项圈+AirTag 保护套（不含定位器 / airtag保护套/壳",
+       "precio_cny": 5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色猫爪项圈+AirTag 保护套（不含定位器 / airtag保护套/壳",
+       "precio_cny": 5.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝猫爪项圈+AirTag 保护套（不含定位器 / airtag保护套/壳",
+       "precio_cny": 5.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色猫爪项圈+AirTag 保护套（不含定位器 / airtag保护套/壳",
+       "precio_cny": 5.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝猫爪项圈+AirTag 保护套（不含定位器 / airtag保护套/壳",
+       "precio_cny": 5.5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "AirTag 保护套 / airtag保护套/壳",
+       "precio_cny": 3,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.015,
+     "vendidos": 4571,
+     "recompra": 66,
+     "proveedor": "深圳市英扬塑料有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "675954547421",
+     "titulo": "新款专利宠物Airtag猫咪项圈防丢失可定位追踪反光铃铛小猫脖颈圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01pe4cuC1qiKk1yNggx_!!3942465529-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+     "parecido": 0.716,
+     "precio_cny": 3.92,
+     "precio_max_cny": 32.8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.92
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "红(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "配套智能定位器(不含项圈)",
+       "precio_cny": 22.96,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "配套范围定位器(不含项圈)",
+       "precio_cny": 8.75,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.025,
+     "vendidos": 446550,
+     "recompra": 57,
+     "proveedor": "宠创优品(广州)供应链有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "891416073177",
+     "titulo": "现货2025爆款适用于Airtag追踪器保护套防丢失宠物定位迷你防走丢",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01hDQx8U2AX9WmBDVTZ_!!2219151938212-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+     "parecido": 0.444,
+     "precio_cny": 0.1,
+     "precio_max_cny": 3.9,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蓝+黑(不含定位器）",
+       "precio_cny": 3.65,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙+黑(不含定位器)",
+       "precio_cny": 3.9,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑+黑(不含定位器)",
+       "precio_cny": 3.6,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫+黑(不含定位器)",
+       "precio_cny": 3.9,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+黄(不含定位器)",
+       "precio_cny": 3.9,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "项圈包装袋",
+       "precio_cny": 0.1,
+       "peso_kg": 0.003,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫+紫(不含定位器)",
+       "precio_cny": 3.9,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "红+红(不含定位器)",
+       "precio_cny": 3.9,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "红+黑(不含定位器)",
+       "precio_cny": 3.9,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄+黑(不含定位器)",
+       "precio_cny": 3.9,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉+黑(不含定位器)",
+       "precio_cny": 3.65,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉+粉(不含定位器)",
+       "precio_cny": 3.9,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙+橙(不含定位器)",
+       "precio_cny": 3.9,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝+蓝(不含定位器）",
+       "precio_cny": 3.9,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.015,
+     "vendidos": 56757,
+     "recompra": 67,
+     "proveedor": "东莞市泽荣馨科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "669461007315",
+     "titulo": "方格Airtag猫咪项圈尼龙宠物饰品Airtag防丢Airtag铃铛颈圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01H46cFE28lEKvm8yXJ_!!2207949057972-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+     "parecido": 0.322,
+     "precio_cny": 3.14,
+     "precio_max_cny": 7.8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.14
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "草绿色",
+       "precio_cny": 6.18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印黄",
+       "precio_cny": 7.41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印红",
+       "precio_cny": 7.41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色",
+       "precio_cny": 6.18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色",
+       "precio_cny": 6.18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印绿",
+       "precio_cny": 7.41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色",
+       "precio_cny": 6.18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝色",
+       "precio_cny": 6.18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印荧光绿",
+       "precio_cny": 7.41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印桔",
+       "precio_cny": 7.41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色",
+       "precio_cny": 6.18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "桔色",
+       "precio_cny": 6.18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印黑",
+       "precio_cny": 7.41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印深蓝",
+       "precio_cny": 7.41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "airtag硅胶圈黑色 中大狗用大号",
+       "precio_cny": 3.14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "airtag硅胶圈黑色 猫用小号",
+       "precio_cny": 3.14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印紫",
+       "precio_cny": 7.41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印玫红",
+       "precio_cny": 7.41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色",
+       "precio_cny": 6.18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印粉",
+       "precio_cny": 7.41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色",
+       "precio_cny": 6.18,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印天蓝",
+       "precio_cny": 7.41,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "airtag硅胶圈黑色 小狗用中号",
+       "precio_cny": 3.14,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色",
+       "precio_cny": 6.18,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 119021,
+     "recompra": 57,
+     "proveedor": "深圳市宝安区方格家居贸易商行",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "797664762948",
+     "titulo": "现货爆款苹果airtag硅胶套猫咪项圈安全扣猫咪项圈宠物项圈定位器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01VKtnAH26x1MINJzTt_!!2214874717727-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+     "parecido": 0.205,
+     "precio_cny": 3.55,
+     "precio_max_cny": 23,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.55
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "绿色项圈不含定位器 / 1.0*19-32",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色项圈不含定位器 / 1.0*19-32",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色项圈不含定位器 / 1.0*19-32",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色项圈不含定位器 / 1.0*19-32",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿项圈不含定位器 / 1.0*19-32",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色项圈不含定位器 / 1.0*19-32",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹果系统定位器 / 1.0*19-32",
+       "precio_cny": 23,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色项圈不含定位器 / 1.0*19-32",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅绿色项圈不含定位器 / 1.0*19-32",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色项圈不含定位器 / 1.0*19-32",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈不含定位器 / 1.0*19-32",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈不含定位器 / 1.0*19-32",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅紫色项圈不含定位器 / 1.0*19-32",
+       "precio_cny": 3.55,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.015,
+     "vendidos": 215,
+     "recompra": 48,
+     "proveedor": "东莞市嘻哈宠物用品有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "702932766157",
+     "titulo": "适用Apple Find My追踪器保护套宠物项圈反光带铃铛鱼骨吊坠铃铛",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01S63gmG1TI0jV1xWID_!!3328832358-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+     "parecido": 0.165,
+     "precio_cny": 3.5,
+     "precio_max_cny": 24,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 3.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "绿色（无定位器）",
+       "precio_cny": 5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "定位器（兼容）",
+       "precio_cny": 10,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹果Apple Find My",
+       "precio_cny": 16,
+       "peso_kg": 0.037,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色（无定位器）",
+       "precio_cny": 5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "谷歌安卓海外版定位器",
+       "precio_cny": 22,
+       "peso_kg": 0.037,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（无定位器）",
+       "precio_cny": 5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色（无定位器）",
+       "precio_cny": 5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "双系统（苹果+谷歌安卓海外版）",
+       "precio_cny": 24,
+       "peso_kg": 0.037,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色（无定位器）",
+       "precio_cny": 5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独防水保护套（颜色可备注）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.007,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（无定位器）",
+       "precio_cny": 5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅绿色（无定位器）",
+       "precio_cny": 5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色（无定位器）",
+       "precio_cny": 5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色（无定位器）",
+       "precio_cny": 5,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.037,
+     "vendidos": 20623,
+     "recompra": 64,
+     "proveedor": "深圳市盛弘佳科技有限公司",
+     "antiguedad": 6,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "773198133280",
+     "titulo": "跨境亚马逊Airtag猫咪项圈反光可调节脖圈定位防丢失宠物项圈批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01i78c0M1CAMrNPQium_!!2216584260040-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+     "parecido": 0.326,
+     "precio_cny": 4.99,
+     "precio_max_cny": 11.5,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.99
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉红色反光条1个(不含定位器） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 4.99,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色2个(不含定位器） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 9.9,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色2个(不含定位器） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 9.9,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色反光条1个(不含定位器） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 4.99,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色脚印1个（不含定位器，彩色联系客服） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 5.39,
+       "peso_kg": 0.016,
+       "vendidos": null
+      },
+      {
+       "nombre": "定位防丢器、直径32mm、高9mm、使用范围10--50米 / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 11.5,
+       "peso_kg": 0.007,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色反光条1个(不含定位器） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 4.99,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色反光条1个(不含定位器） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 4.99,
+       "peso_kg": 0.014,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰色2个(不含定位器） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 9.9,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色2个(不含定位器） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 9.9,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色2个(不含定位器） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 9.9,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿2个(不含定位器） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 9.9,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色2个(不含定位器） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 9.9,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色2个(不含定位器） / M 1.0*19-32CM,项圈+硅胶套",
+       "precio_cny": 9.9,
+       "peso_kg": 0.03,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.03,
+     "vendidos": 129916,
+     "recompra": 79,
+     "proveedor": "河源市和平佳成宠物用品厂(个体工商户)",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1035777553002",
+     "titulo": "跨境亚马逊Airtag猫咪项圈反光可调节脖圈定位防丢失宠物项圈批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01NLmd8d28567znKjQI_!!2212375137880-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+     "parecido": 0.326,
+     "precio_cny": 2,
+     "precio_max_cny": 7.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "猫项圈浅紫硅胶套+脚印项圈+鱼骨 / 19-32",
+       "precio_cny": 5.8,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色硅胶套+猫项圈+鱼骨 / 19-32",
+       "precio_cny": 5.8,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色airtag保护壳 / 19-32",
+       "precio_cny": 2.94,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫罗兰airtag保护壳 / 19-32",
+       "precio_cny": 3,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫项圈橙色风暴+同色保护套 / 19-32",
+       "precio_cny": 7.35,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色airtag保护壳 / 19-32",
+       "precio_cny": 3,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝airtag保护壳 / 19-32",
+       "precio_cny": 3,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色硅胶套+猫项圈+鱼骨 / 19-32",
+       "precio_cny": 5.8,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝硅胶套+猫项圈+鱼骨 / 19-32",
+       "precio_cny": 5.8,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "午蓝airtag保护壳 / 19-32",
+       "precio_cny": 3,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色airtag保护壳 / 19-32",
+       "precio_cny": 3,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色硅胶套+猫项圈+鱼骨 / 19-32",
+       "precio_cny": 5.8,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫项圈菠萝鹦鹉+同色保护套 / 19-32",
+       "precio_cny": 7.5,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫项圈黑夜沙滩+同色保护套 / 19-32",
+       "precio_cny": 7.5,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色硅胶套+猫项圈+鱼骨 / 19-32",
+       "precio_cny": 5.69,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "抹茶绿airtag保护壳 / 19-32",
+       "precio_cny": 3,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色airtag保护壳 / 19-32",
+       "precio_cny": 3,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "猫项圈 / 19-32",
+       "precio_cny": 2,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色airtag保护壳 / 19-32",
+       "precio_cny": 3,
+       "peso_kg": 0.018,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色airtag保护壳 / 19-32",
+       "precio_cny": 2.94,
+       "peso_kg": 0.018,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.018,
+     "vendidos": 6982,
+     "recompra": 66,
+     "proveedor": "深圳市英扬塑料有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1031081288451",
+     "titulo": "宠物猫咪定位器项圈适用于 iOS 防水Apple Find My追踪器反光项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01RH2w4OK9lWH1chua_!!2201242595122-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+     "parecido": 0.603,
+     "precio_cny": 6,
+     "precio_max_cny": 28.02,
+     "pedido_minimo": 2,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "脚印项圈粉色+粉色脚印硅胶（不含定位器) / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈荧光绿+荧光绿脚印硅胶+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 28.02,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝+天蓝新爪硅胶+黑色定位器 / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 26.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈薄荷绿+薄荷绿脚印硅胶+黑色定位器 / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 26.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色新爪硅胶+黑色定位器 / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 26.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色新爪硅胶+黑色定位器 / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 20.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈红色+红色脚印硅胶+黑色定位器 / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 20.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独定位器 / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 18,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色脚印硅胶+黑色定位器 / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 20.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色新爪硅胶+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 28.02,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝+天蓝小鱼硅胶+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 28.02,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色脚印硅胶（不含定位器) / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黑色+黑色小鱼硅胶+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 28.02,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色小鱼硅胶+黑色定位器 / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 26.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝色+天蓝色脚印硅胶+黑色定位器 / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 26.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黑色+黑色小鱼硅胶+黑色定位器 / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 26.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黑色+黑色脚印硅胶（不含定位器) / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色脚印硅胶+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 28.02,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色小鱼硅胶+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 28.02,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈红色+红色新爪硅胶+黑色定位器 / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 26.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色脚印硅胶+黑色定位器 / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 20.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色新爪硅胶+黑色定位器 / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 20.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色脚印硅胶（不含定位器) / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色脚印硅胶（不含定位器) / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色脚印硅胶+黑色定位器 / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 20.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色脚印硅胶+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 28.02,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色脚印硅胶+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 28.02,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色新爪硅胶+黑色定位器 / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 26.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色脚印硅胶+黑色定位器 / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 26.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝色+天蓝色脚印硅胶+黑色定位器 / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 20.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色小鱼硅胶+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 28.02,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色新爪硅胶+黑色定位器 / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 20.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色脚印硅胶+黑色定位器 / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 26.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黑色+黑色脚印硅胶+黑色定位器 / 谷歌安卓(不支持国内使用)海外版定位器",
+       "precio_cny": 26.6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色小鱼硅胶+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 28.02,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝+天蓝新爪硅胶+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 28.02,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色脚印硅胶（不含定位器) / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 6,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色脚印硅胶+黑色定位器 / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 20.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈宝蓝色+宝蓝色脚印硅胶+黑色定位器 / 苹果专用(支持国内外使用)定位器",
+       "precio_cny": 20.9,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色小鱼硅胶+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 28.02,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 25198,
+     "recompra": 68,
+     "proveedor": "东莞市鸿泰宠物用品有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}
