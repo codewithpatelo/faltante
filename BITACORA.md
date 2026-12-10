@@ -794,6 +794,12 @@ la corrida busca en 1688 solo lo que tiene foto (`listar_busquedas` dice `con_fo
 explica que la verificación se hace después), y lo demás lo verifican los filtros tras capturar sus
 búsquedas, como en el Workflow. Descartamos buscar en 1688 por texto con Apify: no sabemos si el
 actor lo permite y cambiaría la comparación. Una prueba nueva: lista una búsqueda sin foto y no
-gasta fotos en ella; si `con_foto` diera siempre verdadero, falla. Falta: capturar las 3 búsquedas
-del piloto y correr los filtros, más pilotos en dev y el prerregistro de test
-(`data/evaluacion/test3/`).
+gasta fotos en ella; si `con_foto` diera siempre verdadero, falla. Después capturamos a mano las 3
+búsquedas (`captura_ml_emprender_dev_react_2026-12-10.json`) y corrimos los pasos del Workflow con
+la partición `escala_dev_react`: competidores (Claude Haiku, USD 0,006), 1688 por imagen (2 fotos,
+USD 0,023) y mismo producto (Claude Sonnet, USD 0,11). Las 3 quedaron descartadas: la fuente de agua
+y la mopa por saturación (los 2 primeros venden el 100 % y el 88 %); la almohada pasó demanda y
+saturación, y 1688 tiene el mismo producto (11 de 20 ofertas), pero las publicaciones que son esa
+almohada se venden a $32.489, no a los $54.999 que el agente supuso, y el margen da −29 %. Valor por
+peso 0, con USD 0,68 en total. Es una corrida en dev: no compara brazos. Falta: más pilotos en dev
+y el prerregistro de test (`data/evaluacion/test3/`).

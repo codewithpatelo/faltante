@@ -50,9 +50,9 @@
      "id": "R002.P1",
      "producto": "Almohada cervical de espuma viscoelástica de doble altura (9 y 11 cm) con dos fundas lavables intercambiables con cierre, envasada al vacío",
      "busqueda_ml": "almohada cervical viscoelastica doble altura",
-     "estado": "falta dato",
-     "en": "4 proveedor",
-     "motivo": "falta juzgar si las ofertas de 1688 son el mismo producto",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -29.0% a $32,489 (referencia del sector: 5.2%); costo puesto $21,912",
      "evidencia": {
       "restriccion": {
        "regimen": "libre",
@@ -66,7 +66,259 @@
        "precio_mediano": 49524,
        "vendidos_del_lider_tipico": 3000,
        "resenas_del_lider_tipico": null,
-       "lideres_de_marca": []
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 32489,
+       "publicaciones_halladas": [
+        "Almohada Cervical Ortopédica Ergonómica Espuma Viscoelástica Inteligente Memory Foam Antiestrés para Dolor de Cuello y Espalda Blanco",
+        "Almohada Inteligente Espuma Viscoelastica Comodidad 60x40cm"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 11,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 25.5,
+         "lote": 23.5,
+         "mejor": 23.5,
+         "escalon": 500,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "993328082890",
+         "titulo": "枕头颈椎枕护颈椎助睡眠慢回弹蝶型深睡记忆棉枕芯成人枕跨境批发",
+         "proveedor": "海门区暖棉居纺织品厂",
+         "tipo": "生产加工",
+         "antiguedad": 5,
+         "vendidos": 42893,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 2,
+         "chico": 13.535,
+         "lote": 13.535,
+         "mejor": 13.535,
+         "escalon": 2,
+         "unidades_por_venta": 0.5,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "978039606103",
+         "titulo": "记忆枕慢回弹记忆棉枕头一对护颈枕蝶形枕颈椎枕批发 枕头",
+         "proveedor": "南通富亿森纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 5,
+         "vendidos": 4426,
+         "peso_kg": 1.125
+        },
+        {
+         "minimo": 2,
+         "chico": 27.0,
+         "lote": 27.0,
+         "mejor": 27.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "1047157191884",
+         "titulo": "爆款跨境亚马逊牛角蝶形枕护颈枕记忆棉慢回弹记忆枕颈椎枕头枕芯",
+         "proveedor": "南通梦麒安芯纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 28985,
+         "peso_kg": 1.1
+        },
+        {
+         "minimo": 2,
+         "chico": 24.5,
+         "lote": 24.5,
+         "mejor": 24.5,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "1054856534541",
+         "titulo": "跨境牛角蝴蝶形记忆枕芯成人侧睡护颈椎枕慢回弹不塌陷记忆棉枕头",
+         "proveedor": "南通枕星吉纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 4839,
+         "peso_kg": 1.05
+        },
+        {
+         "minimo": 2,
+         "chico": 26.0,
+         "lote": 26.0,
+         "mejor": 26.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "1087075766694",
+         "titulo": "跨境亚马逊外贸记忆枕芯慢回弹蝶形枕头透气护颈牛角枕睡眠颈椎枕",
+         "proveedor": "南通趣吱吱纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 10226,
+         "peso_kg": 1.05
+        },
+        {
+         "minimo": 2,
+         "chico": 59.0,
+         "lote": 59.0,
+         "mejor": 59.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "776285023816",
+         "titulo": "跨境专供记忆枕慢回弹颈椎枕源头工厂人体工学记忆棉枕头批发代发",
+         "proveedor": "广州铭捷家居用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 4,
+         "vendidos": 8968,
+         "peso_kg": 1.265
+        },
+        {
+         "minimo": 1,
+         "chico": 39.99,
+         "lote": 39.99,
+         "mejor": 39.99,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "1048562258621",
+         "titulo": "跨境亚马逊蝶形飞机记忆枕慢回弹记忆棉枕头不塌护颈枕成人颈椎枕",
+         "proveedor": "南通聚之鑫纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 999,
+         "peso_kg": 1.1
+        },
+        {
+         "minimo": 2,
+         "chico": 24.5,
+         "lote": 24.5,
+         "mejor": 24.5,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "1027332092425",
+         "titulo": "蝶形记忆棉枕头透气助睡眠单人学生宿舍专用护颈枕慢回弹跨境外贸",
+         "proveedor": "南通枕安轩纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 11231,
+         "peso_kg": 1.05
+        },
+        {
+         "minimo": 1,
+         "chico": 28.0,
+         "lote": 28.0,
+         "mejor": 28.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "1029129918671",
+         "titulo": "慢回弹蝶形护颈枕记忆棉睡眠枕头人体工程学颈椎枕记忆枕侧睡批发",
+         "proveedor": "南通海门汇思雅纺织品厂（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 4,
+         "vendidos": 9235,
+         "peso_kg": 1.05
+        },
+        {
+         "minimo": 1,
+         "chico": 31.0,
+         "lote": 31.0,
+         "mejor": 31.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_932936-MLA115778121185_082026-F.jpg",
+         "id": "1090139718953",
+         "titulo": "护颈记忆棉枕太空枕颈椎枕头睡眠学生宿舍记忆枕太空分区护颈枕",
+         "proveedor": "浦江卓颜秀色家纺有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 3370,
+         "peso_kg": 1.282
+        },
+        {
+         "minimo": 1,
+         "chico": 35.0,
+         "lote": 35.0,
+         "mejor": 35.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_932936-MLA115778121185_082026-F.jpg",
+         "id": "641748485895",
+         "titulo": "记忆枕慢回弹记忆棉枕头长方形成人护颈椎枕保健枕睡眠面包枕跨境",
+         "proveedor": "南通世景家居用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 8666,
+         "peso_kg": 2.6
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        2.02,
+        4.04,
+        8.83
+       ],
+       "ejemplo": {
+        "minimo": 2,
+        "chico": 13.535,
+        "lote": 13.535,
+        "mejor": 13.535,
+        "escalon": 2,
+        "unidades_por_venta": 0.5,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+        "id": "978039606103",
+        "titulo": "记忆枕慢回弹记忆棉枕头一对护颈枕蝶形枕颈椎枕批发 枕头",
+        "proveedor": "南通富亿森纺织品有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 5,
+        "vendidos": 4426,
+        "peso_kg": 1.125
+       }
+      },
+      "margen": {
+       "precio_ars": 32489,
+       "lote": 1000,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 14652,
+         "costo_puesto_ars": 17804,
+         "margen_neto_pct": -9.7
+        },
+        "base": {
+         "ingreso_neto_ars": 12491,
+         "costo_puesto_ars": 21912,
+         "margen_neto_pct": -29.0
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 8010,
+         "costo_puesto_ars": 34666,
+         "margen_neto_pct": -82.0
+        }
+       },
+       "fob_maximo_usd": -1.43
+      },
+      "oportunidad": {
+       "lote": 1000,
+       "fob_ars": 6666,
+       "costo_puesto_ars": 21912,
+       "precio_ars": 32489,
+       "ganancia_por_unidad_ars": {
+        "optimista": -3152,
+        "base": -9421,
+        "pesimista": -26656
+       },
+       "ganancia_esperada_del_lote_ars": -11248667,
+       "inversion_ars": 21912000,
+       "retorno_esperado_pct": -51.3,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": -5400,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
       }
      }
     }
