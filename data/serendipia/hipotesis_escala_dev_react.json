@@ -1,0 +1,109 @@
+{
+ "particion": "escala_dev_react",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "R001",
+   "enunciado": "Dueños de gatos (y perros chicos) que pasan el día fuera de casa o viajan seguido y dejan a la mascota sola que quiere que su mascota tenga agua limpia disponible todo el día, sin depender de un vecino ni de volver a llenar el recipiente a cada rato pero el agua se estanca y se llena de pelos, se vuelca, se corta cuando no hay corriente y no puede saber cuánto tomó el animal",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 800,
+   "productos": [
+    {
+     "id": "R001.P1",
+     "producto": "Fuente de agua recirculante para mascotas de 3 L con bomba a batería recargable USB-C (7-10 días por carga), sensor de bajo nivel, luz desactivable y 3 filtros de carbón lavables de repuesto",
+     "busqueda_ml": "fuente de agua gato inalambrica",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 4375 (> 2500); los 2 primeros tienen el 75%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 800,
+       "hhi": 4375,
+       "precio_mediano": 133199,
+       "vendidos_del_lider_tipico": 0,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "descartado en 2 demanda: los líderes de sus productos vendieron 800 (< 3000)"
+  },
+  {
+   "id": "R002",
+   "enunciado": "Personas que pasan 8 a 12 horas por día frente a una computadora (oficina, home office, estudio) y amanecen con el cuello contracturado que quiere dormir y trabajar sin dolor de cuello y aflojar la contractura sin pagar una sesión de kinesiólogo cada semana pero la almohada común no les sostiene el cuello y las cervicales que probaron les quedan altas o duras para su cuerpo, y no se pueden lavar porque no venden la funda aparte",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 49500,
+   "productos": [
+    {
+     "id": "R002.P1",
+     "producto": "Almohada cervical de espuma viscoelástica de doble altura (9 y 11 cm) con dos fundas lavables intercambiables con cierre, envasada al vacío",
+     "busqueda_ml": "almohada cervical viscoelastica doble altura",
+     "estado": "falta dato",
+     "en": "4 proveedor",
+     "motivo": "falta buscarlo por imagen en 1688",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 49500,
+       "hhi": 1752,
+       "precio_mediano": 49524,
+       "vendidos_del_lider_tipico": 3000,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 49500"
+  },
+  {
+   "id": "R003",
+   "enunciado": "Personas que limpian su casa varias veces por semana, muchas con dolor de espalda o de manos, en ambientes chicos donde todo estorba en el piso que quiere lavar y secar los pisos rápido, sin agacharse ni torcer trapos con las manos pero el balde lleno es pesado y no tiene desagote, el pedal se rompe al poco tiempo, viene con una sola mopa y el palo les queda corto",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 68000,
+   "productos": [
+    {
+     "id": "R003.P1",
+     "producto": "Mopa centrífuga con balde a pedal, ruedas, tapón de desagote y 4 mopas de microfibra incluidas, cabo de acero de 1,50 m",
+     "busqueda_ml": "mopa centrifugo pedal desagote repuestos",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 5640 (> 2500); los 2 primeros tienen el 88%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 68000,
+       "hhi": 5640,
+       "precio_mediano": 75249,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 68000"
+  }
+ ]
+}
