@@ -815,5 +815,7 @@ por saturación (aspiradora, funda anti-pelos, fuente de agua por reseñas) o po
 supuesto muy por encima del real). Valor por peso de los 4 pilotos: 0, 0, 967 y 0 (media 242,
 mediana 0), con USD 0,27 a 0,87 por corrida contando jueces y Apify (en los pilotos 2 y 3 Apify
 anotó 0 y se estima a USD 0,013 por foto). Son corridas en dev, sin prerregistro: no se comparan
-con los números de test de los otros brazos. Falta: el prerregistro de test
-(`data/evaluacion/test3/`).
+con los números de test de los otros brazos. Escribimos el prerregistro de test
+(`data/evaluacion/test3/PRERREGISTRO.md`) y el equipo lo aprobó: 8 corridas del ReAct contra las
+corridas de test del 2/12 del Workflow y del One-Shot, sin volver a correrlos, con dos pruebas de
+permutación bilaterales corregidas por Holm. Falta: el cálculo del resultado y correr test.

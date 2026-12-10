@@ -1,4 +1,4 @@
-# BORRADOR del prerregistro de las corridas de test del agente ReAct (10/12/2026; pasa a PRERREGISTRO.md cuando el equipo lo apruebe, y recién ahí se puede correr test)
+# Prerregistro de las corridas de test del agente ReAct (escrito el 10/12/2026, antes de correrlas)
 
 **Pregunta.** Si el modelo decide en cada vuelta qué consultar y cuándo entregar, ¿descubre más o
 menos valor por peso gastado que el Workflow, que sigue un camino fijado en código? La pregunta

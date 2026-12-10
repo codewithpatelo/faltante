@@ -131,7 +131,7 @@ mismo objetivo, el mismo embudo y la misma entrada y salida. Está escrito (`har
 tuvo 4 pilotos en dev (`data/serendipia/emprender_escala_dev_react*.json`): de 11 hipótesis, los filtros dejaron 1
 (`hipotesis_escala_dev_react_r3.json`), con USD 0,27 a 0,87 por corrida. En 1688
 solo puede buscar las búsquedas con foto de los líderes, y en dev no hay ninguna, así que ahí 1688 se verifica después,
-como en el Workflow. Falta, con su prerregistro, test.
+como en el Workflow. Su prerregistro está en `data/evaluacion/test3/PRERREGISTRO.md`; falta correr test.
 
 ## Datos, costos y antecedentes
 
