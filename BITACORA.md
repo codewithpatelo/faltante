@@ -818,4 +818,4 @@ anotó 0 y se estima a USD 0,013 por foto). Son corridas en dev, sin prerregistr
 con los números de test de los otros brazos. Escribimos el prerregistro de test
 (`data/evaluacion/test3/PRERREGISTRO.md`) y el equipo lo aprobó: 8 corridas del ReAct contra las
 corridas de test del 2/12 del Workflow y del One-Shot, sin volver a correrlos, con dos pruebas de
-permutación bilaterales corregidas por Holm. Falta: el cálculo del resultado y correr test.
+permutación bilaterales corregidas por Holm. El cálculo quedó escrito antes de correr (`data/evaluacion/test3/resultado.py`, con 3 pruebas nuevas que fallan si se saca Holm o la prueba bilateral); `repeticiones.py` ganó la prueba bilateral y una ventana de fechas para Apify, y test2 da idéntico. Lanzamos las 8 corridas de test desde la sesión.

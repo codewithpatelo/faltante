@@ -23,15 +23,18 @@ COSTO_CORRIDA_1 = {"escala_test": {"claude": 0.5499 + 5.863, "apify": 2.7796},
 
 
 DESDE = "2026-12-02T20:00"         # las corridas de Apify de las repeticiones empiezan después de esta hora (UTC)
+HASTA = "2026-12-03"               # y terminan antes de esta (después vienen las del agente ReAct, test3)
 
 
-def apify_por_captura() -> dict:
+def apify_por_captura(patron: str = "captura_1688_fotos_escala_test*_r*_2*.json", desde: str = DESDE, hasta: str | None = HASTA,
+                      excluir: str | None = "_react") -> dict:
     """Costo de Apify de cada captura de las repeticiones. Algunas guardaron 0 porque Apify termina de
     contabilizar después de que la corrida devuelve; lo que la API registra en la ventana y no quedó
     atribuido se reparte entre esas capturas por cantidad de fotos, así la suma coincide con la API."""
-    caps = {f: json.loads(f.read_text(encoding="utf-8")) for f in (RAIZ / "data/capturas").glob("captura_1688_fotos_escala_test*_r*_2*.json")}
+    caps = {f: json.loads(f.read_text(encoding="utf-8")) for f in (RAIZ / "data/capturas").glob(patron) if not (excluir and excluir in f.name)}
     fotos = {f: sum(len(b["imagenes"]) for b in c["busquedas"].values()) for f, c in caps.items()}
-    api = sum(u for s, u in json.loads((RAIZ / "data/evaluacion/costo_apify.json").read_text(encoding="utf-8"))["detalle"] if s >= DESDE)
+    api = sum(u for s, u in json.loads((RAIZ / "data/evaluacion/costo_apify.json").read_text(encoding="utf-8"))["detalle"]
+              if s >= desde and (hasta is None or s < hasta))
     sin = [f for f, c in caps.items() if not c.get("costo_usd")]
     resto = api - sum(c.get("costo_usd") or 0 for c in caps.values())
     por_foto = resto / sum(fotos[f] for f in sin) if sin else 0
@@ -58,12 +61,14 @@ def corrida(nombre: str) -> dict | None:
             "valor_por_peso": round(valor / (usd * ARS_POR_USD), 1)}
 
 
-def permutacion(a: list, b: list) -> float:
+def permutacion(a: list, b: list, bilateral: bool = False) -> float:
+    """Unilateral (a mayor que b) o bilateral (la diferencia, en cualquier sentido, al menos tan grande)."""
     azar, obs, juntos = random.Random(SEMILLA_MADRE), statistics.mean(a) - statistics.mean(b), a + b
     mayores = 0
     for _ in range(PERMUTACIONES):
         azar.shuffle(juntos)
-        if statistics.mean(juntos[:len(a)]) - statistics.mean(juntos[len(a):]) >= obs:
+        d = statistics.mean(juntos[:len(a)]) - statistics.mean(juntos[len(a):])
+        if (abs(d) >= abs(obs) - 1e-9) if bilateral else (d >= obs):
             mayores += 1
     return (mayores + 1) / (PERMUTACIONES + 1)
 
