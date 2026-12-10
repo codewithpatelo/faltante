@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 116394,
+  "tokens_salida": 5393,
+  "usd": 0.2867,
+  "segundos": 35.2
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 5909,
-  "tokens_salida": 6061,
-  "usd": 0.0036,
-  "segundos": 21.8
  },
  "competidores": {
   "R001.P1": {
@@ -72,6 +72,145 @@
    "Torquímetro Digital PATAGONIA TOOLS K-200 Pantalla LCD Encastre 1/2\", 1/4\" y 3/8\" 200Nm": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0036
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg": {
+   "busqueda": "pretal arnes antitirones acolchado perro",
+   "producto": "Kit de pretal (arnés) anti-tirones regulable para perros con correa; la prestación principal es el kit de dos piezas distintas: arnés + correa",
+   "titulo_ml": "Pretal Arnes  Perros Anti Tirones Regulable Kit Con Correa",
+   "precio_ml": 52990,
+   "unidades_ml": 1,
+   "ofertas": {
+    "864785270212": {
+     "veredicto": "variante",
+     "que_es": "solo correa de cuerda reflectante, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "1045741966666": {
+     "veredicto": "variante",
+     "que_es": "correa y arnés tipo chaleco vendidos por separado (la variante es una pieza u otra, no el kit)",
+     "variante": null,
+     "unidades": 1
+    },
+    "943172172800": {
+     "veredicto": "variante",
+     "que_es": "solo correa de cuerda reflectante, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "1053027899546": {
+     "veredicto": "variante",
+     "que_es": "solo correa de cuerda reflectante, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "1034336118032": {
+     "veredicto": "variante",
+     "que_es": "solo correa de cuerda reflectante extralarga, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "728576532212": {
+     "veredicto": "variante",
+     "que_es": "solo correa de cuerda reflectante, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "1052473921548": {
+     "veredicto": "variante",
+     "que_es": "solo correa de cuerda o cinta plana, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "916684640705": {
+     "veredicto": "variante",
+     "que_es": "solo correa de cuerda reflectante, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "729454866936": {
+     "veredicto": "variante",
+     "que_es": "solo correa de cuerda reflectante, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "752966099792": {
+     "veredicto": "variante",
+     "que_es": "solo correa de cuerda reflectante (y un collar), sin arnés",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_981809-MLA99508094996_112025-F.jpg": {
+   "busqueda": "arnes pretal anti tirones perro",
+   "producto": "Arnés tipo pretal/chaleco reforzado para perro grande, negro, talle XXL (solo el arnés, 1 unidad)",
+   "titulo_ml": "Arnes pretal reforzado Waggs MASC04 color negro talle XXL",
+   "precio_ml": 19780,
+   "unidades_ml": 1,
+   "ofertas": {
+    "782369026597": {
+     "veredicto": "mismo",
+     "que_es": "Arnés chaleco reflectante antitirones para perro grande, solo o con correa",
+     "variante": 38,
+     "unidades": 1
+    },
+    "755904278825": {
+     "veredicto": "mismo",
+     "que_es": "Arnés chaleco reflectante antitirones, solo arnés (también correas sueltas)",
+     "variante": 22,
+     "unidades": 1
+    },
+    "784691297342": {
+     "veredicto": "mismo",
+     "que_es": "Arnés con protección de pecho, reflectante, para perro",
+     "variante": 4,
+     "unidades": 1
+    },
+    "1078922680712": {
+     "veredicto": "variante",
+     "que_es": "Arnés chaleco para perro grande, solo arnés, de aspecto similar",
+     "variante": null,
+     "unidades": 1
+    },
+    "1047966540344": {
+     "veredicto": "mismo",
+     "que_es": "Arnés reflectante antitirones solo, o en kit con correa y bolsas",
+     "variante": 12,
+     "unidades": 1
+    },
+    "1057976879625": {
+     "veredicto": "mismo",
+     "que_es": "Arnés chaleco reflectante, solo o con correa y bolsas",
+     "variante": 22,
+     "unidades": 1
+    },
+    "865983627259": {
+     "veredicto": "mismo",
+     "que_es": "Arnés chaleco antitirones para perro grande, solo o con cuerda",
+     "variante": 19,
+     "unidades": 1
+    },
+    "670048384460": {
+     "veredicto": "variante",
+     "que_es": "Arnés con velcro y opción de funda AirTag, diseño distinto",
+     "variante": null,
+     "unidades": 1
+    },
+    "1082427019829": {
+     "veredicto": "variante",
+     "que_es": "Arnés con soporte para AirTag, personalizable, diseño distinto",
+     "variante": null,
+     "unidades": 1
+    },
+    "775618808064": {
+     "veredicto": "mismo",
+     "que_es": "Arnés chaleco reflectante, solo o con correa y bolsas",
+     "variante": 12,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.2903
 }
