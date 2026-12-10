@@ -1,10 +1,10 @@
 {
  "particion": "escala_test_react_r5",
  "cambios": {
-  "cny_por_usd": 6.677358,
-  "ars_por_usd": 1640,
+  "cny_por_usd": 6.68555,
+  "ars_por_usd": 1655,
   "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
-  "actualizado": "2026-12-02T17:00:00.000Z"
+  "actualizado": "2026-12-10T15:05:00.000Z"
  },
  "ranking": [],
  "grupos": [
@@ -18,9 +18,9 @@
      "id": "R001.P1",
      "producto": "Arnés pretal en H anti-tirones con enganche frontal al pecho, malla acolchada interior y manija acolchada, talles M a XL (perros de 15 a 45 kg) con tabla de medidas por contorno de pecho",
      "busqueda_ml": "arnes pretal anti tirones perro",
-     "estado": "falta dato",
-     "en": "4 proveedor",
-     "motivo": "falta buscarlo por imagen en 1688",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -12.0% a $19,780 (referencia del sector: 5.2%); costo puesto $9,053",
      "evidencia": {
       "restriccion": {
        "regimen": "libre",
@@ -34,7 +34,194 @@
        "precio_mediano": 33066,
        "vendidos_del_lider_tipico": 500,
        "resenas_del_lider_tipico": null,
-       "lideres_de_marca": []
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 19780,
+       "publicaciones_halladas": [
+        "Arnes pretal reforzado Waggs MASC04 color negro talle XXL"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 7,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 20.8,
+         "lote": 20.8,
+         "mejor": 20.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_981809-MLA99508094996_112025-F.jpg",
+         "id": "782369026597",
+         "titulo": "亚马逊宠物胸背防爆冲背心式反光狗胸背大型犬宠物胸背牵引绳套装",
+         "proveedor": "义乌市双宠宠物用品厂",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 25941,
+         "peso_kg": 0.348
+        },
+        {
+         "minimo": 1,
+         "chico": 14.7,
+         "lote": 14.7,
+         "mejor": 14.7,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_981809-MLA99508094996_112025-F.jpg",
+         "id": "755904278825",
+         "titulo": "跨境款宠物防冲爆背心式反光胸背带大型犬狗链牵拉布拉多金毛胸背",
+         "proveedor": "义乌市乐朵宠物用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 11072,
+         "peso_kg": 0.45
+        },
+        {
+         "minimo": 1,
+         "chico": 16.62,
+         "lote": 16.62,
+         "mejor": 16.62,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_981809-MLA99508094996_112025-F.jpg",
+         "id": "784691297342",
+         "titulo": "狗狗牵引绳夜间反光透气现货防爆冲宠物胸背唯依尼龙背带宠物胸背",
+         "proveedor": "东阳市唯依宠物用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 30936,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 14.25,
+         "lote": 14.25,
+         "mejor": 14.25,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_981809-MLA99508094996_112025-F.jpg",
+         "id": "1047966540344",
+         "titulo": "跨境宠物胸背带狗狗防爆冲背心耐磨牵引绳夜间反光狗胸背工厂批发",
+         "proveedor": "义乌市胖脚瑜宠物用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 3519,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 6.0,
+         "lote": 6.0,
+         "mejor": 6.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_981809-MLA99508094996_112025-F.jpg",
+         "id": "1057976879625",
+         "titulo": "新款跨境狗绳牵引绳防爆冲防挣脱狗狗背带胸背带反光背心式",
+         "proveedor": "义乌市清瑜宠物用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 367,
+         "peso_kg": 0.5
+        },
+        {
+         "minimo": 1,
+         "chico": 17.0,
+         "lote": 17.0,
+         "mejor": 17.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_981809-MLA99508094996_112025-F.jpg",
+         "id": "865983627259",
+         "titulo": "新款跨境狗狗牵引绳防爆冲防挣脱大狗胸背带反光狗绳子背心式宠物",
+         "proveedor": "东阳市七秒宠物用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 18341,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 14.85,
+         "lote": 14.85,
+         "mejor": 14.85,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_981809-MLA99508094996_112025-F.jpg",
+         "id": "775618808064",
+         "titulo": "跨境新款宠物胸背带大狗防爆冲背心式胸背狗狗牵引反光绳拾便器。",
+         "proveedor": "义乌市乐朵宠物用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 8066,
+         "peso_kg": 0.5
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.9,
+        2.22,
+        3.11
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 6.0,
+        "lote": 6.0,
+        "mejor": 6.0,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_981809-MLA99508094996_112025-F.jpg",
+        "id": "1057976879625",
+        "titulo": "新款跨境狗绳牵引绳防爆冲防挣脱狗狗背带胸背带反光背心式",
+        "proveedor": "义乌市清瑜宠物用品有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 1,
+        "vendidos": 367,
+        "peso_kg": 0.5
+       }
+      },
+      "margen": {
+       "precio_ars": 19780,
+       "lote": 500,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 7991,
+         "costo_puesto_ars": 6372,
+         "margen_neto_pct": 8.2
+        },
+        "base": {
+         "ingreso_neto_ars": 6676,
+         "costo_puesto_ars": 9053,
+         "margen_neto_pct": -12.0
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 4094,
+         "costo_puesto_ars": 11916,
+         "margen_neto_pct": -39.5
+        }
+       },
+       "fob_maximo_usd": 0.55
+      },
+      "oportunidad": {
+       "lote": 500,
+       "fob_ars": 3674,
+       "costo_puesto_ars": 9053,
+       "precio_ars": 19780,
+       "ganancia_por_unidad_ars": {
+        "optimista": 1619,
+        "base": -2377,
+        "pesimista": -7822
+       },
+       "ganancia_esperada_del_lote_ars": -1309250,
+       "inversion_ars": 4526500,
+       "retorno_esperado_pct": -28.9,
+       "probabilidad_de_superar_el_piso": 0.01,
+       "puntaje": -13439,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
       }
      }
     }

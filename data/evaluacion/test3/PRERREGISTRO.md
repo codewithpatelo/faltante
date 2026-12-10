@@ -72,3 +72,25 @@ One-Shot. Se corrigen por Holm con α = 0,05. Se informan también las medianas.
 
 **Presupuesto.** En dev, una corrida costó entre USD 0,27 y 0,87 con jueces y Apify. Las 8 corridas
 deberían costar menos de USD 10, dentro del presupuesto del experimento (unos USD 100).
+
+## Resultado (10/12/2026)
+
+Las 8 corridas entregaron: 19 hipótesis en total, de 1 a 4 por corrida, en 9 a 11 vueltas y por USD
+0,23 a 0,35 de modelo cada una. Pasó los filtros 1: el collar elastizado para gato con porta
+localizador de la corrida 1 (margen 5,8 %, $114.553 ajustado por riesgo). Las otras 18 cayeron: 12 por
+saturación, 1 por demanda, 3 porque ninguna oferta de 1688 era el mismo producto y 3 por margen
+(−8 %, −12 % y −36 %). Se capturaron a mano todas las búsquedas propuestas (17), sin faltantes.
+
+| | Corridas | Valor por peso (media) | Mediana | Diferencia con el ReAct | p bilateral | Con Holm |
+|---|---|---|---|---|---|---|
+| ReAct | 8 | 8,9 | 0 | | | |
+| Workflow | 4 | 403,4 | 250,3 | el ReAct, 394,5 menos | 0,0022 | distinto |
+| One-Shot | 11 | −127,6 | 0 | el ReAct, 136,5 más | 0,19 | no distinto |
+
+Valor por peso del ReAct por corrida: 70,9; 0; 0; 0; 0; 0; 0; 0. Costo por corrida, con jueces y
+Apify: USD 0,35 a 0,98 (USD 5,21 en total). Apify anotó 0 en seis capturas; se tomó lo que registra
+su API después de la hora de lanzamiento (`costo_apify.json`), repartido por fotos. Detalle en
+`resultado.json`.
+
+Por la regla, el ReAct descubre menos valor por peso que el Workflow, y no se distingue del One-Shot.
+La medida secundaria 1 (validación humana de la hipótesis que pasó) está pendiente.

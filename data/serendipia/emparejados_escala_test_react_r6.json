@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 223019,
+  "tokens_salida": 11726,
+  "usd": 0.5633,
+  "segundos": 76.2
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 5970,
-  "tokens_salida": 8781,
-  "usd": 0.005,
-  "segundos": 35.9
  },
  "competidores": {
   "R001.P1": {
@@ -76,6 +76,283 @@
    "Pretal Arnés Antitirones Para Perro Con Correa Reflectivo": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.005
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg": {
+   "busqueda": "collar gato porta airtag elastico",
+   "producto": "Collar elástico anti-ahorque para gatos con porta AirTag (el AirTag no se incluye), negro, talle S",
+   "titulo_ml": "Collar Para Gatos Elastizado Anti Ahorque Con Porta Airtag Color Negro Elástico Tamaño del collar S",
+   "precio_ml": 16490,
+   "unidades_ml": 1,
+   "ofertas": {
+    "996710020577": {
+     "veredicto": "otro",
+     "que_es": "collar táctico de nailon para perros grandes con porta AirTag; variantes de collar, correa, arnés y tapa",
+     "variante": null,
+     "unidades": 1
+    },
+    "1038133300929": {
+     "veredicto": "mismo",
+     "que_es": "collar elástico retráctil para gatos con porta AirTag, 20-30 cm, foto igual a la de ML",
+     "variante": 1,
+     "unidades": 1
+    },
+    "896450547012": {
+     "veredicto": "variante",
+     "que_es": "collar de nailon para perros con funda AirTag, talles S a XL",
+     "variante": null,
+     "unidades": 1
+    },
+    "1082152741080": {
+     "veredicto": "variante",
+     "que_es": "collar para gatos con funda de silicona para AirTag, ajustable 24-35 cm, tipo hebilla con cascabel",
+     "variante": null,
+     "unidades": 1
+    },
+    "840277387525": {
+     "veredicto": "variante",
+     "que_es": "collar acolchado para perros con porta AirTag, talles S a XL",
+     "variante": null,
+     "unidades": 1
+    },
+    "853045373060": {
+     "veredicto": "variante",
+     "que_es": "collar de nailon ajustable para perros con porta AirTag, talles M a XL",
+     "variante": null,
+     "unidades": 1
+    },
+    "745632312248": {
+     "veredicto": "variante",
+     "que_es": "collar reflectante para perros con funda AirTag, varios talles",
+     "variante": null,
+     "unidades": 1
+    },
+    "651539489520": {
+     "veredicto": "variante",
+     "que_es": "collar de nailon para perros con funda AirTag, talles S a XL",
+     "variante": null,
+     "unidades": 1
+    },
+    "999526505258": {
+     "veredicto": "otro",
+     "que_es": "collar táctico de nailon para perros grandes con porta AirTag; variantes de collar, correa, arnés y tapa",
+     "variante": null,
+     "unidades": 1
+    },
+    "999576797536": {
+     "veredicto": "otro",
+     "que_es": "collar táctico para perros grandes con porta AirTag; variantes de collar, correa y tapa",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg": {
+   "busqueda": "collar gato porta airtag elastico",
+   "producto": "Collar reflectivo regulable para gatos con funda para AirTag y cascabel, color negro; el collar se vende sin el localizador (solo la funda)",
+   "titulo_ml": "Collar Para Gatos Rastreable para Airtag y mototag Regulable Reflectivo Color Negro Liso",
+   "precio_ml": 10999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "675954547421": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectivo para gato con funda AirTag y cascabel, sin localizador",
+     "variante": 4,
+     "unidades": 1
+    },
+    "857615383207": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectivo para gato con funda AirTag y cascabel, sin localizador",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1052822443868": {
+     "veredicto": "mismo",
+     "que_es": "Collar para gato con funda de silicona de huella; la variante negra reflectiva sin localizador es el collar equivalente",
+     "variante": 5,
+     "unidades": 1
+    },
+    "961956635003": {
+     "veredicto": "variante",
+     "que_es": "Set de collar para gato con localizador incluido (rango o inteligente)",
+     "variante": null,
+     "unidades": 1
+    },
+    "872249866545": {
+     "veredicto": "mismo",
+     "que_es": "Collar para gato con funda AirTag y cascabel, 1.0cm x 20-30cm, sin localizador",
+     "variante": 0,
+     "unidades": 1
+    },
+    "958964567633": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectivo para gato con funda de cuero para AirTag, sin localizador",
+     "variante": 24,
+     "unidades": 1
+    },
+    "1065172989375": {
+     "veredicto": "otro",
+     "que_es": "Localizador GPS para mascotas (findtag), no es el collar",
+     "variante": null,
+     "unidades": 1
+    },
+    "770396288671": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectivo para gato con funda AirTag, negro",
+     "variante": 0,
+     "unidades": 1
+    },
+    "955715670005": {
+     "veredicto": "mismo",
+     "que_es": "Collar para gato con funda AirTag; también vende fundas sueltas y bolsas",
+     "variante": 22,
+     "unidades": 1
+    },
+    "1054375814064": {
+     "veredicto": "variante",
+     "que_es": "Collar para gato con localizador incluido (compatible Android/Apple)",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg": {
+   "busqueda": "pretal arnes antitirones acolchado perro",
+   "producto": "Kit de pretal (arnés) anti-tirones regulable para perro con correa; la prestación principal es el kit de dos piezas distintas, arnés y correa",
+   "titulo_ml": "Pretal Arnes  Perros Anti Tirones Regulable Kit Con Correa",
+   "precio_ml": 52990,
+   "unidades_ml": 1,
+   "ofertas": {
+    "864785270212": {
+     "veredicto": "variante",
+     "que_es": "Correa de cuerda redonda reflectiva con mango acolchado, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "1045741966666": {
+     "veredicto": "variante",
+     "que_es": "Arnés tipo chaleco anti-tirones, o correa reflectiva, vendidos por separado; no es un kit con las dos piezas",
+     "variante": null,
+     "unidades": 1
+    },
+    "943172172800": {
+     "veredicto": "variante",
+     "que_es": "Correa de cuerda redonda reflectiva, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "1053027899546": {
+     "veredicto": "variante",
+     "que_es": "Correa de cuerda redonda reflectiva, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "1034336118032": {
+     "veredicto": "variante",
+     "que_es": "Correa de cuerda reflectiva extra larga, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "728576532212": {
+     "veredicto": "variante",
+     "que_es": "Correa de cuerda reflectiva, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "1052473921548": {
+     "veredicto": "variante",
+     "que_es": "Correa de cuerda redonda o plana, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "916684640705": {
+     "veredicto": "variante",
+     "que_es": "Correa de cuerda reflectiva, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "729454866936": {
+     "veredicto": "variante",
+     "que_es": "Correa de cuerda reflectiva, sin arnés",
+     "variante": null,
+     "unidades": 1
+    },
+    "752966099792": {
+     "veredicto": "variante",
+     "que_es": "Correa de cuerda reflectiva (también un collar), sin arnés",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_972457-MLA89078307221_072025-F.jpg": {
+   "busqueda": "pretal arnes antitirones acolchado perro",
+   "producto": "Arnés tipo chaleco de malla acolchada ajustable para perros y gatos, con correa incluida",
+   "titulo_ml": "Pretal Arnes Acolchado Ajustable Con Correa Perros Gatos",
+   "precio_ml": 13990,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1051215292038": {
+     "veredicto": "mismo",
+     "que_es": "arnés de malla con correa, mismo modelo con escudo de pata",
+     "variante": 6,
+     "unidades": 1
+    },
+    "956787096471": {
+     "veredicto": "mismo",
+     "que_es": "arnés de malla con correa, mismo modelo",
+     "variante": 9,
+     "unidades": 1
+    },
+    "1048460154358": {
+     "veredicto": "mismo",
+     "que_es": "arnés de malla con correa, mismo modelo, varios colores",
+     "variante": 16,
+     "unidades": 1
+    },
+    "994488428452": {
+     "veredicto": "mismo",
+     "que_es": "arnés de malla con correa, mismo modelo",
+     "variante": 16,
+     "unidades": 1
+    },
+    "751072773118": {
+     "veredicto": "mismo",
+     "que_es": "arnés de malla reflectante con correa, mismo modelo",
+     "variante": 7,
+     "unidades": 1
+    },
+    "998890089160": {
+     "veredicto": "mismo",
+     "que_es": "arnés de malla con correa, mismo modelo",
+     "variante": 15,
+     "unidades": 1
+    },
+    "694778868864": {
+     "veredicto": "mismo",
+     "que_es": "arnés de malla con correa, mismo modelo",
+     "variante": 24,
+     "unidades": 1
+    },
+    "932606971806": {
+     "veredicto": "mismo",
+     "que_es": "arnés de malla con correa, mismo modelo (también versiones con letras más caras)",
+     "variante": 14,
+     "unidades": 1
+    },
+    "794399439723": {
+     "veredicto": "otro",
+     "que_es": "arnés de gato distinto, con opciones de correa y sin correa, otro diseño",
+     "variante": null,
+     "unidades": 1
+    },
+    "977136830720": {
+     "veredicto": "mismo",
+     "que_es": "arnés de malla con correa, modelo similar con hebilla",
+     "variante": 23,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.5683
 }

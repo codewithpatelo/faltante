@@ -1,10 +1,10 @@
 {
  "particion": "escala_test_react_r2",
  "cambios": {
-  "cny_por_usd": 6.677358,
-  "ars_por_usd": 1640,
+  "cny_por_usd": 6.68555,
+  "ars_por_usd": 1655,
   "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
-  "actualizado": "2026-12-02T17:00:00.000Z"
+  "actualizado": "2026-12-10T15:05:00.000Z"
  },
  "ranking": [],
  "grupos": [
@@ -82,9 +82,9 @@
      "id": "R003.P1",
      "producto": "Collar de silicona blanda impermeable con compartimento cerrado y tapa a presión para AirTag y MotoTag en la misma pieza, cinta fina, cierre de seguridad anti-ahorque y anilla para chapita",
      "busqueda_ml": "collar gato porta airtag impermeable",
-     "estado": "falta dato",
-     "en": "4 proveedor",
-     "motivo": "falta buscarlo por imagen en 1688",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -8.2% a $10,284 (referencia del sector: 5.2%); costo puesto $3,178",
      "evidencia": {
       "restriccion": {
        "regimen": "libre",
@@ -98,7 +98,305 @@
        "precio_mediano": 10949,
        "vendidos_del_lider_tipico": 500,
        "resenas_del_lider_tipico": 438,
-       "lideres_de_marca": []
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 10284,
+       "publicaciones_halladas": [
+        "Collar Reflactante Para Gato Con Porta Airtag",
+        "Collar Para Gatos Rastreable para Airtag y mototag Regulable Reflectivo Color Negro Liso"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 14,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 6.3,
+         "lote": 6.3,
+         "mejor": 6.3,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+         "id": "857615383207",
+         "titulo": "现货适用宠物Airtag猫咪项圈防丢失智能可定位追踪小猫反光铃铛圈",
+         "proveedor": "艾马逊宠物用品（广州）有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 79765,
+         "peso_kg": 0.03
+        },
+        {
+         "minimo": 1,
+         "chico": 4.88,
+         "lote": 4.88,
+         "mejor": 4.88,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+         "id": "872249866545",
+         "titulo": "跨境宠物用品定位器项圈Airtag追踪器防丢猫咪铃防走丢防丢铃铛",
+         "proveedor": "东莞市泽荣馨科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 6206,
+         "peso_kg": 0.019
+        },
+        {
+         "minimo": 2,
+         "chico": 4.3,
+         "lote": 4.3,
+         "mejor": 4.3,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+         "id": "958964567633",
+         "titulo": "哇噢反光宠物定位项圈适用Airtag宠物追踪器防丢失猫咪定位项圈",
+         "proveedor": "东莞市智乐佳科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 21150,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 2,
+         "chico": 4.3,
+         "lote": 3.85,
+         "mejor": 3.85,
+         "escalon": 500,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+         "id": "770396288671",
+         "titulo": "现货反光宠物定位项圈适用Airtag宠物追踪器防丢失猫咪定位项圈",
+         "proveedor": "东莞市瑞兴宠物用品科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 4,
+         "vendidos": 26557,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 1,
+         "chico": 5.8,
+         "lote": 5.8,
+         "mejor": 5.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+         "id": "955715670005",
+         "titulo": "亚马逊爆款airtag硅胶套猫项圈安全扣猫咪项圈宠物项圈现货批发",
+         "proveedor": "东莞市泽荣馨科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 2680,
+         "peso_kg": 0.015
+        },
+        {
+         "minimo": 1,
+         "chico": 6.0,
+         "lote": 6.0,
+         "mejor": 6.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "1052822443868",
+         "titulo": "严选宠物猫咪定位器项圈适用于iOS防水AppleFindMy追踪器反光项圈",
+         "proveedor": "东莞市智乐佳科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 27285,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 1,
+         "chico": 5.0,
+         "lote": 5.0,
+         "mejor": 5.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "854767973922",
+         "titulo": "跨境适用Airtag保护套猫项圈猫爪印夜反光安全扣猫咪项圈宠物项圈",
+         "proveedor": "深圳市英扬塑料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 4571,
+         "peso_kg": 0.015
+        },
+        {
+         "minimo": 1,
+         "chico": 3.92,
+         "lote": 3.92,
+         "mejor": 3.92,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "675954547421",
+         "titulo": "新款专利宠物Airtag猫咪项圈防丢失可定位追踪反光铃铛小猫脖颈圈",
+         "proveedor": "宠创优品(广州)供应链有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 446550,
+         "peso_kg": 0.025
+        },
+        {
+         "minimo": 1,
+         "chico": 3.6,
+         "lote": 3.6,
+         "mejor": 3.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "891416073177",
+         "titulo": "现货2025爆款适用于Airtag追踪器保护套防丢失宠物定位迷你防走丢",
+         "proveedor": "东莞市泽荣馨科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 56757,
+         "peso_kg": 0.015
+        },
+        {
+         "minimo": 1,
+         "chico": 6.18,
+         "lote": 6.18,
+         "mejor": 6.18,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "669461007315",
+         "titulo": "方格Airtag猫咪项圈尼龙宠物饰品Airtag防丢Airtag铃铛颈圈",
+         "proveedor": "深圳市宝安区方格家居贸易商行",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 119021,
+         "peso_kg": 0.05
+        },
+        {
+         "minimo": 1,
+         "chico": 3.55,
+         "lote": 3.55,
+         "mejor": 3.55,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "797664762948",
+         "titulo": "现货爆款苹果airtag硅胶套猫咪项圈安全扣猫咪项圈宠物项圈定位器",
+         "proveedor": "东莞市嘻哈宠物用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 5,
+         "vendidos": 215,
+         "peso_kg": 0.015
+        },
+        {
+         "minimo": 2,
+         "chico": 5.0,
+         "lote": 5.0,
+         "mejor": 5.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "702932766157",
+         "titulo": "适用Apple Find My追踪器保护套宠物项圈反光带铃铛鱼骨吊坠铃铛",
+         "proveedor": "深圳市盛弘佳科技有限公司",
+         "tipo": "经销批发",
+         "antiguedad": 6,
+         "vendidos": 20623,
+         "peso_kg": 0.037
+        },
+        {
+         "minimo": 2,
+         "chico": 4.99,
+         "lote": 4.99,
+         "mejor": 4.99,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "773198133280",
+         "titulo": "跨境亚马逊Airtag猫咪项圈反光可调节脖圈定位防丢失宠物项圈批发",
+         "proveedor": "河源市和平佳成宠物用品厂(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 4,
+         "vendidos": 129916,
+         "peso_kg": 0.03
+        },
+        {
+         "minimo": 1,
+         "chico": 5.8,
+         "lote": 5.8,
+         "mejor": 5.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "1035777553002",
+         "titulo": "跨境亚马逊Airtag猫咪项圈反光可调节脖圈定位防丢失宠物项圈批发",
+         "proveedor": "深圳市英扬塑料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 6982,
+         "peso_kg": 0.018
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.53,
+        0.75,
+        0.94
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 3.55,
+        "lote": 3.55,
+        "mejor": 3.55,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+        "id": "797664762948",
+        "titulo": "现货爆款苹果airtag硅胶套猫咪项圈安全扣猫咪项圈宠物项圈定位器",
+        "proveedor": "东莞市嘻哈宠物用品有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 5,
+        "vendidos": 215,
+        "peso_kg": 0.015
+       }
+      },
+      "margen": {
+       "precio_ars": 10284,
+       "lote": 500,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 3015,
+         "costo_puesto_ars": 2714,
+         "margen_neto_pct": 2.9
+        },
+        "base": {
+         "ingreso_neto_ars": 2331,
+         "costo_puesto_ars": 3178,
+         "margen_neto_pct": -8.2
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 1168,
+         "costo_puesto_ars": 3889,
+         "margen_neto_pct": -26.5
+        }
+       },
+       "fob_maximo_usd": 0.08
+      },
+      "oportunidad": {
+       "lote": 500,
+       "fob_ars": 1241,
+       "costo_puesto_ars": 3178,
+       "precio_ars": 10284,
+       "ganancia_por_unidad_ars": {
+        "optimista": 301,
+        "base": -847,
+        "pesimista": -2721
+       },
+       "ganancia_esperada_del_lote_ars": -484000,
+       "inversion_ars": 1589000,
+       "retorno_esperado_pct": -30.5,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": -694,
+       "riesgos": []
       }
      }
     }

@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 109621,
+  "tokens_salida": 6786,
+  "usd": 0.2871,
+  "segundos": 43.5
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 8803,
-  "tokens_salida": 9951,
-  "usd": 0.0059,
-  "segundos": 37.7
  },
  "competidores": {
   "R001.P1": {
@@ -100,6 +100,145 @@
    "Collar Gatos Porta Airtag Reflectivo Huellitas Antiahorque": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0059
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg": {
+   "busqueda": "collar gato porta airtag impermeable",
+   "producto": "Collar reflectante para gato con porta AirTag (funda de silicona para el AirTag; el AirTag no parece incluido), 1 unidad",
+   "titulo_ml": "Collar Reflactante Para Gato Con Porta Airtag",
+   "precio_ml": 9570,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1052822443868": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectante para gato con funda AirTag; algunas variantes traen localizador, otras no",
+     "variante": 5,
+     "unidades": 1
+    },
+    "854767973922": {
+     "veredicto": "mismo",
+     "que_es": "Collar de gato con huellas, funda AirTag y cascabel, sin localizador; también se vende la funda sola",
+     "variante": 4,
+     "unidades": 1
+    },
+    "675954547421": {
+     "veredicto": "mismo",
+     "que_es": "Collar de gato reflectante con funda AirTag y cascabel, sin localizador",
+     "variante": 4,
+     "unidades": 1
+    },
+    "891416073177": {
+     "veredicto": "mismo",
+     "que_es": "Collar de gato con funda AirTag, sin localizador",
+     "variante": 2,
+     "unidades": 1
+    },
+    "669461007315": {
+     "veredicto": "mismo",
+     "que_es": "Collar de nailon para gato con funda AirTag de silicona; hay variantes de funda sola",
+     "variante": 10,
+     "unidades": 1
+    },
+    "797664762948": {
+     "veredicto": "mismo",
+     "que_es": "Collar de gato con funda AirTag de silicona y cierre de seguridad, sin localizador",
+     "variante": 11,
+     "unidades": 1
+    },
+    "702932766157": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectante de gato con funda Find My y colgante de pez, sin localizador",
+     "variante": 5,
+     "unidades": 1
+    },
+    "773198133280": {
+     "veredicto": "mismo",
+     "que_es": "Collar reflectante ajustable para gato con funda de silicona; algunas variantes vienen en pack de 2",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1035777553002": {
+     "veredicto": "mismo",
+     "que_es": "Collar de gato con funda AirTag; la variante tiene forma de orejas de gato y hay opciones de funda sola o collar solo",
+     "variante": 7,
+     "unidades": 1
+    },
+    "1031081288451": {
+     "veredicto": "variante",
+     "que_es": "Collar de gato con funda AirTag y localizador (Apple/Android); hay variantes sin localizador",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg": {
+   "busqueda": "collar gato porta airtag elastico",
+   "producto": "Collar para gatos reflectivo regulable con cascabel y funda para AirTag (negro); el collar se vende con la funda, sin el AirTag incluido",
+   "titulo_ml": "Collar Para Gatos Rastreable para Airtag y mototag Regulable Reflectivo Color Negro Liso",
+   "precio_ml": 10999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "675954547421": {
+     "veredicto": "mismo",
+     "que_es": "collar reflectivo para gato con funda AirTag, sin localizador",
+     "variante": 4,
+     "unidades": 1
+    },
+    "857615383207": {
+     "veredicto": "mismo",
+     "que_es": "collar reflectivo para gato con funda AirTag, sin localizador",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1052822443868": {
+     "veredicto": "variante",
+     "que_es": "collar reflectivo para gato con funda de silicona en forma de pata; la variante negra sin localizador",
+     "variante": null,
+     "unidades": 1
+    },
+    "961956635003": {
+     "veredicto": "variante",
+     "que_es": "set de collar con localizador (rango o inteligente), no hay opción solo de collar",
+     "variante": null,
+     "unidades": 1
+    },
+    "872249866545": {
+     "veredicto": "mismo",
+     "que_es": "collar reflectivo para gato con funda AirTag, negro, 1.0 cm x 20-30 cm; foto indica sin localizador",
+     "variante": 0,
+     "unidades": 1
+    },
+    "958964567633": {
+     "veredicto": "mismo",
+     "que_es": "collar reflectivo para gato con funda de cuero para AirTag, negro, sin localizador",
+     "variante": 24,
+     "unidades": 1
+    },
+    "1065172989375": {
+     "veredicto": "otro",
+     "que_es": "localizador GPS/findtag para mascotas, no el collar",
+     "variante": null,
+     "unidades": 1
+    },
+    "770396288671": {
+     "veredicto": "mismo",
+     "que_es": "collar reflectivo para gato con funda AirTag, negro",
+     "variante": 0,
+     "unidades": 1
+    },
+    "955715670005": {
+     "veredicto": "mismo",
+     "que_es": "collares con funda AirTag, fundas sueltas y bolsas; la variante de collar negro con funda de cuero sin localizador",
+     "variante": 22,
+     "unidades": 1
+    },
+    "1054375814064": {
+     "veredicto": "variante",
+     "que_es": "localizador para mascotas con collar negro, incluye localizador Bluetooth",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.293
 }

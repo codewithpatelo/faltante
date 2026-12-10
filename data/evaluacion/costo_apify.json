@@ -1,9 +1,10 @@
 {
  "fuente": "API de Apify, usageTotalUsd de cada corrida de la cuenta",
- "corridas": 76,
- "usd": 17.7861,
+ "corridas": 87,
+ "usd": 18.1541,
  "usd_por_dia": {
-  "2026-12-02": 17.7861
+  "2026-12-02": 17.7861,
+  "2026-12-10": 0.368
  },
  "detalle": [
   [
@@ -309,6 +310,50 @@
   [
    "2026-12-02T20:08:33.004Z",
    0.0266
+  ],
+  [
+   "2026-12-10T12:59:55.864Z",
+   0.023
+  ],
+  [
+   "2026-12-10T17:32:09.470Z",
+   0.046
+  ],
+  [
+   "2026-12-10T17:32:15.866Z",
+   0.069
+  ],
+  [
+   "2026-12-10T17:32:17.551Z",
+   0.023
+  ],
+  [
+   "2026-12-10T18:15:57.306Z",
+   0.023
+  ],
+  [
+   "2026-12-10T18:16:00.285Z",
+   0.023
+  ],
+  [
+   "2026-12-10T18:16:01.028Z",
+   0.023
+  ],
+  [
+   "2026-12-10T18:16:03.834Z",
+   0.046
+  ],
+  [
+   "2026-12-10T18:16:05.311Z",
+   0.023
+  ],
+  [
+   "2026-12-10T18:16:10.508Z",
+   0.023
+  ],
+  [
+   "2026-12-10T18:16:12.240Z",
+   0.046
   ]
  ],
  "limites": {
@@ -332,9 +377,9 @@
    "dataRetentionDays": 31
   },
   "current": {
-   "monthlyUsageUsd": 17.858059865850432,
+   "monthlyUsageUsd": 18.235529459371197,
    "monthlyActorComputeUnits": 0,
-   "monthlyExternalDataTransferGbytes": 0.25886741653084755,
+   "monthlyExternalDataTransferGbytes": 0.27054347936064005,
    "monthlyProxySerps": 0,
    "monthlyUnblockerUnits": 0,
    "monthlyResidentialProxyGbytes": 0,

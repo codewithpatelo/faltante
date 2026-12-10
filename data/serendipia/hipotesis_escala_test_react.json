@@ -1,17 +1,17 @@
 {
  "particion": "escala_test_react",
  "cambios": {
-  "cny_por_usd": 6.677358,
-  "ars_por_usd": 1640,
+  "cny_por_usd": 6.68555,
+  "ars_por_usd": 1655,
   "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
-  "actualizado": "2026-12-02T17:00:00.000Z"
+  "actualizado": "2026-12-10T15:05:00.000Z"
  },
  "ranking": [
   {
    "id": "R001.P1",
    "grupo": "R001",
-   "puntaje": 125493,
-   "hipotesis": "Conviene importar 500 unidades de «Collar elastizado anti-ahorque con cinta reflectiva, broche de seguridad y porta localizador de cavidad universal (entra AirTag redondo y Moto Tag cuadrado) con cierre a presión y anillo metálico para chapa» de 1688 (≈ $1,312 cada una en origen, $3,247 puesta en Argentina; p. ej. oferta 891416073177, desde 1 unidades) y venderlo a ≈ $14,160 en Mercado Libre a Dueños de gatos de departamento y de perros chicos que los dejan salir al balcón, al patio o al pasillo y ya vivieron una pérdida o un susto que quiere saber dónde está su mascota cuando no la ven y poder recuperarla si se escapa, sin que el collar la lastime pero los collares que consiguen son de plástico con argollas débiles, no tienen dónde alojar un localizador, se los sacan o se enganchan y ahogan al animal. Ganancia esperada del lote: $294,917 sobre $1,623,500 invertidos (18.2%); probabilidad de superar el margen de referencia: 43%."
+   "puntaje": 114553,
+   "hipotesis": "Conviene importar 500 unidades de «Collar elastizado anti-ahorque con cinta reflectiva, broche de seguridad y porta localizador de cavidad universal (entra AirTag redondo y Moto Tag cuadrado) con cierre a presión y anillo metálico para chapa» de 1688 (≈ $1,324 cada una en origen, $3,277 puesta en Argentina; p. ej. oferta 891416073177, desde 1 unidades) y venderlo a ≈ $14,160 en Mercado Libre a Dueños de gatos de departamento y de perros chicos que los dejan salir al balcón, al patio o al pasillo y ya vivieron una pérdida o un susto que quiere saber dónde está su mascota cuando no la ven y poder recuperarla si se escapa, sin que el collar la lastime pero los collares que consiguen son de plástico con argollas débiles, no tienen dónde alojar un localizador, se los sacan o se enganchan y ahogan al animal. Ganancia esperada del lote: $279,333 sobre $1,638,500 invertidos (17.0%); probabilidad de superar el margen de referencia: 41%."
   }
  ],
  "grupos": [
@@ -27,7 +27,7 @@
      "busqueda_ml": "collar gato porta airtag",
      "estado": "hipótesis",
      "en": null,
-     "motivo": "margen neto base 6.1%; lote de 500",
+     "motivo": "margen neto base 5.8%; lote de 500",
      "evidencia": {
       "restriccion": {
        "regimen": "libre",
@@ -212,41 +212,41 @@
        "escenarios": {
         "optimista": {
          "ingreso_neto_ars": 5046,
-         "costo_puesto_ars": 2673,
-         "margen_neto_pct": 16.8
+         "costo_puesto_ars": 2698,
+         "margen_neto_pct": 16.6
         },
         "base": {
          "ingreso_neto_ars": 4104,
-         "costo_puesto_ars": 3247,
-         "margen_neto_pct": 6.1
+         "costo_puesto_ars": 3277,
+         "margen_neto_pct": 5.8
         },
         "pesimista": {
          "ingreso_neto_ars": 2363,
-         "costo_puesto_ars": 4625,
-         "margen_neto_pct": -16.0
+         "costo_puesto_ars": 4667,
+         "margen_neto_pct": -16.3
         }
        },
-       "fob_maximo_usd": 0.86
+       "fob_maximo_usd": 0.85
       },
       "oportunidad": {
        "lote": 500,
-       "fob_ars": 1312,
-       "costo_puesto_ars": 3247,
+       "fob_ars": 1324,
+       "costo_puesto_ars": 3277,
        "precio_ars": 14160,
        "ganancia_por_unidad_ars": {
-        "optimista": 2373,
-        "base": 857,
-        "pesimista": -2262
+        "optimista": 2348,
+        "base": 827,
+        "pesimista": -2304
        },
-       "ganancia_esperada_del_lote_ars": 294917,
-       "inversion_ars": 1623500,
-       "retorno_esperado_pct": 18.2,
-       "probabilidad_de_superar_el_piso": 0.43,
-       "puntaje": 125493,
+       "ganancia_esperada_del_lote_ars": 279333,
+       "inversion_ars": 1638500,
+       "retorno_esperado_pct": 17.0,
+       "probabilidad_de_superar_el_piso": 0.41,
+       "puntaje": 114553,
        "riesgos": []
       }
      },
-     "hipotesis": "Conviene importar 500 unidades de «Collar elastizado anti-ahorque con cinta reflectiva, broche de seguridad y porta localizador de cavidad universal (entra AirTag redondo y Moto Tag cuadrado) con cierre a presión y anillo metálico para chapa» de 1688 (≈ $1,312 cada una en origen, $3,247 puesta en Argentina; p. ej. oferta 891416073177, desde 1 unidades) y venderlo a ≈ $14,160 en Mercado Libre a Dueños de gatos de departamento y de perros chicos que los dejan salir al balcón, al patio o al pasillo y ya vivieron una pérdida o un susto que quiere saber dónde está su mascota cuando no la ven y poder recuperarla si se escapa, sin que el collar la lastime pero los collares que consiguen son de plástico con argollas débiles, no tienen dónde alojar un localizador, se los sacan o se enganchan y ahogan al animal. Ganancia esperada del lote: $294,917 sobre $1,623,500 invertidos (18.2%); probabilidad de superar el margen de referencia: 43%."
+     "hipotesis": "Conviene importar 500 unidades de «Collar elastizado anti-ahorque con cinta reflectiva, broche de seguridad y porta localizador de cavidad universal (entra AirTag redondo y Moto Tag cuadrado) con cierre a presión y anillo metálico para chapa» de 1688 (≈ $1,324 cada una en origen, $3,277 puesta en Argentina; p. ej. oferta 891416073177, desde 1 unidades) y venderlo a ≈ $14,160 en Mercado Libre a Dueños de gatos de departamento y de perros chicos que los dejan salir al balcón, al patio o al pasillo y ya vivieron una pérdida o un susto que quiere saber dónde está su mascota cuando no la ven y poder recuperarla si se escapa, sin que el collar la lastime pero los collares que consiguen son de plástico con argollas débiles, no tienen dónde alojar un localizador, se los sacan o se enganchan y ahogan al animal. Ganancia esperada del lote: $279,333 sobre $1,638,500 invertidos (17.0%); probabilidad de superar el margen de referencia: 41%."
     }
    ],
    "estado": "sigue: los líderes de sus productos vendieron 6500"
@@ -261,9 +261,9 @@
      "id": "R002.P1",
      "producto": "Pretal arnés táctico en H, reforzado, con anillo de enganche frontal anti-tirones, manija acolchada en el lomo, mosquetones metálicos y talles M/L/XL para perros de 15 a 40 kg",
      "busqueda_ml": "pretal arnes anti tirones perro",
-     "estado": "falta dato",
+     "estado": "descartado",
      "en": "4 proveedor",
-     "motivo": "falta buscarlo por imagen en 1688",
+     "motivo": "ninguna de las 20 ofertas de 1688 parecidas a la foto es el mismo producto",
      "evidencia": {
       "restriccion": {
        "regimen": "libre",
@@ -278,6 +278,13 @@
        "vendidos_del_lider_tipico": 500,
        "resenas_del_lider_tipico": null,
        "lideres_de_marca": []
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 0,
+       "ofertas": [],
+       "minimo_mas_bajo": null
       }
      }
     }

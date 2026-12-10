@@ -1,10 +1,10 @@
 {
  "particion": "escala_test_react_r4",
  "cambios": {
-  "cny_por_usd": 6.677358,
-  "ars_por_usd": 1640,
+  "cny_por_usd": 6.68555,
+  "ars_por_usd": 1655,
   "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
-  "actualizado": "2026-12-02T17:00:00.000Z"
+  "actualizado": "2026-12-10T15:05:00.000Z"
  },
  "ranking": [],
  "grupos": [
@@ -50,9 +50,9 @@
      "id": "R002.P1",
      "producto": "Cambiador portátil 70x45 con base semirrígida, bordes altos de 8 cm y funda de PVC grueso con cierre, reemplazable",
      "busqueda_ml": "cambiador portatil",
-     "estado": "falta dato",
+     "estado": "descartado",
      "en": "4 proveedor",
-     "motivo": "falta buscarlo por imagen en 1688",
+     "motivo": "ninguna de las 20 ofertas de 1688 parecidas a la foto es el mismo producto",
      "evidencia": {
       "restriccion": {
        "regimen": "tramite",
@@ -67,6 +67,13 @@
        "vendidos_del_lider_tipico": 500,
        "resenas_del_lider_tipico": null,
        "lideres_de_marca": []
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 0,
+       "ofertas": [],
+       "minimo_mas_bajo": null
       }
      }
     }
