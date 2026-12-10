@@ -77,7 +77,7 @@ deberían costar menos de USD 10, dentro del presupuesto del experimento (unos U
 
 Las 8 corridas entregaron: 19 hipótesis en total, de 1 a 4 por corrida, en 9 a 11 vueltas y por USD
 0,23 a 0,35 de modelo cada una. Pasó los filtros 1: el collar elastizado para gato con porta
-localizador de la corrida 1 (margen 5,8 %, $114.553 ajustado por riesgo). Las otras 18 cayeron: 12 por
+localizador de la corrida 1 (margen 5,8 %, $114.553 ajustado por riesgo). Las otras 18 cayeron: 11 por
 saturación, 1 por demanda, 3 porque ninguna oferta de 1688 era el mismo producto y 3 por margen
 (−8 %, −12 % y −36 %). Se capturaron a mano todas las búsquedas propuestas (17), sin faltantes.
 
