@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 33495,
+  "tokens_salida": 3034,
+  "usd": 0.0973,
+  "segundos": 18.7
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 12023,
-  "tokens_salida": 16632,
-  "usd": 0.0095,
-  "segundos": 63.7
  },
  "competidores": {
   "R001.P1": {
@@ -134,6 +134,283 @@
    "Soporte Plegable 3 en 1 Norcel de Aluminio para Notebook, Tablet y Celular": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0095
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg": {
+   "busqueda": "almohada cervical viscoelastica con funda",
+   "producto": "Almohada cervical mariposa de espuma viscoelástica con funda (ice silk/cooling), doble altura, una unidad",
+   "titulo_ml": "Almohada Inteligente Ergonómica Cervical Gadnic Espuma Viscoelástica Memory Foam Funda Ice Silk Efecto Cooling Diseño Mariposa Doble Altura Hipoalergénica Apoyo De Brazos",
+   "precio_ml": 49498,
+   "unidades_ml": 1,
+   "ofertas": {
+    "993328082890": {
+     "veredicto": "mismo",
+     "que_es": "almohada mariposa memory foam 4D, núcleo + funda, 1 pieza",
+     "variante": 0,
+     "unidades": 1
+    },
+    "978039606103": {
+     "veredicto": "mismo",
+     "que_es": "almohada mariposa memory foam, 60x41x13; el título dice un par, el precio de la variante es por una",
+     "variante": 0,
+     "unidades": 1
+    },
+    "916775897346": {
+     "veredicto": "mismo",
+     "que_es": "almohada mariposa/cuerno memory foam, varios tamaños y versión cooling",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1029129918671": {
+     "veredicto": "mismo",
+     "que_es": "almohada mariposa/cuerno memory foam ergonómica",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1027332092425": {
+     "veredicto": "mismo",
+     "que_es": "almohada mariposa memory foam, varias versiones y fundas sueltas",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1087075766694": {
+     "veredicto": "mismo",
+     "que_es": "almohada mariposa memory foam, versiones y fundas sueltas",
+     "variante": 4,
+     "unidades": 1
+    },
+    "1047157191884": {
+     "veredicto": "mismo",
+     "que_es": "almohada mariposa memory foam 41x62, núcleo + funda, o funda suelta",
+     "variante": 0,
+     "unidades": 1
+    },
+    "803358308581": {
+     "veredicto": "otro",
+     "que_es": "funda para almohada mariposa, sin núcleo",
+     "variante": null,
+     "unidades": 1
+    },
+    "1054856534541": {
+     "veredicto": "mismo",
+     "que_es": "almohada mariposa/cuerno memory foam, versiones comunes e ice silk",
+     "variante": 5,
+     "unidades": 1
+    },
+    "1048562258621": {
+     "veredicto": "mismo",
+     "que_es": "almohada mariposa memory foam 61x41x13/9, 1 pieza",
+     "variante": 0,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg": {
+   "busqueda": "almohada cervical viscoelastica con funda",
+   "producto": "Almohada cervical de espuma viscoelástica (memory foam) con forma ondulada y funda, una unidad, azul",
+   "titulo_ml": "Almohada Viscoelastica Cervical Inteligente Confort Funda",
+   "precio_ml": 18911,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1059773720045": {
+     "veredicto": "mismo",
+     "que_es": "Almohada ondulada de memory foam/látex para camilla de belleza, con funda, 50x30x7/11 cm",
+     "variante": 0,
+     "unidades": 1
+    },
+    "935128899509": {
+     "veredicto": "mismo",
+     "que_es": "Almohada cervical de memory foam con funda, 50x30x7/10 cm, ondulada",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1090139718953": {
+     "veredicto": "mismo",
+     "que_es": "Almohada cervical ondulada de memory foam, 50x30x10/7 cm, con funda de varios tipos",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1090063875760": {
+     "veredicto": "mismo",
+     "que_es": "Almohada ondulada de memory foam/látex para camilla de belleza, con funda, 50x30x7/11 cm",
+     "variante": 6,
+     "unidades": 1
+    },
+    "1094721676481": {
+     "veredicto": "mismo",
+     "que_es": "Almohada ondulada de memory foam/látex para camilla de belleza, con funda, 50x30x7/11 cm",
+     "variante": 6,
+     "unidades": 1
+    },
+    "1069725926971": {
+     "veredicto": "mismo",
+     "que_es": "Almohada ondulada de memory foam/látex para camilla de belleza, con funda, 50x30x7/11 cm",
+     "variante": 5,
+     "unidades": 1
+    },
+    "1090401101444": {
+     "veredicto": "mismo",
+     "que_es": "Almohada ondulada de memory foam/látex para camilla de belleza, con funda, 50x30x7/11 cm",
+     "variante": 0,
+     "unidades": 1
+    },
+    "45865521970": {
+     "veredicto": "mismo",
+     "que_es": "Almohada cervical ondulada de memory foam de alta densidad, funda de tencel, 50x30x7/10 cm",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1091653687593": {
+     "veredicto": "mismo",
+     "que_es": "Almohada ondulada de memory foam/látex para camilla de belleza, con funda, 50x30x7/11 cm",
+     "variante": 6,
+     "unidades": 1
+    },
+    "1092910081452": {
+     "veredicto": "mismo",
+     "que_es": "Almohada ondulada de memory foam/látex para camilla de belleza, con funda, 50x30x7/11 cm",
+     "variante": 6,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg": {
+   "busqueda": "soporte notebook aluminio plegable reforzado",
+   "producto": "Soporte plegable de aluminio para notebook, ajustable en altura, una unidad",
+   "titulo_ml": "Soporte Notebook Base Eleva Aluminio Computadora Home Office",
+   "precio_ml": 11741,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1023743179671": {
+     "veredicto": "mismo",
+     "que_es": "Soporte plegable para notebook, versiones aluminio y plástico",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1078766265781": {
+     "veredicto": "mismo",
+     "que_es": "Soporte plegable para notebook, aluminio, carbono y plástico",
+     "variante": 12,
+     "unidades": 1
+    },
+    "1068253093410": {
+     "veredicto": "mismo",
+     "que_es": "Soporte plegable N3 para notebook, aluminio y otros",
+     "variante": 13,
+     "unidades": 1
+    },
+    "1084596396369": {
+     "veredicto": "mismo",
+     "que_es": "Soporte plegable N3 para notebook, 18 pulgadas, aluminio",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1075187083481": {
+     "veredicto": "mismo",
+     "que_es": "Soporte plegable de aluminio para notebook, 18 pulgadas",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1081966161779": {
+     "veredicto": "mismo",
+     "que_es": "Soporte plegable para notebook y tablet, aluminio",
+     "variante": 6,
+     "unidades": 1
+    },
+    "1074862882870": {
+     "veredicto": "mismo",
+     "que_es": "Soporte plegable N3 para notebook, aluminio 16 o 18 pulgadas",
+     "variante": 6,
+     "unidades": 1
+    },
+    "1078774117354": {
+     "veredicto": "mismo",
+     "que_es": "Soporte plegable N3 para notebook, aluminio 18 pulgadas",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1098895384032": {
+     "veredicto": "mismo",
+     "que_es": "Soporte plegable N3 para notebook, aluminio y modelos en U",
+     "variante": 3,
+     "unidades": 1
+    },
+    "768686992004": {
+     "veredicto": "variante",
+     "que_es": "Soporte plegable N3 de plástico ABS para notebook y tablet",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg": {
+   "busqueda": "soporte notebook aluminio plegable reforzado",
+   "producto": "Soporte plegable de aluminio para notebook hasta 15.6\", 6 alturas regulables, inclinación 15-40°, apoyos de silicona, con bolsa",
+   "titulo_ml": "Soporte Para Notebook Gadnic Aluminio Compatible Hasta 15.6 Pulgadas Plegable 6 Alturas Regulables Inclinacion 15 A 40 Grados Apoyos Silicona",
+   "precio_ml": 19798,
+   "unidades_ml": 1,
+   "ofertas": {
+    "842132819808": {
+     "veredicto": "variante",
+     "que_es": "soporte de notebook/tablet de acero al carbono, giratorio 360° o fijo",
+     "variante": null,
+     "unidades": 1
+    },
+    "1088100389617": {
+     "veredicto": "variante",
+     "que_es": "soporte plegable de notebook N8 doble capa (6+9 niveles) o N3 de una capa, aluminio",
+     "variante": null,
+     "unidades": 1
+    },
+    "1023681366882": {
+     "veredicto": "variante",
+     "que_es": "soporte plegable de aluminio N8 doble capa, 6+9 niveles",
+     "variante": null,
+     "unidades": 1
+    },
+    "994277462451": {
+     "veredicto": "variante",
+     "que_es": "soporte de notebook K12 de metal con silicona antideslizante, plegable, o versión de 10 niveles",
+     "variante": null,
+     "unidades": 1
+    },
+    "810325385312": {
+     "veredicto": "otro",
+     "que_es": "soporte de notebook/tablet multifunción con base giratoria 360° o con refrigeración",
+     "variante": null,
+     "unidades": 1
+    },
+    "1069938244617": {
+     "veredicto": "variante",
+     "que_es": "soporte plegable de aluminio N8 doble capa o N3 de una capa, o soporte invisible de un nivel",
+     "variante": null,
+     "unidades": 1
+    },
+    "834077590069": {
+     "veredicto": "otro",
+     "que_es": "soporte 2 en 1 para notebook y celular, con ventilador o refrigeración",
+     "variante": null,
+     "unidades": 1
+    },
+    "907681471761": {
+     "veredicto": "otro",
+     "que_es": "soportes giratorios de tablet/notebook, con ventiladores, de celular o de tablet",
+     "variante": null,
+     "unidades": 1
+    },
+    "1075512932149": {
+     "veredicto": "mismo",
+     "que_es": "soporte plegable de aluminio de 7 niveles, mismo diseño que la foto de ML (con bolsa), hasta 16 o 18 pulgadas",
+     "variante": 4,
+     "unidades": 1
+    },
+    "1078291718220": {
+     "veredicto": "variante",
+     "que_es": "soporte plegable de aluminio para notebook, multinivel, antideslizante",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.1068
 }
