@@ -1,0 +1,3803 @@
+{
+ "fecha": "2026-12-10",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.68555,
+  "ars_por_usd": 1655,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-10T14:05:00.000Z"
+ },
+ "costo_usd": 0,
+ "pedidos": 2,
+ "errores": [],
+ "busquedas": {
+  "almohada cervical viscoelastica con funda": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "1059773720045",
+     "titulo": "2026美容床枕头美容院枕头乳胶棉按摩床小枕头美睫防塌推拿记忆枕",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01jO3OPL1ImjrdX5T2i_!!2222442260936-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+     "parecido": 0.297,
+     "precio_cny": 15.84,
+     "precio_max_cny": 30.86,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 15.84
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "饱满款-蓝色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 19.74,
+       "peso_kg": 0.178,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+针织棉枕套】单只装 / 默认项",
+       "precio_cny": 20.98,
+       "peso_kg": 0.178,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-藏青色【枕芯+天鹅绒枕套】单只装 / 默认项",
+       "precio_cny": 23.49,
+       "peso_kg": 0.178,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-粉色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 19.74,
+       "peso_kg": 0.178,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 18.51,
+       "peso_kg": 0.178,
+       "vendidos": null
+      },
+      {
+       "nombre": "狼牙款-白色【枕芯+内套+枕套】 / 默认项",
+       "precio_cny": 29.74,
+       "peso_kg": 0.178,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形款-藏青色【枕芯+内套+天鹅绒枕套】单只装 / 默认项",
+       "precio_cny": 30.86,
+       "peso_kg": 0.178,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色-【保质保量】单只装 / 默认项",
+       "precio_cny": 15.84,
+       "peso_kg": 0.178,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.178,
+     "vendidos": 481,
+     "recompra": 30,
+     "proveedor": "武汉方鑫日用品有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "935128899509",
+     "titulo": "枕头护颈椎助睡眠单人男枕芯一对家用学生宿舍单个整头久睡不塌陷",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01uHm6oA1MQzOYrG51i_!!2219086441430-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+     "parecido": 0.576,
+     "precio_cny": 13.5,
+     "precio_max_cny": 15,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 15
+      },
+      {
+       "desde": 100,
+       "precio_cny": 14
+      },
+      {
+       "desde": 1000,
+       "precio_cny": 13.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "浅灰-【枕套+记忆棉枕芯】 / 50*30*7cm",
+       "precio_cny": 15,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绅士灰-【枕套+记忆棉枕芯】 / 50*30*7cm",
+       "precio_cny": 15,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝色-【枕套+记忆棉枕芯】 / 50*30*7cm",
+       "precio_cny": 15,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 441,
+     "recompra": 47,
+     "proveedor": "佛山市启拓辰科技有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1090139718953",
+     "titulo": "护颈记忆棉枕太空枕颈椎枕头睡眠学生宿舍记忆枕太空分区护颈枕",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01498Je82LGd83UG78d_!!2221020779665-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+     "parecido": 0.435,
+     "precio_cny": 13.95,
+     "precio_max_cny": 41,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 13.95
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蓝条纹 / 50*30*10/7",
+       "precio_cny": 16.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "可爱羊驼 / 50*30*10/7",
+       "precio_cny": 16.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "枕芯 / 60*40*12/10",
+       "precio_cny": 31,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "米色【冬季毛绒】 / 50*30*10/7",
+       "precio_cny": 16.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "红橙子 / 50*30*10/7",
+       "precio_cny": 16.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "皇冠兔 / 50*30*10/7",
+       "precio_cny": 16.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "全棉深灰 / 55*35*11/8",
+       "precio_cny": 29.9,
+       "peso_kg": 0.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "全棉深灰 / 50*30*10/7",
+       "precio_cny": 23.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄菠萝 / 50*30*10/7",
+       "precio_cny": 16.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色【冬季毛绒】 / 50*30*10/7",
+       "precio_cny": 16.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "针织布 / 50*30*10/7",
+       "precio_cny": 24.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "针织布 / 55*35*11/8",
+       "precio_cny": 31.9,
+       "peso_kg": 0.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "针织布 / 60*40*12/10",
+       "precio_cny": 36.9,
+       "peso_kg": 1.282,
+       "vendidos": null
+      },
+      {
+       "nombre": "彩虹雨 / 50*30*10/7",
+       "precio_cny": 16.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色【冬季毛绒】 / 50*30*10/7",
+       "precio_cny": 16.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "全棉深灰 / 60*40*12/10",
+       "precio_cny": 35.5,
+       "peso_kg": 1.282,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏青色【冬季毛绒】 / 50*30*10/7",
+       "precio_cny": 16.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹纤维 / 60*40*12/10",
+       "precio_cny": 32.9,
+       "peso_kg": 1.282,
+       "vendidos": null
+      },
+      {
+       "nombre": "全棉浅灰 / 60*40*12/10",
+       "precio_cny": 35.5,
+       "peso_kg": 1.282,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹纤维 / 50*30*10/7",
+       "precio_cny": 21.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "竹纤维 / 55*35*11/8",
+       "precio_cny": 25.9,
+       "peso_kg": 0.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "红条纹 / 50*30*10/7",
+       "precio_cny": 16.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "枕芯 / 55*35*11/8",
+       "precio_cny": 21.7,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "火箭星球 / 50*30*10/7",
+       "precio_cny": 16.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "枕芯 / 50*30*10/7",
+       "precio_cny": 13.95,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色【冬季毛绒】 / 50*30*10/7",
+       "precio_cny": 18.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      },
+      {
+       "nombre": "全棉浅灰 / 55*35*11/8",
+       "precio_cny": 29.9,
+       "peso_kg": 0.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "全棉浅灰 / 50*30*10/7",
+       "precio_cny": 23.9,
+       "peso_kg": 0.59,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.282,
+     "vendidos": 3370,
+     "recompra": 46,
+     "proveedor": "浦江卓颜秀色家纺有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1090063875760",
+     "titulo": "床枕头院枕头乳胶棉按摩床小枕头美睫防塌推拿记忆枕",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tUhmkIPckxJ1chua_!!2223162070844-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+     "parecido": 0.297,
+     "precio_cny": 15.35,
+     "precio_max_cny": 30.55,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 15.35
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "饱满款-藏青色【枕芯+天鹅绒枕套】单只装 / 默认项",
+       "precio_cny": 22.77,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形款-藏青色【枕芯+内套+天鹅绒枕套】单只装 / 默认项",
+       "precio_cny": 29.91,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色-【保质保量】单只装 / 默认项",
+       "precio_cny": 15.35,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+针织棉枕套】单只装 / 默认项",
+       "precio_cny": 20.33,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-粉色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 19.13,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 17.94,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-蓝色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 19.13,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "狼牙款-白色【枕芯+内套+枕套】 / 默认项",
+       "precio_cny": 28.82,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.178,
+     "vendidos": 3,
+     "recompra": 27,
+     "proveedor": "湖州编霄百货有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1094721676481",
+     "titulo": "按摩床小枕头美睫防塌推拿记忆枕2026床枕头院枕头乳胶棉",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01XTFYwJrRtKI1chua_!!2223066919314-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+     "parecido": 0.297,
+     "precio_cny": 14.07,
+     "precio_max_cny": 28.49,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 14.07
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "饱满款-藏青色【枕芯+天鹅绒枕套】单只装 / 默认项",
+       "precio_cny": 21.28,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形款-藏青色【枕芯+内套+天鹅绒枕套】单只装 / 默认项",
+       "precio_cny": 28.21,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色-【保质保量】单只装 / 默认项",
+       "precio_cny": 14.07,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+针织棉枕套】单只装 / 默认项",
+       "precio_cny": 18.91,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-粉色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 17.74,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 16.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-蓝色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 17.74,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "狼牙款-白色【枕芯+内套+枕套】 / 默认项",
+       "precio_cny": 27.16,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 0,
+     "recompra": 47,
+     "proveedor": "徐州维傲立商贸有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1069725926971",
+     "titulo": "2025美容床枕头美容院枕头乳胶棉按摩床小枕头美睫防塌推拿记忆枕",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN011XW9g2248z3FpvEqo_!!2221370707347-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+     "parecido": 0.297,
+     "precio_cny": 19.9,
+     "precio_max_cny": 32.4,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 19.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "饱满款-藏青色【枕芯+天鹅绒枕套】单只装☆★ / 默认项☆★",
+       "precio_cny": 25.47,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "狼牙款-白色【枕芯+内套+枕套】☆★ / 默认项☆★",
+       "precio_cny": 31.34,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色-【保质保量】单只装☆★ / 默认项☆★",
+       "precio_cny": 19.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形款-藏青色【枕芯+内套+天鹅绒枕套】单只装☆★ / 默认项☆★",
+       "precio_cny": 32.4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+针织棉枕套】单只装☆★ / 默认项☆★",
+       "precio_cny": 23.11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-蓝色【枕芯+枕套】单只装☆★ / 默认项☆★",
+       "precio_cny": 21.93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+枕套】单只装☆★ / 默认项☆★",
+       "precio_cny": 20.76,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-粉色【枕芯+枕套】单只装☆★ / 默认项☆★",
+       "precio_cny": 21.93,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 56,
+     "recompra": 30,
+     "proveedor": "杭州梦与实商贸有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1090401101444",
+     "titulo": "2025美容床枕头美容院枕头乳胶棉按摩床小枕头美睫防塌推拿记忆枕",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01lqQ6maCBtpH1chua_!!2222989015881-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+     "parecido": 0.297,
+     "precio_cny": 19.2,
+     "precio_max_cny": 35.86,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 19.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "饱满款-蓝色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 24.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+针织棉枕套】单只装 / 默认项",
+       "precio_cny": 25.58,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-藏青色【枕芯+天鹅绒枕套】单只装 / 默认项",
+       "precio_cny": 28.19,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-粉色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 24.26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 22.96,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "狼牙款-白色【枕芯+内套+枕套】 / 默认项",
+       "precio_cny": 34.68,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形款-藏青色【枕芯+内套+天鹅绒枕套】单只装 / 默认项",
+       "precio_cny": 35.86,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色-【保质保量】单只装 / 默认项",
+       "precio_cny": 19.2,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.001,
+     "vendidos": 4,
+     "recompra": 28,
+     "proveedor": "常州点果商贸有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "45865521970",
+     "titulo": "慢回弹记忆枕深睡眠护颈椎枕高密度记忆棉枕芯两用波浪形记忆枕",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01zEzdN4LKffD1chua_!!2360401550-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+     "parecido": 0.336,
+     "precio_cny": 30,
+     "precio_max_cny": 41.9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 30
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "白色兰精天丝 / 8011款 60*35*8/11cm",
+       "precio_cny": 41.9,
+       "peso_kg": 1.15,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色兰精天丝 / 8013款 50*30*7/10cm",
+       "precio_cny": 30,
+       "peso_kg": 0.75,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.15,
+     "vendidos": 5604,
+     "recompra": 41,
+     "proveedor": "广州聚优家居用品有限公司",
+     "antiguedad": 12,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1091653687593",
+     "titulo": "2026美容床枕头美容院枕头乳胶棉按摩床小枕头美睫防塌推拿记忆枕",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01qZTmxe1SxiH1chua_!!2223066919314-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+     "parecido": 0.297,
+     "precio_cny": 15.8,
+     "precio_max_cny": 29.4,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 15.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "饱满款-藏青色【枕芯+天鹅绒枕套】单只装 / 默认项",
+       "precio_cny": 22.93,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形款-藏青色【枕芯+内套+天鹅绒枕套】单只装 / 默认项",
+       "precio_cny": 29.11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色-【保质保量】单只装 / 默认项",
+       "precio_cny": 15.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+针织棉枕套】单只装 / 默认项",
+       "precio_cny": 20.84,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-粉色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 19.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 18.74,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-蓝色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 19.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "狼牙款-白色【枕芯+内套+枕套】 / 默认项",
+       "precio_cny": 28.16,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 0,
+     "recompra": 47,
+     "proveedor": "徐州维傲立商贸有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1092910081452",
+     "titulo": "床枕头院枕头乳胶棉按摩床小枕头美睫防塌推拿记忆枕",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01epDWXZfjFbE1chua_!!2223162070844-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+     "parecido": 0.297,
+     "precio_cny": 19.09,
+     "precio_max_cny": 32.08,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 19.09
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "饱满款-藏青色【枕芯+天鹅绒枕套】单只装 / 默认项",
+       "precio_cny": 24.44,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形款-藏青色【枕芯+内套+天鹅绒枕套】单只装 / 默认项",
+       "precio_cny": 31.09,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "白色-【保质保量】单只装 / 默认项",
+       "precio_cny": 19.09,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+针织棉枕套】单只装 / 默认项",
+       "precio_cny": 22.17,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-粉色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 21.04,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-白色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 19.91,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "饱满款-蓝色【枕芯+枕套】单只装 / 默认项",
+       "precio_cny": 21.04,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "狼牙款-白色【枕芯+内套+枕套】 / 默认项",
+       "precio_cny": 30.07,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 3,
+     "recompra": 27,
+     "proveedor": "湖州编霄百货有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "993328082890",
+     "titulo": "枕头颈椎枕护颈椎助睡眠慢回弹蝶型深睡记忆棉枕芯成人枕跨境批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01U92C9C21hNvcEpHBD_!!2214994377016-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+     "parecido": 0.489,
+     "precio_cny": 23.5,
+     "precio_max_cny": 25.5,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 25.5
+      },
+      {
+       "desde": 2,
+       "precio_cny": 25
+      },
+      {
+       "desde": 100,
+       "precio_cny": 24
+      },
+      {
+       "desde": 500,
+       "precio_cny": 23.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "4D人体工学蝶形枕单只装....紫 / 飞机枕枕芯+外套",
+       "precio_cny": 25.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4D人体工学蝶形枕单只装...深灰 / 飞机枕枕芯+外套",
+       "precio_cny": 25.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4D人体工学蝶形枕单只装...浅粉 / 飞机枕枕芯+外套",
+       "precio_cny": 25.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4D人体工学蝶形枕单只装...浅灰 / 飞机枕枕芯+外套",
+       "precio_cny": 25.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4D人体工学蝶形枕单只装...浅蓝 / 飞机枕枕芯+外套",
+       "precio_cny": 25.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 43010,
+     "recompra": 50,
+     "proveedor": "海门区暖棉居纺织品厂",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "978039606103",
+     "titulo": "记忆枕慢回弹记忆棉枕头一对护颈枕蝶形枕颈椎枕批发 枕头",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01LfX78L24hKgwYYkRf_!!2212110027422-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+     "parecido": 0.502,
+     "precio_cny": 10.89,
+     "precio_max_cny": 27.07,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 10.89
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "深灰色 / 60*41*13",
+       "precio_cny": 27.07,
+       "peso_kg": 1.125,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏蓝色 / 60*41*13",
+       "precio_cny": 27.07,
+       "peso_kg": 1.125,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝色 / 60*41*13",
+       "precio_cny": 27.07,
+       "peso_kg": 1.125,
+       "vendidos": null
+      },
+      {
+       "nombre": "需要其他颜色联系我们 / 60*41*13",
+       "precio_cny": 27.07,
+       "peso_kg": 1.125,
+       "vendidos": null
+      },
+      {
+       "nombre": "如图3灰色 / 60*41*13",
+       "precio_cny": 27.07,
+       "peso_kg": 1.125,
+       "vendidos": null
+      },
+      {
+       "nombre": "单枕套备注颜色 / 60*41*13",
+       "precio_cny": 10.89,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 60*41*13",
+       "precio_cny": 27.07,
+       "peso_kg": 1.125,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 60*41*13",
+       "precio_cny": 27.07,
+       "peso_kg": 1.125,
+       "vendidos": null
+      },
+      {
+       "nombre": "如图2紫色 / 60*41*13",
+       "precio_cny": 27.07,
+       "peso_kg": 1.125,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.125,
+     "vendidos": 4428,
+     "recompra": 37,
+     "proveedor": "南通富亿森纺织品有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "916775897346",
+     "titulo": "跨境外贸蝶形记忆枕慢回弹记忆棉枕头枕芯颈椎枕蝴蝶护颈枕牛角枕",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01JunfQx2BUEho0mZOu_!!2219519258341-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+     "parecido": 0.489,
+     "precio_cny": 23.9,
+     "precio_max_cny": 40,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 23.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "【大牛角】深灰色",
+       "precio_cny": 26,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【凉感丝牛角】天空蓝",
+       "precio_cny": 23.9,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "【凉感丝牛角】粉紫色",
+       "precio_cny": 23.9,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "【小牛角】白色",
+       "precio_cny": 24.5,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "【小牛角】黑色",
+       "precio_cny": 24.5,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "【小牛角】浅灰色",
+       "precio_cny": 24.5,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "【凉感丝牛角】深灰色",
+       "precio_cny": 23.9,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "【中牛角冰丝】深灰色",
+       "precio_cny": 35,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "【大牛角】紫色",
+       "precio_cny": 26,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【大牛角】粉色",
+       "precio_cny": 26,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【中牛角冰丝】灰色",
+       "precio_cny": 35,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【中牛角冰丝】黑色",
+       "precio_cny": 35,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【小牛角】深灰色",
+       "precio_cny": 24.5,
+       "peso_kg": 0.95,
+       "vendidos": null
+      },
+      {
+       "nombre": "【可定做加内套款】",
+       "precio_cny": 40,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【凉感丝牛角】浅灰色",
+       "precio_cny": 23.9,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "【大牛角】蓝色",
+       "precio_cny": 26,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【大牛角】灰色",
+       "precio_cny": 26,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【中牛角冰丝】白色",
+       "precio_cny": 35,
+       "peso_kg": 1.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.2,
+     "vendidos": 31226,
+     "recompra": 51,
+     "proveedor": "南通博格丽纺织品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1029129918671",
+     "titulo": "慢回弹蝶形护颈枕记忆棉睡眠枕头人体工程学颈椎枕记忆枕侧睡批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01cqqAIi2H7EVuKcR5n_!!2215568659103-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+     "parecido": 0.517,
+     "precio_cny": 27,
+     "precio_max_cny": 28,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 28
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蝶形牛角枕【紫色】",
+       "precio_cny": 28,
+       "peso_kg": 1.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形牛角枕【蓝色】",
+       "precio_cny": 28,
+       "peso_kg": 1.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形牛角枕【灰色】",
+       "precio_cny": 28,
+       "peso_kg": 1.05,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形牛角枕【粉色】",
+       "precio_cny": 28,
+       "peso_kg": 1.05,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.05,
+     "vendidos": 9235,
+     "recompra": 51,
+     "proveedor": "南通海门汇思雅纺织品厂（个体工商户）",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1027332092425",
+     "titulo": "蝶形记忆棉枕头透气助睡眠单人学生宿舍专用护颈枕慢回弹跨境外贸",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01EJEVI92LOPplTodzh_!!2221655159682-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+     "parecido": 0.561,
+     "precio_cny": 10,
+     "precio_max_cny": 32,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 10
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "大耳枕灰色",
+       "precio_cny": 28,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "S蝶形枕-蓝",
+       "precio_cny": 24.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "枕芯单枕套粉",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰丝牛角枕蓝",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "枕芯单枕套紫",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "枕芯单枕套蓝",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰丝牛角枕灰",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "S蝶形枕-紫",
+       "precio_cny": 24.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大耳枕蓝色",
+       "precio_cny": 28,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "S蝶形枕-粉",
+       "precio_cny": 24.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰丝牛角枕粉",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "S蝶形枕-灰",
+       "precio_cny": 24.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "枕芯单枕套灰",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.05,
+     "vendidos": 11231,
+     "recompra": 46,
+     "proveedor": "南通枕安轩纺织品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1087075766694",
+     "titulo": "跨境亚马逊外贸记忆枕芯慢回弹蝶形枕头透气护颈牛角枕睡眠颈椎枕",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01PtqWb5JUm0B1chua_!!2223107937916-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+     "parecido": 0.489,
+     "precio_cny": 10,
+     "precio_max_cny": 32,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 10
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "通用牛角蓝色",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "枕套白灰",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "枕套蓝色",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰丝大牛角蓝",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "通用牛角紫色",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "通用牛角粉色",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰丝大牛角灰",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "枕套紫色",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰丝大牛角粉",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "通用牛角灰色",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "枕套粉色",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.05,
+     "vendidos": 10226,
+     "recompra": 53,
+     "proveedor": "南通趣吱吱纺织品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1047157191884",
+     "titulo": "爆款跨境亚马逊牛角蝶形枕护颈枕记忆棉慢回弹记忆枕颈椎枕头枕芯",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01494w3E1kle9XDLHsQ_!!2217534604724-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+     "parecido": 0.55,
+     "precio_cny": 10,
+     "precio_max_cny": 33,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 10
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蝶形牛角枕【灰色】 / 41X62cm【枕芯+外套】【源头工厂，质量保证，日产10000只，随时验厂验货】",
+       "precio_cny": 27,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形牛角枕【紫色】 / 41X62cm【枕芯+外套】【源头工厂，质量保证，日产10000只，随时验厂验货】",
+       "precio_cny": 27,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形牛角枕【粉色】 / 单枕套",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "石墨烯牛角枕 / 41X62cm【枕芯+外套】【源头工厂，质量保证，日产10000只，随时验厂验货】",
+       "precio_cny": 33,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形牛角枕【蓝色】 / 41X62cm【枕芯+外套】【源头工厂，质量保证，日产10000只，随时验厂验货】",
+       "precio_cny": 27,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形牛角枕【粉色】 / 41X62cm【枕芯+外套】【源头工厂，质量保证，日产10000只，随时验厂验货】",
+       "precio_cny": 27,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形牛角枕【蓝色】 / 单枕套",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形牛角枕【紫色】 / 单枕套",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蝶形牛角枕【灰色】 / 单枕套",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "石墨烯牛角枕 / 单枕套",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.1,
+     "vendidos": 28987,
+     "recompra": 45,
+     "proveedor": "南通梦麒安芯纺织品有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "803358308581",
+     "titulo": "蝶形枕枕套亚马逊蝴蝶枕冰丝布枕头套酒店简约慢回弹记忆枕布套",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ky1qfm1cNoY1cdDnA_!!967873589-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+     "parecido": 0.588,
+     "precio_cny": 26.73,
+     "precio_max_cny": 28.71,
+     "pedido_minimo": 10,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 10,
+       "precio_cny": 26.73
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "白色中高枕布套约186克（不含枕芯）",
+       "precio_cny": 27.22,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "色丁白中高枕布套约186克（不含枕芯）",
+       "precio_cny": 27.22,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰白大格子中高枕布套约186克（不含枕芯）",
+       "precio_cny": 27.22,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色低枕水光布套（不含枕芯）",
+       "precio_cny": 27.72,
+       "peso_kg": 0.116,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色低枕水光布套（不含枕芯）",
+       "precio_cny": 27.72,
+       "peso_kg": 0.116,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝灰低枕布套（不含枕芯）",
+       "precio_cny": 26.73,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色中高枕水光布套约116克（不含枕芯）",
+       "precio_cny": 28.71,
+       "peso_kg": 0.116,
+       "vendidos": null
+      },
+      {
+       "nombre": "伯爵蓝中高枕水光布套（不含枕芯）",
+       "precio_cny": 28.71,
+       "peso_kg": 0.116,
+       "vendidos": null
+      },
+      {
+       "nombre": "色丁中高枕布套约186克（不含枕芯）",
+       "precio_cny": 27.22,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "格子灰中高枕布套约186克（不含枕芯）",
+       "precio_cny": 27.22,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色中高枕布套约195克（不含枕芯）",
+       "precio_cny": 27.22,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝低枕水光布套（不含枕芯）",
+       "precio_cny": 27.72,
+       "peso_kg": 0.116,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色中高枕水光布套约116克（不含枕芯）",
+       "precio_cny": 28.71,
+       "peso_kg": 0.116,
+       "vendidos": null
+      },
+      {
+       "nombre": "点点灰中高枕布套约186克（不含枕芯）",
+       "precio_cny": 27.22,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝中高枕水光布套约116克（不含枕芯）",
+       "precio_cny": 28.71,
+       "peso_kg": 0.116,
+       "vendidos": null
+      },
+      {
+       "nombre": "香槟米白中高枕水光布套（不含枕芯）",
+       "precio_cny": 28.71,
+       "peso_kg": 0.116,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.186,
+     "vendidos": 57255,
+     "recompra": 49,
+     "proveedor": "广州昆德日用品有限公司",
+     "antiguedad": 21,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1054856534541",
+     "titulo": "跨境牛角蝴蝶形记忆枕芯成人侧睡护颈椎枕慢回弹不塌陷记忆棉枕头",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01VF1JcA2BxY4pZiDke_!!2217642468405-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+     "parecido": 0.489,
+     "precio_cny": 24.5,
+     "precio_max_cny": 32,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 24.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "通用牛角蓝色",
+       "precio_cny": 24.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大耳枕灰色",
+       "precio_cny": 28,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大耳枕蓝色",
+       "precio_cny": 28,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "通用牛角紫色",
+       "precio_cny": 24.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "通用牛角粉色",
+       "precio_cny": 24.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰丝大牛角灰",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰丝大牛角蓝",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "冰丝大牛角粉",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "通用牛角灰色",
+       "precio_cny": 24.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.05,
+     "vendidos": 4840,
+     "recompra": 43,
+     "proveedor": "南通枕星吉纺织品有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1048562258621",
+     "titulo": "跨境亚马逊蝶形飞机记忆枕慢回弹记忆棉枕头不塌护颈枕成人颈椎枕",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01R5lRPN1fqcNDy28F5_!!2219961844058-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+     "parecido": 0.499,
+     "precio_cny": 36,
+     "precio_max_cny": 39.99,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 36
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "灰色【已质检】 / 61X41X13/9cm【单只装】",
+       "precio_cny": 39.99,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "香芋紫【已质检】 / 61X41X13/9cm【单只装】",
+       "precio_cny": 39.99,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "深灰色【已质检】 / 61X41X13/9cm【单只装】",
+       "precio_cny": 36,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "随机发【已质检】 / 61X41X13/9cm【单只装】",
+       "precio_cny": 36.99,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色【已质检】 / 61X41X13/9cm【单只装】",
+       "precio_cny": 39.99,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏蓝色【已质检】 / 61X41X13/9cm【单只装】",
+       "precio_cny": 36,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色【已质检】 / 61X41X13/9cm【单只装】",
+       "precio_cny": 39.99,
+       "peso_kg": 1.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.1,
+     "vendidos": 999,
+     "recompra": 35,
+     "proveedor": "南通聚之鑫纺织品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  },
+  "soporte notebook aluminio plegable reforzado": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "1023743179671",
+     "titulo": "笔记本电脑支架增高架铝合金散热折叠便携托架升降抬高垫可折叠",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01D1qvdK1ll1DCdiBky_!!2221636174858-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+     "parecido": 0.047,
+     "precio_cny": 1.6,
+     "precio_max_cny": 9.5,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "18寸铝合金(黑色-全硅胶)",
+       "precio_cny": 9.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3塑胶-黑色10档",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3塑胶-白色10档",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金(银色)",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金(黑色)",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3塑胶-粉色",
+       "precio_cny": 1.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16寸铝合金(黑色)",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16寸铝合金(银色)",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3塑胶-白色",
+       "precio_cny": 1.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3塑胶-黑色",
+       "precio_cny": 1.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金(银色-全硅胶)",
+       "precio_cny": 9.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.26,
+     "vendidos": 51411,
+     "recompra": 53,
+     "proveedor": "东莞市寮步捷诚贸易行（个体工商户）",
+     "antiguedad": 1,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1078766265781",
+     "titulo": "跨境铝合金笔记本电脑支架折叠收纳式便携桌面增高升降平板支撑架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Jpe1sRR4eGD1chua_!!2222699903868-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+     "parecido": 0.108,
+     "precio_cny": 3.2,
+     "precio_max_cny": 12.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "大平板金属【黑色】",
+       "precio_cny": 6.8,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "大平板金属【银色】",
+       "precio_cny": 6.8,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸碳钢【银色】",
+       "precio_cny": 6,
+       "peso_kg": 0.295,
+       "vendidos": null
+      },
+      {
+       "nombre": "大n3塑料【白色】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金【灰色】",
+       "precio_cny": 10.5,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸碳钢【黑色】",
+       "precio_cny": 6,
+       "peso_kg": 0.295,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金全硅胶【银色】",
+       "precio_cny": 11.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁艺支架-银色",
+       "precio_cny": 12.5,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "大n3塑料【黑色】",
+       "precio_cny": 3.2,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "铁艺支架-黑色",
+       "precio_cny": 12.5,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金全硅胶【黑色】",
+       "precio_cny": 11.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金【黑色】",
+       "precio_cny": 10.5,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金【银色】",
+       "precio_cny": 10.5,
+       "peso_kg": 0.28,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.9,
+     "vendidos": 13750,
+     "recompra": 41,
+     "proveedor": "汕头市澄海区鸿特塑料制品厂(个体工商户)",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1068253093410",
+     "titulo": "N3铝合金笔记本电脑支架跨境便捷式可收纳升降手机支架散热调节架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01mUzkUQ24KtKkExTGx_!!2219064657373-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+     "parecido": 0.109,
+     "precio_cny": 2.9,
+     "precio_max_cny": 18.68,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "N3铝合金银【高质量】",
+       "precio_cny": 15,
+       "peso_kg": 0.29,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸金属【银色】",
+       "precio_cny": 5.68,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "大n3【黑色】",
+       "precio_cny": 2.9,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "U型立式笔记本支架【增高银色】",
+       "precio_cny": 13.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "大平板【银色】",
+       "precio_cny": 5,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "大平板【粉色】",
+       "precio_cny": 5,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "HJ01橙色【铝合金】加赠收纳袋+引磁环",
+       "precio_cny": 18.68,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "HJ01灰色【铝合金】加赠收纳袋+引磁环",
+       "precio_cny": 17.88,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "大n3【白色】",
+       "precio_cny": 2.9,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "U型立式笔记本支架【增高黑色】",
+       "precio_cny": 13.8,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "17寸铝合金【黑色】",
+       "precio_cny": 8.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3铝合金黑【高质量】",
+       "precio_cny": 15,
+       "peso_kg": 0.29,
+       "vendidos": null
+      },
+      {
+       "nombre": "大平板【黑色】",
+       "precio_cny": 5,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "17寸铝合金【银色】",
+       "precio_cny": 8.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸金属【黑色】",
+       "precio_cny": 5.68,
+       "peso_kg": 0.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3铝合金灰【高质量】",
+       "precio_cny": 15,
+       "peso_kg": 0.29,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.5,
+     "vendidos": 12843,
+     "recompra": 43,
+     "proveedor": "汕头市澄海区冠典塑料制品厂(个体工商户)",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1084596396369",
+     "titulo": "N3铝合金笔记本电脑支架跨境便捷式可收纳升降手机支架散热调节架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01D722Df2AZRZj85y9z_!!2221153618217-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+     "parecido": 0.047,
+     "precio_cny": 4.95,
+     "precio_max_cny": 20,
+     "pedido_minimo": 2,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.95
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "N3单叉18寸【铝合金支架铁合金底座】-银色",
+       "precio_cny": 6.83,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【铝合金支架铁合金底座+塑料脚】-黑色",
+       "precio_cny": 6.44,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【全铝合金】-银色",
+       "precio_cny": 7.72,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【铝合金支架铁合金底座+塑料脚】-银色",
+       "precio_cny": 6.44,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "双叉18寸【全铝合金】-银色",
+       "precio_cny": 10.89,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "双叉18寸【全铝合金】-黑色",
+       "precio_cny": 10.89,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "双层18寸【全铝合金+电商盒】-银色",
+       "precio_cny": 17.82,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "双层18寸【全铝合金+天地彩盒】-银色",
+       "precio_cny": 19.8,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "双层18寸【全铝合金+电商盒】-灰色",
+       "precio_cny": 17.82,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "双层18寸【全铝合金+天地彩盒】-灰色",
+       "precio_cny": 19.8,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【碳素钢+铝合金脚】-黑色",
+       "precio_cny": 5.35,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【全铝合金+塑料脚】-黑色",
+       "precio_cny": 7.33,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【碳素钢】-银色",
+       "precio_cny": 4.95,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "三叉【全铝合金】-银色",
+       "precio_cny": 14.36,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【碳素钢+铝合金脚】-银色",
+       "precio_cny": 5.35,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【铝合金支架铁合金底座】-黑色",
+       "precio_cny": 6.83,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【全铝合金】-黑色",
+       "precio_cny": 7.72,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【全铝合金+塑料脚】-银色",
+       "precio_cny": 7.33,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【碳素钢】-黑色",
+       "precio_cny": 4.95,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.3,
+     "vendidos": 15864,
+     "recompra": 54,
+     "proveedor": "汕头市澄海区聚叁利贸易商行(个体工商户)",
+     "antiguedad": 2,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1075187083481",
+     "titulo": "铝合金笔记本支架跨境电脑平板手机支架增高散热可折叠升降便捷架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01QP82y6SuW7J1WPfQ_!!2219064657373-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+     "parecido": 0.047,
+     "precio_cny": 3.3,
+     "precio_max_cny": 18.8,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "18寸铝合金-银色【旗舰店版】",
+       "precio_cny": 15,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金-银色",
+       "precio_cny": 9.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸碳钢全硅胶【银色七档调节】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金-黑色",
+       "precio_cny": 9.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸碳钢【银色七档调节】",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金-黑色【旗舰店版】",
+       "precio_cny": 15,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金(黑色-全硅胶)",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸碳钢【黑色七档调节】",
+       "precio_cny": 6.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "【铝合金】",
+       "precio_cny": 18.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸碳钢全硅胶【黑色七档调节】",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "塑胶-黑色-10档",
+       "precio_cny": 3.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金(银色-全硅胶)",
+       "precio_cny": 9.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "塑胶-白色-10档",
+       "precio_cny": 3.3,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 1737,
+     "recompra": 43,
+     "proveedor": "汕头市澄海区冠典塑料制品厂(个体工商户)",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1081966161779",
+     "titulo": "笔记本电脑手机支架多功能折叠稳固散热平板支架跨境便捷铝合金架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01d3PvrJnAyUL1chua_!!2219064657373-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+     "parecido": 0.109,
+     "precio_cny": 2.88,
+     "precio_max_cny": 17,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.88
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "大n3塑料全硅胶【黑色】",
+       "precio_cny": 3.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "大平板金属【黑色】",
+       "precio_cny": 5,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "大平板金属【银色】",
+       "precio_cny": 5,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸碳钢【银色】",
+       "precio_cny": 6,
+       "peso_kg": 0.295,
+       "vendidos": null
+      },
+      {
+       "nombre": "大n3塑料【白色】",
+       "precio_cny": 2.88,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金【黑色】",
+       "precio_cny": 8.88,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金【银色】",
+       "precio_cny": 8.88,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸碳钢【黑色】",
+       "precio_cny": 6,
+       "peso_kg": 0.295,
+       "vendidos": null
+      },
+      {
+       "nombre": "四脚铝合金平板电脑支架【灰色】",
+       "precio_cny": 17,
+       "peso_kg": 0.215,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸碳钢全硅胶【黑色】",
+       "precio_cny": 7.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "大n3塑料【黑色】",
+       "precio_cny": 2.88,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸碳钢全硅胶【银色】",
+       "precio_cny": 7.5,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "增高支架-银色",
+       "precio_cny": 12.5,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "少女粉金属【大平板】",
+       "precio_cny": 5.2,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "大n3塑料全硅胶【白色】",
+       "precio_cny": 3.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "增高支架-黑色",
+       "precio_cny": 12.5,
+       "peso_kg": 0.9,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.9,
+     "vendidos": 554,
+     "recompra": 43,
+     "proveedor": "汕头市澄海区冠典塑料制品厂(个体工商户)",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1074862882870",
+     "titulo": "跨境爆款N8笔记本电脑支架双层桌面铝合金折叠散热升降电脑支架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01wdFPE8JYl4J1chua_!!2222816548986-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+     "parecido": 0.109,
+     "precio_cny": 1.8,
+     "precio_max_cny": 32,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "N8苹果银",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小n3塑料【白色】",
+       "precio_cny": 1.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大n3塑料【黑色】",
+       "precio_cny": 3.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小n3塑料【粉色】",
+       "precio_cny": 1.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "小n3塑料【黑色】",
+       "precio_cny": 1.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16寸银色",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸银色",
+       "precio_cny": 9.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸黑色",
+       "precio_cny": 9.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大n3塑料【白色】",
+       "precio_cny": 3.7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16寸黑色",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "N8深空灰",
+       "precio_cny": 32,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.193,
+     "vendidos": 3005,
+     "recompra": 43,
+     "proveedor": "汕头市澄海区粤皇塑料制品厂（个体工商户）",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1078774117354",
+     "titulo": "N3笔记本电脑支架桌面立式散热显示器支架折叠升降铝合金支架批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01OhPgIP6Vp3K2nikS_!!2222699903868-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+     "parecido": 0.047,
+     "precio_cny": 1.9,
+     "precio_max_cny": 11,
+     "pedido_minimo": 1,
+     "unidad": "只",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "塑胶-白色10档",
+       "precio_cny": 3.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金(黑色-全硅胶)",
+       "precio_cny": 11,
+       "peso_kg": 0.28,
+       "vendidos": null
+      },
+      {
+       "nombre": "小N3塑胶-粉色",
+       "precio_cny": 1.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金(银色)",
+       "precio_cny": 10,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金(黑色)",
+       "precio_cny": 10,
+       "peso_kg": 0.26,
+       "vendidos": null
+      },
+      {
+       "nombre": "塑胶-黑色10档",
+       "precio_cny": 3.2,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "小N3塑胶-黑色",
+       "precio_cny": 1.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "16寸铝合金(黑色)",
+       "precio_cny": 9.5,
+       "peso_kg": 0.252,
+       "vendidos": null
+      },
+      {
+       "nombre": "16寸铝合金(银色)",
+       "precio_cny": 9.5,
+       "peso_kg": 0.252,
+       "vendidos": null
+      },
+      {
+       "nombre": "小N3塑胶-白色",
+       "precio_cny": 1.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金(银色-全硅胶)",
+       "precio_cny": 11,
+       "peso_kg": 0.28,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.28,
+     "vendidos": 3334,
+     "recompra": 41,
+     "proveedor": "汕头市澄海区鸿特塑料制品厂(个体工商户)",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1098895384032",
+     "titulo": "N3铝合金笔记本电脑支架折叠可升降散热便携收纳笔记本桌面支撑架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01GrH9XNfrRHJ1chua_!!2221575900036-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+     "parecido": 0.108,
+     "precio_cny": 5.3,
+     "precio_max_cny": 21,
+     "pedido_minimo": 1,
+     "unidad": "盒",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "U型+支撑架-黑色【质量款裸机900g】",
+       "precio_cny": 11,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【铝合金支架铁合金底座】-银色",
+       "precio_cny": 7.2,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "U型常规-黑色【质量款裸机800g】",
+       "precio_cny": 10,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【全铝合金】-银色",
+       "precio_cny": 8.2,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "U型+支撑架-银色【质量款裸机900g】",
+       "precio_cny": 11,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "双层18寸【全铝合金+电商盒】-银色",
+       "precio_cny": 19,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "双层18寸【全铝合金+天地彩盒】-银色",
+       "precio_cny": 21,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "双层18寸【全铝合金+天地彩盒】-灰色",
+       "precio_cny": 21,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "双层18寸【全铝合金+电商盒】-灰色",
+       "precio_cny": 19,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "U型常规-银色【质量款裸机800g】",
+       "precio_cny": 10,
+       "peso_kg": 0.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【碳素钢】-银色",
+       "precio_cny": 5.3,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【铝合金支架铁合金底座】-黑色",
+       "precio_cny": 7.2,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【全铝合金】-黑色",
+       "precio_cny": 8.2,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【碳素钢】-黑色",
+       "precio_cny": 5.3,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.9,
+     "vendidos": 149,
+     "recompra": 66,
+     "proveedor": "深圳市源闫汇升贸易有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "768686992004",
+     "titulo": "N3笔记本支架大小号折叠收纳适用ipad平板支撑架桌面立式散热托架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01SYxkKv1CQOe0CqMjo_!!2217488960075-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+     "parecido": 0.189,
+     "precio_cny": 5.5,
+     "precio_max_cny": 8.3,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "大号N3塑料款白色（ABS材质）送收纳袋",
+       "precio_cny": 6.6,
+       "peso_kg": 0.188,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3塑料款黑色（ABS材质）",
+       "precio_cny": 5.5,
+       "peso_kg": 0.104,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3塑料款白色（ABS材质）",
+       "precio_cny": 5.5,
+       "peso_kg": 0.104,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3塑料款粉色（ABS材质）",
+       "precio_cny": 5.5,
+       "peso_kg": 0.104,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号N3塑料款黑色（ABS材质）送收纳袋",
+       "precio_cny": 6.6,
+       "peso_kg": 0.188,
+       "vendidos": null
+      },
+      {
+       "nombre": "X1-粉色（ABS材质）",
+       "precio_cny": 8.3,
+       "peso_kg": 0.104,
+       "vendidos": null
+      },
+      {
+       "nombre": "X1-白色（ABS材质）",
+       "precio_cny": 8.3,
+       "peso_kg": 0.104,
+       "vendidos": null
+      },
+      {
+       "nombre": "X1-黑色（ABS材质)",
+       "precio_cny": 8.3,
+       "peso_kg": 0.104,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.188,
+     "vendidos": 10086,
+     "recompra": 54,
+     "proveedor": "东莞市益帮仁才电子科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "842132819808",
+     "titulo": "笔记本支架360°可旋转折叠便携式增高散热铝合金平板电脑 支撑架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01nCyHHi2BkGVR7IAKI_!!2218019938376-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg",
+     "parecido": 0.737,
+     "precio_cny": 12.3,
+     "precio_max_cny": 24.5,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 12.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "笔记本/平板通用【碳素钢不可旋转】灰色",
+       "precio_cny": 12.5,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "升级款-B07-笔记本/平板通用【碳素钢360°旋转】太空灰",
+       "precio_cny": 19,
+       "peso_kg": 1.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "升级款-B07-笔记本/平板通用【碳素钢360°旋转】酷黑色",
+       "precio_cny": 19,
+       "peso_kg": 1.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "笔记本/平板通用【加厚碳素钢】黑色",
+       "precio_cny": 12.3,
+       "peso_kg": 0.96,
+       "vendidos": null
+      },
+      {
+       "nombre": "笔记本/平板通用【升级碳素钢360°旋转】酷黑色",
+       "precio_cny": 23.5,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "笔记本/平板通用【升级碳素钢360°旋转】太空灰",
+       "precio_cny": 23.5,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "笔记本/平板通用【碳素钢360°旋转】苹果银",
+       "precio_cny": 24.5,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "笔记本/平板通用【加厚碳素钢】灰色",
+       "precio_cny": 12.3,
+       "peso_kg": 0.96,
+       "vendidos": null
+      },
+      {
+       "nombre": "笔记本/平板通用【碳素钢/360°旋转】磨砂黑",
+       "precio_cny": 24.5,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "笔记本/平板通用【碳素钢不可旋转】苹果银",
+       "precio_cny": 12.5,
+       "peso_kg": 0.85,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.5,
+     "vendidos": 5612,
+     "recompra": 51,
+     "proveedor": "漯河智玖网络科技有限公司",
+     "antiguedad": 3,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1088100389617",
+     "titulo": "N8铝合金笔记本电脑支架双层升降散热折叠便携式桌面增高架跨境",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01bUQ74PWQceJ1chua_!!2223115413842-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg",
+     "parecido": 0.767,
+     "precio_cny": 5.68,
+     "precio_max_cny": 22,
+     "pedido_minimo": 1,
+     "unidad": "只",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.68
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "N3单叉单层18寸--银色【铝面板铁底座】",
+       "precio_cny": 7.84,
+       "peso_kg": 0.256,
+       "vendidos": null
+      },
+      {
+       "nombre": "N8双层-灰色【全铝合金】-精装彩盒",
+       "precio_cny": 21.56,
+       "peso_kg": 0.37,
+       "vendidos": null
+      },
+      {
+       "nombre": "N8双层-灰色【全铝合金】-电商盒",
+       "precio_cny": 19.6,
+       "peso_kg": 0.37,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉单层18寸--黑色【碳素钢】",
+       "precio_cny": 5.68,
+       "peso_kg": 0.305,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉单层18寸--黑色【全铝合金】",
+       "precio_cny": 8.82,
+       "peso_kg": 0.222,
+       "vendidos": null
+      },
+      {
+       "nombre": "N8双层-银色【全铝合金】-电商盒",
+       "precio_cny": 19.6,
+       "peso_kg": 0.37,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉单层18寸--黑色【铝面板铁底座】",
+       "precio_cny": 7.84,
+       "peso_kg": 0.256,
+       "vendidos": null
+      },
+      {
+       "nombre": "N8双层-银色【全铝合金】-精装彩盒",
+       "precio_cny": 21.56,
+       "peso_kg": 0.37,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉单层18寸--银色【碳素钢】",
+       "precio_cny": 5.68,
+       "peso_kg": 0.305,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉单层18寸--银色【全铝合金】",
+       "precio_cny": 8.82,
+       "peso_kg": 0.222,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.37,
+     "vendidos": 2212,
+     "recompra": 40,
+     "proveedor": "汕头市澄海区青启得乐塑胶制品厂(个体工商户)",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1023681366882",
+     "titulo": "铝合金电脑支架笔记本双层支架N8折叠便携商务升降散热增高底座",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN0190n8oQ26jk2RmHbHs_!!2221568667698-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg",
+     "parecido": 0.767,
+     "precio_cny": 19,
+     "precio_max_cny": 21,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 19
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "N8彩盒-银色",
+       "precio_cny": 21,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "N8电商盒-银色",
+       "precio_cny": 19,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "N8彩盒-灰色",
+       "precio_cny": 21,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "N8电商盒-灰色",
+       "precio_cny": 19,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "N8电商盒-黑色",
+       "precio_cny": 19,
+       "peso_kg": 0.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "N8彩盒-黑色",
+       "precio_cny": 21,
+       "peso_kg": 0.5,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.5,
+     "vendidos": 30385,
+     "recompra": 49,
+     "proveedor": "深圳青刻科技有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "994277462451",
+     "titulo": "碳素钢金属旋转笔记本电脑支架折叠便携散热办公适用MacBook支架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01XGdtuW1znDl7Cp9AF_!!2214740966758-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg",
+     "parecido": 0.718,
+     "precio_cny": 8.8,
+     "precio_max_cny": 24.8,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 8.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "K12太空银【金属+平板/笔记本通用+硅胶防滑】",
+       "precio_cny": 8.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "047碳素钢加粗电脑支架-暗夜黑",
+       "precio_cny": 24.8,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "K12精英黑【金属+平板/笔记本通用+硅胶防滑】",
+       "precio_cny": 8.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "十档金属笔记本支架【铝合金】玫瑰金",
+       "precio_cny": 11.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "十档金属笔记本支架【铝合金】经典黑色",
+       "precio_cny": 11.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "十档金属笔记本支架【铝合金】冰霜银色",
+       "precio_cny": 11.8,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "047碳素钢加粗电脑支架-极光银",
+       "precio_cny": 24.8,
+       "peso_kg": 1.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.1,
+     "vendidos": 2660,
+     "recompra": 36,
+     "proveedor": "火豹实业（深圳）有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "810325385312",
+     "titulo": "新款平板笔记本电脑多功能增高置物架托平板支撑架散热器底座代发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01qgH44c2BkGWQIvwYs_!!2218019938376-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg",
+     "parecido": 0.737,
+     "precio_cny": 12,
+     "precio_max_cny": 39,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 12
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "酷黑色（加厚碳素钢超稳固）",
+       "precio_cny": 12,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "银灰色（4代升级超稳固加厚-360旋转）",
+       "precio_cny": 24.5,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色（双涡轮风冷散热360°旋转）",
+       "precio_cny": 39,
+       "peso_kg": 1.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "钛灰色（加厚碳素钢超稳固）",
+       "precio_cny": 12,
+       "peso_kg": 1.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款冲量-灰色（双涡轮风冷散热360°旋转）",
+       "precio_cny": 34.8,
+       "peso_kg": 1.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "2026新品【新一代升级四连杆超稳固加厚碳素钢-360旋转】太空灰",
+       "precio_cny": 19,
+       "peso_kg": 1.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "新款冲量-黑色（双涡轮风冷散热360°旋转）",
+       "precio_cny": 34.8,
+       "peso_kg": 1.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（4代升级超稳固加厚-360旋转）",
+       "precio_cny": 24.5,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（5代升级超稳固加厚-360旋转）",
+       "precio_cny": 22.5,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（双涡轮风冷散热360°旋转）",
+       "precio_cny": 39,
+       "peso_kg": 1.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "2026新品【新一代升级四连杆超稳固加厚碳素钢-360旋转】酷黑色",
+       "precio_cny": 19,
+       "peso_kg": 1.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹果银（三代升级超稳固）",
+       "precio_cny": 12.5,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（三代升级超稳固）",
+       "precio_cny": 12.5,
+       "peso_kg": 0.85,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色（5代升级超稳固加厚-360旋转）",
+       "precio_cny": 22.5,
+       "peso_kg": 1.4,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.6,
+     "vendidos": 8205,
+     "recompra": 51,
+     "proveedor": "漯河智玖网络科技有限公司",
+     "antiguedad": 3,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1069938244617",
+     "titulo": "N8铝合金新款笔记本电脑支架双层升降散热折叠便携式桌面增高跨境",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN015BZHhZ1zAkRrsbG5l_!!2220902116674-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg",
+     "parecido": 0.767,
+     "precio_cny": 5,
+     "precio_max_cny": 22,
+     "pedido_minimo": 1,
+     "unidad": "只",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "N3单叉18寸【碳素钢】-银色",
+       "precio_cny": 5.8,
+       "peso_kg": 0.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【铝合金支架】-银色",
+       "precio_cny": 10,
+       "peso_kg": 0.215,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【铝合金支架】-黑色",
+       "precio_cny": 10,
+       "peso_kg": 0.215,
+       "vendidos": null
+      },
+      {
+       "nombre": "N8双层灰色【全铝合金】-精装彩盒",
+       "precio_cny": 22,
+       "peso_kg": 0.37,
+       "vendidos": null
+      },
+      {
+       "nombre": "一档笔记本隐形支架【银色】",
+       "precio_cny": 5,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "N8双层-银色【全铝合金】-精装彩盒",
+       "precio_cny": 22,
+       "peso_kg": 0.37,
+       "vendidos": null
+      },
+      {
+       "nombre": "一档笔记本隐形支架【黑色】",
+       "precio_cny": 5,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3单叉18寸【碳素钢】-黑色",
+       "precio_cny": 5.8,
+       "peso_kg": 0.3,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.37,
+     "vendidos": 3661,
+     "recompra": 41,
+     "proveedor": "汕头市澄海区鸿特塑料制品厂(个体工商户)",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "834077590069",
+     "titulo": "手机笔记本电脑支架二合一增高立式散热折叠办公可升降碳素钢支架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01PHrQLj28TN78SM3mD_!!2206514997933-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg",
+     "parecido": 0.752,
+     "precio_cny": 38,
+     "precio_max_cny": 89,
+     "pedido_minimo": 1,
+     "unidad": "只",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 38
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色-升降折叠支架（手机笔记本2合1）",
+       "precio_cny": 38,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色-（半导体制冷款-笔记本手机二合一支架）",
+       "precio_cny": 89,
+       "peso_kg": 1.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色-升降折叠支架（手机笔记本2合1）",
+       "precio_cny": 38,
+       "peso_kg": 1.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色-（风扇款-笔记本手机二合一支架）",
+       "precio_cny": 59,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色-（风扇款-笔记本手机二合一支架）",
+       "precio_cny": 59,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色-（半导体制冷款-笔记本手机二合一支架）",
+       "precio_cny": 89,
+       "peso_kg": 1.4,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.4,
+     "vendidos": 36243,
+     "recompra": 45,
+     "proveedor": "深圳市零点叁刻科技有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "907681471761",
+     "titulo": "适用平板ipad碳素钢支架直播追剧通用桌面升降720°旋转支撑架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01XGdtuW1znDl7Cp9AF_!!2214740966758-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg",
+     "parecido": 0.718,
+     "precio_cny": 2.8,
+     "precio_max_cny": 39.8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "065RGB灯光【支持10-18寸】深空黑/无刷双风扇超静音散热+360°无极旋转",
+       "precio_cny": 39.8,
+       "peso_kg": 2,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号286散热【支持10-18寸】黑色/笔记本电脑支架+2个散热风扇",
+       "precio_cny": 31.8,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "065RGB灯光【支持10-18寸】月光银/无刷双风扇超静音散热+360°无极旋转",
+       "precio_cny": 39.8,
+       "peso_kg": 2,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号足球ZJ030【支持10-18寸】碳素钢金属架构*可旋转/折叠笔记本电脑支架-樱花粉",
+       "precio_cny": 23.8,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号足球ZJ030【支持10-18寸】碳素钢金属架构*可旋转/折叠笔记本电脑支架-银白色",
+       "precio_cny": 23.8,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号ZJ031【支持10-18寸】碳素钢金属架构*可旋转/折叠笔记本电脑支架-枪灰色",
+       "precio_cny": 23.8,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】可爱兔高透白+亚克力底座+360°旋转+平板手机通用",
+       "precio_cny": 10.8,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号ZJ047【支持10-18寸】碳素钢金属架构*可旋转/折叠笔记本电脑支架-暗夜黑",
+       "precio_cny": 23.8,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号ZJ047【支持10-18寸】碳素钢金属架构*可旋转/折叠笔记本电脑支架-极光银",
+       "precio_cny": 23.8,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "足球手机支架/蓝色/可旋转折叠收纳",
+       "precio_cny": 3.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】可爱兔高透紫+亚克力底座+360°旋转+平板手机通用",
+       "precio_cny": 10.8,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "040【支持10-18寸】深空黑/有刷双风扇静音散热+360°无极旋转",
+       "precio_cny": 31.8,
+       "peso_kg": 2,
+       "vendidos": null
+      },
+      {
+       "nombre": "足球手机支架/紫色/可旋转折叠收纳",
+       "precio_cny": 3.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】可爱兔高透白+金属底座+360°旋转+平板手机通用",
+       "precio_cny": 12.8,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号286散热【支持10-18寸】银色/笔记本电脑支架+2个散热风扇",
+       "precio_cny": 31.8,
+       "peso_kg": 1.5,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】黑色360°旋转*中号SG16平板支架*可旋转/折叠-手机平板通用",
+       "precio_cny": 8.5,
+       "peso_kg": 0.337,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】白色360°旋转*中号SG16平板支架*可旋转/折叠-手机平板通用",
+       "precio_cny": 8.5,
+       "peso_kg": 0.337,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】枪灰色360°旋转*中号057平板支架*可旋转/折叠-手机平板通用",
+       "precio_cny": 8.5,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "碳素钢足球支架-灰色",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】粉色360°旋转iPad足球平板支架*可旋转/折叠-手机平板通用",
+       "precio_cny": 8.5,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号SG19【10-18寸】碳素钢金属架构*可旋转/折叠笔记本电脑支架-枪灰色",
+       "precio_cny": 23.8,
+       "peso_kg": 1.25,
+       "vendidos": null
+      },
+      {
+       "nombre": "040【支持10-18寸】金属粉/有刷双风扇静音散热+360°无极旋转",
+       "precio_cny": 31.8,
+       "peso_kg": 2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】可爱兔高透粉+亚克力底座+360°旋转+平板手机通用",
+       "precio_cny": 10.8,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】银白色360°旋转*中号057平板支架*可旋转/折叠-手机平板通用",
+       "precio_cny": 8.5,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】可爱兔高透粉+金属底座+360°旋转+平板手机通用",
+       "precio_cny": 12.8,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "足球手机支架/粉色/可旋转折叠收纳",
+       "precio_cny": 3.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "040【支持10-18寸】月光银/有刷双风扇静音散热+360°无极旋转",
+       "precio_cny": 31.8,
+       "peso_kg": 2,
+       "vendidos": null
+      },
+      {
+       "nombre": "足球手机支架/米色/可旋转折叠收纳",
+       "precio_cny": 3.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】白色360°旋转iPad足球平板支架*可旋转/折叠-手机平板通用",
+       "precio_cny": 8.5,
+       "peso_kg": 0.35,
+       "vendidos": null
+      },
+      {
+       "nombre": "065RGB灯光【支持10-18寸】金属粉/无刷双风扇超静音散热+360°无极旋转",
+       "precio_cny": 39.8,
+       "peso_kg": 2,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】可爱兔高透紫+金属底座+360°旋转+平板手机通用",
+       "precio_cny": 12.8,
+       "peso_kg": 0.4,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号ZJ031【支持10-18寸】碳素钢金属架构*可旋转/折叠笔记本电脑支架-银白色",
+       "precio_cny": 23.8,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "大号足球ZJ030【支持10-18寸】碳素钢金属架构*可旋转/折叠笔记本电脑支架-枪灰色",
+       "precio_cny": 23.8,
+       "peso_kg": 1.3,
+       "vendidos": null
+      },
+      {
+       "nombre": "【10.8寸以下】黑色360°旋转iPad足球平板支架*可旋转/折叠-手机平板通用",
+       "precio_cny": 8.5,
+       "peso_kg": 0.35,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 2,
+     "vendidos": 48418,
+     "recompra": 36,
+     "proveedor": "火豹实业（深圳）有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1075512932149",
+     "titulo": "铝合金便携笔记本电脑支架7档可折叠可调节悬空增高散热跨境热卖",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01647qomvWcIF2jRNk_!!2222844319280-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg",
+     "parecido": 0.586,
+     "precio_cny": 1.6,
+     "precio_max_cny": 9.5,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "18寸铝合金（银色）",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金（黑色-全硅胶）",
+       "precio_cny": 9.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16寸铝合金（黑色）",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸碳素钢（银色）",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "16寸铝合金（银色）",
+       "precio_cny": 8.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金（黑色）",
+       "precio_cny": 9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3塑胶-粉色",
+       "precio_cny": 1.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3塑胶-黑色",
+       "precio_cny": 1.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸铝合金（银色-全硅胶）",
+       "precio_cny": 9.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "18寸碳素钢（黑色）",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "塑胶-白色10档",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "塑胶-黑色10档",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "N3塑胶-白色",
+       "precio_cny": 1.6,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.206,
+     "vendidos": 10378,
+     "recompra": 49,
+     "proveedor": "汕头市澄海区邦硕塑料制品厂（个体工商户）",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1078291718220",
+     "titulo": "全铝合金笔记本支架折叠便携可升降散热桌面增高支撑架",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01dvgW9d1m9kY1kQH7Z_!!2213124304912-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg",
+     "parecido": 0.731,
+     "precio_cny": 10.5,
+     "precio_max_cny": 11.5,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 11.5
+      },
+      {
+       "desde": 500,
+       "precio_cny": 11
+      },
+      {
+       "desde": 5000,
+       "precio_cny": 10.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "铝合金【霜溶银】合金材质稳固防滑-全面兼容",
+       "precio_cny": 11.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金【墨烟黑】合金材质稳固防滑-全面兼容",
+       "precio_cny": 11.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "铝合金【玫瑰金】合金材质稳固防滑-全面兼容",
+       "precio_cny": 11.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.23,
+     "vendidos": 561,
+     "recompra": 38,
+     "proveedor": "唯质（深圳）工贸有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}

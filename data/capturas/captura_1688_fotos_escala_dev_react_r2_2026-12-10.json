@@ -1,0 +1,1978 @@
+{
+ "fecha": "2026-12-10",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.68555,
+  "ars_por_usd": 1655,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-10T14:05:00.000Z"
+ },
+ "costo_usd": 0,
+ "pedidos": 1,
+ "errores": [],
+ "busquedas": {
+  "alarma inalambrica antirrobo con control remoto": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_621567-MLA99452127410_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_716871-MLA114748502016_082026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "681415623427",
+     "titulo": "智能远程操控涂鸦APP双网GSM报警系统家用门窗wifi防盗报警器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016Bqogq1oD4LtRUhT1_!!3913735190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_716871-MLA114748502016_082026-F.jpg",
+     "parecido": 0.341,
+     "precio_cny": 150,
+     "precio_max_cny": 152,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 152
+      },
+      {
+       "desde": 50,
+       "precio_cny": 151
+      },
+      {
+       "desde": 100,
+       "precio_cny": 150
+      }
+     ],
+     "variantes": [],
+     "peso_kg": 0.7,
+     "vendidos": 89,
+     "recompra": 41,
+     "proveedor": "深圳市常源科技有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "806869609467",
+     "titulo": "厂家直销无线防盗报警器Tuya智能WIFI+GSM防盗报警器手机远程控制",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01UTSHvr1XXp1NkRQPS_!!2215648282934-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_716871-MLA114748502016_082026-F.jpg",
+     "parecido": 0.36,
+     "precio_cny": 1,
+     "precio_max_cny": 212,
+     "pedido_minimo": 1,
+     "unidad": "台",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "2G+WIFI【英规电源】",
+       "precio_cny": 180,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI美版【美规电源】",
+       "precio_cny": 210,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI美版【欧规电源】",
+       "precio_cny": 210,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "门磁",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI美版【英规电源】",
+       "precio_cny": 212,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI美版【澳规电源】",
+       "precio_cny": 212,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2G+WIFI【澳规电源】",
+       "precio_cny": 180,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2G+WIFI【欧规电源】",
+       "precio_cny": 178,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI欧版【欧规电源】",
+       "precio_cny": 210,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "RFID卡",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI欧版【澳规电源】",
+       "precio_cny": 212,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2G+WIFI【美规电源】",
+       "precio_cny": 178,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红外",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI欧版【美规电源】",
+       "precio_cny": 210,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI欧版【英规电源】",
+       "precio_cny": 212,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.7,
+     "vendidos": 430,
+     "recompra": 45,
+     "proveedor": "东莞市佳域电子有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1093659395812",
+     "titulo": "Wireless wired Alarm System for Smart Home Burglar Security",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01SzcKZ30dwsI2R3rs_!!3913735190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_716871-MLA114748502016_082026-F.jpg",
+     "parecido": 0.36,
+     "precio_cny": 162,
+     "precio_max_cny": 347,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 162
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "W7B12",
+       "precio_cny": 277,
+       "peso_kg": 1.146,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B11",
+       "precio_cny": 257,
+       "peso_kg": 1.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B10",
+       "precio_cny": 347,
+       "peso_kg": 1.541,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B15",
+       "precio_cny": 275,
+       "peso_kg": 1.069,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B14",
+       "precio_cny": 310,
+       "peso_kg": 1.511,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B1",
+       "precio_cny": 162,
+       "peso_kg": 0.624,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B13",
+       "precio_cny": 214,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B2",
+       "precio_cny": 182,
+       "peso_kg": 0.717,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B3",
+       "precio_cny": 201,
+       "peso_kg": 0.803,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B4",
+       "precio_cny": 197,
+       "peso_kg": 0.75,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B5",
+       "precio_cny": 217,
+       "peso_kg": 0.87,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B6",
+       "precio_cny": 237,
+       "peso_kg": 0.929,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B7",
+       "precio_cny": 237,
+       "peso_kg": 0.943,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B8",
+       "precio_cny": 267,
+       "peso_kg": 1.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "W7B9",
+       "precio_cny": 292,
+       "peso_kg": 1.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.541,
+     "vendidos": 3,
+     "recompra": 41,
+     "proveedor": "深圳市常源科技有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "680361788446",
+     "titulo": "Tuya智能无线感应门铃语音提示WIFI报警套装人体感应防盗报警主机",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016Bqogq1oD4LtRUhT1_!!3913735190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_716871-MLA114748502016_082026-F.jpg",
+     "parecido": 0.341,
+     "precio_cny": 205,
+     "precio_max_cny": 207,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 207
+      },
+      {
+       "desde": 50,
+       "precio_cny": 206
+      },
+      {
+       "desde": 100,
+       "precio_cny": 205
+      }
+     ],
+     "variantes": [],
+     "peso_kg": 1,
+     "vendidos": 7,
+     "recompra": 41,
+     "proveedor": "深圳市常源科技有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "798184299717",
+     "titulo": "厂家直销无线防盗报警器Tuya智能WIFI+GSM防盗报警器手机远程控制",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN012YuWTf1Ly8Nf5eZMm_!!1595781367-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_716871-MLA114748502016_082026-F.jpg",
+     "parecido": 0.36,
+     "precio_cny": 1,
+     "precio_max_cny": 178,
+     "pedido_minimo": 1,
+     "unidad": "台",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "2G+WIFI【英规电源】",
+       "precio_cny": 178,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2G+WIFI【澳规电源】",
+       "precio_cny": 178,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2G+WIFI【欧规电源】",
+       "precio_cny": 178,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "RFID卡",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2G+WIFI【美规电源】",
+       "precio_cny": 178,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红外",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "门磁",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.7,
+     "vendidos": 61,
+     "recompra": 45,
+     "proveedor": "深圳市龙岗区馨佳杰安防产品经营部",
+     "antiguedad": 14,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "888089625714",
+     "titulo": "防盗报警器红外线感应人体家用商用门窗感应WIFI防盗远程报警器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01CF6NyY2LQhiq6QHBM_!!2207738369687-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_716871-MLA114748502016_082026-F.jpg",
+     "parecido": 0.335,
+     "precio_cny": 14.1,
+     "precio_max_cny": 360,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 14.1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "无线门磁（配套防盗报警器使用）",
+       "precio_cny": 14.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G版主机1+遥控2+门磁1",
+       "precio_cny": 220.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G版主机1+遥控2+红外2",
+       "precio_cny": 272.6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无线红外探测器（配套防盗报警器使用）",
+       "precio_cny": 28.2,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G版主机1+遥控2+红外4",
+       "precio_cny": 338.4,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G版主机1+遥控2+红外1+门磁1",
+       "precio_cny": 253.8,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 13,
+     "recompra": 43,
+     "proveedor": "佛山云警安防设备有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1094598249066",
+     "titulo": "Wireless wired Alarm System for Smart Home Burglar Security",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016Bqogq1oD4LtRUhT1_!!3913735190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_716871-MLA114748502016_082026-F.jpg",
+     "parecido": 0.341,
+     "precio_cny": 3.7,
+     "precio_max_cny": 140,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.7
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "Gas Sensor",
+       "precio_cny": 50,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "Remote Control",
+       "precio_cny": 11,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "SOS Button",
+       "precio_cny": 12,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "Indoor Siren",
+       "precio_cny": 43,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "Password Keypad1",
+       "precio_cny": 65,
+       "peso_kg": 0.175,
+       "vendidos": null
+      },
+      {
+       "nombre": "Alarm Panel",
+       "precio_cny": 140,
+       "peso_kg": 0.405,
+       "vendidos": null
+      },
+      {
+       "nombre": "Motion Sensor",
+       "precio_cny": 18,
+       "peso_kg": 0.071,
+       "vendidos": null
+      },
+      {
+       "nombre": "Wired Siren",
+       "precio_cny": 6.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "1080P Tuya Camera",
+       "precio_cny": 80,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "RFID Tags",
+       "precio_cny": 3.7,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "Motion Sensor1",
+       "precio_cny": 20,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "Solar Siren",
+       "precio_cny": 120,
+       "peso_kg": 0.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "Door Sensor2",
+       "precio_cny": 10,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "Door Sensor1",
+       "precio_cny": 12,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "SOS Button1",
+       "precio_cny": 12,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "Motion Sensor2",
+       "precio_cny": 16,
+       "peso_kg": 0.083,
+       "vendidos": null
+      },
+      {
+       "nombre": "Door Sensor",
+       "precio_cny": 11,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "Smoke Detector",
+       "precio_cny": 22,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "Password Keypad",
+       "precio_cny": 65,
+       "peso_kg": 0.175,
+       "vendidos": null
+      },
+      {
+       "nombre": "Remote Control1",
+       "precio_cny": 12,
+       "peso_kg": 0.03,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.7,
+     "vendidos": 0,
+     "recompra": 41,
+     "proveedor": "深圳市常源科技有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "634637390290",
+     "titulo": "涂鸦智能WIFI+GSM报警主机无线双网智能安防系统TuyaAPP报警器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01CF6NyY2LQhiq6QHBM_!!2207738369687-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_716871-MLA114748502016_082026-F.jpg",
+     "parecido": 0.335,
+     "precio_cny": 14.25,
+     "precio_max_cny": 260,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 14.25
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "无线门磁（搭配主机使用）",
+       "precio_cny": 14.25,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2G版主机1+遥控器2+门磁1+红外1（含喇叭）",
+       "precio_cny": 213.75,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "无线红外探测器（搭配主机使用）",
+       "precio_cny": 28.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "信号转发器（搭配主机使用）",
+       "precio_cny": 152,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G版主机+遥控器2+门磁1+红外1（含喇叭）",
+       "precio_cny": 247,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 873,
+     "recompra": 43,
+     "proveedor": "佛山云警安防设备有限公司",
+     "antiguedad": 7,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1066250578985",
+     "titulo": "433MHz家庭防盗报警系统GSM报警无线g30 WiFi Tuya智能与Alexa",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016Bqogq1oD4LtRUhT1_!!3913735190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_716871-MLA114748502016_082026-F.jpg",
+     "parecido": 0.341,
+     "precio_cny": 5,
+     "precio_max_cny": 330,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1080P Tuya WIFI Camera",
+       "precio_cny": 80,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "wireless indoor siren",
+       "precio_cny": 50,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitA",
+       "precio_cny": 160,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz password keypad",
+       "precio_cny": 60,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz door sensor",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitD",
+       "precio_cny": 260,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitC",
+       "precio_cny": 220,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz gas sensor",
+       "precio_cny": 50,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitB",
+       "precio_cny": 210,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz remote control",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitH",
+       "precio_cny": 220,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitG",
+       "precio_cny": 330,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz smoke sensor",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitF",
+       "precio_cny": 310,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "wireless solar siren",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz PIR Motion",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "kitE",
+       "precio_cny": 290,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "RFID tag",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.7,
+     "vendidos": 0,
+     "recompra": 41,
+     "proveedor": "深圳市常源科技有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "805091027760",
+     "titulo": "涂鸦智能WIFI+GSM家用防盗报警器无线报警器手机远程控制厂家直供",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN017nWpny1Ly8Nzm04Gv_!!1595781367-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_716871-MLA114748502016_082026-F.jpg",
+     "parecido": 0.36,
+     "precio_cny": 178,
+     "precio_max_cny": 212,
+     "pedido_minimo": 1,
+     "unidad": "台",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 178
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "2G+WIFI【英规电源】",
+       "precio_cny": 180,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI美版【澳规电源】",
+       "precio_cny": 212,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2G+WIFI【澳规电源】",
+       "precio_cny": 180,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2G+WIFI【欧规电源】",
+       "precio_cny": 178,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI欧版【欧规电源】",
+       "precio_cny": 210,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI欧版【澳规电源】",
+       "precio_cny": 212,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "2G+WIFI【美规电源】",
+       "precio_cny": 178,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI美版【美规电源】",
+       "precio_cny": 210,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI美版【欧规电源】",
+       "precio_cny": 210,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI欧版【美规电源】",
+       "precio_cny": 210,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI美版【英规电源】",
+       "precio_cny": 212,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI欧版【英规电源】",
+       "precio_cny": 212,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.65,
+     "vendidos": 157,
+     "recompra": 45,
+     "proveedor": "深圳市龙岗区馨佳杰安防产品经营部",
+     "antiguedad": 14,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "800941012840",
+     "titulo": "跨境电商防盗报警器涂鸦智能防盗报警主机无线WIFI防盗器报警系统",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01tZ6a6f1XXp8EnKsg8_!!2215648282934-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_621567-MLA99452127410_112025-F.jpg",
+     "parecido": 0.095,
+     "precio_cny": 1,
+     "precio_max_cny": 180,
+     "pedido_minimo": 1,
+     "unidad": "台",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "RFID卡 / 2G+WIFI",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "款式二  2G+WIFI（欧规） / 2G+WIFI",
+       "precio_cny": 172,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "门磁 / 2G+WIFI",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "款式一 2G+WIFI（英规） / 2G+WIFI",
+       "precio_cny": 180,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "款式一 2G+WIFI（欧规） / 2G+WIFI",
+       "precio_cny": 178,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "款式二  2G+WIFI（美规） / 2G+WIFI",
+       "precio_cny": 172,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "款式一 2G+WIFI（美规） / 2G+WIFI",
+       "precio_cny": 178,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "款式二  2G+WIFI（英规） / 2G+WIFI",
+       "precio_cny": 173,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "款式二  2G+WIFI（澳规） / 2G+WIFI",
+       "precio_cny": 173,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "款式一 2G+WIFI（澳规） / 2G+WIFI",
+       "precio_cny": 180,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红外 / 2G+WIFI",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.7,
+     "vendidos": 733,
+     "recompra": 45,
+     "proveedor": "东莞市佳域电子有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1030147824329",
+     "titulo": "跨境涂鸦7寸全触屏报警主机无线智能家居wifi+4g安防报警系统远程",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01GP3jb61Ly8Y4SY7Zt_!!1595781367-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_621567-MLA99452127410_112025-F.jpg",
+     "parecido": 0.095,
+     "precio_cny": 1,
+     "precio_max_cny": 403,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "4G+WIFI美版【澳规电源】",
+       "precio_cny": 403,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI欧版【欧规电源】",
+       "precio_cny": 399,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "RFID卡",
+       "precio_cny": 1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI欧版【澳规电源】",
+       "precio_cny": 403,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI美版【美规电源】",
+       "precio_cny": 399,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红外",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "门磁",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI欧版【美规电源】",
+       "precio_cny": 399,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI美版【英规电源】",
+       "precio_cny": 403,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "遥控器",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "4G+WIFI欧版【英规电源】",
+       "precio_cny": 403,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.03,
+     "vendidos": 12,
+     "recompra": 45,
+     "proveedor": "深圳市龙岗区馨佳杰安防产品经营部",
+     "antiguedad": 14,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "980247048721",
+     "titulo": "厂家直供433MHz无线红外探测器PIR人体运动传感器兼容报警系统",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN017ttODa1XXp9IZH5SI_!!2215648282934-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_621567-MLA99452127410_112025-F.jpg",
+     "parecido": 0.095,
+     "precio_cny": 19.9,
+     "precio_max_cny": 19.9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 19.9
+      }
+     ],
+     "variantes": [],
+     "peso_kg": 0.2,
+     "vendidos": 71,
+     "recompra": 45,
+     "proveedor": "东莞市佳域电子有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1059129836773",
+     "titulo": "跨境爆款涂鸦 Tuya WiFi GSM家用防盗报警器安防报警系统智能",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01thBGKI1oD4jAJkmM1_!!3913735190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_621567-MLA99452127410_112025-F.jpg",
+     "parecido": 0.173,
+     "precio_cny": 5,
+     "precio_max_cny": 330,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1080P Tuya WIFI Camera",
+       "precio_cny": 80,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "wireless indoor siren",
+       "precio_cny": 50,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitA",
+       "precio_cny": 160,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz password keypad",
+       "precio_cny": 60,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz door sensor",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitD",
+       "precio_cny": 260,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitC",
+       "precio_cny": 220,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz gas sensor",
+       "precio_cny": 50,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitB",
+       "precio_cny": 210,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz remote control",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitH",
+       "precio_cny": 220,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitG",
+       "precio_cny": 330,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz smoke sensor",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitF",
+       "precio_cny": 310,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "wireless solar siren",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz PIR Motion",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "kitE",
+       "precio_cny": 290,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "RFID tag",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.05,
+     "vendidos": 14,
+     "recompra": 41,
+     "proveedor": "深圳市常源科技有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "854732129175",
+     "titulo": "433MHz移动侦测报警器防宠红外探测器室内无线人体运动感应报警器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01pf9yqs2EFWixUu6pg_!!2212574478715-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_621567-MLA99452127410_112025-F.jpg",
+     "parecido": 0.095,
+     "precio_cny": 20,
+     "precio_max_cny": 22,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 22
+      },
+      {
+       "desde": 100,
+       "precio_cny": 21.5
+      },
+      {
+       "desde": 1000,
+       "precio_cny": 20
+      }
+     ],
+     "variantes": [],
+     "peso_kg": 0.17,
+     "vendidos": 78,
+     "recompra": 32,
+     "proveedor": "深圳市同一程科技有限公司",
+     "antiguedad": 3,
+     "tipo": "经销批发",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1094593493202",
+     "titulo": "WIFI GSM Alarm System Wireless Home Burglar Security Alarm",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01DJQebZQYBVF1chua_!!3913735190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_621567-MLA99452127410_112025-F.jpg",
+     "parecido": 0.185,
+     "precio_cny": 3.7,
+     "precio_max_cny": 140,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.7
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "Gas Sensor",
+       "precio_cny": 50,
+       "peso_kg": 0.16,
+       "vendidos": null
+      },
+      {
+       "nombre": "Remote Control",
+       "precio_cny": 11,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "SOS Button",
+       "precio_cny": 12,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "Indoor Siren",
+       "precio_cny": 43,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "Password Keypad1",
+       "precio_cny": 65,
+       "peso_kg": 0.175,
+       "vendidos": null
+      },
+      {
+       "nombre": "Alarm Panel",
+       "precio_cny": 140,
+       "peso_kg": 0.405,
+       "vendidos": null
+      },
+      {
+       "nombre": "Motion Sensor",
+       "precio_cny": 18,
+       "peso_kg": 0.071,
+       "vendidos": null
+      },
+      {
+       "nombre": "Wired Siren",
+       "precio_cny": 6.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "1080P Tuya Camera",
+       "precio_cny": 80,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "RFID Tags",
+       "precio_cny": 3.7,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "Motion Sensor1",
+       "precio_cny": 20,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "Solar Siren",
+       "precio_cny": 120,
+       "peso_kg": 0.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "Door Sensor2",
+       "precio_cny": 10,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "Door Sensor1",
+       "precio_cny": 12,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "SOS Button1",
+       "precio_cny": 12,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "Motion Sensor2",
+       "precio_cny": 16,
+       "peso_kg": 0.083,
+       "vendidos": null
+      },
+      {
+       "nombre": "Door Sensor",
+       "precio_cny": 11,
+       "peso_kg": 0.04,
+       "vendidos": null
+      },
+      {
+       "nombre": "Smoke Detector",
+       "precio_cny": 22,
+       "peso_kg": 0.14,
+       "vendidos": null
+      },
+      {
+       "nombre": "Password Keypad",
+       "precio_cny": 65,
+       "peso_kg": 0.175,
+       "vendidos": null
+      },
+      {
+       "nombre": "Remote Control1",
+       "precio_cny": 12,
+       "peso_kg": 0.03,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.7,
+     "vendidos": 0,
+     "recompra": 41,
+     "proveedor": "深圳市常源科技有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "986151156624",
+     "titulo": "TUYA户外太阳能无线警笛WIFI远程监控小偷报警器涂鸦APP防盗器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01AByVEF1KANsAYxQiJ_!!2220743781123-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_621567-MLA99452127410_112025-F.jpg",
+     "parecido": 0.212,
+     "precio_cny": 0.9,
+     "precio_max_cny": 395,
+     "pedido_minimo": 1,
+     "unidad": "台",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1红外+1门磁+2遥控",
+       "precio_cny": 165,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+2门磁+2遥控+1旋转摄像头",
+       "precio_cny": 259,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "3红外+6门磁+2遥控",
+       "precio_cny": 245,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+6门磁+2遥控",
+       "precio_cny": 225,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "3红外+10门磁+3遥控",
+       "precio_cny": 295,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "1个红外",
+       "precio_cny": 20,
+       "peso_kg": 0.155,
+       "vendidos": null
+      },
+      {
+       "nombre": "400W室外小型摄像头",
+       "precio_cny": 89,
+       "peso_kg": 0.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "5红外+5门磁+2遥控",
+       "precio_cny": 275,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "200W旋转追踪摄像头",
+       "precio_cny": 85,
+       "peso_kg": 0.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+2门磁+2遥控+1太阳能警笛",
+       "precio_cny": 245,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "1个烟感",
+       "precio_cny": 20,
+       "peso_kg": 0.155,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+2门磁+2遥控+1烟感",
+       "precio_cny": 205,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+2门磁+2遥控+1室外摄像头",
+       "precio_cny": 269,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "1个RFID",
+       "precio_cny": 0.9,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "1个震动",
+       "precio_cny": 10,
+       "peso_kg": 0.155,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+4门磁+2遥控",
+       "precio_cny": 205,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "单主机",
+       "precio_cny": 130,
+       "peso_kg": 0.6,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+2门磁+2遥控",
+       "precio_cny": 185,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "8红外+10门磁+3遥控",
+       "precio_cny": 395,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "1个门磁",
+       "precio_cny": 10,
+       "peso_kg": 0.155,
+       "vendidos": null
+      },
+      {
+       "nombre": "4红外+4门磁+2遥控",
+       "precio_cny": 245,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "4红外+8门磁+3遥控",
+       "precio_cny": 295,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "1个卷闸门磁",
+       "precio_cny": 20,
+       "peso_kg": 0.255,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.555,
+     "vendidos": 92,
+     "recompra": 42,
+     "proveedor": "东莞市合汇科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1028402326457",
+     "titulo": "涂鸦4G+WIFI防盗报警主机7寸全触摸屏 GSM无线报警器套装远程控制",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Hz8b2c1XXpBREyyeN_!!2215648282934-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_621567-MLA99452127410_112025-F.jpg",
+     "parecido": 0.268,
+     "precio_cny": 10,
+     "precio_max_cny": 403,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 10
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "WiFi+4G美版（美规电源）",
+       "precio_cny": 399,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WiFi+4G欧版（美规电源）",
+       "precio_cny": 399,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WiFi+4G欧版（欧规电源）",
+       "precio_cny": 399,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "套装遥控器",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WiFi+4G欧版（澳规电源）",
+       "precio_cny": 403,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "套装门磁",
+       "precio_cny": 12,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WiFi+4G美版（英规电源）",
+       "precio_cny": 403,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WiFi+4G美版（澳规电源）",
+       "precio_cny": 403,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "WiFi+4G欧版（英规电源）",
+       "precio_cny": 403,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "套装红外",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.03,
+     "vendidos": 39,
+     "recompra": 45,
+     "proveedor": "东莞市佳域电子有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "985404685229",
+     "titulo": "WiFi室外APP视频网络远程监控无线GSM防盗报警器家用门窗探测报警",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01owklBP1KANsBrqz7K_!!2220743781123-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_621567-MLA99452127410_112025-F.jpg",
+     "parecido": 0.212,
+     "precio_cny": 0.9,
+     "precio_max_cny": 390,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1红外+1门磁+2遥控",
+       "precio_cny": 180,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+2门磁+2遥控+1旋转摄像头",
+       "precio_cny": 259,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "3红外+6门磁+2遥控",
+       "precio_cny": 240,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+6门磁+2遥控",
+       "precio_cny": 220,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "3红外+10门磁+3遥控",
+       "precio_cny": 290,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "1个红外",
+       "precio_cny": 20,
+       "peso_kg": 0.333,
+       "vendidos": null
+      },
+      {
+       "nombre": "5红外+5门磁+2遥控",
+       "precio_cny": 270,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+2门磁+2遥控+1太阳能警笛",
+       "precio_cny": 240,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "1个烟感",
+       "precio_cny": 20,
+       "peso_kg": 0.333,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+2门磁+2遥控+1烟感",
+       "precio_cny": 200,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+2门磁+2遥控+1室外摄像头",
+       "precio_cny": 269,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "1个震动",
+       "precio_cny": 10,
+       "peso_kg": 0.111,
+       "vendidos": null
+      },
+      {
+       "nombre": "1个RFID",
+       "precio_cny": 0.9,
+       "peso_kg": 0.111,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+4门磁+2遥控",
+       "precio_cny": 200,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "1个遥控",
+       "precio_cny": 10,
+       "peso_kg": 0.111,
+       "vendidos": null
+      },
+      {
+       "nombre": "2红外+2门磁+2遥控",
+       "precio_cny": 190,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "8红外+10门磁+3遥控",
+       "precio_cny": 390,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "1个门磁",
+       "precio_cny": 10,
+       "peso_kg": 0.111,
+       "vendidos": null
+      },
+      {
+       "nombre": "4红外+4门磁+2遥控",
+       "precio_cny": 240,
+       "peso_kg": 1.555,
+       "vendidos": null
+      },
+      {
+       "nombre": "4红外+8门磁+3遥控",
+       "precio_cny": 290,
+       "peso_kg": 1.555,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1,
+     "vendidos": 38,
+     "recompra": 42,
+     "proveedor": "东莞市合汇科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1066980377375",
+     "titulo": "亏本促销WIFI+2G防盗报警主机 涂鸦智能APP防盗报警器GSM安防报警",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01thBGKI1oD4jAJkmM1_!!3913735190-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_621567-MLA99452127410_112025-F.jpg",
+     "parecido": 0.173,
+     "precio_cny": 5,
+     "precio_max_cny": 330,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1080P Tuya WIFI Camera",
+       "precio_cny": 80,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "wireless indoor siren",
+       "precio_cny": 50,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitA",
+       "precio_cny": 160,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz password keypad",
+       "precio_cny": 60,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz door sensor",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitD",
+       "precio_cny": 260,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitC",
+       "precio_cny": 220,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz gas sensor",
+       "precio_cny": 50,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitB",
+       "precio_cny": 210,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz remote control",
+       "precio_cny": 10,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitH",
+       "precio_cny": 220,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitG",
+       "precio_cny": 330,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz smoke sensor",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "KitF",
+       "precio_cny": 310,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "wireless solar siren",
+       "precio_cny": 110,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "433mhz PIR Motion",
+       "precio_cny": 20,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "kitE",
+       "precio_cny": 290,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "RFID tag",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 1.05,
+     "vendidos": 0,
+     "recompra": 41,
+     "proveedor": "深圳市常源科技有限公司",
+     "antiguedad": 8,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}
