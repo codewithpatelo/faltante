@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 39789,
+  "tokens_salida": 2815,
+  "usd": 0.1077,
+  "segundos": 21.4
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 9209,
-  "tokens_salida": 9747,
-  "usd": 0.0058,
-  "segundos": 35.8
  },
  "competidores": {
   "R001.P1": {
@@ -97,6 +97,145 @@
    "Mopa Lampazo Balde Centrifugo Acero Trapeador Escurridor 360": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0058
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_932936-MLA115778121185_082026-F.jpg": {
+   "busqueda": "almohada cervical viscoelastica doble altura",
+   "producto": "Almohada cervical de espuma viscoelástica (memory foam) con forma ergonómica de contorno, 60x40 cm, una unidad",
+   "titulo_ml": "Almohada Inteligente Espuma Viscoelastica Comodidad 60x40cm",
+   "precio_ml": 16980,
+   "unidades_ml": 1,
+   "ofertas": {
+    "964237281865": {
+     "veredicto": "otro",
+     "que_es": "almohadilla/cojín de asiento de espuma viscoelástica para sillas",
+     "variante": null,
+     "unidades": 1
+    },
+    "976232950584": {
+     "veredicto": "variante",
+     "que_es": "almohada de pareja / cuerno de memory foam con brazo, o solo funda",
+     "variante": null,
+     "unidades": 1
+    },
+    "1090139718953": {
+     "veredicto": "mismo",
+     "que_es": "almohada cervical de memory foam con contorno, varios tamaños (incluye 60x40)",
+     "variante": 2,
+     "unidades": 1
+    },
+    "534691450754": {
+     "veredicto": "otro",
+     "que_es": "esponja mágica de melamina para limpiar",
+     "variante": null,
+     "unidades": 1
+    },
+    "906048972423": {
+     "veredicto": "otro",
+     "que_es": "cojín de asiento de memory foam para sillas",
+     "variante": null,
+     "unidades": 1
+    },
+    "963903319823": {
+     "veredicto": "variante",
+     "que_es": "almohada cervical de memory foam con contorno, 30x50 cm",
+     "variante": null,
+     "unidades": 1
+    },
+    "641748485895": {
+     "veredicto": "mismo",
+     "que_es": "almohada de memory foam tipo pan/contorno, varios tamaños (incluye 60x38 cm)",
+     "variante": 13,
+     "unidades": 1
+    },
+    "922984285831": {
+     "veredicto": "otro",
+     "que_es": "almohada de apoyo para pies/piernas semicilíndrica de memory foam",
+     "variante": null,
+     "unidades": 1
+    },
+    "744186219404": {
+     "veredicto": "variante",
+     "que_es": "almohada de memory foam rectangular de hotel 70x40, de distintas alturas",
+     "variante": null,
+     "unidades": 1
+    },
+    "692527486069": {
+     "veredicto": "variante",
+     "que_es": "almohada cervical de memory foam baja/ultrafina, 60x35 cm",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg": {
+   "busqueda": "almohada cervical viscoelastica doble altura",
+   "producto": "Almohada cervical ortopédica de espuma viscoelástica (memory foam) con forma de mariposa/cuerno, una unidad",
+   "titulo_ml": "Almohada Cervical Ortopédica Ergonómica Espuma Viscoelástica Inteligente Memory Foam Antiestrés para Dolor de Cuello y Espalda Blanco",
+   "precio_ml": 47999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "993328082890": {
+     "veredicto": "mismo",
+     "que_es": "almohada cervical mariposa de memory foam, núcleo + funda, una pieza",
+     "variante": 3,
+     "unidades": 1
+    },
+    "978039606103": {
+     "veredicto": "mismo",
+     "que_es": "almohada cervical mariposa de memory foam, vendida como par (一对); también funda suelta",
+     "variante": 4,
+     "unidades": 2
+    },
+    "1047157191884": {
+     "veredicto": "mismo",
+     "que_es": "almohada cervical mariposa/cuerno de memory foam 41x62cm, núcleo + funda",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1054856534541": {
+     "veredicto": "mismo",
+     "que_es": "almohada cervical mariposa/cuerno de memory foam, modelo universal",
+     "variante": 8,
+     "unidades": 1
+    },
+    "1087075766694": {
+     "veredicto": "mismo",
+     "que_es": "almohada cervical mariposa/cuerno de memory foam, modelo universal",
+     "variante": 12,
+     "unidades": 1
+    },
+    "776285023816": {
+     "veredicto": "mismo",
+     "que_es": "almohada cervical ergonómica de memory foam, varios modelos, precio alto",
+     "variante": 1,
+     "unidades": 1
+    },
+    "803358308581": {
+     "veredicto": "otro",
+     "que_es": "funda de almohada mariposa, sin relleno",
+     "variante": null,
+     "unidades": 1
+    },
+    "1048562258621": {
+     "veredicto": "mismo",
+     "que_es": "almohada cervical mariposa de memory foam, una pieza",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1027332092425": {
+     "veredicto": "mismo",
+     "que_es": "almohada cervical mariposa de memory foam, modelos y fundas sueltas",
+     "variante": 11,
+     "unidades": 1
+    },
+    "1029129918671": {
+     "veredicto": "mismo",
+     "que_es": "almohada cervical mariposa/cuerno de memory foam",
+     "variante": 2,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.1135
 }
