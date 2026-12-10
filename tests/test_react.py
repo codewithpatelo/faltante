@@ -63,6 +63,9 @@ def test_el_verificador_rechaza_lo_que_no_se_puede_medir_y_el_agente_tiene_otra_
     for mala in (sin_chino, sin_medidas, incompleta, {**BUENA, "regimen": "quizás"}):
         assert R.errores_de_entrega([mala])
     assert R.errores_de_entrega([BUENA]) == [] and R.errores_de_entrega([]) == []     # entregar nada es una respuesta válida
+    otra = {**BUENA, "producto": "otra guía", "busqueda_ml": "Guia  Angulo"}           # la misma búsqueda, escrita distinto
+    assert any("repite la búsqueda" in e for e in R.errores_de_entrega([BUENA, otra]))
+    assert R.errores_de_entrega([BUENA, {**otra, "busqueda_ml": "afilador manual"}]) == []
     guion = [[("entregar", {"hipotesis": [sin_chino]})], [("entregar", {"hipotesis": [BUENA]})]]
     salida = R.react(Falso(guion), "escala_dev", h)
     assert salida["trayectoria"][0]["error"] and "chino" in salida["trayectoria"][0]["resultado"]

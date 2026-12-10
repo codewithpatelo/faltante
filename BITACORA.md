@@ -760,9 +760,13 @@ propósito cada guardrail y en cada caso falló una prueba. No se corrió con el
 **Qué decidimos.** Contrastado con la presentación y el informe (lámina 17, sección 7): se
 agregaron las reseñas, que el diseño pone en la entrada y que el informe señala como parte de lo
 que hay que consultar, y se sacó una herramienta de margen que el diseño no tiene («mismas tools»):
-el margen lo calculan los filtros, como en el Workflow. Queda por decidir si el verificador, que
-hoy revisa en código que cada hipótesis se pueda medir, pasa a ser un juez de otro proveedor que
-mire si se cumplió el objetivo, como dibuja el diagrama. Se declaran en el prerregistro: el agente
+el margen lo calculan los filtros, como en el Workflow. El verificador queda en código, como los
+guardrails del Workflow: revisa que cada hipótesis se pueda medir y que no se repita una búsqueda
+de Mercado Libre (los filtros la contarían dos veces). No pasa a ser un juez LLM: el objetivo lo
+miden los filtros con datos, igual para los tres brazos; un juez sin datos sería un juez de
+novedad, que el proyecto descarta, y uno con datos le daría al agente un control que los otros no
+tienen al proponer. Si se quiere probar el bucle con un juez adentro, es un cuarto brazo. El
+diagrama (`docs/react.svg`) se corrigió: decía «¿se cumplió el objetivo?». Se declaran en el prerregistro: el agente
 recibe el proceso escrito del One-Shot, y el tipo de cambio es el guardado de la partición (el
 mismo que usan los filtros), no el del día. El agente lee voces crudas. Presupuesto del experimento, unos USD 100: por
 corrida, hasta USD 8 de modelo y 240 fotos de 1688 (unos USD 3; Apify cobra ~USD 0,013 por foto,

@@ -89,7 +89,7 @@ flecha([(O[0] - 10, O[1] - 20), (O[0] - 10, R[1] + 6), (R[0] - 60, R[1])], "#5B8
 texto(cx, by + 292, "la trayectoria queda en el contexto", 13, color="#B8CCFF", ancla="middle")
 
 # verificador del objetivo: ida y vuelta con Razonar
-caja(682, 196, 200, 120, "es", "Verificador", ["¿se cumplió", "el objetivo?"])
+caja(682, 196, 200, 120, "es", "Verificador", ["¿se puede medir?", "guardrail en código,", "como el Workflow"])
 flecha([(R[0] + 58, R[1] - 9), (680, R[1] - 9)], etiqueta="propone", en=(R[0] + 66, R[1] - 17))
 flecha([(680, R[1] + 11), (R[0] + 60, R[1] + 11)], etiqueta="no: otra vuelta", en=(R[0] + 66, R[1] + 31))
 

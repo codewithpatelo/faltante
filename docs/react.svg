@@ -42,8 +42,9 @@
 <text x="470.0" y="488" font-size="13" font-weight="400" fill="#B8CCFF" text-anchor="middle">la trayectoria queda en el contexto</text>
 <rect x="682" y="196" width="200" height="120" rx="12" fill="#151B2E" stroke="#8C97B6" stroke-width="2"/>
 <text x="698" y="224" font-size="17" font-weight="700" fill="#ECEFF7" text-anchor="start">Verificador</text>
-<text x="698" y="250" font-size="15" font-weight="400" fill="#ECEFF7" text-anchor="start">¿se cumplió</text>
-<text x="698" y="271" font-size="15" font-weight="400" fill="#ECEFF7" text-anchor="start">el objetivo?</text>
+<text x="698" y="250" font-size="15" font-weight="400" fill="#ECEFF7" text-anchor="start">¿se puede medir?</text>
+<text x="698" y="271" font-size="15" font-weight="400" fill="#ECEFF7" text-anchor="start">guardrail en código,</text>
+<text x="698" y="292" font-size="15" font-weight="400" fill="#ECEFF7" text-anchor="start">como el Workflow</text>
 <path d="M528.0 269 L680 269" fill="none" stroke="#C4CBE0" stroke-width="2" marker-end="url(#f)"/>
 <text x="536.0" y="261" font-size="13" font-weight="700" fill="#C4CBE0" text-anchor="start">propone</text>
 <path d="M680 289 L530.0 289" fill="none" stroke="#C4CBE0" stroke-width="2" marker-end="url(#f)"/>

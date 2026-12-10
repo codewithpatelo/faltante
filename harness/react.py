@@ -113,14 +113,21 @@ def instrucciones() -> str:
 
 
 def errores_de_entrega(hipotesis) -> list[str]:
-    """El verificador: lo que se entrega tiene que poder medirse con los filtros. Una lista vacía vale."""
+    """El verificador, un guardrail en código como los del Workflow: lo que se entrega tiene que poder medirse con
+    los filtros. No juzga si la idea es buena: eso lo miden los filtros con datos, igual para los tres brazos. Una
+    lista vacía vale."""
     if not isinstance(hipotesis, list):
         return ["`hipotesis` tiene que ser una lista"]
-    errores = []
+    errores, busquedas = [], {}
     for n, h in enumerate(hipotesis, 1):
         if not isinstance(h, dict):
             errores.append(f"hipótesis {n}: no es un objeto")
             continue
+        busqueda = " ".join(str(h.get("busqueda_ml") or "").lower().split())
+        if busqueda and busqueda in busquedas:          # los filtros miden cada producto por su búsqueda: sería contar dos veces lo mismo
+            errores.append(f"hipótesis {n}: repite la búsqueda de Mercado Libre de la hipótesis {busquedas[busqueda]} "
+                           "(«{}»); para los filtros es el mismo producto: dejá una".format(h["busqueda_ml"]))
+        busquedas.setdefault(busqueda, n)
         faltan = [c for c in NECESARIOS if not str(h.get(c, "")).strip()]
         if faltan:
             errores.append(f"hipótesis {n}: faltan {', '.join(faltan)}")
