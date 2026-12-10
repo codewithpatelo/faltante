@@ -12,7 +12,7 @@
    "id": "R001",
    "enunciado": "Dueños de gatos (y perros chicos) que pasan el día fuera de casa o viajan seguido y dejan a la mascota sola que quiere que su mascota tenga agua limpia disponible todo el día, sin depender de un vecino ni de volver a llenar el recipiente a cada rato pero el agua se estanca y se llena de pelos, se vuelca, se corta cuando no hay corriente y no puede saber cuánto tomó el animal",
    "personas_del_grupo": null,
-   "demanda_del_problema": 800,
+   "demanda_del_problema": 600,
    "productos": [
     {
      "id": "R001.P1",
@@ -20,7 +20,7 @@
      "busqueda_ml": "fuente de agua gato inalambrica",
      "estado": "descartado",
      "en": "3 saturación",
-     "motivo": "ventas concentradas: HHI 4375 (> 2500); los 2 primeros tienen el 75%",
+     "motivo": "ventas concentradas: HHI 7222 (> 2500); los 2 primeros tienen el 100%",
      "evidencia": {
       "restriccion": {
        "regimen": "libre",
@@ -29,16 +29,16 @@
       },
       "mercado_libre": {
        "lideres": 10,
-       "vendidos_de_los_lideres": 800,
-       "hhi": 4375,
-       "precio_mediano": 133199,
+       "vendidos_de_los_lideres": 600,
+       "hhi": 7222,
+       "precio_mediano": 233920,
        "vendidos_del_lider_tipico": 0,
        "resenas_del_lider_tipico": null
       }
      }
     }
    ],
-   "estado": "descartado en 2 demanda: los líderes de sus productos vendieron 800 (< 3000)"
+   "estado": "descartado en 2 demanda: los líderes de sus productos vendieron 600 (< 3000)"
   },
   {
    "id": "R002",
