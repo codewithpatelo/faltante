@@ -1,0 +1,8091 @@
+{
+ "fecha": "2026-12-10",
+ "fuente": "búsqueda por imagen en 1688 con la foto de los líderes de Mercado Libre (Apify laptime~1688-scraper)",
+ "cambios": {
+  "cny_por_usd": 6.68555,
+  "ars_por_usd": 1655,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-10T15:05:00.000Z"
+ },
+ "costo_usd": 0,
+ "pedidos": 2,
+ "errores": [],
+ "busquedas": {
+  "collar gato porta airtag elastico": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "996710020577",
+     "titulo": "现货新品狗狗战术定位项圈户外尼龙牵引绳大狗脖圈军犬颈圈大型",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01uJ46gK2AX9b8NflcH_!!2219151938212-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.884,
+     "precio_cny": 0.5,
+     "precio_max_cny": 26,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "迷彩（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其胸背 / XL",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深卡其布色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩胸背 / XL",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深卡其布色（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深卡其布色（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红胸背 / L",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红胸背 / M",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色胸背 / XL",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿胸背 / XL",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿胸背 / L",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿胸背 / M",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / XL",
+       "precio_cny": 0.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红胸背 / XL",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / L",
+       "precio_cny": 0.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / M",
+       "precio_cny": 0.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其胸背 / L",
+       "precio_cny": 26,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.17,
+     "vendidos": 37382,
+     "recompra": 67,
+     "proveedor": "东莞市泽荣馨科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1038133300929",
+     "titulo": "宠物跨境airtag猫项圈可伸缩猫项圈防走丢可装定位追踪器壳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Vy1GqB1YBfe2ol21V_!!2222224323021-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.26,
+     "precio_cny": 8.57,
+     "precio_max_cny": 8.57,
+     "pedido_minimo": 10,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 10,
+       "precio_cny": 8.57
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蓝色 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "柠檬黄 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 20-30cm",
+       "precio_cny": 8.57,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.021,
+     "vendidos": 360,
+     "recompra": 67,
+     "proveedor": "广州星宝科技有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "896450547012",
+     "titulo": "狗狗定位项圈追踪器保护套小中大型狗脖圈宠物追踪防丢项圈牵引绳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01sim0h126x1RJwnV6w_!!2214874717727-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.895,
+     "precio_cny": 13.6,
+     "precio_max_cny": 25,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 13.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹果系统定位器 / XL",
+       "precio_cny": 25,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹果系统定位器 / M",
+       "precio_cny": 25,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹果系统定位器 / L",
+       "precio_cny": 25,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "桃色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "苹果系统定位器 / S",
+       "precio_cny": 25,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "桃色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "桃色项圈 / S",
+       "precio_cny": 13.6,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / L",
+       "precio_cny": 13.6,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "桃色项圈 / XL",
+       "precio_cny": 13.6,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / M",
+       "precio_cny": 13.6,
+       "peso_kg": 0.089,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.097,
+     "vendidos": 1659,
+     "recompra": 48,
+     "proveedor": "东莞市嘻哈宠物用品有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1082152741080",
+     "titulo": "新款防丢失猫咪定位项圈反光猫咪追踪项圈适用Airtag宠物项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01bq1trIWZepC1chua_!!2220518942293-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.932,
+     "precio_cny": 2.99,
+     "precio_max_cny": 7.69,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 2.99
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉色+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色脚印+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色弹力项圈+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色脚印+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色脚印+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 2.99,
+       "peso_kg": 0.012,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝色弹力项圈+硅胶套(不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色弹力项圈+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色+硅胶套（不含定位器） / 均码1.0cm可调范围24-35cm/21g",
+       "precio_cny": 7.69,
+       "peso_kg": 0.021,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.021,
+     "vendidos": 7,
+     "recompra": 75,
+     "proveedor": "东莞市虎门星语宠物用品厂（个体工商户）",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "840277387525",
+     "titulo": "现货定位项圈适用苹果Airtag追踪器保护套狗狗训练项圈尼龙宠物",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01NmtJZR1vfCCywX97J_!!2218320536199-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.895,
+     "precio_cny": 0.1,
+     "precio_max_cny": 12.3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.1
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "螺丝刀 / S",
+       "precio_cny": 0.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "螺丝刀 / L",
+       "precio_cny": 0.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "螺丝刀 / M",
+       "precio_cny": 0.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "青蓝色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / XL",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / S",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / L",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色项圈 / M",
+       "precio_cny": 12.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "螺丝刀 / XL",
+       "precio_cny": 0.1,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 303,
+     "recompra": 62,
+     "proveedor": "东莞市亿达兴宠物用品有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "853045373060",
+     "titulo": "适用于AirTag定位器狗带尼龙可调节大小防挣脱宠物项圈宠物防丢",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01xg15wl26x1W521eW8_!!2214874717727-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.884,
+     "precio_cny": 0.2,
+     "precio_max_cny": 25.6,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "军绿色 / L",
+       "precio_cny": 25.6,
+       "peso_kg": 0.171,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / L",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿色 / M",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅黄色 / M",
+       "precio_cny": 25.6,
+       "peso_kg": 0.165,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅黄色 / L",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / L",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / M",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / XL",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / M",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / XL",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅黄色 / XL",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / XL",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / M",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / L",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / M",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / XL",
+       "precio_cny": 0.2,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / L",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿色 / XL",
+       "precio_cny": 25.6,
+       "peso_kg": 0.176,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / L",
+       "precio_cny": 0.2,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / M",
+       "precio_cny": 0.2,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / XL",
+       "precio_cny": 25.6,
+       "peso_kg": 0.11,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.176,
+     "vendidos": 65,
+     "recompra": 48,
+     "proveedor": "东莞市嘻哈宠物用品有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "745632312248",
+     "titulo": "亚马逊热销AirTag保护套狗项圈反光防水防丢airtag保护套宠物项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ZqjF1A2EQ3jAuaQKb_!!2210393818738-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 1.141,
+     "precio_cny": 8.5,
+     "precio_max_cny": 15,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 8.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "深蓝（不含定位器） / XS.35-28cm",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "酒红（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / XS.35-28cm",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "酒红（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮粉（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色（不含定位器） / XS.35-28cm",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / XS.35-28cm",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮粉（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色（不含定位器） / XS.35-28cm",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色（不含定位器） / M：38-50CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.07,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮粉（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "酒红（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "酒红（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "棕色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "亮粉（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色（不含定位器） / S：28-40CM*2CM",
+       "precio_cny": 15,
+       "peso_kg": 0.055,
+       "vendidos": null
+      },
+      {
+       "nombre": "银色（不含定位器） / 120CM牵引绳",
+       "precio_cny": 8.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / L：48-60CM*2.5CM",
+       "precio_cny": 15,
+       "peso_kg": 0.077,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.085,
+     "vendidos": 28185,
+     "recompra": 65,
+     "proveedor": "东莞市菲元电子科技有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "651539489520",
+     "titulo": "跨境爆款现货适用Airtag宠物项圈保护套防丢失定位项圈防丢狗脖圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ia7knM1qiKjyrJL8w_!!3942465529-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 1.018,
+     "precio_cny": 8.96,
+     "precio_max_cny": 12.8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 8.96
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "卡其色(不含定位器) / XL码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色(不含定位器) / S码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色(不含定位器) / L码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色(不含定位器) / M码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色(不含定位器) / XL码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色(不含定位器) / M码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色(不含定位器) / M码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色(不含定位器) / S码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色(不含定位器) / L码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色(不含定位器) / M码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色(不含定位器) / S码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色(不含定位器) / M码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色(不含定位器) / S码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色(不含定位器) / XL码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色(不含定位器) / M码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色(不含定位器) / L码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色(不含定位器) / L码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色(不含定位器) / L码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色(不含定位器) / XL码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色(不含定位器) / L码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色(不含定位器) / S码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色(不含定位器) / XL码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色(不含定位器) / M码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.089,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色(不含定位器) / XL码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色(不含定位器) / XL码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.097,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色(不含定位器) / L码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色(不含定位器) / S码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色(不含定位器) / S码",
+       "precio_cny": 8.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.097,
+     "vendidos": 108466,
+     "recompra": 57,
+     "proveedor": "宠创优品(广州)供应链有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "999526505258",
+     "titulo": "现货新品狗狗战术定位项圈户外尼龙牵引绳大狗脖圈军犬颈圈大型",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN010vUX5U1vfCJtOs7mK_!!2218320536199-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.884,
+     "precio_cny": 0.2,
+     "precio_max_cny": 24,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.2
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "迷彩（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩牵引绳 / XL",
+       "precio_cny": 9,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其胸背 / XL",
+       "precio_cny": 24,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色牵引绳 / XL",
+       "precio_cny": 9,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "深卡其布色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": 0.363,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩胸背 / XL",
+       "precio_cny": 24,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "深卡其布色（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿牵引绳 / L",
+       "precio_cny": 9,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿牵引绳 / M",
+       "precio_cny": 9,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "深卡其布色（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": 0.171,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红胸背 / L",
+       "precio_cny": 24,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红胸背 / M",
+       "precio_cny": 24,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色牵引绳 / M",
+       "precio_cny": 9,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色牵引绳 / L",
+       "precio_cny": 9,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": 0.176,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色胸背 / XL",
+       "precio_cny": 24,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿胸背 / XL",
+       "precio_cny": 24,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色牵引绳 / M",
+       "precio_cny": 9,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色牵引绳 / L",
+       "precio_cny": 9,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红牵引绳 / XL",
+       "precio_cny": 9,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿胸背 / L",
+       "precio_cny": 24,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿胸背 / M",
+       "precio_cny": 24,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / XL",
+       "precio_cny": 0.2,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红胸背 / XL",
+       "precio_cny": 24,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / L",
+       "precio_cny": 0.2,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / M",
+       "precio_cny": 0.2,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色（不含定位器） / XL",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿牵引绳 / XL",
+       "precio_cny": 9,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其胸背 / L",
+       "precio_cny": 24,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色（不含定位器） / L",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩牵引绳 / L",
+       "precio_cny": 9,
+       "peso_kg": 0.005,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色（不含定位器） / M",
+       "precio_cny": 22.8,
+       "peso_kg": 0.005,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.363,
+     "vendidos": 2484,
+     "recompra": 62,
+     "proveedor": "东莞市亿达兴宠物用品有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "999576797536",
+     "titulo": "现货新品狗狗战术定位项圈户外尼龙牵引绳大狗脖圈军犬颈圈大型",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01UNKYvP26x1VbE431L_!!2214874717727-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+     "parecido": 0.884,
+     "precio_cny": 0.3,
+     "precio_max_cny": 22.8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 0.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉红色 / L",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / XL",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其色牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "深卡其布色 / M",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / M",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "深卡其布色 / L",
+       "precio_cny": 22.8,
+       "peso_kg": 0.17,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / M",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / XL",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / L",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / M",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / XL",
+       "precio_cny": 0.3,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / L",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / L",
+       "precio_cny": 0.3,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "防水盖 / M",
+       "precio_cny": 0.3,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "深卡其布色 / XL",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / XL",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿色 / L",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿色 / M",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / L",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / M",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / XL",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿色 / XL",
+       "precio_cny": 22.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色牵引绳 / XL",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "迷彩牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红牵引绳 / M",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "大红牵引绳 / L",
+       "precio_cny": 11,
+       "peso_kg": 0.11,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.17,
+     "vendidos": 1202,
+     "recompra": 48,
+     "proveedor": "东莞市嘻哈宠物用品有限公司",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "675954547421",
+     "titulo": "新款专利宠物Airtag猫咪项圈防丢失可定位追踪反光铃铛小猫脖颈圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Cs6qpY1qiKjxtyqTD_!!3942465529-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.103,
+     "precio_cny": 3.92,
+     "precio_max_cny": 32.8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.92
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "红(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "配套智能定位器(不含项圈)",
+       "precio_cny": 22.96,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "配套范围定位器(不含项圈)",
+       "precio_cny": 8.75,
+       "peso_kg": 0.01,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫(不含定位器)",
+       "precio_cny": 3.92,
+       "peso_kg": 0.025,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.025,
+     "vendidos": 446550,
+     "recompra": 57,
+     "proveedor": "宠创优品(广州)供应链有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "857615383207",
+     "titulo": "现货适用宠物Airtag猫咪项圈防丢失智能可定位追踪小猫反光铃铛圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Cs6qpY1qiKjxtyqTD_!!3942465529-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.103,
+     "precio_cny": 6.3,
+     "precio_max_cny": 37.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "红(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "范围定位(不含项圈)",
+       "precio_cny": 19.5,
+       "peso_kg": 0.019,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      },
+      {
+       "nombre": "智能定位(不含项圈)",
+       "precio_cny": 37.5,
+       "peso_kg": 0.021,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫(不含定位器)",
+       "precio_cny": 6.3,
+       "peso_kg": 0.03,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.03,
+     "vendidos": 79765,
+     "recompra": 50,
+     "proveedor": "艾马逊宠物用品（广州）有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1052822443868",
+     "titulo": "严选宠物猫咪定位器项圈适用于iOS防水AppleFindMy追踪器反光项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016VTfph2QxXK1chua_!!2218558722561-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.534,
+     "precio_cny": 6,
+     "precio_max_cny": 34.79,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "脚印项圈红色+红色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色小鱼硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色新爪硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色新爪硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色脚印硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色小鱼硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝色+天蓝色脚印硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈红色+红色小鱼硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色小鱼硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈红色+红色新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝+天蓝新爪硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色脚印硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色新爪硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈宝蓝色+宝蓝色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈红色+红色小鱼硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈荧光绿+荧光绿脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色小鱼硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色小鱼硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色小鱼硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黄色+黄色新爪硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈荧光绿+荧光绿脚印硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈粉色+粉色新爪硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝+天蓝新爪硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色小鱼硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈紫色+紫色脚印硅胶+黑色定位器 / 谷歌安卓（不支持国内使用）海外版",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈天蓝+天蓝小鱼硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色脚印硅胶+黑色定位器 / 苹果专用（支持国内外使用）",
+       "precio_cny": 26.3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈薄荷绿+薄荷绿脚印硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈橙色+橙色新爪硅胶+黑色定位器 / 不含定位器",
+       "precio_cny": 6,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "脚印项圈黑色+黑色小鱼硅胶+黑色定位器 / 双系统兼容（安卓不支持国内使用）",
+       "precio_cny": 34.79,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 27285,
+     "recompra": 61,
+     "proveedor": "东莞市智乐佳科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "961956635003",
+     "titulo": "跨境宠物定位器套装项圈Airtag追踪器防丢猫咪铃铛防走丢",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01M7wiTPW9Y7C32pKq_!!3942465529-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.2,
+     "precio_cny": 17.5,
+     "precio_max_cny": 38.5,
+     "pedido_minimo": 1,
+     "unidad": "套",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 17.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 智能定位套装",
+       "precio_cny": 38.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / 范围定位套装",
+       "precio_cny": 17.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.08,
+     "vendidos": 6207,
+     "recompra": 57,
+     "proveedor": "宠创优品(广州)供应链有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "872249866545",
+     "titulo": "跨境宠物用品定位器项圈Airtag追踪器防丢猫咪铃防走丢防丢铃铛",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN018QPYy92AX9WDE7D3l_!!2219151938212-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.051,
+     "precio_cny": 0.1,
+     "precio_max_cny": 4.88,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 4.88
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "螺丝刀 / 1.0cm*（20-30cm)",
+       "precio_cny": 0.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / 1.0cm*（20-30cm)",
+       "precio_cny": 4.88,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.019,
+     "vendidos": 6206,
+     "recompra": 67,
+     "proveedor": "东莞市泽荣馨科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "958964567633",
+     "titulo": "哇噢反光宠物定位项圈适用Airtag宠物追踪器防丢失猫咪定位项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01M3xZoP1UmzNk9KgSk_!!2218558722561-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.051,
+     "precio_cny": 4.3,
+     "precio_max_cny": 29,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "反光项圈蓝色+蓝色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈红色+红色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈橙色+橙色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黄色+黄色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈红色+红色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈红色+红色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈橙色+橙色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈紫色+紫色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈橙色+橙色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈橙色+橙色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈紫色+紫色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈蓝色+蓝色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈蓝色+蓝色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈红色+红色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黄色+黄色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈蓝色+蓝色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黑色+黑色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黄色+黄色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈紫色+紫色皮套 / 不含定位器",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "单独定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 16.5,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈紫色+紫色皮套+黑色定位器 / 双系统兼容(安卓不支持国内使用)",
+       "precio_cny": 29,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈黄色+黄色皮套+黑色定位器 / 苹果专用(支持国内外使用)",
+       "precio_cny": 24,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光项圈粉色+粉色皮套+黑色定位器 / 谷歌安卓(不支持国内使用)海外版",
+       "precio_cny": 25,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 21150,
+     "recompra": 61,
+     "proveedor": "东莞市智乐佳科技有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1065172989375",
+     "titulo": "狗狗防丢定位器findtag对接api宠物定位器gps猫宠物追踪器防丢器",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01ZkAEPq1DDrdEf3OP9_!!2220913130183-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.107,
+     "precio_cny": 25,
+     "precio_max_cny": 55,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 25
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "AK08苹果款黑色（全球定位）",
+       "precio_cny": 25,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "AK08B通用款红色（全球定位）",
+       "precio_cny": 55,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "AK08B苹果款红色（全球定位）",
+       "precio_cny": 25,
+       "peso_kg": 0.045,
+       "vendidos": null
+      },
+      {
+       "nombre": "AK08B通用款黑色（全球定位）",
+       "precio_cny": 55,
+       "peso_kg": 0.045,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.045,
+     "vendidos": 25,
+     "recompra": 52,
+     "proveedor": "惠州市艾卡科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "770396288671",
+     "titulo": "现货反光宠物定位项圈适用Airtag宠物追踪器防丢失猫咪定位项圈",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01eS6Jn41bPMFmlKlHf_!!2216742383457-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.051,
+     "precio_cny": 3.85,
+     "precio_max_cny": 4.3,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 4.3
+      },
+      {
+       "desde": 100,
+       "precio_cny": 4
+      },
+      {
+       "desde": 500,
+       "precio_cny": 3.85
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "反光黑色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光浅蓝",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光橙色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光粉红色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光红色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光黄色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "反光紫色",
+       "precio_cny": 4.3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 26557,
+     "recompra": 76,
+     "proveedor": "东莞市瑞兴宠物用品科技有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "955715670005",
+     "titulo": "亚马逊爆款airtag硅胶套猫项圈安全扣猫咪项圈宠物项圈现货批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Fnn0P31CAMn8Oh3YS_!!2216584260040-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.063,
+     "precio_cny": 0.1,
+     "precio_max_cny": 5.8,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.6
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.6,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "项圈包装袋 / 1.0*19-32",
+       "precio_cny": 0.1,
+       "peso_kg": 0.001,
+       "vendidos": null
+      },
+      {
+       "nombre": "午蓝色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "石灰色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅紫色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色脚印反光项圈+PU套（不含定位器） 其它颜色备注 / 1.0*19-32",
+       "precio_cny": 5.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "咖啡色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅紫色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅绿色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黄色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色项圈+皮套（不含定位器） 其它颜色备注 / 1.0*19-32",
+       "precio_cny": 5.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅天蓝硅胶套 / 1.0*19-32",
+       "precio_cny": 2.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色项圈+硅胶套（不含定位器） / 1.0*19-32",
+       "precio_cny": 3.8,
+       "peso_kg": 0.015,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.015,
+     "vendidos": 2680,
+     "recompra": 67,
+     "proveedor": "东莞市泽荣馨科技有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "1054375814064",
+     "titulo": "跨境宠物定位器蓝牙猫定位项圈狗定位器挂脖防走丢手机寻物猫狗",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01kA4O981daTBOO3Mip_!!2215581413752-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_828605-MLA100111327515_122025-F.jpg",
+     "parecido": 0.103,
+     "precio_cny": 30.62,
+     "precio_max_cny": 31.9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 30.62
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "安卓苹果共享宠物定位器+粉色项圈",
+       "precio_cny": 30.62,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "安卓苹果共享宠物定位器+黑色项圈",
+       "precio_cny": 30.62,
+       "peso_kg": 0.036,
+       "vendidos": null
+      },
+      {
+       "nombre": "安卓苹果共享宠物定位器+蓝色项圈",
+       "precio_cny": 30.62,
+       "peso_kg": 0.036,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.036,
+     "vendidos": 358,
+     "recompra": 57,
+     "proveedor": "义乌市亦出宠物用品有限公司",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  },
+  "pretal arnes antitirones acolchado perro": {
+   "fuente": "imagen",
+   "imagenes": [
+    "https://http2.mlstatic.com/D_NQ_NP_2X_972457-MLA89078307221_072025-F.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg"
+   ],
+   "ofertas": [
+    {
+     "id": "1051215292038",
+     "titulo": "狗狗牵引绳胸背带狗链子小型犬泰迪比熊背心式遛狗绳猫咪宠物用品",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01rzzfsF1S0mXj26WRj_!!2222436242185-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_972457-MLA89078307221_072025-F.jpg",
+     "parecido": 0.02,
+     "precio_cny": 3.3,
+     "precio_max_cny": 3.5,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.5
+      },
+      {
+       "desde": 100,
+       "precio_cny": 3.4
+      },
+      {
+       "desde": 500,
+       "precio_cny": 3.3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蓝色胸背带 / XL码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色胸背带 / S码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色胸背带 / S码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色胸背带 / XL码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色胸背带 / L码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色胸背带 / M码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色胸背带 / L码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色胸背带 / M码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色胸背带 / L码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色胸背带 / M码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色胸背带 / S码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色胸背带 / S码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色胸背带 / XL码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色胸背带 / S码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色胸背带 / L码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色胸背带 / M码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色胸背带 / XL码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色胸背带 / XL码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色胸背带 / M码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色胸背带 / L码",
+       "precio_cny": 3.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.05,
+     "vendidos": 2866,
+     "recompra": 62,
+     "proveedor": "河源市恒靓纺织有限公司",
+     "antiguedad": 1,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "956787096471",
+     "titulo": "跨境宠物牵引绳背心式狗狗猫咪胸背带小型犬反光狗绳狗链用品批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01WjiG6k1V4OS28UD2l_!!2219622512599-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_972457-MLA89078307221_072025-F.jpg",
+     "parecido": 0.113,
+     "precio_cny": 2.31,
+     "precio_max_cny": 2.45,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.45
+      },
+      {
+       "desde": 100,
+       "precio_cny": 2.38
+      },
+      {
+       "desde": 500,
+       "precio_cny": 2.31
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉色胸背带 / XL码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色胸背带 / S码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色胸背带 / XL码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色胸背带 / XL码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色胸背带 / S码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色胸背带 / L码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色胸背带 / L码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色胸背带 / M码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色胸背带 / M码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色胸背带 / L码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色胸背带 / S码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色胸背带 / M码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色胸背带 / S码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色胸背带 / L码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色胸背带 / M码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色胸背带 / L码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色胸背带 / S码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色胸背带 / M码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色胸背带 / XL码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色胸背带 / XL码",
+       "precio_cny": 2.45,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.08,
+     "vendidos": 7211,
+     "recompra": 67,
+     "proveedor": "河源市世玛纺织有限公司",
+     "antiguedad": 2,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1048460154358",
+     "titulo": "工厂批发透气网布宠物胸背带 背心式狗狗牵引绳套装 中小型犬遛狗",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01fHqaKj1UOFoBeMsxS_!!2213987402507-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_972457-MLA89078307221_072025-F.jpg",
+     "parecido": 0.022,
+     "precio_cny": 2.9,
+     "precio_max_cny": 2.9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "网布-橙色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-橙色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-黑色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-绿色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-玫红 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-橙色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-灰色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-灰色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-黑色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-玫红 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-玫红 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-粉色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-蓝色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-粉色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-紫色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-灰色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-黑色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-黑色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-玫红 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-红色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-粉色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-咖色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-紫色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-红色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-紫色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-红色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-紫色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-绿色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-红色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-蓝色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-蓝色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-橙色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-咖色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-蓝色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-粉色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-灰色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-绿色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-咖色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-绿色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-咖色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.08,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.085,
+     "vendidos": 13456,
+     "recompra": 78,
+     "proveedor": "东莞市茶山妙妙宠物用品店",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "994488428452",
+     "titulo": "狗绳子宠物胸背带狗狗项圈外出背心式遛狗神器狗猫牵引强厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01vz0P5M1bqq4E9jNGA_!!2220746353517-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_972457-MLA89078307221_072025-F.jpg",
+     "parecido": 0.022,
+     "precio_cny": 2.9,
+     "precio_max_cny": 2.9,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "蓝色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "咖啡色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "咖啡色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "咖啡色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "咖啡色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.062,
+     "vendidos": 95623,
+     "recompra": 75,
+     "proveedor": "东莞市嘻伴宠物用品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "751072773118",
+     "titulo": "胸带背心反光宠物背心式胸背带套装牵引绳胸背网眼狗背带透气反光",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01yCpWz21L9kkwwu4IA_!!2216908741257-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_972457-MLA89078307221_072025-F.jpg",
+     "parecido": 0.183,
+     "precio_cny": 2.9,
+     "precio_max_cny": 3.1,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "红 / XL",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫 / XL",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅粉 / S",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / L",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿 / S",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / M",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝 / XL",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑 / L",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅粉 / M",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "梅红 / S",
+       "precio_cny": 2.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝 / S",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅粉 / L",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝 / XL",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / S",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / XL",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿 / L",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / S",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿 / M",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "梅红 / M",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝 / S",
+       "precio_cny": 2.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫 / S",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "梅红 / L",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / L",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / M",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝 / L",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅蓝 / M",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅粉 / XL",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿 / XL",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红 / M",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5拉带扣 / L",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红 / L",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5拉带扣 / M",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红 / S",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫 / L",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫 / M",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑 / S",
+       "precio_cny": 2.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑 / XL",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5拉带扣 / XL",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑 / M",
+       "precio_cny": 2.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "深蓝 / L",
+       "precio_cny": 3.1,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 75404,
+     "recompra": 57,
+     "proveedor": "东莞市东坑三只羊宠物用品厂(个体工商户)",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "998890089160",
+     "titulo": "宠物牵引绳胸背带狗狗外出背心式遛狗神器狗狗猫宠物用品厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01nz5f6o1iq6kWDqjrU_!!2221249144463-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_972457-MLA89078307221_072025-F.jpg",
+     "parecido": 0.02,
+     "precio_cny": 2.9,
+     "precio_max_cny": 2.9,
+     "pedido_minimo": 1,
+     "unidad": "件",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.9
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "网布-橙色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.059,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-橙色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.056,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-玫红色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-咖啡 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-黑色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-绿色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.046,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-橙色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.046,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-灰色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.056,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-灰色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.059,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-黑色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.046,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-粉色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.056,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-紫色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-灰色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.046,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-蓝色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.046,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-粉色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.059,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-黑色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.059,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-黑色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.056,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-红色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.046,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-粉色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.046,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-紫色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.059,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-咖啡 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.059,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-红色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.056,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-紫色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.056,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-咖啡 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.056,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-红色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.059,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-玫红色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.046,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-紫色 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.046,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-绿色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-红色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-蓝色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.059,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-咖啡 / S",
+       "precio_cny": 2.9,
+       "peso_kg": 0.046,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-蓝色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.056,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-橙色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-蓝色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-粉色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-灰色 / XL",
+       "precio_cny": 2.9,
+       "peso_kg": 0.062,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-绿色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.056,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-绿色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.059,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-玫红色 / M",
+       "precio_cny": 2.9,
+       "peso_kg": 0.056,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-玫红色 / L",
+       "precio_cny": 2.9,
+       "peso_kg": 0.059,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.062,
+     "vendidos": 64487,
+     "recompra": 66,
+     "proveedor": "东莞市茶山哈皮猫宠物用品店(个体工商户)",
+     "antiguedad": 2,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": false,
+     "anuncio": false
+    },
+    {
+     "id": "694778868864",
+     "titulo": "狗绳宠物牵引绳遛狗绳小型犬胸背狗胸背背心式狗狗胸背带耐用",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Qs6Qke1YqQaKRhegD_!!4132153110-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_972457-MLA89078307221_072025-F.jpg",
+     "parecido": 0.124,
+     "precio_cny": 3.5,
+     "precio_max_cny": 3.5,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 3.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "灰色 / L（适用9-12斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / M（适用6-8斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / S（适用3-5斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / S（适用3-5斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / M（适用6-8斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / XL（适用13-20斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / XL（适用13-20斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / L（适用9-12斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / L（适用9-12斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / S（适用3-5斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / L（适用9-12斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / S（适用3-5斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / M（适用6-8斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / M（适用6-8斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / L（适用9-12斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / M（适用6-8斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / S（适用3-5斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / S（适用3-5斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / XL（适用13-20斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / L（适用9-12斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / XL（适用13-20斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / M（适用6-8斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / XL（适用13-20斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / L（适用9-12斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / L（适用9-12斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / L（适用9-12斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / S（适用3-5斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / M（适用6-8斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / S（适用3-5斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / M（适用6-8斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色 / XL（适用13-20斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / XL（适用13-20斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / M（适用6-8斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / S（适用3-5斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / XL（适用13-20斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / XL（适用13-20斤犬猫）",
+       "precio_cny": 3.5,
+       "peso_kg": 0.085,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.085,
+     "vendidos": 103540,
+     "recompra": 55,
+     "proveedor": "东莞市创捷宠物用品有限公司",
+     "antiguedad": 9,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "932606971806",
+     "titulo": "新款宠物胸背带 背心式狗背带小型犬狗绳子批发透气狗狗牵引绳",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01fHqaKj1UOFoBeMsxS_!!2213987402507-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_972457-MLA89078307221_072025-F.jpg",
+     "parecido": 0.022,
+     "precio_cny": 2.96,
+     "precio_max_cny": 6.94,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.96
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "网布-玫红色 / XL",
+       "precio_cny": 2.96,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--草绿 / XL",
+       "precio_cny": 6.94,
+       "peso_kg": 0.091,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-黑色 / XL",
+       "precio_cny": 2.96,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-绿色 / S",
+       "precio_cny": 2.96,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-灰色 / M",
+       "precio_cny": 2.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--萤光绿 / L",
+       "precio_cny": 6.94,
+       "peso_kg": 0.079,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-灰色 / L",
+       "precio_cny": 2.96,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--萤光绿 / M",
+       "precio_cny": 5.92,
+       "peso_kg": 0.067,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-黑色 / S",
+       "precio_cny": 2.96,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--米白 / S",
+       "precio_cny": 5.92,
+       "peso_kg": 0.057,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-棕色 / L",
+       "precio_cny": 2.96,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-紫色 / XL",
+       "precio_cny": 2.96,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-灰色 / S",
+       "precio_cny": 2.96,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-棕色 / M",
+       "precio_cny": 2.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-黑色 / L",
+       "precio_cny": 2.96,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-黑色 / M",
+       "precio_cny": 2.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--米白 / M",
+       "precio_cny": 5.92,
+       "peso_kg": 0.067,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--米白 / L",
+       "precio_cny": 6.94,
+       "peso_kg": 0.079,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--紫色 / S",
+       "precio_cny": 5.92,
+       "peso_kg": 0.057,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--紫色 / M",
+       "precio_cny": 5.92,
+       "peso_kg": 0.067,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-棕色 / S",
+       "precio_cny": 2.96,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背-天空蓝 / S",
+       "precio_cny": 5.92,
+       "peso_kg": 0.057,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-红色 / M",
+       "precio_cny": 2.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--草绿 / S",
+       "precio_cny": 5.92,
+       "peso_kg": 0.057,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-红色 / L",
+       "precio_cny": 2.96,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--米白 / XL",
+       "precio_cny": 6.94,
+       "peso_kg": 0.091,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背-天空蓝 / M",
+       "precio_cny": 5.92,
+       "peso_kg": 0.067,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背-天空蓝 / L",
+       "precio_cny": 6.94,
+       "peso_kg": 0.079,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-橙色 / XL",
+       "precio_cny": 2.96,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-粉色 / XL",
+       "precio_cny": 2.96,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-灰色 / XL",
+       "precio_cny": 2.96,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--草绿 / M",
+       "precio_cny": 5.92,
+       "peso_kg": 0.067,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--草绿 / L",
+       "precio_cny": 6.94,
+       "peso_kg": 0.079,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背-天空蓝 / XL",
+       "precio_cny": 6.94,
+       "peso_kg": 0.091,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-橙色 / L",
+       "precio_cny": 2.96,
+       "peso_kg": 0.08,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-橙色 / M",
+       "precio_cny": 2.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-棕色 / XL",
+       "precio_cny": 2.96,
+       "peso_kg": 0.085,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-橙色 / S",
+       "precio_cny": 2.96,
+       "peso_kg": 0.06,
+       "vendidos": null
+      },
+      {
+       "nombre": "字母胸背--紫色 / XL",
+       "precio_cny": 6.94,
+       "peso_kg": 0.091,
+       "vendidos": null
+      },
+      {
+       "nombre": "网布-粉色 / M",
+       "precio_cny": 2.96,
+       "peso_kg": 0.075,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.091,
+     "vendidos": 134,
+     "recompra": 78,
+     "proveedor": "东莞市茶山妙妙宠物用品店",
+     "antiguedad": 5,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "794399439723",
+     "titulo": "猫咪牵引绳可调节溜猫牵引绳猫绳子猫牵引防挣脱外出专用猫绳背带",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01oLwzwa1qgxmyZlptE_!!2217857925526-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_972457-MLA89078307221_072025-F.jpg",
+     "parecido": 0.689,
+     "precio_cny": 3.8,
+     "precio_max_cny": 14.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.8
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉拼灰+灰色扁绳 / XS【3-6斤】",
+       "precio_cny": 4.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙拼灰【单胸背】 / S【6-12斤】",
+       "precio_cny": 3.8,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝拼灰+3米自动牵引绳 / XS【3-6斤】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝拼灰+灰色扁绳 / S【6-12斤】",
+       "precio_cny": 4.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿拼灰【单胸背】 / M【12-20斤】",
+       "precio_cny": 3.8,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉拼灰+1.5米橙色反光圆绳 / M【12-20斤】",
+       "precio_cny": 7.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿拼灰+3米橙色反光圆绳 / L【20-30斤】",
+       "precio_cny": 10.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿拼灰+5米自动牵引绳 / L【20-30斤】",
+       "precio_cny": 14.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙拼灰+3米自动牵引绳 / M【12-20斤】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝拼灰+5米自动牵引绳 / S【6-12斤】",
+       "precio_cny": 14.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙拼灰+灰色扁绳 / XXS【1-3斤】",
+       "precio_cny": 4.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿拼灰+3米橙色反光圆绳 / XS【3-6斤】",
+       "precio_cny": 10.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙拼灰+1.5米橙色反光圆绳 / XXS【1-3斤】",
+       "precio_cny": 7.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝拼灰+3米自动牵引绳 / XXS【1-3斤】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝拼灰+灰色扁绳 / XXS【1-3斤】",
+       "precio_cny": 4.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙拼灰+3米橙色反光圆绳 / M【12-20斤】",
+       "precio_cny": 10.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝拼灰+3米橙色反光圆绳 / S【6-12斤】",
+       "precio_cny": 10.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿拼灰【单胸背】 / S【6-12斤】",
+       "precio_cny": 3.8,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙拼灰+5米自动牵引绳 / XXS【1-3斤】",
+       "precio_cny": 14.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿拼灰【单胸背】 / L【20-30斤】",
+       "precio_cny": 3.8,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉拼灰+3米橙色反光圆绳 / XXS【1-3斤】",
+       "precio_cny": 10.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙拼灰+灰色扁绳 / L【20-30斤】",
+       "precio_cny": 4.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿拼灰【单胸背】 / XS【3-6斤】",
+       "precio_cny": 3.8,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝拼灰+3米橙色反光圆绳 / M【12-20斤】",
+       "precio_cny": 10.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝拼灰【单胸背】 / XS【3-6斤】",
+       "precio_cny": 3.8,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿拼灰+3米橙色反光圆绳 / M【12-20斤】",
+       "precio_cny": 10.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿拼灰+5米自动牵引绳 / M【12-20斤】",
+       "precio_cny": 14.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉拼灰+灰色扁绳 / M【12-20斤】",
+       "precio_cny": 4.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉拼灰【单胸背】 / M【12-20斤】",
+       "precio_cny": 3.8,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙拼灰+3米橙色反光圆绳 / L【20-30斤】",
+       "precio_cny": 10.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙拼灰+3米自动牵引绳 / XS【3-6斤】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿拼灰+3米自动牵引绳 / M【12-20斤】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝拼灰+1.5米橙色反光圆绳 / XS【3-6斤】",
+       "precio_cny": 7.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝拼灰+1.5米橙色反光圆绳 / L【20-30斤】",
+       "precio_cny": 7.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿拼灰+3米自动牵引绳 / XXS【1-3斤】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉拼灰+灰色扁绳 / S【6-12斤】",
+       "precio_cny": 4.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝拼灰+3米自动牵引绳 / L【20-30斤】",
+       "precio_cny": 12.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙拼灰【单胸背】 / M【12-20斤】",
+       "precio_cny": 3.8,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉拼灰【单胸背】 / XXS【1-3斤】",
+       "precio_cny": 3.8,
+       "peso_kg": 0.006,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙拼灰+3米橙色反光圆绳 / XS【3-6斤】",
+       "precio_cny": 10.5,
+       "peso_kg": 0.006,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.006,
+     "vendidos": 217711,
+     "recompra": 59,
+     "proveedor": "丽水市枞瑞工贸有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "977136830720",
+     "titulo": "宠物胸背带中小型狗狗猫咪反光可调节透气胸背带牵引绳套装批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01hqIfX91DRbS94kezR_!!2211894450213-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_972457-MLA89078307221_072025-F.jpg",
+     "parecido": 0.241,
+     "precio_cny": 2.56,
+     "precio_max_cny": 2.8,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 2.8
+      },
+      {
+       "desde": 500,
+       "precio_cny": 2.72
+      },
+      {
+       "desde": 2000,
+       "precio_cny": 2.56
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "红色网布 / XL（建议12-18斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色网布 / L（建议8-12斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色网布 / L（建议8-12斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色网布 / L（建议8-12斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色网布 / L（建议8-12斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色网布 / XL（建议12-18斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色网布 / M（建议5-8斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色网布 / S（建议3-5斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色网布 / XL（建议12-18斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色网布 / S（建议3-5斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色网布 / M（建议5-8斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色网布 / S（建议3-5斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色网布 / XL（建议12-18斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色网布 / L（建议8-12斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色网布 / XL（建议12-18斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色网布 / S（建议3-5斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色网布 / M（建议5-8斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色网布 / M（建议5-8斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色网布 / M（建议5-8斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色网布 / S（建议3-5斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红网布 / XL（建议12-18斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色网布 / L（建议8-12斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色网布 / M（建议5-8斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色网布 / L（建议8-12斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色网布 / L（建议8-12斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色网布 / S（建议3-5斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红网布 / L（建议8-12斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色网布 / S（建议3-5斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红网布 / S（建议3-5斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红网布 / M（建议5-8斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色网布 / XL（建议12-18斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色网布 / M（建议5-8斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色网布 / XL（建议12-18斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色网布 / XL（建议12-18斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色网布 / S（建议3-5斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色网布 / M（建议5-8斤）",
+       "precio_cny": 2.8,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 106853,
+     "recompra": 61,
+     "proveedor": "义乌市西卡宠物用品有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "864785270212",
+     "titulo": "宠物用品反光牵引绳多色尼龙圆绳大中型防爆冲狗绳泡棉手柄牵引带",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01u0fli12B3fRHNcGR9_!!2215011188283-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg",
+     "parecido": 0.266,
+     "precio_cny": 2.25,
+     "precio_max_cny": 6.7,
+     "pedido_minimo": 2,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 2,
+       "precio_cny": 2.25
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉色 / 2米*(0.8)",
+       "precio_cny": 3.45,
+       "peso_kg": 0.124,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 3米*(0.8)",
+       "precio_cny": 4.15,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "五彩渐变色（不带反光条） / 2米*（1.2）",
+       "precio_cny": 5.65,
+       "peso_kg": 0.193,
+       "vendidos": null
+      },
+      {
+       "nombre": "五彩渐变色（不带反光条） / 3米*（1.2）",
+       "precio_cny": 6.7,
+       "peso_kg": 0.288,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉+蓝渐变（不带反光条） / 2米*(0.8)",
+       "precio_cny": 3.45,
+       "peso_kg": 0.124,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉+蓝渐变（不带反光条） / 3米*(0.8)",
+       "precio_cny": 4.15,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 2米*（1.2）",
+       "precio_cny": 5.65,
+       "peso_kg": 0.193,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色 / 2米*(0.8)",
+       "precio_cny": 3.45,
+       "peso_kg": 0.124,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 2米*（1.2）",
+       "precio_cny": 5.65,
+       "peso_kg": 0.193,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 3米*（1.2）",
+       "precio_cny": 6.7,
+       "peso_kg": 0.288,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 1.5米*（1.0）",
+       "precio_cny": 3.63,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "雾霾蓝（不带反光条） / 1.5米*（1.0）",
+       "precio_cny": 3.63,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色 / 1.5.米*(0.8)",
+       "precio_cny": 2.95,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "香芋紫（不带反光条） / 1.5米*（1.0）",
+       "precio_cny": 3.63,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "阳光橙（不带反光条） / 1.5米*（1.0）",
+       "precio_cny": 3.63,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 3米*（1.2）",
+       "precio_cny": 6.7,
+       "peso_kg": 0.288,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色 / 3米*(0.8)",
+       "precio_cny": 4.15,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.2米*(1.2)特价促销",
+       "precio_cny": 3.35,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 1.2米*(1.0)特价促销",
+       "precio_cny": 2.35,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "阳光橙（不带反光条） / 3米*(0.8)",
+       "precio_cny": 4.15,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "阳光橙（不带反光条） / 2米*(0.8)",
+       "precio_cny": 3.45,
+       "peso_kg": 0.124,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 1.5米*（1.2）",
+       "precio_cny": 4.6,
+       "peso_kg": 0.145,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.5米*（1.2）",
+       "precio_cny": 4.6,
+       "peso_kg": 0.145,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色（不带反光条） / 3米*(0.8)",
+       "precio_cny": 4.15,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "湖蓝色 / 2米*(0.8)",
+       "precio_cny": 3.45,
+       "peso_kg": 0.124,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色（不带反光条） / 2米*(0.8)",
+       "precio_cny": 3.45,
+       "peso_kg": 0.124,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 1.5米*（1.0）",
+       "precio_cny": 3.63,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉+黄渐变（不带反光条） / 1.5.米*(0.8)",
+       "precio_cny": 2.95,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "阳光橙（不带反光条） / 1.5.米*(0.8)",
+       "precio_cny": 2.95,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红色（不带反光条） / 1.5.米*(0.8)",
+       "precio_cny": 2.95,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 2米*（1.2）",
+       "precio_cny": 5.65,
+       "peso_kg": 0.193,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 3米*(0.8)",
+       "precio_cny": 4.15,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 3米*(0.8)",
+       "precio_cny": 4.15,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉+黄渐变（不带反光条） / 3米*(0.8)",
+       "precio_cny": 4.15,
+       "peso_kg": 0.186,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉+蓝渐变（不带反光条） / 1.5米*（1.0）",
+       "precio_cny": 3.63,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫+绿渐变（不带反光条） / 3米*（1.2）",
+       "precio_cny": 6.7,
+       "peso_kg": 0.288,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 3米*（1.2）",
+       "precio_cny": 6.7,
+       "peso_kg": 0.288,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 2米*（1.0）",
+       "precio_cny": 4.85,
+       "peso_kg": 0.177,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 1.5.米*(0.8)",
+       "precio_cny": 2.95,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 2米*（1.0）",
+       "precio_cny": 4.85,
+       "peso_kg": 0.177,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.288,
+     "vendidos": 82754,
+     "recompra": 59,
+     "proveedor": "义乌市乐檬宠物用品厂",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1045741966666",
+     "titulo": "大狗牵引绳防爆冲背心式胸背带夜间反光中大型犬遛狗绳项圈狗链子",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN016ULiVL1w4O8D8VNbT_!!2222339856254-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg",
+     "parecido": 0.235,
+     "precio_cny": 5.51,
+     "precio_max_cny": 18,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5.51
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "绿色-1.2cm*1.5m反光狗绳 / XS",
+       "precio_cny": 5.51,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色单个胸背带 / XL",
+       "precio_cny": 17.1,
+       "peso_kg": 0.265,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色单个胸背带 / S",
+       "precio_cny": 15.2,
+       "peso_kg": 0.136,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色单个胸背带 / S",
+       "precio_cny": 15.2,
+       "peso_kg": 0.136,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色单个胸背带 / XXL",
+       "precio_cny": 17.1,
+       "peso_kg": 0.285,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色单个胸背带 / M",
+       "precio_cny": 16.15,
+       "peso_kg": 0.207,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色单个胸背带 / L",
+       "precio_cny": 17.1,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色单个胸背带 / XXL",
+       "precio_cny": 17.1,
+       "peso_kg": 0.285,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色-1.2cm*1.5m反光狗绳 / XS",
+       "precio_cny": 5.51,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色-1.2cm*1.5m反光狗绳 / XS",
+       "precio_cny": 5.51,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色单个胸背带 / XS",
+       "precio_cny": 14.25,
+       "peso_kg": 0.123,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色-1.2cm*1.5m反光狗绳 / XS",
+       "precio_cny": 5.51,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色单个胸背带 / XXL",
+       "precio_cny": 17.1,
+       "peso_kg": 0.285,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色单个胸背带 / S",
+       "precio_cny": 15.2,
+       "peso_kg": 0.136,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色单个胸背带 / XS",
+       "precio_cny": 14.25,
+       "peso_kg": 0.123,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色-1.2cm*1.5m反光狗绳 / XS",
+       "precio_cny": 5.51,
+       "peso_kg": 0.19,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色单个胸背带 / M",
+       "precio_cny": 16.15,
+       "peso_kg": 0.207,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色单个胸背带 / L",
+       "precio_cny": 17.1,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色单个胸背带 / XL",
+       "precio_cny": 17.1,
+       "peso_kg": 0.265,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色单个胸背带 / S",
+       "precio_cny": 15.2,
+       "peso_kg": 0.136,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色单个胸背带 / M",
+       "precio_cny": 16.15,
+       "peso_kg": 0.207,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色单个胸背带 / L",
+       "precio_cny": 17.1,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色单个胸背带 / XL",
+       "precio_cny": 17.1,
+       "peso_kg": 0.265,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色单个胸背带 / XS",
+       "precio_cny": 14.25,
+       "peso_kg": 0.123,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色单个胸背带 / XL",
+       "precio_cny": 17.1,
+       "peso_kg": 0.265,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色单个胸背带 / XXL",
+       "precio_cny": 17.1,
+       "peso_kg": 0.285,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色单个胸背带 / XS",
+       "precio_cny": 14.25,
+       "peso_kg": 0.123,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色单个胸背带 / L",
+       "precio_cny": 17.1,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色单个胸背带 / M",
+       "precio_cny": 16.15,
+       "peso_kg": 0.207,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色单个胸背带 / S",
+       "precio_cny": 15.2,
+       "peso_kg": 0.136,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色单个胸背带 / XXL",
+       "precio_cny": 17.1,
+       "peso_kg": 0.285,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色单个胸背带 / XS",
+       "precio_cny": 14.25,
+       "peso_kg": 0.123,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色单个胸背带 / XL",
+       "precio_cny": 17.1,
+       "peso_kg": 0.265,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色单个胸背带 / XXL",
+       "precio_cny": 17.1,
+       "peso_kg": 0.285,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色单个胸背带 / M",
+       "precio_cny": 16.15,
+       "peso_kg": 0.207,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色单个胸背带 / L",
+       "precio_cny": 17.1,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色单个胸背带 / S",
+       "precio_cny": 15.2,
+       "peso_kg": 0.136,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色单个胸背带 / XS",
+       "precio_cny": 14.25,
+       "peso_kg": 0.123,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色单个胸背带 / M",
+       "precio_cny": 16.15,
+       "peso_kg": 0.207,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色单个胸背带 / L",
+       "precio_cny": 17.1,
+       "peso_kg": 0.218,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.285,
+     "vendidos": 2609,
+     "recompra": 49,
+     "proveedor": "义乌市胖脚瑜宠物用品有限公司",
+     "antiguedad": 1,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "943172172800",
+     "titulo": "宠物反光狗绳尼龙狗链牵引绳防爆绳中小型犬遛狗绳子宠物用品批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01nZoHSV1qgxj3uer15_!!2217857925526-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg",
+     "parecido": 0.218,
+     "precio_cny": 3,
+     "precio_max_cny": 4.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1.5米粉色防勒手圆绳-0.8粗",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米橙色防勒手圆绳-0.8粗",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "3米黑色防勒手圆绳-0.8粗",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "波浪Y型圆绳-蓝色",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "3米粉色防勒手圆绳-0.8粗",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "3米橙色防勒手圆绳-0.8粗",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "波浪Y型圆绳-粉色",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米黑色防勒手圆绳-0.8粗",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米蓝色防勒手圆绳-0.8粗",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "3米蓝色防勒手圆绳-0.8粗",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "波浪Y型圆绳-黄色",
+       "precio_cny": 3,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.1,
+     "vendidos": 5702,
+     "recompra": 59,
+     "proveedor": "丽水市枞瑞工贸有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1053027899546",
+     "titulo": "加粗狗狗牵引绳反光圆绳舒适不勒遛狗绳耐用尼龙绳15色宠物防脱",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01Pm4vmB21uD1ws7MbC_!!2815757044-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg",
+     "parecido": 0.394,
+     "precio_cny": 5,
+     "precio_max_cny": 8.3,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "深紫 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "咖啡 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "墨绿 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "深紫 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅紫 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏青 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "藏青 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅紫 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "咖啡 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "墨绿 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "深紫 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅紫 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "军绿 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "卡其 / 3米",
+       "precio_cny": 8.3,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "浅灰 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝 / 2米",
+       "precio_cny": 6.6,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "玫红 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      },
+      {
+       "nombre": "墨绿 / 1.5米",
+       "precio_cny": 5,
+       "peso_kg": 0.13,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.13,
+     "vendidos": 943,
+     "recompra": 62,
+     "proveedor": "义乌市贝鲁宠物用品有限公司",
+     "antiguedad": 11,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1034336118032",
+     "titulo": "宠物园艺狗狗牵引绳超加长大中型防爆冲狗绳源头宠物用品爆款",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01UsMpGE2E5S83s6pea_!!2219413958693-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg",
+     "parecido": 0.293,
+     "precio_cny": 2.69,
+     "precio_max_cny": 49.9,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.69
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "橙色 / 0.8cm*3米",
+       "precio_cny": 4.7,
+       "peso_kg": 0.23,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色 / 1.2cm*30米",
+       "precio_cny": 42.9,
+       "peso_kg": 3.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / 1.0cm*20米",
+       "precio_cny": 25.9,
+       "peso_kg": 1.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色 / 0.8cm*3米",
+       "precio_cny": 4.7,
+       "peso_kg": 0.23,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.0cm*20米",
+       "precio_cny": 25.9,
+       "peso_kg": 1.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色 / 0.8cm*1.5米",
+       "precio_cny": 3,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 1.0cm*30米",
+       "precio_cny": 40.9,
+       "peso_kg": 2.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.2cm*15米",
+       "precio_cny": 24.9,
+       "peso_kg": 1.74,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 0.8cm*30米",
+       "precio_cny": 35.9,
+       "peso_kg": 2.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色 / 0.8cm*10米",
+       "precio_cny": 12.9,
+       "peso_kg": 0.69,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 0.8cm*1.5米",
+       "precio_cny": 3,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 0.8cm*30米",
+       "precio_cny": 35.9,
+       "peso_kg": 2.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 0.8cm*3米",
+       "precio_cny": 4.7,
+       "peso_kg": 0.23,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.2cm*25米",
+       "precio_cny": 38.9,
+       "peso_kg": 2.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / 0.8cm*20米",
+       "precio_cny": 25.9,
+       "peso_kg": 1.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / 0.8cm*30米",
+       "precio_cny": 35.9,
+       "peso_kg": 2.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 0.8cm*1.5米",
+       "precio_cny": 3,
+       "peso_kg": 0.09,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 1.2cm*15米",
+       "precio_cny": 24.9,
+       "peso_kg": 1.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / 1.0cm*20米",
+       "precio_cny": 25.9,
+       "peso_kg": 1.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / 1.0cm*30米",
+       "precio_cny": 40.9,
+       "peso_kg": 2.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / 1.2cm*30米",
+       "precio_cny": 42.9,
+       "peso_kg": 3.48,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 0.8cm*5米",
+       "precio_cny": 6.9,
+       "peso_kg": 0.36,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色 / 1.2cm*20米",
+       "precio_cny": 32.9,
+       "peso_kg": 2.32,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.2cm*1.5米",
+       "precio_cny": 4.1,
+       "peso_kg": 0.18,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.0cm*5米",
+       "precio_cny": 11.9,
+       "peso_kg": 0.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色 / 1.0cm*10米",
+       "precio_cny": 17.9,
+       "peso_kg": 0.9,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色 / 1.2cm*5米",
+       "precio_cny": 13.9,
+       "peso_kg": 0.58,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 1.0cm*30米",
+       "precio_cny": 40.9,
+       "peso_kg": 2.45,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / 0.8cm*5米",
+       "precio_cny": 6.9,
+       "peso_kg": 0.36,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.0cm*30米",
+       "precio_cny": 40.9,
+       "peso_kg": 2.7,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 1.0cm*20米",
+       "precio_cny": 25.9,
+       "peso_kg": 1.8,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 0.8cm*1.2米",
+       "precio_cny": 2.69,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 0.8cm*20米",
+       "precio_cny": 25.9,
+       "peso_kg": 1.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / 0.8cm*1.2米",
+       "precio_cny": 2.69,
+       "peso_kg": 0.075,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色 / 0.8cm*20米",
+       "precio_cny": 25.9,
+       "peso_kg": 1.38,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 1.2cm*3米",
+       "precio_cny": 6.2,
+       "peso_kg": 0.27,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 定制长度联系客服",
+       "precio_cny": 49.9,
+       "peso_kg": 5,
+       "vendidos": null
+      },
+      {
+       "nombre": "宝蓝色 / 0.8cm*2米",
+       "precio_cny": 3.8,
+       "peso_kg": 0.11,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 0.8cm*5米",
+       "precio_cny": 6.9,
+       "peso_kg": 0.36,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / 0.8cm*10米",
+       "precio_cny": 12.9,
+       "peso_kg": 0.69,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 5,
+     "vendidos": 20323,
+     "recompra": 58,
+     "proveedor": "万年县汤氏贸易有限公司",
+     "antiguedad": 2,
+     "tipo": null,
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "728576532212",
+     "titulo": "狗狗牵引绳多色尼龙猫狗绳狗链户外遛狗防爆冲宠物牵引带厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01FIlola1G9gmyYEMNl_!!2210888930580-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg",
+     "parecido": 0.29,
+     "precio_cny": 2.99,
+     "precio_max_cny": 16,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.99
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "黑色反光绳加强扣子 / 5米*1.2cm粗",
+       "precio_cny": 10,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色反光绳 / 2米*1.0cm粗",
+       "precio_cny": 4.98,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色反光绳加强扣子 / 10米*1.2cm粗",
+       "precio_cny": 16,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色反光绳 / 1.5米*1.0cm粗",
+       "precio_cny": 4.1,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色反光绳 / 1.2米*1.0cm粗",
+       "precio_cny": 3.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色反光绳 / 1.2米*1.2cm粗",
+       "precio_cny": 4.5,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色反光绳加强扣子 / 3米*1.2cm粗",
+       "precio_cny": 8,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色素色绳加强扣子 / 10米*1.2cm粗",
+       "precio_cny": 16,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色反光绳 / 1.2米*0.8cm粗",
+       "precio_cny": 2.99,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色反光绳 / 2米*0.8cm粗",
+       "precio_cny": 3.6,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色反光绳加强扣子 / 10米*1.2cm粗",
+       "precio_cny": 16,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色反光绳 / 1.5米*0.8cm粗",
+       "precio_cny": 3.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色反光绳 / 1.2米*0.8cm粗",
+       "precio_cny": 2.99,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "橘色反光绳 / 2米*1.0cm粗",
+       "precio_cny": 4.98,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色素色绳加强扣子 / 5米*1.2cm粗",
+       "precio_cny": 10,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "橘色反光绳 / 1.2米*1.0cm粗",
+       "precio_cny": 3.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色反光绳 / 1.2米*1.0cm粗",
+       "precio_cny": 3.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色反光绳 / 2米*0.8cm粗",
+       "precio_cny": 3.6,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色反光绳加强扣子 / 10米*1.2cm粗",
+       "precio_cny": 16,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色素色绳加强扣子 / 10米*1.2cm粗",
+       "precio_cny": 16,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色反光绳加强扣子 / 5米*1.2cm粗",
+       "precio_cny": 10,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色反光绳 / 3米*0.8cm粗",
+       "precio_cny": 4.59,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色反光绳 / 3米*1.2cm粗",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色反光绳 / 1.5米*0.8cm粗",
+       "precio_cny": 3.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "橘色反光绳 / 3米*1.2cm粗",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色反光绳 / 1.5米*1.2cm粗",
+       "precio_cny": 4.89,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色反光绳 / 2米*1.0cm粗",
+       "precio_cny": 4.98,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色反光绳加强扣子 / 5米*1.2cm粗",
+       "precio_cny": 10,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色反光绳 / 3米*1.0cm粗",
+       "precio_cny": 5.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色反光绳 / 1.5米*1.2cm粗",
+       "precio_cny": 4.89,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色反光绳 / 3米*1.2cm粗",
+       "precio_cny": 6.9,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色反光绳 / 3米*0.8cm粗",
+       "precio_cny": 4.59,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色反光绳 / 1.5米*0.8cm粗",
+       "precio_cny": 3.3,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色反光绳 / 2米*1.0cm粗",
+       "precio_cny": 4.98,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色反光绳 / 3米*1.0cm粗",
+       "precio_cny": 5.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色反光绳 / 1.2米*1.0cm粗",
+       "precio_cny": 3.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色素色绳加强扣子 / 10米*1.2cm粗",
+       "precio_cny": 16,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色反光绳 / 2米*1.0cm粗",
+       "precio_cny": 4.98,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "橘色反光绳 / 1.5米*1.0cm粗",
+       "precio_cny": 4.1,
+       "peso_kg": 0.2,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色反光绳 / 1.2米*1.0cm粗",
+       "precio_cny": 3.7,
+       "peso_kg": 0.2,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.2,
+     "vendidos": 21120,
+     "recompra": 58,
+     "proveedor": "义乌森烨宠物用品有限公司",
+     "antiguedad": 6,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "1052473921548",
+     "titulo": "宠物反光狗绳尼龙狗链牵引绳防爆绳中小型犬遛狗绳子宠物用品批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01nZoHSV1qgxj3uer15_!!2217857925526-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg",
+     "parecido": 0.218,
+     "precio_cny": 1.5,
+     "precio_max_cny": 4.5,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 1.5
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "1.5米粉色扁绳",
+       "precio_cny": 1.5,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5绿色纯色圆绳",
+       "precio_cny": 3,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "3米粉色防勒手圆绳-0.8粗",
+       "precio_cny": 4.5,
+       "peso_kg": 0.135,
+       "vendidos": null
+      },
+      {
+       "nombre": "3米橙色防勒手圆绳-0.8粗",
+       "precio_cny": 4.5,
+       "peso_kg": 0.135,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米黑色扁绳",
+       "precio_cny": 1.5,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米橙色扁绳",
+       "precio_cny": 1.5,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "3米蓝色防勒手圆绳-0.8粗",
+       "precio_cny": 4.5,
+       "peso_kg": 0.135,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米绿色扁绳",
+       "precio_cny": 1.5,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米粉色防勒手圆绳-0.8粗",
+       "precio_cny": 3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米橙色防勒手圆绳-0.8粗",
+       "precio_cny": 3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "3米黑色防勒手圆绳-0.8粗",
+       "precio_cny": 4.5,
+       "peso_kg": 0.135,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5黄色纯色圆绳",
+       "precio_cny": 3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5蓝色纯色圆绳",
+       "precio_cny": 3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米蓝色扁绳",
+       "precio_cny": 1.5,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.3米灰色扁绳",
+       "precio_cny": 1.5,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米黑色防勒手圆绳-0.8粗",
+       "precio_cny": 3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米黄色扁绳",
+       "precio_cny": 1.5,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米红色扁绳",
+       "precio_cny": 1.5,
+       "peso_kg": 0.025,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5米蓝色防勒手圆绳-0.8粗",
+       "precio_cny": 3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      },
+      {
+       "nombre": "1.5粉色纯色圆绳",
+       "precio_cny": 3,
+       "peso_kg": 0.1,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.135,
+     "vendidos": 2278,
+     "recompra": 59,
+     "proveedor": "丽水市枞瑞工贸有限公司",
+     "antiguedad": 3,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "916684640705",
+     "titulo": "狗狗牵引绳多色尼龙狗绳狗链防爆冲狗绳厂家批发户外宠物牵引带",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01INJiDE1q6K1d17VhF_!!2219653665446-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg",
+     "parecido": 0.266,
+     "precio_cny": 3.44,
+     "precio_max_cny": 7,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 3.44
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "粉红色 / 300CM*8mm",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 200CM*8mm",
+       "precio_cny": 3.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 300CM*12mm",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 200CM*12mm",
+       "precio_cny": 5.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "孔雀蓝 / 200CM*8mm",
+       "precio_cny": 3.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 300CM*10mm",
+       "precio_cny": 5.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 300CM*10mm",
+       "precio_cny": 5.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 150CM*12mm",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 200CM*8mm",
+       "precio_cny": 3.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 200CM*10mm",
+       "precio_cny": 4.43,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 150CM*10mm",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 300CM*12mm",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 200CM*8mm",
+       "precio_cny": 3.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 200CM*12mm",
+       "precio_cny": 5.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "孔雀蓝 / 300CM*12mm",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 200CM*10mm",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "孔雀蓝 / 300CM*10mm",
+       "precio_cny": 5.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 150CM*10mm",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 300CM*8mm",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 150CM*12mm",
+       "precio_cny": 4.53,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "孔雀蓝 / 150CM*10mm",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "孔雀蓝 / 150CM*12mm",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 300CM*8mm",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / 200CM*10mm",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 200CM*10mm",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 200CM*12mm",
+       "precio_cny": 5.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 150CM*12mm",
+       "precio_cny": 5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 150CM*10mm",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / 200CM*12mm",
+       "precio_cny": 5.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 300CM*10mm",
+       "precio_cny": 5.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 300CM*12mm",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色 / 150CM*8mm",
+       "precio_cny": 3.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色 / 200CM*8mm",
+       "precio_cny": 3.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "孔雀蓝 / 300CM*8mm",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "孔雀蓝 / 200CM*12mm",
+       "precio_cny": 5.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "草绿色 / 300CM*12mm",
+       "precio_cny": 7,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "孔雀蓝 / 200CM*10mm",
+       "precio_cny": 4.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉红色 / 200CM*8mm",
+       "precio_cny": 3.9,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 150CM*8mm",
+       "precio_cny": 3.8,
+       "peso_kg": null,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 300CM*8mm",
+       "precio_cny": 4.5,
+       "peso_kg": null,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.16,
+     "vendidos": 34461,
+     "recompra": 66,
+     "proveedor": "东莞市泰奇宠物用品有限公司",
+     "antiguedad": 2,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "729454866936",
+     "titulo": "爆款防爆反光宠物牵引绳狗链子遛狗绳大中型犬狗狗牵引绳厂家批发",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01nKPdQm1zBezleyNJG_!!2216040456676-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg",
+     "parecido": 0.314,
+     "precio_cny": 2.58,
+     "precio_max_cny": 6.58,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.58
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "天蓝 / 2米*1.2CM",
+       "precio_cny": 5.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 2米*1.2CM",
+       "precio_cny": 5.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 3米*1.2CM",
+       "precio_cny": 6.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 2米*0.8CM",
+       "precio_cny": 3.28,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / 2米*0.8CM",
+       "precio_cny": 3.28,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 3米*0.8CM",
+       "precio_cny": 3.98,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / 3米*0.8CM",
+       "precio_cny": 3.98,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 1.5米*0.8CM",
+       "precio_cny": 2.86,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 1.2米*0.8CM",
+       "precio_cny": 2.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.5米*1.2CM",
+       "precio_cny": 4.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / 2米*1.2CM",
+       "precio_cny": 5.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / 3米*1.2CM",
+       "precio_cny": 6.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝 / 1.2米*1.2CM",
+       "precio_cny": 4.48,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 1.5米*1.2CM",
+       "precio_cny": 4.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 3米*0.8CM",
+       "precio_cny": 3.98,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 3米*1.2CM",
+       "precio_cny": 6.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝 / 1.5米*1.2CM",
+       "precio_cny": 4.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 2米*1.2CM",
+       "precio_cny": 5.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.2米*1.2CM",
+       "precio_cny": 4.48,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 2米*0.8CM",
+       "precio_cny": 3.28,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 1.2米*1.2CM",
+       "precio_cny": 4.48,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝 / 1.5米*0.8CM",
+       "precio_cny": 2.86,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 2米*1.2CM",
+       "precio_cny": 5.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 3米*1.2CM",
+       "precio_cny": 6.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 3米*0.8CM",
+       "precio_cny": 3.98,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 1.5米*0.8CM",
+       "precio_cny": 2.86,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 2米*0.8CM",
+       "precio_cny": 3.28,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 1.5米*1.0CM",
+       "precio_cny": 3.88,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 1.2米*0.8CM",
+       "precio_cny": 2.68,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.2米*0.8CM",
+       "precio_cny": 2.68,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.5米*0.8CM",
+       "precio_cny": 2.86,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝 / 2米*0.8CM",
+       "precio_cny": 3.28,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 2米*1.0CM",
+       "precio_cny": 4.68,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 2米*1.0CM",
+       "precio_cny": 4.68,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.5米*1.2CM",
+       "precio_cny": 4.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "灰色 / 1.2米*1.0CM",
+       "precio_cny": 3.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / 1.2米*1.2CM",
+       "precio_cny": 4.48,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "绿色 / 1.5米*1.2CM",
+       "precio_cny": 4.58,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 1.5米*1.0CM",
+       "precio_cny": 3.88,
+       "peso_kg": 0.218,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 3米*1.0CM",
+       "precio_cny": 5.48,
+       "peso_kg": 0.218,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.218,
+     "vendidos": 623738,
+     "recompra": 72,
+     "proveedor": "义乌市美鹤宠物用品厂",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    },
+    {
+     "id": "752966099792",
+     "titulo": "狗狗牵引绳大中小型反光遛狗项圈脖套狗链狗绳宠物狗防走丢大型犬",
+     "imagen": "https://cbu01.alicdn.com/img/ibank/O1CN01TV6vwW1iojMBWaplm_!!2216806344460-0-cib.jpg",
+     "imagen_ml": "https://http2.mlstatic.com/D_NQ_NP_2X_775072-MLA118272085791_092026-F.jpg",
+     "parecido": 0.264,
+     "precio_cny": 0.5,
+     "precio_max_cny": 4.38,
+     "pedido_minimo": 1,
+     "unidad": "个",
+     "escalones": [
+      {
+       "desde": 1,
+       "precio_cny": 2.68
+      }
+     ],
+     "variantes": [
+      {
+       "nombre": "紫色 / 1.5m*1.0CM",
+       "precio_cny": 3.78,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 1.2M*1.2CM",
+       "precio_cny": 3.98,
+       "peso_kg": 0.157,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / 1.5m*1.2CM",
+       "precio_cny": 4.38,
+       "peso_kg": 0.145,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 1.2m*0.8CM",
+       "precio_cny": 2.68,
+       "peso_kg": 0.084,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / 1.5m*1.0CM",
+       "precio_cny": 3.78,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / 1.2m*1.0CM",
+       "precio_cny": 3.58,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 1.5m*0.8CM",
+       "precio_cny": 2.85,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.5m*1.2CM",
+       "precio_cny": 4.38,
+       "peso_kg": 0.145,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 1.5m*0.8CM",
+       "precio_cny": 2.85,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 1.2m*0.8CM",
+       "precio_cny": 2.68,
+       "peso_kg": 0.084,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 1.2M*1.2CM",
+       "precio_cny": 3.98,
+       "peso_kg": 0.157,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.5m*1.0CM",
+       "precio_cny": 3.78,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.2m*1.0CM",
+       "precio_cny": 3.58,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / 1.2m*0.8CM",
+       "precio_cny": 2.68,
+       "peso_kg": 0.084,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 1.5m*0.8CM",
+       "precio_cny": 2.85,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 1.5m*0.8CM",
+       "precio_cny": 2.85,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 1.5m*1.0CM",
+       "precio_cny": 3.78,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "黑色 / 1.5m*1.2CM",
+       "precio_cny": 4.38,
+       "peso_kg": 0.145,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 1.5m*1.0CM",
+       "precio_cny": 3.78,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "蓝色 / 1.5m*1.2CM",
+       "precio_cny": 4.38,
+       "peso_kg": 0.145,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.2m*1.0CM",
+       "precio_cny": 3.58,
+       "peso_kg": 0.12,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 1.5m*0.8CM",
+       "precio_cny": 2.85,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 1.5m*1.2CM",
+       "precio_cny": 4.38,
+       "peso_kg": 0.145,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.2M*1.2CM",
+       "precio_cny": 3.98,
+       "peso_kg": 0.157,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色项圈 / XS(宽1.0CM)(30-40CM)",
+       "precio_cny": 0.5,
+       "peso_kg": 0.02,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.5m*0.8CM",
+       "precio_cny": 2.85,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 1.5m*1.0CM",
+       "precio_cny": 3.78,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 1.5m*1.2CM",
+       "precio_cny": 4.38,
+       "peso_kg": 0.145,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 1.5m*1.0CM",
+       "precio_cny": 3.78,
+       "peso_kg": 0.133,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.2m*0.8CM",
+       "precio_cny": 2.68,
+       "peso_kg": 0.084,
+       "vendidos": null
+      },
+      {
+       "nombre": "粉色 / 1.5m*1.2CM",
+       "precio_cny": 4.38,
+       "peso_kg": 0.145,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.2M*1.2CM",
+       "precio_cny": 3.98,
+       "peso_kg": 0.157,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 1.2M*1.2CM",
+       "precio_cny": 3.98,
+       "peso_kg": 0.157,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / 1.2M*1.2CM",
+       "precio_cny": 3.98,
+       "peso_kg": 0.157,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.2m*0.8CM",
+       "precio_cny": 2.68,
+       "peso_kg": 0.084,
+       "vendidos": null
+      },
+      {
+       "nombre": "红色 / 1.5m*0.8CM",
+       "precio_cny": 2.85,
+       "peso_kg": 0.093,
+       "vendidos": null
+      },
+      {
+       "nombre": "天蓝色 / 1.2m*0.8CM",
+       "precio_cny": 2.68,
+       "peso_kg": 0.084,
+       "vendidos": null
+      },
+      {
+       "nombre": "紫色 / 1.2m*0.8CM",
+       "precio_cny": 2.68,
+       "peso_kg": 0.084,
+       "vendidos": null
+      },
+      {
+       "nombre": "橙色 / 1.5m*1.2CM",
+       "precio_cny": 4.38,
+       "peso_kg": 0.145,
+       "vendidos": null
+      },
+      {
+       "nombre": "荧光绿 / 1.5m*0.8CM",
+       "precio_cny": 2.85,
+       "peso_kg": 0.093,
+       "vendidos": null
+      }
+     ],
+     "peso_kg": 0.157,
+     "vendidos": 27955,
+     "recompra": 59,
+     "proveedor": "义乌市乐檬宠物用品厂",
+     "antiguedad": 4,
+     "tipo": "生产加工",
+     "superfabrica": false,
+     "por_unidad": true,
+     "anuncio": false
+    }
+   ]
+  }
+ }
+}
