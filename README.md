@@ -125,9 +125,10 @@ En orden cronológico:
 ## 7. Limitaciones y próximos pasos
 
 El arancel es fijo (20 % o 35 %), no el de cada producto; las medidas las estima el modelo y el tamaño del lote se estima
-con ventas acumuladas, sin saber en cuánto tiempo se hicieron. El próximo paso podría ser probar una variante
+con ventas acumuladas, sin saber en cuánto tiempo se hicieron. El próximo paso es medir una variante
 intermedia entre el Workflow y el One-Shot: un agente ReAct con las mismas tools, el
-mismo objetivo, el mismo embudo y la misma entrada y salida.
+mismo objetivo, el mismo embudo y la misma entrada y salida. Está escrito (`harness/react.py`) y probado sin red;
+falta correrlo en dev y, con su prerregistro, en test.
 
 ## Datos, costos y antecedentes
 
@@ -152,7 +153,7 @@ make setup && make todo     # pruebas, embudo y tablero, sin red (o docker build
 Los pasos con claves corren en GitHub Actions (workflow `llm`).
 
 ```
-harness/            el programa: pasos del Workflow, modelos, herramientas y jueces
+harness/            el programa: pasos del Workflow, el agente ReAct, modelos, herramientas y jueces
 skills/             los 4 skills del Workflow y los 2 de los jueces
 tests/              pruebas (make test)
 data/capturas/      datos crudos de Mercado Libre, 1688 y reseñas

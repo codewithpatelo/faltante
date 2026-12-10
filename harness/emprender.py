@@ -202,6 +202,31 @@ def emprender(cliente, juez, particion: str, capturas: dict, previo: dict | None
             "grupos_que_cruzan_busquedas": len(cruzan), "segmentos": segmentos}
 
 
+# --- La salida de los brazos que entregan hipótesis ya armadas ------------------------------------
+
+NECESARIOS = ("grupo", "quiere", "problema", "producto", "como", "busqueda_ml")
+
+
+def al_formato_del_programa(hipotesis: list, prefijo: str = "U") -> list[dict]:
+    """Las hipótesis de un brazo que entrega su resultado final (el One-Shot, data/evaluacion/test2/de_una.py, y
+    el agente ReAct, harness/react.py) con la forma que lee harness/converger.py: un grupo por hipótesis, con un
+    solo producto. La que no trae los campos NECESARIOS no se puede medir y cuenta como no entregada."""
+    segmentos = []
+    for n, h in enumerate(hipotesis, 1):
+        if not isinstance(h, dict) or not all(str(h.get(c, "")).strip() for c in NECESARIOS):
+            continue                                 # sin estos campos no se puede medir: cuenta como no entregada
+        medidas = {c: h[c] if isinstance(h.get(c), (int, float)) and h[c] > 0 else 20 for c in ("largo_cm", "ancho_cm", "alto_cm")}
+        regimen = h.get("regimen") if h.get("regimen") in REGIMENES else "libre"
+        segmentos.append({"id": f"{prefijo}{n:03d}", "comparten": True, "personas_del_grupo": None, "grupo": h["grupo"], "quiere": h["quiere"],
+                          "problema": h["problema"], "lienzo_del_modelo": h.get("lienzo"), "lo_que_estimo": {
+                              k: h.get(k) for k in ("unidades_del_primer_lote", "precio_en_ml_ars", "costo_puesto_ars",
+                                                    "ganancia_esperada_del_lote_ars", "riesgos", "hipotesis")},
+                          "productos": [{"id": f"{prefijo}{n:03d}.P1", "producto": h["producto"], "como": h["como"], "busqueda_ml": h["busqueda_ml"],
+                                         "busqueda_1688": h.get("busqueda_1688"), **medidas,
+                                         "restriccion": {"regimen": regimen, "organismo": h.get("organismo"), "por_que": None}}]})
+    return segmentos
+
+
 if __name__ == "__main__":
     from harness.converger import capturas
     particion = sys.argv[1] if len(sys.argv) > 1 else "escala_dev"
@@ -213,3 +238,4 @@ if __name__ == "__main__":
     con = [s for s in salida["segmentos"] if s.get("comparten")]
     print(f"{destino.relative_to(RAIZ)}: {salida['costo']}, {salida['grupos_que_cruzan_busquedas']} grupos, "
           f"{len(con)} con lienzo, {sum(len(s.get('productos', [])) for s in con)} productos")
+

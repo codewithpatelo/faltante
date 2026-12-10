@@ -97,7 +97,12 @@ def _json(texto: str) -> dict:
 
 class DeepSeek:
     """Cliente mínimo de la API de DeepSeek (formato OpenAI). Devuelve la respuesta con la
-    misma forma que usa el resto del programa (texto, tokens, motivo de corte)."""
+    misma forma que usa el resto del programa (texto, tokens, motivo de corte).
+
+    Con `herramientas` (el agente ReAct, harness/react.py) no se fuerza JSON y la respuesta trae además
+    `llamadas` (las herramientas que el modelo pidió) y `mensaje`, el mensaje tal cual llegó: el agente lo
+    devuelve entero en el historial, porque razonando DeepSeek pide de vuelta su razonamiento entre una
+    llamada a una herramienta y la siguiente."""
 
     modelo = MODELO
 
@@ -105,10 +110,10 @@ class DeepSeek:
         self.clave = clave
         self.messages = self
 
-    def create(self, model: str, max_tokens: int, messages: list[dict], pensar: bool = True):
-        cuerpo = json.dumps({"model": model, "max_tokens": max_tokens, "messages": messages,
-                             "thinking": {"type": "enabled" if pensar else "disabled"},
-                             "response_format": {"type": "json_object"}}).encode()
+    def create(self, model: str, max_tokens: int, messages: list[dict], pensar: bool = True, herramientas: list[dict] | None = None):
+        cuerpo = {"model": model, "max_tokens": max_tokens, "messages": messages, "thinking": {"type": "enabled" if pensar else "disabled"}}
+        cuerpo.update({"tools": herramientas} if herramientas else {"response_format": {"type": "json_object"}})
+        cuerpo = json.dumps(cuerpo).encode()
         pedido = urllib.request.Request(URL_API, data=cuerpo, headers={
             "Content-Type": "application/json", "Authorization": f"Bearer {self.clave}"})
         for intento in range(INTENTOS_DE_RED):
@@ -121,10 +126,14 @@ class DeepSeek:
                     raise
                 time.sleep(30 * (intento + 1))
         eleccion = d["choices"][0]
-        return SimpleNamespace(content=[SimpleNamespace(text=eleccion["message"].get("content") or "")],
-                               stop_reason=eleccion.get("finish_reason"),
+        mensaje = eleccion["message"]
+        llamadas = [SimpleNamespace(id=c["id"], nombre=c["function"]["name"], argumentos=c["function"].get("arguments") or "{}")
+                    for c in mensaje.get("tool_calls") or []]
+        return SimpleNamespace(content=[SimpleNamespace(text=mensaje.get("content") or "")],
+                               stop_reason=eleccion.get("finish_reason"), llamadas=llamadas, mensaje=mensaje,
                                usage=SimpleNamespace(input_tokens=d["usage"]["prompt_tokens"],
-                                                     output_tokens=d["usage"]["completion_tokens"]))
+                                                     output_tokens=d["usage"]["completion_tokens"],
+                                                     cache_tokens=d["usage"].get("prompt_cache_hit_tokens", 0)))
 
 
 class Claude:

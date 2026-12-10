@@ -735,3 +735,32 @@ lo subió a USD 30.
 **Qué decidimos.** La tasa por propuesta queda retirada como criterio (enmienda declarada) y la
 comparación se informa en valor por peso. Las ramas de resultados se reemplazaron por una sola que
 acumula y se borra al traer los datos.
+
+## 2026-12-10 — El agente ReAct, escrito y probado sin red
+
+**Qué probamos.** Escribir la variante intermedia que el README dejaba como próximo paso: un agente
+ReAct (`harness/react.py`) con el objetivo, el proceso y la salida del One-Shot (`de_una.md`), pero
+que lee los datos con herramientas en vez de recibirlos en el prompt: las voces crudas (como el
+One-Shot), las búsquedas capturadas de Mercado Libre, 1688 por imagen, el tipo de cambio y el
+margen del modelo de costos. Ninguna herramienta juzga; lo que entrega pasa por los mismos
+filtros. Partimos del agente que se borró el 5/11 (`git show cad44ca:harness/agente.py`): el bucle
+y el rechazo de llamadas mal hechas sirvieron; las herramientas y el modelo, no.
+
+**Qué esperábamos.** Poder armarlo sobre funciones que ya existen, sin duplicar código.
+
+**Qué pasó.** El cliente de DeepSeek ahora acepta herramientas (sin forzar JSON) y devuelve el
+mensaje entero, porque razonando DeepSeek pide su razonamiento de vuelta entre llamadas. La función
+que lleva las hipótesis del One-Shot al formato de los filtros pasó a `harness/emprender.py` para
+usarla en los dos brazos; las 11 respuestas guardadas del One-Shot dan los mismos segmentos que
+antes. 10 pruebas nuevas, con un modelo falso: entrega y los filtros lo leen; el verificador
+rechaza lo que no se puede medir y el agente corrige; una llamada mal hecha no corta la corrida;
+los topes de vueltas, de gasto y de fotos cortan; test no corre sin prerregistro. Rompimos a
+propósito cada guardrail y en cada caso falló una prueba. No se corrió con el modelo de verdad.
+
+**Qué decidimos.** El agente lee voces crudas. Presupuesto del experimento, unos USD 100: por
+corrida, hasta USD 8 de modelo y 240 fotos de 1688 (unos USD 3; Apify cobra ~USD 0,013 por foto,
+lo caro del Workflow fue el juez de fotos, Claude Sonnet). Lo que el agente busca en 1688 queda en
+su trayectoria, no en `data/capturas/`, para no cambiar lo que leen las corridas ya hechas. El
+costo del modelo se cuenta sin el descuento de caché de DeepSeek (cota superior) hasta tener su
+precio con fuente. Falta: la tarea en GitHub Actions, pilotos en dev y el prerregistro de test
+(`data/evaluacion/test3/`).
