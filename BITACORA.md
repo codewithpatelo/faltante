@@ -762,5 +762,5 @@ corrida, hasta USD 8 de modelo y 240 fotos de 1688 (unos USD 3; Apify cobra ~USD
 lo caro del Workflow fue el juez de fotos, Claude Sonnet). Lo que el agente busca en 1688 queda en
 su trayectoria, no en `data/capturas/`, para no cambiar lo que leen las corridas ya hechas. El
 costo del modelo se cuenta sin el descuento de caché de DeepSeek (cota superior) hasta tener su
-precio con fuente. Falta: la tarea en GitHub Actions, pilotos en dev y el prerregistro de test
-(`data/evaluacion/test3/`).
+precio con fuente. Se corre desde GitHub Actions (workflow `llm`, tarea `react`), como los otros
+brazos. Falta: pilotos en dev y el prerregistro de test (`data/evaluacion/test3/`).
