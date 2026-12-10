@@ -1,10 +1,10 @@
 {
  "particion": "escala_dev_react",
  "cambios": {
-  "cny_por_usd": 6.677358,
-  "ars_por_usd": 1640,
+  "cny_por_usd": 6.68555,
+  "ars_por_usd": 1650,
   "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
-  "actualizado": "2026-12-02T17:00:00.000Z"
+  "actualizado": "2026-12-09T18:55:00.000Z"
  },
  "ranking": [],
  "grupos": [
@@ -52,7 +52,7 @@
      "busqueda_ml": "almohada cervical viscoelastica doble altura",
      "estado": "falta dato",
      "en": "4 proveedor",
-     "motivo": "falta buscarlo por imagen en 1688",
+     "motivo": "falta juzgar si las ofertas de 1688 son el mismo producto",
      "evidencia": {
       "restriccion": {
        "regimen": "libre",
