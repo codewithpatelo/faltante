@@ -12,7 +12,7 @@
    "id": "R001",
    "enunciado": "Dueños de mascotas que viven en departamentos chicos y pasan muchas horas afuera: tienen uno o varios gatos y perros adentro, y son ellos los que aspiran, sacan pelos del sillón y se ocupan solos de la comida y el agua que quiere Convivir con sus animales sin que el pelo, la tierra y las piedritas invadan la casa, y que coman y tomen agua aunque estén trabajando o de viaje pero Cada aparato que compran resuelve a medias: la aspiradora de mano se queda sin batería, no consiguen los filtros de repuesto y las telas juntan más pelo del que sacan, así que terminan limpiando a mano varias veces por día",
    "personas_del_grupo": null,
-   "demanda_del_problema": 72000,
+   "demanda_del_problema": 18500,
    "productos": [
     {
      "id": "R001.P1",
@@ -20,7 +20,7 @@
      "busqueda_ml": "aspiradora de mano inalambrica filtro lavable",
      "estado": "descartado",
      "en": "3 saturación",
-     "motivo": "ventas concentradas: HHI 5077 (> 2500); los 2 primeros tienen el 83%",
+     "motivo": "ventas concentradas: HHI 3163 (> 2500); los 2 primeros tienen el 59%",
      "evidencia": {
       "restriccion": {
        "regimen": "libre",
@@ -29,8 +29,8 @@
       },
       "mercado_libre": {
        "lideres": 10,
-       "vendidos_de_los_lideres": 72000,
-       "hhi": 5077,
+       "vendidos_de_los_lideres": 18500,
+       "hhi": 3163,
        "precio_mediano": 108014,
        "vendidos_del_lider_tipico": 1000,
        "resenas_del_lider_tipico": null
@@ -38,7 +38,7 @@
      }
     }
    ],
-   "estado": "sigue: los líderes de sus productos vendieron 72000"
+   "estado": "sigue: los líderes de sus productos vendieron 18500"
   },
   {
    "id": "R002",

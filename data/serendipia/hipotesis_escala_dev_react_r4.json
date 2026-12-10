@@ -67,7 +67,10 @@
        "precio_mediano": 29543,
        "vendidos_del_lider_tipico": 10000,
        "resenas_del_lider_tipico": null,
-       "lideres_de_marca": []
+       "lideres_de_marca": [
+        "Gadnic",
+        "Suavecol"
+       ]
       }
      }
     }

@@ -1,0 +1,46 @@
+{
+ "version": "mismo_producto_3",
+ "version_competidores": "competidores_con_marca_1",
+ "juez": "claude-sonnet-5-5",
+ "juez_de_competidores": "claude-haiku-5-5",
+ "costo": {
+  "tokens_entrada": 0,
+  "tokens_salida": 0,
+  "usd": 0.0,
+  "segundos": 0
+ },
+ "costo_competidores": {
+  "tokens_entrada": 3143,
+  "tokens_salida": 6409,
+  "usd": 0.0035,
+  "segundos": 25.0
+ },
+ "competidores": {
+  "R001.P1": {
+   "Kit Alarma Inalámbrica Para El Hogar Gadnic Con Pantalla Led": null,
+   "Kit Alarma Inalámbrica Tuya Wifi Gsm Sensor Ventana Antirobo Negro": null,
+   "Alarma Inalámbrica Casa Sensor Movimiento Sirena + 2 Control": null,
+   "Pack X5 Alarma Puertas Ventanas Sensor Magnetica Seguridad Color Blanco": null,
+   "Pack 5 Alarma Para Puerta Ventana Con Sensor Magnético 90db Alarmas Casa Telotenemos": null,
+   "Kit Alarma Gadnic 4G GSM Inalámbrica con Pantalla Táctil y Sensores para Hogar": null,
+   "Alarma Domicilio Inalambrica Sensor De Movimiento LIBERCAM ALS-300 Sirena Control Color Blanco": null,
+   "Sensor Inalámbrica Gadnic WS1000 Control Antirrobo Puertas Ventanas Transmisión 80m RF 433 MHz": null,
+   "Kit de Alarma Inalámbrica Only GSM/WiFi y PSTN para Casa u Oficina con 2 Sensores": null,
+   "Alarma Inalámbrica i-tob IT-WGP-KIT4s Wifi GSM Casa con Sensores y Sirena": null,
+   "Kit Alarma Inalámbrica 3 Sensor Movimiento Sirena Control": null,
+   "Alarma Domiciliaria Inalámbrica Sensor De Movimiento Ezviz Color Blanco": "Ezviz",
+   "Kit Alarma Domiciliaria Gadnic + 2 Sensores Con Pantalla": null,
+   "Alarma Universal Para Motos Con Sirena Antirrobo Con Control": null,
+   "Alarma Sensor Movimiento 120db Inalámbrica Control Infraroja": null,
+   "Alarma Sonora Antirrobo Inalambrica Moto Bici Con Control": null,
+   "Alarma Inalámbrica Sensor Movimiento Sirena + 2 Controles !": null,
+   "Alarma inalámbrica 105db con sensor de movimiento y control remoto": null,
+   "Kit Alarma Inalámbrica App Wifi Gsm Sensor Ventana Antirobo": null,
+   "Kit Alarma Domiciliaria Inalambrica Control Remoto Wala-10c": null,
+   "Alarma Inalámbrica Sensor Movimiento Sirena + 2 Control Ya!": null,
+   "Alarma Vecinal Inalambrica 1 Control Remoto Sirena": null
+  }
+ },
+ "fotos": {},
+ "costo_acumulado_usd": 0.0035
+}
