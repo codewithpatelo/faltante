@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 42511,
+  "tokens_salida": 2480,
+  "usd": 0.1098,
+  "segundos": 14.6
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 8251,
-  "tokens_salida": 17141,
-  "usd": 0.0094,
-  "segundos": 70.4
  },
  "competidores": {
   "R001.P1": {
@@ -85,6 +85,145 @@
    "Comedero interactivo para perros, rompecabezas para mascotas, color verde": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0094
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_713452-MLA116500400396_092026-F.jpg": {
+   "busqueda": "repuesto bomba filtro fuente bebedero",
+   "producto": "Repuesto de filtros de carbón activado y algodón para fuente/bebedero de gatos modelo flor (redondo con 4 sectores), pack de 4 unidades",
+   "titulo_ml": "Repuesto Filtros Fuente Flor Bebedero Gatos Carbon X 4 Nuevo",
+   "precio_ml": 19700,
+   "unidades_ml": 4,
+   "ofertas": {
+    "821275922141": {
+     "veredicto": "mismo",
+     "que_es": "filtros de repuesto para fuentes de mascotas, muchos modelos, se vende por unidad",
+     "variante": 18,
+     "unidades": 1
+    },
+    "988880267467": {
+     "veredicto": "variante",
+     "que_es": "filtro redondo de 7.5 cm con agujero, para bebedero de mascotas",
+     "variante": null,
+     "unidades": 1
+    },
+    "966024767769": {
+     "veredicto": "mismo",
+     "que_es": "filtros de repuesto para fuentes de mascotas, muchos modelos, en bolsa",
+     "variante": 5,
+     "unidades": 1
+    },
+    "670403332209": {
+     "veredicto": "mismo",
+     "que_es": "filtro redondo de 125 mm de cuatro sectores para fuente de mascotas, muchos modelos",
+     "variante": 4,
+     "unidades": 1
+    },
+    "998871125066": {
+     "veredicto": "variante",
+     "que_es": "filtros de repuesto para fuentes de mascotas, medidas variadas, modelo con capa azul",
+     "variante": null,
+     "unidades": 1
+    },
+    "1057043247917": {
+     "veredicto": "mismo",
+     "que_es": "filtro redondo de 12.6 cm de cuatro sectores para fuente de mascotas, muchos modelos",
+     "variante": 26,
+     "unidades": 1
+    },
+    "813349714548": {
+     "veredicto": "variante",
+     "que_es": "filtros de repuesto para fuentes de mascotas, pack de 4, por modelo",
+     "variante": null,
+     "unidades": 4
+    },
+    "1083330600526": {
+     "veredicto": "variante",
+     "que_es": "filtros de repuesto para fuentes de mascotas, modelo con capa azul, 4 en la foto, se vende por unidad",
+     "variante": null,
+     "unidades": 1
+    },
+    "1056920933659": {
+     "veredicto": "variante",
+     "que_es": "filtros de repuesto para fuentes de mascotas con esponja azul, varios modelos",
+     "variante": null,
+     "unidades": 1
+    },
+    "981166081144": {
+     "veredicto": "mismo",
+     "que_es": "filtro redondo de 12.6 cm de cuatro sectores para fuente de mascotas, muchos modelos",
+     "variante": 6,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_888107-MLA95395606758_102025-F.jpg": {
+   "busqueda": "repuesto bomba filtro fuente bebedero",
+   "producto": "Repuesto de filtros circulares (carbón activado y algodón) para fuente/bebedero de gatos tipo flor, pack de 4 unidades",
+   "titulo_ml": "Repuesto Filtros Fuente Flor Bebedero Gatos Carbon X 4 Color Blanco",
+   "precio_ml": 18715,
+   "unidades_ml": 4,
+   "ofertas": {
+    "970294468218": {
+     "veredicto": "otro",
+     "que_es": "Fuente bebedero completa tipo flor (no incluye filtros)",
+     "variante": null,
+     "unidades": 1
+    },
+    "867153750638": {
+     "veredicto": "otro",
+     "que_es": "Fuente bebedero de acero inoxidable completa",
+     "variante": null,
+     "unidades": 1
+    },
+    "946541319610": {
+     "veredicto": "otro",
+     "que_es": "Fuente bebedero 2.4L completa (la foto muestra filtros como extra); variantes de fuentes y alfombrilla",
+     "variante": null,
+     "unidades": 1
+    },
+    "999353405483": {
+     "veredicto": "mismo",
+     "que_es": "Filtro circular de repuesto para fuente tipo flor, vendido por pieza",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1007765736782": {
+     "veredicto": "mismo",
+     "que_es": "Fuente 2.4L completa y filtros circulares de repuesto en cajas de varias cantidades",
+     "variante": 0,
+     "unidades": 4
+    },
+    "1044804206774": {
+     "veredicto": "mismo",
+     "que_es": "Fuente 2.4L completa y filtros circulares de repuesto en packs",
+     "variante": 2,
+     "unidades": 4
+    },
+    "950694192632": {
+     "veredicto": "otro",
+     "que_es": "Fuente 2.5L completa, accesorios y alfombrilla (sin filtros)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1025670637578": {
+     "veredicto": "mismo",
+     "que_es": "Fuente 2.4L completa y filtros circulares de repuesto en packs (4, 6, 8, 16 piezas, o filtros con algodón)",
+     "variante": 20,
+     "unidades": 4
+    },
+    "992397011223": {
+     "veredicto": "variante",
+     "que_es": "Esponja/filtro negro en anillo para fuente, pieza suelta (otro tipo de filtro)",
+     "variante": null,
+     "unidades": 1
+    },
+    "962558939587": {
+     "veredicto": "variante",
+     "que_es": "Fuente 2.4L completa y filtros circulares de repuesto en packs de 6 a 12 (sin pack de 4)",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.1192
 }
