@@ -4,10 +4,10 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
-  "tokens_entrada": 39789,
-  "tokens_salida": 2815,
-  "usd": 0.1077,
-  "segundos": 21.4
+  "tokens_entrada": 0,
+  "tokens_salida": 0,
+  "usd": 0.0,
+  "segundos": 0
  },
  "costo_competidores": {
   "tokens_entrada": 0,
