@@ -1,0 +1,44 @@
+{
+ "particion": "escala_test_react_r7",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "R001",
+   "enunciado": "mecánicos aficionados y hobbistas que le hacen el mantenimiento a su auto, moto, motosierra o desmalezadora en el garage de su casa, sin ser profesionales que quiere apretar y volver a armar ellos mismos su motor, su tren delantero o su máquina con la seguridad de que quedó en el valor que pide el manual, sin pagar taller pero las herramientas baratas que compran no les avisan cuándo llegaron al valor: el torquímetro no se escucha, llega descalibrado, declara un rango que no es y no trae instrucciones en castellano, así que quedan con la duda de haber apretado de menos o de más",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 2200,
+   "productos": [
+    {
+     "id": "R001.P1",
+     "producto": "Llave torquímetro digital encastre 1/2\" con rango real 10-200 Nm, alarma sonora + LED + vibración al llegar al valor, memoria del último apriete (peak hold), selección de unidades en Nm/kg-cm/lb-ft y manual en español",
+     "busqueda_ml": "torquimetro digital 1/2 10-200 nm",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 2717 (> 2500); los 2 primeros tienen el 68%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 2200,
+       "hhi": 2717,
+       "precio_mediano": 147662,
+       "vendidos_del_lider_tipico": 100,
+       "resenas_del_lider_tipico": 116
+      }
+     }
+    }
+   ],
+   "estado": "descartado en 2 demanda: los líderes de sus productos vendieron 2200 (< 3000)"
+  }
+ ]
+}

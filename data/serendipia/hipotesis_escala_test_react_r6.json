@@ -1,0 +1,77 @@
+{
+ "particion": "escala_test_react_r6",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "R001",
+   "enunciado": "Dueños de gatos y de perros chicos que ya le pusieron un rastreador (AirTag/Moto Tag) y viven con miedo de que se les escape o se les pierda que quiere Saber siempre dónde está su mascota y que la identificación y el rastreador no se caigan, sin que el animal se lastime ni se saque el collar pero Los collares porta rastreador que hay son anchos y les rozan el cuello (les saca pelo, el gato se lo quiere sacar), el tag queda expuesto y golpeándose, y las argollas de las chapitas se abren o se estiran hasta que se pierde collar y chapa",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 4800,
+   "productos": [
+    {
+     "id": "R001.P1",
+     "producto": "Collar elástico antiahogue para gato/perro chico con porta rastreador cerrado con tapa a rosca (entra AirTag y Moto Tag) y anilla soldada, regulable 20-30 cm",
+     "busqueda_ml": "collar gato porta airtag elastico",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "el líder típico tiene 521 reseñas (≥ 500)",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 4800,
+       "hhi": 1424,
+       "precio_mediano": 16490,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": 521
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 4800"
+  },
+  {
+   "id": "R002",
+   "enunciado": "Dueños de perros jóvenes, medianos o grandes, con fuerza y mucha energía, que pasean por la ciudad y dejan al perro solo varias horas que quiere Poder pasear sin que el perro los arrastre, sostenerlo en situaciones de riesgo y que se descargue para no romper todo ni angustiarse cuando queda solo pero Los pretales y collares comunes se le salen, se rompen o lo ahorcan cuando el perro hace fuerza, no tienen acolchado donde roza, y los juguetes con los que intentan cansarlo se destruyen en minutos",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 3200,
+   "productos": [
+    {
+     "id": "R002.P1",
+     "producto": "Pretal arnés H antitirones con pecho y asa acolchados, enganche delantero antijalones, argollas soldadas y correa incluida, talles S a XL",
+     "busqueda_ml": "pretal arnes antitirones acolchado perro",
+     "estado": "falta dato",
+     "en": "4 proveedor",
+     "motivo": "falta buscarlo por imagen en 1688",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 3200,
+       "hhi": 2266,
+       "precio_mediano": 26290,
+       "vendidos_del_lider_tipico": 100,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 3200"
+  }
+ ]
+}

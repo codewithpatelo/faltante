@@ -1,0 +1,288 @@
+{
+ "particion": "escala_test_react",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [
+  {
+   "id": "R001.P1",
+   "grupo": "R001",
+   "puntaje": 125493,
+   "hipotesis": "Conviene importar 500 unidades de «Collar elastizado anti-ahorque con cinta reflectiva, broche de seguridad y porta localizador de cavidad universal (entra AirTag redondo y Moto Tag cuadrado) con cierre a presión y anillo metálico para chapa» de 1688 (≈ $1,312 cada una en origen, $3,247 puesta en Argentina; p. ej. oferta 891416073177, desde 1 unidades) y venderlo a ≈ $14,160 en Mercado Libre a Dueños de gatos de departamento y de perros chicos que los dejan salir al balcón, al patio o al pasillo y ya vivieron una pérdida o un susto que quiere saber dónde está su mascota cuando no la ven y poder recuperarla si se escapa, sin que el collar la lastime pero los collares que consiguen son de plástico con argollas débiles, no tienen dónde alojar un localizador, se los sacan o se enganchan y ahogan al animal. Ganancia esperada del lote: $294,917 sobre $1,623,500 invertidos (18.2%); probabilidad de superar el margen de referencia: 43%."
+  }
+ ],
+ "grupos": [
+  {
+   "id": "R001",
+   "enunciado": "Dueños de gatos de departamento y de perros chicos que los dejan salir al balcón, al patio o al pasillo y ya vivieron una pérdida o un susto que quiere saber dónde está su mascota cuando no la ven y poder recuperarla si se escapa, sin que el collar la lastime pero los collares que consiguen son de plástico con argollas débiles, no tienen dónde alojar un localizador, se los sacan o se enganchan y ahogan al animal",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 6500,
+   "productos": [
+    {
+     "id": "R001.P1",
+     "producto": "Collar elastizado anti-ahorque con cinta reflectiva, broche de seguridad y porta localizador de cavidad universal (entra AirTag redondo y Moto Tag cuadrado) con cierre a presión y anillo metálico para chapa",
+     "busqueda_ml": "collar gato porta airtag",
+     "estado": "hipótesis",
+     "en": null,
+     "motivo": "margen neto base 6.1%; lote de 500",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 6500,
+       "hhi": 1124,
+       "precio_mediano": 12239,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": 479,
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 14160,
+       "publicaciones_halladas": [
+        "Collar Para Gatos Elastizado Anti Ahorque Con Porta Airtag Color Negro Elástico Tamaño del collar S",
+        "Collar Reflactante Para Gato Con Porta Airtag"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 8,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 6.0,
+         "lote": 6.0,
+         "mejor": 6.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "1052822443868",
+         "titulo": "严选宠物猫咪定位器项圈适用于iOS防水AppleFindMy追踪器反光项圈",
+         "proveedor": "东莞市智乐佳科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 27142,
+         "peso_kg": 0.1
+        },
+        {
+         "minimo": 1,
+         "chico": 4.75,
+         "lote": 4.75,
+         "mejor": 4.75,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "854767973922",
+         "titulo": "跨境适用Airtag保护套猫项圈猫爪印夜反光安全扣猫咪项圈宠物项圈",
+         "proveedor": "深圳市英扬塑料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 4491,
+         "peso_kg": 0.015
+        },
+        {
+         "minimo": 1,
+         "chico": 6.3,
+         "lote": 6.3,
+         "mejor": 6.3,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "857615383207",
+         "titulo": "现货适用宠物Airtag猫咪项圈防丢失智能可定位追踪小猫反光铃铛圈",
+         "proveedor": "艾马逊宠物用品（广州）有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 79043,
+         "peso_kg": 0.03
+        },
+        {
+         "minimo": 1,
+         "chico": 6.18,
+         "lote": 6.18,
+         "mejor": 6.18,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "669461007315",
+         "titulo": "方格Airtag猫咪项圈尼龙宠物饰品Airtag防丢Airtag铃铛颈圈",
+         "proveedor": "深圳市宝安区方格家居贸易商行",
+         "tipo": "生产加工",
+         "antiguedad": 7,
+         "vendidos": 119021,
+         "peso_kg": 0.05
+        },
+        {
+         "minimo": 2,
+         "chico": 5.8,
+         "lote": 4.65,
+         "mejor": 3.5,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "669386865275",
+         "titulo": "跨境宠物定位器保护套带铃铛可调节反光织带猫项圈airtag保护壳",
+         "proveedor": "深圳市英扬塑料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 106545,
+         "peso_kg": 0.015
+        },
+        {
+         "minimo": 1,
+         "chico": 3.6,
+         "lote": 3.6,
+         "mejor": 3.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "891416073177",
+         "titulo": "现货2025爆款适用于Airtag追踪器保护套防丢失宠物定位迷你防走丢",
+         "proveedor": "东莞市泽荣馨科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 56569,
+         "peso_kg": 0.015
+        },
+        {
+         "minimo": 1,
+         "chico": 4.41,
+         "lote": 4.41,
+         "mejor": 4.41,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+         "id": "995523596053",
+         "titulo": "跨境Airtag 猫项圈鱼骨反光猫项圈 Airtag硅胶套定位项圈宠物项圈",
+         "proveedor": "深圳市英扬塑料有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 6,
+         "vendidos": 4502,
+         "peso_kg": 0.02
+        },
+        {
+         "minimo": 10,
+         "chico": 8.57,
+         "lote": 8.57,
+         "mejor": 8.57,
+         "escalon": 10,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_699660-MLA99983082005_112025-F.jpg",
+         "id": "1038133300929",
+         "titulo": "宠物跨境airtag猫项圈可伸缩猫项圈防走丢可装定位追踪器壳",
+         "proveedor": "广州星宝科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 360,
+         "peso_kg": 0.021
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        0.52,
+        0.8,
+        1.28
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 3.6,
+        "lote": 3.6,
+        "mejor": 3.6,
+        "escalon": 1,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_817059-MLA94797961278_102025-F.jpg",
+        "id": "891416073177",
+        "titulo": "现货2025爆款适用于Airtag追踪器保护套防丢失宠物定位迷你防走丢",
+        "proveedor": "东莞市泽荣馨科技有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 2,
+        "vendidos": 56569,
+        "peso_kg": 0.015
+       }
+      },
+      "margen": {
+       "precio_ars": 14160,
+       "lote": 500,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 5046,
+         "costo_puesto_ars": 2673,
+         "margen_neto_pct": 16.8
+        },
+        "base": {
+         "ingreso_neto_ars": 4104,
+         "costo_puesto_ars": 3247,
+         "margen_neto_pct": 6.1
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 2363,
+         "costo_puesto_ars": 4625,
+         "margen_neto_pct": -16.0
+        }
+       },
+       "fob_maximo_usd": 0.86
+      },
+      "oportunidad": {
+       "lote": 500,
+       "fob_ars": 1312,
+       "costo_puesto_ars": 3247,
+       "precio_ars": 14160,
+       "ganancia_por_unidad_ars": {
+        "optimista": 2373,
+        "base": 857,
+        "pesimista": -2262
+       },
+       "ganancia_esperada_del_lote_ars": 294917,
+       "inversion_ars": 1623500,
+       "retorno_esperado_pct": 18.2,
+       "probabilidad_de_superar_el_piso": 0.43,
+       "puntaje": 125493,
+       "riesgos": []
+      }
+     },
+     "hipotesis": "Conviene importar 500 unidades de «Collar elastizado anti-ahorque con cinta reflectiva, broche de seguridad y porta localizador de cavidad universal (entra AirTag redondo y Moto Tag cuadrado) con cierre a presión y anillo metálico para chapa» de 1688 (≈ $1,312 cada una en origen, $3,247 puesta en Argentina; p. ej. oferta 891416073177, desde 1 unidades) y venderlo a ≈ $14,160 en Mercado Libre a Dueños de gatos de departamento y de perros chicos que los dejan salir al balcón, al patio o al pasillo y ya vivieron una pérdida o un susto que quiere saber dónde está su mascota cuando no la ven y poder recuperarla si se escapa, sin que el collar la lastime pero los collares que consiguen son de plástico con argollas débiles, no tienen dónde alojar un localizador, se los sacan o se enganchan y ahogan al animal. Ganancia esperada del lote: $294,917 sobre $1,623,500 invertidos (18.2%); probabilidad de superar el margen de referencia: 43%."
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 6500"
+  },
+  {
+   "id": "R002",
+   "enunciado": "Dueños de perros grandes o fuertes (mestizos, pitbull, cane corso, ovejero, labrador) que pasean a diario y ya fueron arrastrados o se les soltó el perro que quiere pasear tranquilo, con el perro contenido, sin lastimarle el cuello y sin que se les escape pero los collares y pretales comunes se abren o se los sacan de una sacudida, les lastiman el cuello y el perro sigue tirando igual",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 5800,
+   "productos": [
+    {
+     "id": "R002.P1",
+     "producto": "Pretal arnés táctico en H, reforzado, con anillo de enganche frontal anti-tirones, manija acolchada en el lomo, mosquetones metálicos y talles M/L/XL para perros de 15 a 40 kg",
+     "busqueda_ml": "pretal arnes anti tirones perro",
+     "estado": "falta dato",
+     "en": "4 proveedor",
+     "motivo": "falta buscarlo por imagen en 1688",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 5800,
+       "hhi": 1421,
+       "precio_mediano": 28359,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 5800"
+  }
+ ]
+}

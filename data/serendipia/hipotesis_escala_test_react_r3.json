@@ -1,0 +1,108 @@
+{
+ "particion": "escala_test_react_r3",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "R001",
+   "enunciado": "Dueños de motoguadañas, desmalezadoras y bordeadoras chinas de 33 a 52 cc (y de grupos electrógenos baratos) que reparaman ellos mismos y ya no consiguen el repuesto en la ferretería del barrio que quiere Volver a cortar el pasto con la máquina que ya tienen, sin comprar otra ni pagar un service pero La máquina quedó parada porque el carburador se tapó o no se puede regular, los repuestos genéricos no calzan o no duran, y no hay dónde conseguirlos",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 13400,
+   "productos": [
+    {
+     "id": "R001.P1",
+     "producto": "Carburador 2 tiempos para motoguadaña china 43–52 cc (tipo Walbro/430) calibrado de fábrica, con juegos de juntas, manguera de nafta y bujía",
+     "busqueda_ml": "kit carburador desmalezadora 43 52cc",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 2926 (> 2500); los 2 primeros tienen el 75%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 13400,
+       "hhi": 2926,
+       "precio_mediano": 18715,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 13400"
+  },
+  {
+   "id": "R002",
+   "enunciado": "Dueños de gatos y perros que compraron una fuente de agua para que el animal tome más agua y ahora no consiguen el filtro ni la bomba que quiere Mantener la fuente andando y limpia para que el animal siga tomando agua, sobre todo gatos con problemas renales pero El filtro y la bomba son consumibles que no se consiguen en Argentina; el que vendió el aparato no los vende y sin filtro el agua se ensucia y el gato deja de tomarla",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 8000,
+   "productos": [
+    {
+     "id": "R002.P1",
+     "producto": "Kit de repuesto para fuentes de agua de mascotas: bomba sumergible USB 5 V de 1,5 W + 4 filtros (2 rectangulares de esponja y 2 redondos de carbón)",
+     "busqueda_ml": "repuesto bomba filtro fuente bebedero",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "el líder típico tiene 602 reseñas (≥ 500)",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 8000,
+       "hhi": 1094,
+       "precio_mediano": 19207,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": 602
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 8000"
+  },
+  {
+   "id": "R003",
+   "enunciado": "Dueños de perros y gatos que trabajan todo el día y dejan al animal solo en el departamento, con un perro o gato ansioso que come de un saque que quiere Que el animal no se aburra ni coma de golpe cuando queda solo, y que gaste energía mental sin salir a pasear pero El plato interactivo que compran lo resuelven en dos minutos: las tapitas se corren solas y el plato se revolea por el piso",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 1100,
+   "productos": [
+    {
+     "id": "R003.P1",
+     "producto": "Rompecabezas dosificador (puzzle feeder) de dos niveles con piezas que traban de verdad y base antideslizante pesada, para perros y gatos",
+     "busqueda_ml": "juguete interactivo rompecabezas perro",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 8295 (> 2500); los 2 primeros tienen el 95%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 1100,
+       "hhi": 8295,
+       "precio_mediano": 22039,
+       "vendidos_del_lider_tipico": 0,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "descartado en 2 demanda: los líderes de sus productos vendieron 1100 (< 3000)"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "particion": "escala_test_react_r2",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "R001",
+   "enunciado": "Dueños de gatos y perros chicos que pasan el día fuera de casa y ya comprobaron que su animal no toma agua del bowl, se angustia o rompe cosas cuando queda solo que quiere Que su mascota tome agua fresca y se entretenga sola mientras ellos no están, y volver a casa sin desastres ni culpa pero El agua se estanca o la vuelcan y el animal casi no toma, los bebederos que consiguen son chicos, no tienen indicador de nivel, no traen cargador y los filtros no se consiguen; cuando quedan solos se aburren y muerden lo que encuentran",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 10350,
+   "productos": [
+    {
+     "id": "R001.P1",
+     "producto": "Fuente de agua para mascotas de 3 L con indicador de nivel transparente, bomba USB silenciosa con regulador de caudal, filtro de medida estándar y dos filtros extra en la caja",
+     "busqueda_ml": "bebedero fuente gato 3 litros",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 2804 (> 2500); los 2 primeros tienen el 58%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 10350,
+       "hhi": 2804,
+       "precio_mediano": 56299,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 10350"
+  },
+  {
+   "id": "R002",
+   "enunciado": "Dueños de perros medianos o grandes con fuerza (staffordshire, pitbull, ovejero, labrador, mestizos de 20 a 50 kg) que pasean por la calle y no pueden con el perro que quiere Pasear con control: que el perro no los arrastre, que no se ahorque y que no se les escape cuando tira o se asusta pero Los arneses y collares baratos se abren o se salen cuando el perro tira, les marcan el cuello y las axilas, la manija se corta o no viene acolchada y el paseo se convierte en una pelea de fuerza",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 13100,
+   "productos": [
+    {
+     "id": "R002.P1",
+     "producto": "Pretal arnés anti-tirón de cinta ancha reforzada con manija acolchada en el lomo, doble anclaje en pecho y lomo, broches y argollas metálicas soldadas, talles M a XL",
+     "busqueda_ml": "pretal arnes anti tirones perro grande",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 5962 (> 2500); los 2 primeros tienen el 84%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 13100,
+       "hhi": 5962,
+       "precio_mediano": 38772,
+       "vendidos_del_lider_tipico": 100,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 13100"
+  },
+  {
+   "id": "R003",
+   "enunciado": "Dueños de gatos y de perros chicos que se mudaron o viven con salida a la calle, que ya perdieron o casi pierden a su animal y le pusieron un localizador AirTag o MotoTag que quiere Saber dónde está su mascota las 24 horas y que el localizador quede firme, seco y cómodo, sin que el animal se lo saque ni se enganche pero Los porta localizador son abiertos o duros: el tag se sale, se raya o se moja, el MotoTag no entra, el collar ancho les roza el pelo hasta pelarlos y el elástico se estira con los meses hasta quedar suelto",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 5600,
+   "productos": [
+    {
+     "id": "R003.P1",
+     "producto": "Collar de silicona blanda impermeable con compartimento cerrado y tapa a presión para AirTag y MotoTag en la misma pieza, cinta fina, cierre de seguridad anti-ahorque y anilla para chapita",
+     "busqueda_ml": "collar gato porta airtag impermeable",
+     "estado": "falta dato",
+     "en": "4 proveedor",
+     "motivo": "falta buscarlo por imagen en 1688",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 5600,
+       "hhi": 1199,
+       "precio_mediano": 10949,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": 438,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 5600"
+  }
+ ]
+}

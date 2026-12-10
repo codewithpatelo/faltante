@@ -1,0 +1,77 @@
+{
+ "particion": "escala_test_react_r8",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "R001",
+   "enunciado": "Dueños de perros medianos y grandes con mucha fuerza (bulltype, ovejeros, mestizos de 20 a 50 kg) que los pasean por la calle, y —en la misma línea— gente con gatos de departamento que abreba ventanas o se les escapa: en las tres búsquedas ('correas para mascotas', 'collares mascotas' y 'trabas para puertas') aparece la misma persona que quiere tener al animal controlado y no perderlo que quiere sacar a pasear a su animal sin que lo arrastre, se le escape o se le pierda, y que cualquiera de la casa pueda sacarlo sin riesgo pero los pretales y collares baratos se abren o se descosen cuando el perro tira, el talle nunca coincide con lo que midió, la correa no viene o no aguanta, y no hay dónde colgarle chapa o localizador",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 5800,
+   "productos": [
+    {
+     "id": "R001.P1",
+     "producto": "Pretal arnés tipo H reforzado (cinta de 40 mm, broches metálicos, costuras dobles) + correa reflectiva de 2 m con manija acolchada y anillo extra para chapa/localizador, en talles M-L-XL",
+     "busqueda_ml": "pretal arnes anti tirones perro",
+     "estado": "falta dato",
+     "en": "4 proveedor",
+     "motivo": "falta buscarlo por imagen en 1688",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 5800,
+       "hhi": 1421,
+       "precio_mediano": 28359,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 5800"
+  },
+  {
+   "id": "R002",
+   "enunciado": "Padres y madres primerizos que están solos en casa con un bebé que duerme en otra habitación, y que además ya compran cosas para poder 'seguir haciendo cosas' con el bebé encima (fular portabebé) o para que coma y tome solo (vaso antiderrame) que quiere seguir con la casa, cocinar o descansar sin entrar cada cinco minutos a la habitación, y dormir tranquilos sin levantarse a cada ruido pero el baby call que compran tiene la cámara clavada a 220 V con un cable incómodo, la batería del visor dura 3 o 4 horas, la pantalla es chica y no hay forma de sujetar la cámara a la cuna: la apoyan como pueden y se cae o queda torcida",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 7200,
+   "productos": [
+    {
+     "id": "R002.P1",
+     "producto": "Baby call 2,4 GHz con pantalla de 4,3\", cámara con batería recargable propia de 2.000 mAh y pinza/brazo flexible para la cuna",
+     "busqueda_ml": "baby call camara inalambrica bebe",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 5077 (> 2500); los 2 primeros tienen el 83%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "tramite",
+       "organismo": "ENACOM",
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 7200,
+       "hhi": 5077,
+       "precio_mediano": 86674,
+       "vendidos_del_lider_tipico": 100,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 7200"
+  }
+ ]
+}

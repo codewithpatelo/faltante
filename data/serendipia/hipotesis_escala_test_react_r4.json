@@ -1,0 +1,142 @@
+{
+ "particion": "escala_test_react_r4",
+ "cambios": {
+  "cny_por_usd": 6.677358,
+  "ars_por_usd": 1640,
+  "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
+  "actualizado": "2026-12-02T17:00:00.000Z"
+ },
+ "ranking": [],
+ "grupos": [
+  {
+   "id": "R001",
+   "enunciado": "padres y madres primerizos con el bebé durmiendo en otra habitación (y cuidadores de personas mayores que no pueden estar entrando a controlarlos) que quiere saber si el bebé se despertó o está durmiendo sin tener que entrar a la pieza, y poder seguir con lo suyo (cocinar, dormir, salir al patio) pero cuando salen de la habitación no tienen cómo verlo ni escucharlo, y los monitores que consiguen se quedan sin batería a las pocas horas o exigen dejar la cámara enchufada al lado de la cuna",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 6800,
+   "productos": [
+    {
+     "id": "R001.P1",
+     "producto": "Baby monitor inalámbrico 2.4G con monitor de 5\" y cámara con batería recargable + pinza/brazo para cuna colecho (sin wifi)",
+     "busqueda_ml": "monitor de bebe",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "ventas concentradas: HHI 5640 (> 2500); los 2 primeros tienen el 88%",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "tramite",
+       "organismo": "ENACOM",
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 6800,
+       "hhi": 5640,
+       "precio_mediano": 117335,
+       "vendidos_del_lider_tipico": 100,
+       "resenas_del_lider_tipico": null
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 6800"
+  },
+  {
+   "id": "R002",
+   "enunciado": "familias con bebé de 0 a 18 meses que cambian pañales en el comedor, en lo de la abuela, en el jardín maternal o de viaje que quiere cambiar al bebé en cualquier superficie sin que se dé vuelta y se caiga, sin manchar y sin tener que lavar todo después pero las superficies que usan no son seguras ni impermeables: el bebé se da vuelta y se sale, el líquido atraviesa la tela y el plástico cobertor se raja a los pocos meses",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 5300,
+   "productos": [
+    {
+     "id": "R002.P1",
+     "producto": "Cambiador portátil 70x45 con base semirrígida, bordes altos de 8 cm y funda de PVC grueso con cierre, reemplazable",
+     "busqueda_ml": "cambiador portatil",
+     "estado": "falta dato",
+     "en": "4 proveedor",
+     "motivo": "falta buscarlo por imagen en 1688",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "tramite",
+       "organismo": "seguridad de productos",
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 5300,
+       "hhi": 1435,
+       "precio_mediano": 15975,
+       "vendidos_del_lider_tipico": 500,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 5300"
+  },
+  {
+   "id": "R003",
+   "enunciado": "familias que viajan en auto de vacaciones o se mudan y no les entra todo en el baúl que quiere llevar todo el equipaje arriba del auto sin que se moje, se vuele ni se mueva en la ruta pero el baúl es chico y lo que atan en el techo se desliza, se desarma o se pasa de agua porque las bolsas no tienen base firme y las correas baratas se safan",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 1200,
+   "productos": [
+    {
+     "id": "R003.P1",
+     "producto": "Bolso de techo 400 L impermeable con base semirrígida, fondo antideslizante reforzado y 8 correas con crique integradas",
+     "busqueda_ml": "portaequipaje techo auto bolso",
+     "estado": "descartado",
+     "en": "2 demanda",
+     "motivo": "descartado en 2 demanda: los líderes de sus productos vendieron 1200 (< 3000)",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 1200,
+       "hhi": 2153,
+       "precio_mediano": 74889,
+       "vendidos_del_lider_tipico": 100,
+       "resenas_del_lider_tipico": null,
+       "lideres_de_marca": []
+      }
+     }
+    }
+   ],
+   "estado": "descartado en 2 demanda: los líderes de sus productos vendieron 1200 (< 3000)"
+  },
+  {
+   "id": "R004",
+   "enunciado": "dueños de gatos de departamento (muchas veces con más de un gato) que se preocupan por la salud renal del gato y por sus muebles que quiere que el gato tome más agua sin depender de la canilla y sin tener que salir a buscar filtros ni bombas cuando se rompe la fuente pero las fuentes que se consiguen acá son chicas, no dejan ver el nivel de agua, se les rompe la bomba o el filtro y no hay repuesto, así que el gato vuelve a la canilla o al sillón",
+   "personas_del_grupo": null,
+   "demanda_del_problema": 14000,
+   "productos": [
+    {
+     "id": "R004.P1",
+     "producto": "Fuente de agua de acero inoxidable 2,4 L con indicador de nivel, bomba silenciosa USB 5V y pack de 6 filtros + bomba de repuesto",
+     "busqueda_ml": "bebedero fuente gato",
+     "estado": "descartado",
+     "en": "3 saturación",
+     "motivo": "el líder típico tiene 1883 reseñas (≥ 500)",
+     "evidencia": {
+      "restriccion": {
+       "regimen": "libre",
+       "organismo": null,
+       "por_que": null
+      },
+      "mercado_libre": {
+       "lideres": 10,
+       "vendidos_de_los_lideres": 14000,
+       "hhi": 1735,
+       "precio_mediano": 44999,
+       "vendidos_del_lider_tipico": 1000,
+       "resenas_del_lider_tipico": 1883
+      }
+     }
+    }
+   ],
+   "estado": "sigue: los líderes de sus productos vendieron 14000"
+  }
+ ]
+}
