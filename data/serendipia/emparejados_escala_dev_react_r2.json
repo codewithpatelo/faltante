@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 14679,
+  "tokens_salida": 1926,
+  "usd": 0.0486,
+  "segundos": 11.9
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 3143,
-  "tokens_salida": 6409,
-  "usd": 0.0035,
-  "segundos": 25.0
  },
  "competidores": {
   "R001.P1": {
@@ -41,6 +41,145 @@
    "Alarma Vecinal Inalambrica 1 Control Remoto Sirena": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0035
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_621567-MLA99452127410_112025-F.jpg": {
+   "busqueda": "alarma inalambrica antirrobo con control remoto",
+   "producto": "Kit de alarma inalámbrica para el hogar con panel de control con pantalla LED y teclado, 4 sensores de movimiento, 4 sensores de puerta, 2 controles remotos, 2 tags RFID y 1 sirena",
+   "titulo_ml": "Kit Alarma Inalámbrica Para El Hogar Gadnic Con Pantalla Led",
+   "precio_ml": 215915,
+   "unidades_ml": 1,
+   "ofertas": {
+    "800941012840": {
+     "veredicto": "variante",
+     "que_es": "Panel de alarma WiFi+2G; la foto muestra solo un sensor PIR. Las variantes son el panel, tags o sensores sueltos, no el kit completo",
+     "variante": null,
+     "unidades": 1
+    },
+    "1030147824329": {
+     "veredicto": "variante",
+     "que_es": "Panel de alarma 4G+WiFi con pantalla táctil de 7 pulgadas; la foto muestra solo un sensor PIR. No hay kit completo",
+     "variante": null,
+     "unidades": 1
+    },
+    "980247048721": {
+     "veredicto": "otro",
+     "que_es": "Sensor de movimiento PIR inalámbrico 433MHz suelto",
+     "variante": null,
+     "unidades": 1
+    },
+    "1059129836773": {
+     "veredicto": "variante",
+     "que_es": "Sistema de alarma Tuya WiFi GSM con kits (A–H) y accesorios sueltos; la foto muestra solo un sensor PIR. No se sabe qué kit equivale al de ML",
+     "variante": null,
+     "unidades": 1
+    },
+    "854732129175": {
+     "veredicto": "otro",
+     "que_es": "Sensor de movimiento PIR inalámbrico 433MHz suelto",
+     "variante": null,
+     "unidades": 1
+    },
+    "1094593493202": {
+     "veredicto": "variante",
+     "que_es": "Sistema de alarma WiFi GSM con panel y accesorios sueltos; la foto muestra solo un sensor PIR",
+     "variante": null,
+     "unidades": 1
+    },
+    "986151156624": {
+     "veredicto": "variante",
+     "que_es": "Kit de alarma Tuya WiFi con panel, sensores, controles y opciones con cámara o sirena solar. Ninguna variante trae 4 PIR + 4 puertas + 2 controles + sirena + RFID",
+     "variante": null,
+     "unidades": 1
+    },
+    "1028402326457": {
+     "veredicto": "variante",
+     "que_es": "Panel de alarma 4G+WiFi con pantalla táctil de 7 pulgadas; la foto muestra solo un sensor PIR. No hay kit completo",
+     "variante": null,
+     "unidades": 1
+    },
+    "985404685229": {
+     "veredicto": "variante",
+     "que_es": "Kit de alarma WiFi GSM con panel, sensores y controles en distintas cantidades. Ninguna variante coincide exactamente con el kit de ML (4 PIR + 4 puertas + 2 controles + sirena + RFID)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1066980377375": {
+     "veredicto": "variante",
+     "que_es": "Sistema de alarma WiFi+2G Tuya con kits (A–H) y accesorios sueltos; la foto muestra solo un sensor PIR. No se sabe qué kit equivale al de ML",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_716871-MLA114748502016_082026-F.jpg": {
+   "busqueda": "alarma inalambrica antirrobo con control remoto",
+   "producto": "Kit de alarma inalámbrica Tuya WiFi + GSM con panel, sensor PIR, sensor de puerta/ventana, 2 controles, 2 tags RFID y sirena",
+   "titulo_ml": "Kit Alarma Inalámbrica Tuya Wifi Gsm Sensor Ventana Antirobo Negro",
+   "precio_ml": 148029,
+   "unidades_ml": 1,
+   "ofertas": {
+    "681415623427": {
+     "veredicto": "variante",
+     "que_es": "Sistema de alarma WiFi+GSM Tuya; la foto muestra solo el panel y no confirma los accesorios del kit",
+     "variante": null,
+     "unidades": 1
+    },
+    "806869609467": {
+     "veredicto": "mismo",
+     "que_es": "Alarma Tuya WiFi+GSM con panel y accesorios (la foto muestra el kit completo); 2G+WIFI con enchufe UK",
+     "variante": 0,
+     "unidades": 1
+    },
+    "1093659395812": {
+     "veredicto": "variante",
+     "que_es": "Panel de alarma Tuya con teclado y SOS, solo el panel",
+     "variante": null,
+     "unidades": 1
+    },
+    "680361788446": {
+     "veredicto": "variante",
+     "que_es": "Kit de alarma con timbre inalámbrico y sensor de movimiento; la foto muestra solo el panel",
+     "variante": null,
+     "unidades": 1
+    },
+    "798184299717": {
+     "veredicto": "mismo",
+     "que_es": "Alarma Tuya WiFi+GSM con kit completo de sensores, controles, tags y sirena; 2G+WIFI",
+     "variante": 0,
+     "unidades": 1
+    },
+    "888089625714": {
+     "veredicto": "variante",
+     "que_es": "Alarma 4G+WiFi en kits con panel, controles y sensores; ninguna variante incluye el kit completo con sirena y tags",
+     "variante": null,
+     "unidades": 1
+    },
+    "1094598249066": {
+     "veredicto": "variante",
+     "que_es": "Sistema de alarma con panel y accesorios sueltos; el kit completo no se lista como variante",
+     "variante": null,
+     "unidades": 1
+    },
+    "634637390290": {
+     "veredicto": "mismo",
+     "que_es": "Alarma WiFi+GSM Tuya; kit 2G con panel, 2 controles, sensor de puerta, PIR y sirena",
+     "variante": 1,
+     "unidades": 1
+    },
+    "1066250578985": {
+     "veredicto": "variante",
+     "que_es": "Sistema de alarma GSM WiFi Tuya con kits de varios tamaños y accesorios sueltos; el contenido de los kits no está claro",
+     "variante": null,
+     "unidades": 1
+    },
+    "805091027760": {
+     "veredicto": "mismo",
+     "que_es": "Alarma Tuya WiFi+GSM con kit completo de sensores, controles, tags y sirena; 2G+WIFI",
+     "variante": 0,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.0521
 }

@@ -801,5 +801,19 @@ USD 0,023) y mismo producto (Claude Sonnet, USD 0,11). Las 3 quedaron descartada
 y la mopa por saturación (los 2 primeros venden el 100 % y el 88 %); la almohada pasó demanda y
 saturación, y 1688 tiene el mismo producto (11 de 20 ofertas), pero las publicaciones que son esa
 almohada se venden a $32.489, no a los $54.999 que el agente supuso, y el margen da −29 %. Valor por
-peso 0, con USD 0,68 en total. Es una corrida en dev: no compara brazos. Falta: más pilotos en dev
-y el prerregistro de test (`data/evaluacion/test3/`).
+peso 0, con USD 0,68 en total.
+
+Pilotos 2 a 4 en dev, lanzados desde la sesión con el aviso de fotos ya puesto: cada uno probó 1688
+una vez como mucho y siguió, y costó USD 0,13 a 0,25 de modelo (contra 0,54 del primero). Propusieron
+1, 4 y 3 hipótesis; la almohada cervical volvió en dos y la funda de sillón en dos. Capturamos a
+mano sus 8 búsquedas (`captura_ml_react_dev_2026-12-10.json`; el nombre ordena después de una
+captura vieja sin fotos de «fuente de agua para gatos», porque cuando una búsqueda está en dos
+archivos los filtros usan la del último) y corrimos los mismos pasos. Pasó una: el soporte de
+notebook de aluminio del piloto 3 (margen 7,1 %, $461.829 ajustado por riesgo). Las demás cayeron
+por saturación (aspiradora, funda anti-pelos, fuente de agua por reseñas) o por margen (alarma
+3,7 %, funda de 3 cuerpos −11,7 %, las dos almohadas −35 % y −37 %: otra vez el precio de venta
+supuesto muy por encima del real). Valor por peso de los 4 pilotos: 0, 0, 967 y 0 (media 242,
+mediana 0), con USD 0,27 a 0,87 por corrida contando jueces y Apify (en los pilotos 2 y 3 Apify
+anotó 0 y se estima a USD 0,013 por foto). Son corridas en dev, sin prerregistro: no se comparan
+con los números de test de los otros brazos. Falta: el prerregistro de test
+(`data/evaluacion/test3/`).

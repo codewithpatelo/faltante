@@ -1,12 +1,19 @@
 {
  "particion": "escala_dev_react_r3",
  "cambios": {
-  "cny_por_usd": 6.677358,
-  "ars_por_usd": 1640,
+  "cny_por_usd": 6.68555,
+  "ars_por_usd": 1655,
   "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
-  "actualizado": "2026-12-02T17:00:00.000Z"
+  "actualizado": "2026-12-10T14:05:00.000Z"
  },
- "ranking": [],
+ "ranking": [
+  {
+   "id": "R004.P1",
+   "grupo": "R004",
+   "puntaje": 461829,
+   "hipotesis": "Conviene importar 1000 unidades de «Soporte de notebook de aluminio plegable, 6 niveles con traba a presión y topes de goma atornillados (no pegados), con funda de transporte y ancho ampliado para 17\"» de 1688 (≈ $2,218 cada una en origen, $3,724 puesta en Argentina; p. ej. oferta 1084596396369, desde 2 unidades) y venderlo a ≈ $15,769 en Mercado Libre a Personas que trabajan entre 8 y 12 horas por día frente a una notebook en su casa o en una oficina chica, que ya arrastran contracturas cervicales, mareos y dolor de cabeza, y que además cosen, estudian o dan clase en el mismo escritorio que quiere Terminar la jornada sin dolor de cuello, de hombros y de espalda, y dormir de corrido sin amanecer contracturado pero El escritorio no está a la altura de la vista y lo que compraron para aliviarse se queda corto: el soporte se les desarma o se les corre, la almohada no tiene funda de repuesto ni se adapta a su cuello, y no tienen tiempo ni plata para ir al kinesiólogo todas las semanas. Ganancia esperada del lote: $872,167 sobre $3,724,000 invertidos (23.4%); probabilidad de superar el margen de referencia: 53%. Riesgos: reseñas de los líderes sin medir."
+  }
+ ],
  "grupos": [
   {
    "id": "R001",
@@ -82,9 +89,9 @@
      "id": "R003.P1",
      "producto": "Almohada cervical viscoelástica ergonómica con doble altura y dos fundas lavables (una puesta y una de repuesto), en funda de algodón con cierre",
      "busqueda_ml": "almohada cervical viscoelastica con funda",
-     "estado": "falta dato",
-     "en": "4 proveedor",
-     "motivo": "falta buscarlo por imagen en 1688",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -35.1% a $34,204 (referencia del sector: 5.2%); costo puesto $21,018",
      "evidencia": {
       "restriccion": {
        "regimen": "libre",
@@ -98,7 +105,387 @@
        "precio_mediano": 21439,
        "vendidos_del_lider_tipico": 10000,
        "resenas_del_lider_tipico": null,
-       "lideres_de_marca": []
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 34204,
+       "publicaciones_halladas": [
+        "Almohada Inteligente Ergonómica Cervical Gadnic Espuma Viscoelástica Memory Foam Funda Ice Silk Efecto Cooling Diseño Mariposa Doble Altura Hipoalergénica Apoyo De Brazos",
+        "Almohada Viscoelastica Cervical Inteligente Confort Funda"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 19,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 19.74,
+         "lote": 19.74,
+         "mejor": 19.74,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+         "id": "1059773720045",
+         "titulo": "2026美容床枕头美容院枕头乳胶棉按摩床小枕头美睫防塌推拿记忆枕",
+         "proveedor": "武汉方鑫日用品有限公司",
+         "tipo": null,
+         "antiguedad": 1,
+         "vendidos": 481,
+         "peso_kg": 0.178
+        },
+        {
+         "minimo": 1,
+         "chico": 15.0,
+         "lote": 13.5,
+         "mejor": 13.5,
+         "escalon": 1000,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+         "id": "935128899509",
+         "titulo": "枕头护颈椎助睡眠单人男枕芯一对家用学生宿舍单个整头久睡不塌陷",
+         "proveedor": "佛山市启拓辰科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 441,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 16.9,
+         "lote": 16.9,
+         "mejor": 16.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+         "id": "1090139718953",
+         "titulo": "护颈记忆棉枕太空枕颈椎枕头睡眠学生宿舍记忆枕太空分区护颈枕",
+         "proveedor": "浦江卓颜秀色家纺有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 3370,
+         "peso_kg": 1.282
+        },
+        {
+         "minimo": 1,
+         "chico": 19.13,
+         "lote": 19.13,
+         "mejor": 19.13,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+         "id": "1090063875760",
+         "titulo": "床枕头院枕头乳胶棉按摩床小枕头美睫防塌推拿记忆枕",
+         "proveedor": "湖州编霄百货有限公司",
+         "tipo": null,
+         "antiguedad": 1,
+         "vendidos": 3,
+         "peso_kg": 0.178
+        },
+        {
+         "minimo": 1,
+         "chico": 17.74,
+         "lote": 17.74,
+         "mejor": 17.74,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+         "id": "1094721676481",
+         "titulo": "按摩床小枕头美睫防塌推拿记忆枕2026床枕头院枕头乳胶棉",
+         "proveedor": "徐州维傲立商贸有限公司",
+         "tipo": null,
+         "antiguedad": 1,
+         "vendidos": 0,
+         "peso_kg": 1
+        },
+        {
+         "minimo": 1,
+         "chico": 21.93,
+         "lote": 21.93,
+         "mejor": 21.93,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+         "id": "1069725926971",
+         "titulo": "2025美容床枕头美容院枕头乳胶棉按摩床小枕头美睫防塌推拿记忆枕",
+         "proveedor": "杭州梦与实商贸有限公司",
+         "tipo": null,
+         "antiguedad": 1,
+         "vendidos": 56,
+         "peso_kg": 1
+        },
+        {
+         "minimo": 1,
+         "chico": 24.26,
+         "lote": 24.26,
+         "mejor": 24.26,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+         "id": "1090401101444",
+         "titulo": "2025美容床枕头美容院枕头乳胶棉按摩床小枕头美睫防塌推拿记忆枕",
+         "proveedor": "常州点果商贸有限公司",
+         "tipo": null,
+         "antiguedad": 1,
+         "vendidos": 4,
+         "peso_kg": 0.001
+        },
+        {
+         "minimo": 1,
+         "chico": 30.0,
+         "lote": 30.0,
+         "mejor": 30.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+         "id": "45865521970",
+         "titulo": "慢回弹记忆枕深睡眠护颈椎枕高密度记忆棉枕芯两用波浪形记忆枕",
+         "proveedor": "广州聚优家居用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 12,
+         "vendidos": 5604,
+         "peso_kg": 1.15
+        },
+        {
+         "minimo": 1,
+         "chico": 19.79,
+         "lote": 19.79,
+         "mejor": 19.79,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+         "id": "1091653687593",
+         "titulo": "2026美容床枕头美容院枕头乳胶棉按摩床小枕头美睫防塌推拿记忆枕",
+         "proveedor": "徐州维傲立商贸有限公司",
+         "tipo": null,
+         "antiguedad": 1,
+         "vendidos": 0,
+         "peso_kg": 1
+        },
+        {
+         "minimo": 1,
+         "chico": 21.04,
+         "lote": 21.04,
+         "mejor": 21.04,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+         "id": "1092910081452",
+         "titulo": "床枕头院枕头乳胶棉按摩床小枕头美睫防塌推拿记忆枕",
+         "proveedor": "湖州编霄百货有限公司",
+         "tipo": null,
+         "antiguedad": 1,
+         "vendidos": 3,
+         "peso_kg": 1
+        },
+        {
+         "minimo": 1,
+         "chico": 25.5,
+         "lote": 23.5,
+         "mejor": 23.5,
+         "escalon": 500,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+         "id": "993328082890",
+         "titulo": "枕头颈椎枕护颈椎助睡眠慢回弹蝶型深睡记忆棉枕芯成人枕跨境批发",
+         "proveedor": "海门区暖棉居纺织品厂",
+         "tipo": "生产加工",
+         "antiguedad": 5,
+         "vendidos": 43010,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 2,
+         "chico": 27.07,
+         "lote": 27.07,
+         "mejor": 27.07,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+         "id": "978039606103",
+         "titulo": "记忆枕慢回弹记忆棉枕头一对护颈枕蝶形枕颈椎枕批发 枕头",
+         "proveedor": "南通富亿森纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 5,
+         "vendidos": 4428,
+         "peso_kg": 1.125
+        },
+        {
+         "minimo": 1,
+         "chico": 23.9,
+         "lote": 23.9,
+         "mejor": 23.9,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+         "id": "916775897346",
+         "titulo": "跨境外贸蝶形记忆枕慢回弹记忆棉枕头枕芯颈椎枕蝴蝶护颈枕牛角枕",
+         "proveedor": "南通博格丽纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 31226,
+         "peso_kg": 1.2
+        },
+        {
+         "minimo": 1,
+         "chico": 28.0,
+         "lote": 28.0,
+         "mejor": 28.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+         "id": "1029129918671",
+         "titulo": "慢回弹蝶形护颈枕记忆棉睡眠枕头人体工程学颈椎枕记忆枕侧睡批发",
+         "proveedor": "南通海门汇思雅纺织品厂（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 4,
+         "vendidos": 9235,
+         "peso_kg": 1.05
+        },
+        {
+         "minimo": 2,
+         "chico": 32.0,
+         "lote": 32.0,
+         "mejor": 32.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+         "id": "1027332092425",
+         "titulo": "蝶形记忆棉枕头透气助睡眠单人学生宿舍专用护颈枕慢回弹跨境外贸",
+         "proveedor": "南通枕安轩纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 11231,
+         "peso_kg": 1.05
+        },
+        {
+         "minimo": 2,
+         "chico": 32.0,
+         "lote": 32.0,
+         "mejor": 32.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+         "id": "1087075766694",
+         "titulo": "跨境亚马逊外贸记忆枕芯慢回弹蝶形枕头透气护颈牛角枕睡眠颈椎枕",
+         "proveedor": "南通趣吱吱纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 10226,
+         "peso_kg": 1.05
+        },
+        {
+         "minimo": 2,
+         "chico": 27.0,
+         "lote": 27.0,
+         "mejor": 27.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+         "id": "1047157191884",
+         "titulo": "爆款跨境亚马逊牛角蝶形枕护颈枕记忆棉慢回弹记忆枕颈椎枕头枕芯",
+         "proveedor": "南通梦麒安芯纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 28987,
+         "peso_kg": 1.1
+        },
+        {
+         "minimo": 2,
+         "chico": 32.0,
+         "lote": 32.0,
+         "mejor": 32.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+         "id": "1054856534541",
+         "titulo": "跨境牛角蝴蝶形记忆枕芯成人侧睡护颈椎枕慢回弹不塌陷记忆棉枕头",
+         "proveedor": "南通枕星吉纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 4840,
+         "peso_kg": 1.05
+        },
+        {
+         "minimo": 1,
+         "chico": 39.99,
+         "lote": 39.99,
+         "mejor": 39.99,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_900599-MLA121090563396_122026-F.jpg",
+         "id": "1048562258621",
+         "titulo": "跨境亚马逊蝶形飞机记忆枕慢回弹记忆棉枕头不塌护颈枕成人颈椎枕",
+         "proveedor": "南通聚之鑫纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 999,
+         "peso_kg": 1.1
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        2.02,
+        3.57,
+        5.98
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 15.0,
+        "lote": 13.5,
+        "mejor": 13.5,
+        "escalon": 1000,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_953698-MLA110272330837_042026-F.jpg",
+        "id": "935128899509",
+        "titulo": "枕头护颈椎助睡眠单人男枕芯一对家用学生宿舍单个整头久睡不塌陷",
+        "proveedor": "佛山市启拓辰科技有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 9,
+        "vendidos": 441,
+        "peso_kg": 0.3
+       }
+      },
+      "margen": {
+       "precio_ars": 34204,
+       "lote": 1000,
+       "envio_ars": 7000,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 11275,
+         "costo_puesto_ars": 17857,
+         "margen_neto_pct": -19.2
+        },
+        "base": {
+         "ingreso_neto_ars": 9001,
+         "costo_puesto_ars": 21018,
+         "margen_neto_pct": -35.1
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 4938,
+         "costo_puesto_ars": 28251,
+         "margen_neto_pct": -68.2
+        }
+       },
+       "fob_maximo_usd": -3.2
+      },
+      "oportunidad": {
+       "lote": 1000,
+       "fob_ars": 5908,
+       "costo_puesto_ars": 21018,
+       "precio_ars": 34204,
+       "ganancia_por_unidad_ars": {
+        "optimista": -6582,
+        "base": -12017,
+        "pesimista": -23313
+       },
+       "ganancia_esperada_del_lote_ars": -12993833,
+       "inversion_ars": 21018000,
+       "retorno_esperado_pct": -61.8,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": -1,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
       }
      }
     }
@@ -115,9 +502,9 @@
      "id": "R004.P1",
      "producto": "Soporte de notebook de aluminio plegable, 6 niveles con traba a presión y topes de goma atornillados (no pegados), con funda de transporte y ancho ampliado para 17\"",
      "busqueda_ml": "soporte notebook aluminio plegable reforzado",
-     "estado": "falta dato",
-     "en": "4 proveedor",
-     "motivo": "falta buscarlo por imagen en 1688",
+     "estado": "hipótesis",
+     "en": null,
+     "motivo": "margen neto base 7.1%; lote de 1000",
      "evidencia": {
       "restriccion": {
        "regimen": "libre",
@@ -131,9 +518,246 @@
        "precio_mediano": 12495,
        "vendidos_del_lider_tipico": 7500,
        "resenas_del_lider_tipico": null,
-       "lideres_de_marca": []
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 15769,
+       "publicaciones_halladas": [
+        "Soporte Notebook Base Eleva Aluminio Computadora Home Office",
+        "Soporte Para Notebook Gadnic Aluminio Compatible Hasta 15.6 Pulgadas Plegable 6 Alturas Regulables Inclinacion 15 A 40 Grados Apoyos Silicona"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 10,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 9.0,
+         "lote": 9.0,
+         "mejor": 9.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+         "id": "1023743179671",
+         "titulo": "笔记本电脑支架增高架铝合金散热折叠便携托架升降抬高垫可折叠",
+         "proveedor": "东莞市寮步捷诚贸易行（个体工商户）",
+         "tipo": "经销批发",
+         "antiguedad": 1,
+         "vendidos": 51411,
+         "peso_kg": 0.26
+        },
+        {
+         "minimo": 1,
+         "chico": 10.5,
+         "lote": 10.5,
+         "mejor": 10.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+         "id": "1078766265781",
+         "titulo": "跨境铝合金笔记本电脑支架折叠收纳式便携桌面增高升降平板支撑架",
+         "proveedor": "汕头市澄海区鸿特塑料制品厂(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 13750,
+         "peso_kg": 0.9
+        },
+        {
+         "minimo": 1,
+         "chico": 8.5,
+         "lote": 8.5,
+         "mejor": 8.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+         "id": "1068253093410",
+         "titulo": "N3铝合金笔记本电脑支架跨境便捷式可收纳升降手机支架散热调节架",
+         "proveedor": "汕头市澄海区冠典塑料制品厂(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 12843,
+         "peso_kg": 0.5
+        },
+        {
+         "minimo": 2,
+         "chico": 7.72,
+         "lote": 7.72,
+         "mejor": 7.72,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+         "id": "1084596396369",
+         "titulo": "N3铝合金笔记本电脑支架跨境便捷式可收纳升降手机支架散热调节架",
+         "proveedor": "汕头市澄海区聚叁利贸易商行(个体工商户)",
+         "tipo": "经销批发",
+         "antiguedad": 2,
+         "vendidos": 15864,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 1,
+         "chico": 9.3,
+         "lote": 9.3,
+         "mejor": 9.3,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+         "id": "1075187083481",
+         "titulo": "铝合金笔记本支架跨境电脑平板手机支架增高散热可折叠升降便捷架",
+         "proveedor": "汕头市澄海区冠典塑料制品厂(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 1737,
+         "peso_kg": 0.2
+        },
+        {
+         "minimo": 1,
+         "chico": 8.88,
+         "lote": 8.88,
+         "mejor": 8.88,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+         "id": "1081966161779",
+         "titulo": "笔记本电脑手机支架多功能折叠稳固散热平板支架跨境便捷铝合金架",
+         "proveedor": "汕头市澄海区冠典塑料制品厂(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 554,
+         "peso_kg": 0.9
+        },
+        {
+         "minimo": 1,
+         "chico": 9.5,
+         "lote": 9.5,
+         "mejor": 9.5,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+         "id": "1074862882870",
+         "titulo": "跨境爆款N8笔记本电脑支架双层桌面铝合金折叠散热升降电脑支架",
+         "proveedor": "汕头市澄海区粤皇塑料制品厂（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 3005,
+         "peso_kg": 0.193
+        },
+        {
+         "minimo": 1,
+         "chico": 10.0,
+         "lote": 10.0,
+         "mejor": 10.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+         "id": "1078774117354",
+         "titulo": "N3笔记本电脑支架桌面立式散热显示器支架折叠升降铝合金支架批发",
+         "proveedor": "汕头市澄海区鸿特塑料制品厂(个体工商户)",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 3334,
+         "peso_kg": 0.28
+        },
+        {
+         "minimo": 1,
+         "chico": 8.2,
+         "lote": 8.2,
+         "mejor": 8.2,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+         "id": "1098895384032",
+         "titulo": "N3铝合金笔记本电脑支架折叠可升降散热便携收纳笔记本桌面支撑架",
+         "proveedor": "深圳市源闫汇升贸易有限公司",
+         "tipo": null,
+         "antiguedad": 1,
+         "vendidos": 149,
+         "peso_kg": 0.9
+        },
+        {
+         "minimo": 1,
+         "chico": 8.8,
+         "lote": 8.8,
+         "mejor": 8.8,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_865297-MLA100025368181_122025-F.jpg",
+         "id": "1075512932149",
+         "titulo": "铝合金便携笔记本电脑支架7档可折叠可调节悬空增高散热跨境热卖",
+         "proveedor": "汕头市澄海区邦硕塑料制品厂（个体工商户）",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 10378,
+         "peso_kg": 0.206
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        1.15,
+        1.34,
+        1.57
+       ],
+       "ejemplo": {
+        "minimo": 2,
+        "chico": 7.72,
+        "lote": 7.72,
+        "mejor": 7.72,
+        "escalon": 2,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_682239-MLA82425989792_022025-F.jpg",
+        "id": "1084596396369",
+        "titulo": "N3铝合金笔记本电脑支架跨境便捷式可收纳升降手机支架散热调节架",
+        "proveedor": "汕头市澄海区聚叁利贸易商行(个体工商户)",
+        "tipo": "经销批发",
+        "antiguedad": 2,
+        "vendidos": 15864,
+        "peso_kg": 0.3
+       }
+      },
+      "margen": {
+       "precio_ars": 15769,
+       "lote": 1000,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 5889,
+         "costo_puesto_ars": 3327,
+         "margen_neto_pct": 16.3
+        },
+        "base": {
+         "ingreso_neto_ars": 4840,
+         "costo_puesto_ars": 3724,
+         "margen_neto_pct": 7.1
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 2858,
+         "costo_puesto_ars": 4651,
+         "margen_neto_pct": -11.4
+        }
+       },
+       "fob_maximo_usd": 1.49
+      },
+      "oportunidad": {
+       "lote": 1000,
+       "fob_ars": 2218,
+       "costo_puesto_ars": 3724,
+       "precio_ars": 15769,
+       "ganancia_por_unidad_ars": {
+        "optimista": 2562,
+        "base": 1116,
+        "pesimista": -1793
+       },
+       "ganancia_esperada_del_lote_ars": 872167,
+       "inversion_ars": 3724000,
+       "retorno_esperado_pct": 23.4,
+       "probabilidad_de_superar_el_piso": 0.53,
+       "puntaje": 461829,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
       }
-     }
+     },
+     "hipotesis": "Conviene importar 1000 unidades de «Soporte de notebook de aluminio plegable, 6 niveles con traba a presión y topes de goma atornillados (no pegados), con funda de transporte y ancho ampliado para 17\"» de 1688 (≈ $2,218 cada una en origen, $3,724 puesta en Argentina; p. ej. oferta 1084596396369, desde 2 unidades) y venderlo a ≈ $15,769 en Mercado Libre a Personas que trabajan entre 8 y 12 horas por día frente a una notebook en su casa o en una oficina chica, que ya arrastran contracturas cervicales, mareos y dolor de cabeza, y que además cosen, estudian o dan clase en el mismo escritorio que quiere Terminar la jornada sin dolor de cuello, de hombros y de espalda, y dormir de corrido sin amanecer contracturado pero El escritorio no está a la altura de la vista y lo que compraron para aliviarse se queda corto: el soporte se les desarma o se les corre, la almohada no tiene funda de repuesto ni se adapta a su cuello, y no tienen tiempo ni plata para ir al kinesiólogo todas las semanas. Ganancia esperada del lote: $872,167 sobre $3,724,000 invertidos (23.4%); probabilidad de superar el margen de referencia: 53%. Riesgos: reseñas de los líderes sin medir."
     }
    ],
    "estado": "sigue: los líderes de sus productos vendieron 63000"

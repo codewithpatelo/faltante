@@ -4,16 +4,16 @@
  "juez": "claude-sonnet-5-5",
  "juez_de_competidores": "claude-haiku-5-5",
  "costo": {
+  "tokens_entrada": 216675,
+  "tokens_salida": 10956,
+  "usd": 0.5429,
+  "segundos": 70.3
+ },
+ "costo_competidores": {
   "tokens_entrada": 0,
   "tokens_salida": 0,
   "usd": 0.0,
   "segundos": 0
- },
- "costo_competidores": {
-  "tokens_entrada": 9267,
-  "tokens_salida": 13536,
-  "usd": 0.0077,
-  "segundos": 52.2
  },
  "competidores": {
   "R001.P1": {
@@ -104,6 +104,421 @@
    "Bebedero Automático Mtl Mascotas Perros Gatos 3 Litros Con Filtro Luz Usb Fuente Agua Corriente Silenciosa Recargable Purificador Higiénico Durable Práctico Diseño Compacto": null
   }
  },
- "fotos": {},
- "costo_acumulado_usd": 0.0077
+ "fotos": {
+  "https://http2.mlstatic.com/D_NQ_NP_2X_972147-MLA114213304783_072026-F.jpg": {
+   "busqueda": "funda sofa elastica antideslizante ajustable",
+   "producto": "Funda de sofá elastizada de 3 cuerpos con volado (falda), tela texturada de cuadritos, ajustable",
+   "titulo_ml": "Funda De Sofá Sillón 3 Cuerpo Elastizada Ajustable Calidad",
+   "precio_ml": 50430,
+   "unidades_ml": 1,
+   "ofertas": {
+    "1060543452889": {
+     "veredicto": "mismo",
+     "que_es": "funda de sofá elástica con volado, tela burbuja, varios tamaños",
+     "variante": 2,
+     "unidades": 1
+    },
+    "826913739671": {
+     "veredicto": "mismo",
+     "que_es": "funda de sofá elástica de burbuja con volado, varios tamaños",
+     "variante": 15,
+     "unidades": 1
+    },
+    "641354559707": {
+     "veredicto": "variante",
+     "que_es": "funda de sofá impermeable elástica, lisa, con versión con volado o sin volado",
+     "variante": null,
+     "unidades": 1
+    },
+    "1063895699149": {
+     "veredicto": "variante",
+     "que_es": "funda de sofá elástica con volado ondulado, tela jacquard",
+     "variante": null,
+     "unidades": 1
+    },
+    "1076863167127": {
+     "veredicto": "variante",
+     "que_es": "funda de sofá elástica estilo crema, versión con volado o sin volado, tela lisa texturada",
+     "variante": null,
+     "unidades": 1
+    },
+    "608414548469": {
+     "veredicto": "mismo",
+     "que_es": "funda de sofá elástica de burbuja con volado, varios tamaños",
+     "variante": 11,
+     "unidades": 1
+    },
+    "934562214363": {
+     "veredicto": "mismo",
+     "que_es": "funda de sofá elástica de burbuja con volado, por cantidad de plazas",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1071977122756": {
+     "veredicto": "mismo",
+     "que_es": "funda de sofá elástica de burbuja con volado, varios tamaños",
+     "variante": 5,
+     "unidades": 1
+    },
+    "896977500541": {
+     "veredicto": "variante",
+     "que_es": "funda de sofá elástica con volado ondulado, tela jacquard",
+     "variante": null,
+     "unidades": 1
+    },
+    "1036081289162": {
+     "veredicto": "variante",
+     "que_es": "funda de sofá elástica de otra tela, con o sin volado, antiarañazos",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_932936-MLA115778121185_082026-F.jpg": {
+   "busqueda": "almohada cervical viscoelastica",
+   "producto": "Almohada cervical de espuma viscoelástica (memory foam) con forma ondulada/contorneada, 60x40cm",
+   "titulo_ml": "Almohada Inteligente Espuma Viscoelastica Comodidad 60x40cm",
+   "precio_ml": 16980,
+   "unidades_ml": 1,
+   "ofertas": {
+    "976232950584": {
+     "veredicto": "variante",
+     "que_es": "Almohada de memory foam para parejas (con hueco para el brazo) o tipo cuerno; también fundas sueltas",
+     "variante": null,
+     "unidades": 1
+    },
+    "939150922803": {
+     "veredicto": "variante",
+     "que_es": "Almohada ondulada de memory foam para spa/camilla, 30*50cm",
+     "variante": null,
+     "unidades": 1
+    },
+    "1050181246723": {
+     "veredicto": "mismo",
+     "que_es": "Almohada ondulada de memory foam con borde, 60*40 disponible",
+     "variante": 1,
+     "unidades": 1
+    },
+    "964237281865": {
+     "veredicto": "otro",
+     "que_es": "Almohadilla/cojín de asiento de memory foam",
+     "variante": null,
+     "unidades": 1
+    },
+    "1046622108108": {
+     "veredicto": "variante",
+     "que_es": "Almohada cervical de memory foam ondulada, solo 30*50cm",
+     "variante": null,
+     "unidades": 1
+    },
+    "963903319823": {
+     "veredicto": "variante",
+     "que_es": "Almohada cervical de memory foam ondulada, solo 30*50cm",
+     "variante": null,
+     "unidades": 1
+    },
+    "1090139718953": {
+     "veredicto": "mismo",
+     "que_es": "Almohada cervical de memory foam contorneada, núcleo 60*40 disponible",
+     "variante": 2,
+     "unidades": 1
+    },
+    "633221026524": {
+     "veredicto": "mismo",
+     "que_es": "Almohada ondulada de memory foam, 60*40 disponible",
+     "variante": 2,
+     "unidades": 1
+    },
+    "1063459532902": {
+     "veredicto": "variante",
+     "que_es": "Almohada cervical de memory foam ondulada, un solo tamaño sin especificar",
+     "variante": null,
+     "unidades": 1
+    },
+    "641748485895": {
+     "veredicto": "variante",
+     "que_es": "Almohada rectangular tipo pan de memory foam, 60*38 disponible",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg": {
+   "busqueda": "almohada cervical viscoelastica",
+   "producto": "Almohada cervical ortopédica de espuma viscoelástica (memory foam) en forma de mariposa, una unidad, con funda",
+   "titulo_ml": "Almohada Cervical Ortopédica Ergonómica Espuma Viscoelástica Inteligente Memory Foam Antiestrés para Dolor de Cuello y Espalda Blanco",
+   "precio_ml": 47499,
+   "unidades_ml": 1,
+   "ofertas": {
+    "993328082890": {
+     "veredicto": "mismo",
+     "que_es": "Almohada cervical mariposa 4D de memory foam, una pieza con funda",
+     "variante": 3,
+     "unidades": 1
+    },
+    "1027332092425": {
+     "veredicto": "mismo",
+     "que_es": "Almohada cervical mariposa de memory foam, varios modelos y fundas sueltas",
+     "variante": 11,
+     "unidades": 1
+    },
+    "1047157191884": {
+     "veredicto": "mismo",
+     "que_es": "Almohada cervical mariposa/cuerno de memory foam 41x62cm con funda",
+     "variante": 0,
+     "unidades": 1
+    },
+    "978039606103": {
+     "veredicto": "variante",
+     "que_es": "Almohada cervical mariposa de memory foam 60x41x13, título dice un par",
+     "variante": null,
+     "unidades": 1
+    },
+    "803358308581": {
+     "veredicto": "otro",
+     "que_es": "Fundas para almohada mariposa, sin el relleno",
+     "variante": null,
+     "unidades": 1
+    },
+    "1048562258621": {
+     "veredicto": "mismo",
+     "que_es": "Almohada cervical mariposa de memory foam 61x41x13/9cm, una pieza",
+     "variante": 0,
+     "unidades": 1
+    },
+    "916775897346": {
+     "veredicto": "variante",
+     "que_es": "Almohada cervical mariposa/cuerno de memory foam, varios tamaños y fundas",
+     "variante": null,
+     "unidades": 1
+    },
+    "890666805725": {
+     "veredicto": "mismo",
+     "que_es": "Almohada cervical mariposa de memory foam, con distintos modelos, forros y fundas sueltas",
+     "variante": 29,
+     "unidades": 1
+    },
+    "1087075766694": {
+     "veredicto": "variante",
+     "que_es": "Almohada cervical mariposa/cuerno de memory foam, modelos y fundas sueltas",
+     "variante": null,
+     "unidades": 1
+    },
+    "1054856534541": {
+     "veredicto": "variante",
+     "que_es": "Almohada cervical mariposa/cuerno de memory foam para dormir de lado",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_648521-MLA116213314854_092026-F.jpg": {
+   "busqueda": "funda de sillón elastizada 3 cuerpos",
+   "producto": "Funda de sillón elastizada de pana/tela para sofá de 3 cuerpos con apoyabrazos, para largo de 2,00 m, color gris",
+   "titulo_ml": "Funda De Sillon Elastizada Pana 3 Cuerpos Largo 2,00 Mts Gris",
+   "precio_ml": 58199,
+   "unidades_ml": 1,
+   "ofertas": {
+    "710369789182": {
+     "veredicto": "variante",
+     "que_es": "Funda elástica para sofá cama sin apoyabrazos, talle grande para 190-210 cm",
+     "variante": null,
+     "unidades": 1
+    },
+    "703638199887": {
+     "veredicto": "variante",
+     "que_es": "Funda elástica para sofá cama sin apoyabrazos, talle grande para 190-210 cm",
+     "variante": null,
+     "unidades": 1
+    },
+    "963141717035": {
+     "veredicto": "otro",
+     "que_es": "Rascador autoadhesivo para gatos que protege el sofá",
+     "variante": null,
+     "unidades": 1
+    },
+    "983879336697": {
+     "veredicto": "otro",
+     "que_es": "Rascador autoadhesivo para gatos que protege el sofá",
+     "variante": null,
+     "unidades": 1
+    },
+    "981826558782": {
+     "veredicto": "otro",
+     "que_es": "Rascador autoadhesivo para gatos que protege el sofá",
+     "variante": null,
+     "unidades": 1
+    },
+    "897799127999": {
+     "veredicto": "mismo",
+     "que_es": "Funda elástica de punto para sofá con apoyabrazos, varios talles; L para 3 plazas de 190-230 cm",
+     "variante": 32,
+     "unidades": 1
+    },
+    "885361963878": {
+     "veredicto": "variante",
+     "que_es": "Funda elástica para sofá cama sin apoyabrazos, talle grande para 190-230 cm",
+     "variante": null,
+     "unidades": 1
+    },
+    "626353539208": {
+     "veredicto": "mismo",
+     "que_es": "Funda elástica de punto para sofá con apoyabrazos, varios talles; L para 190-230 cm",
+     "variante": 9,
+     "unidades": 1
+    },
+    "594536703980": {
+     "veredicto": "mismo",
+     "que_es": "Funda elástica de punto para sofá con apoyabrazos, varios talles; L para 3 plazas de 190-230 cm",
+     "variante": 31,
+     "unidades": 1
+    },
+    "1092863440678": {
+     "veredicto": "otro",
+     "que_es": "Rascador autoadhesivo para gatos que protege el sofá",
+     "variante": null,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_693458-MLA100072088117_122025-F.jpg": {
+   "busqueda": "bebedero fuente gato luz led apagable",
+   "producto": "Fuente de agua recirculante eléctrica para mascotas, 2.4 L, con bomba, luz LED, tazón de acero inoxidable y adaptador de 5V, modelo flor",
+   "titulo_ml": "Fuente De Agua Recirculante Gadnic 2.4 L 5v Tres Modos Bomba Silenciosa Luz Led Para Gatos Y Perros",
+   "precio_ml": 75999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "867153750638": {
+     "veredicto": "mismo",
+     "que_es": "Fuente eléctrica para mascotas con varias formas y capacidades; incluye una de 2.4 L redonda de acero",
+     "variante": 8,
+     "unidades": 1
+    },
+    "950694192632": {
+     "veredicto": "mismo",
+     "que_es": "Fuente eléctrica para mascotas modelo flor 2.5L/2.4L, con varias opciones y alfombrilla suelta",
+     "variante": 18,
+     "unidades": 1
+    },
+    "1007765736782": {
+     "veredicto": "mismo",
+     "que_es": "Fuente eléctrica redonda de 2.4 L para mascotas, con filtros de repuesto en las variantes",
+     "variante": 13,
+     "unidades": 1
+    },
+    "962558939587": {
+     "veredicto": "mismo",
+     "que_es": "Fuente eléctrica de 2.4 L para mascotas con corte por falta de agua; también vende filtros",
+     "variante": 22,
+     "unidades": 1
+    },
+    "992397011223": {
+     "veredicto": "otro",
+     "que_es": "Filtro de espuma de repuesto para fuente de mascotas",
+     "variante": null,
+     "unidades": 1
+    },
+    "946541319610": {
+     "veredicto": "mismo",
+     "que_es": "Fuente eléctrica de 2.4 L para mascotas modelo flor; también vende alfombrilla",
+     "variante": 18,
+     "unidades": 1
+    },
+    "1075787357496": {
+     "veredicto": "otro",
+     "que_es": "Filtros de carbón activado de repuesto para fuente de mascotas",
+     "variante": null,
+     "unidades": 1
+    },
+    "999353405483": {
+     "veredicto": "otro",
+     "que_es": "Filtros de repuesto para fuente de mascotas modelo flor",
+     "variante": null,
+     "unidades": 1
+    },
+    "1044804206774": {
+     "veredicto": "mismo",
+     "que_es": "Fuente eléctrica de 2.4 L modelo flor con bandeja de acero; también vende filtros",
+     "variante": 7,
+     "unidades": 1
+    },
+    "1025670637578": {
+     "veredicto": "mismo",
+     "que_es": "Fuente eléctrica de 2.4 L modelo flor con bandeja de acero y adaptador; también vende filtros",
+     "variante": 8,
+     "unidades": 1
+    }
+   }
+  },
+  "https://http2.mlstatic.com/D_NQ_NP_2X_828470-MLA90148204291_082025-F.jpg": {
+   "busqueda": "bebedero fuente gato filtro repuesto",
+   "producto": "Bebedero fuente eléctrico para mascotas, con filtro, cuerpo rectangular blanco con tapa de acero inoxidable y surtidor en forma de flor, de unos 2,5 L",
+   "titulo_ml": "Bebedero Gatos Perro Fuente Agua Filtro Recipiente Mascota",
+   "precio_ml": 44999,
+   "unidades_ml": 1,
+   "ofertas": {
+    "867153750638": {
+     "veredicto": "mismo",
+     "que_es": "Bebedero fuente eléctrico para mascotas con varias capacidades y modelos",
+     "variante": 23,
+     "unidades": 1
+    },
+    "946541319610": {
+     "veredicto": "mismo",
+     "que_es": "Bebedero fuente eléctrico para mascotas con LED, varios modelos",
+     "variante": 1,
+     "unidades": 1
+    },
+    "846900929728": {
+     "veredicto": "otro",
+     "que_es": "Filtros de esponja en U para bebedero (repuesto)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1073324175563": {
+     "veredicto": "otro",
+     "que_es": "Filtros de repuesto para bebedero (repuesto)",
+     "variante": null,
+     "unidades": 1
+    },
+    "1006478350642": {
+     "veredicto": "mismo",
+     "que_es": "Bebedero fuente eléctrico 2,5 L para mascotas con filtro",
+     "variante": 2,
+     "unidades": 1
+    },
+    "950694192632": {
+     "veredicto": "mismo",
+     "que_es": "Bebedero fuente eléctrico 2,5 L con flor y filtro",
+     "variante": 13,
+     "unidades": 1
+    },
+    "1049639175017": {
+     "veredicto": "mismo",
+     "que_es": "Bebedero fuente eléctrico para mascotas con varias capacidades y modelos",
+     "variante": 23,
+     "unidades": 1
+    },
+    "798778651396": {
+     "veredicto": "mismo",
+     "que_es": "Bebedero fuente eléctrico 2,5 L con flor y filtro",
+     "variante": 0,
+     "unidades": 1
+    },
+    "932118372201": {
+     "veredicto": "mismo",
+     "que_es": "Bebedero fuente eléctrico 2,5 L con filtro de carbón activado",
+     "variante": 13,
+     "unidades": 1
+    },
+    "1005823685878": {
+     "veredicto": "mismo",
+     "que_es": "Bebedero fuente eléctrico 2,5 L para mascotas con LED, varios modelos",
+     "variante": 1,
+     "unidades": 1
+    }
+   }
+  }
+ },
+ "costo_acumulado_usd": 0.5506
 }

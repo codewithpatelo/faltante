@@ -1,10 +1,10 @@
 {
  "particion": "escala_dev_react_r4",
  "cambios": {
-  "cny_por_usd": 6.677358,
-  "ars_por_usd": 1640,
+  "cny_por_usd": 6.68555,
+  "ars_por_usd": 1655,
   "fuente": "open.er-api.com (CNY) y dolarapi.com, dólar oficial venta (ARS)",
-  "actualizado": "2026-12-02T17:00:00.000Z"
+  "actualizado": "2026-12-10T14:05:00.000Z"
  },
  "ranking": [],
  "grupos": [
@@ -18,9 +18,9 @@
      "id": "R001.P1",
      "producto": "Funda cubre sillón elastizada de pana/plush, universal 3 cuerpos hasta 230 cm, con faldón que cubre hasta el piso, 4 varillas de ajuste y tarjeta/video QR de colocación incluido; tela pre-lavada (no encoge)",
      "busqueda_ml": "funda de sillón elastizada 3 cuerpos",
-     "estado": "falta dato",
-     "en": "4 proveedor",
-     "motivo": "falta buscarlo por imagen en 1688",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -11.7% a $55,594 (referencia del sector: 5.2%); costo puesto $25,288",
      "evidencia": {
       "restriccion": {
        "regimen": "libre",
@@ -34,7 +34,195 @@
        "precio_mediano": 57599,
        "vendidos_del_lider_tipico": 1000,
        "resenas_del_lider_tipico": null,
-       "lideres_de_marca": []
+       "lideres_de_marca": [],
+       "precio_de_las_halladas": 55594,
+       "publicaciones_halladas": [
+        "Funda De Sofá Sillón 3 Cuerpo Elastizada Ajustable Calidad",
+        "Funda De Sillon Elastizada Pana 3 Cuerpos Largo 2,00 Mts Gris"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 7,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 40.0,
+         "lote": 40.0,
+         "mejor": 40.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_972147-MLA114213304783_072026-F.jpg",
+         "id": "1060543452889",
+         "titulo": "裙摆泡泡纱沙发套全包弹力沙发罩跨境批发耐磨防滑沙发巾垫防尘罩",
+         "proveedor": "安徽省青壹家纺有限责任公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 326,
+         "peso_kg": 1
+        },
+        {
+         "minimo": 1,
+         "chico": 46.6,
+         "lote": 46.6,
+         "mejor": 46.6,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_972147-MLA114213304783_072026-F.jpg",
+         "id": "826913739671",
+         "titulo": "跨境泡泡纱涤纶沙发套全包花边加厚防滑防尘沙发罩四季批发",
+         "proveedor": "南通水南纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 4,
+         "vendidos": 2739,
+         "peso_kg": 1.29
+        },
+        {
+         "minimo": 2,
+         "chico": 46.5,
+         "lote": 46.5,
+         "mejor": 46.5,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_972147-MLA114213304783_072026-F.jpg",
+         "id": "608414548469",
+         "titulo": "沙发套罩全包万能通用弹力防滑泡泡格裙摆跨境外贸批发定制沙发套",
+         "proveedor": "南通安布拉纺织科技有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 9,
+         "vendidos": 488043,
+         "peso_kg": 1.45
+        },
+        {
+         "minimo": 2,
+         "chico": 46.9,
+         "lote": 46.9,
+         "mejor": 46.9,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_972147-MLA114213304783_072026-F.jpg",
+         "id": "1071977122756",
+         "titulo": "亚马逊沙发套罩简约现代加厚L型贵妃沙发罩全包套全盖保护罩通用",
+         "proveedor": "通州区川姜镇布兰鸟家用纺织品厂",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 218,
+         "peso_kg": 1.45
+        },
+        {
+         "minimo": 1,
+         "chico": 38.0,
+         "lote": 38.0,
+         "mejor": 38.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_648521-MLA116213314854_092026-F.jpg",
+         "id": "897799127999",
+         "titulo": "纯色四季通用沙发罩北欧时尚针织弹力全包沙发套防尘沙发垫",
+         "proveedor": "绍兴康予纺织品有限公司",
+         "tipo": null,
+         "antiguedad": 2,
+         "vendidos": 7420,
+         "peso_kg": 1.5
+        },
+        {
+         "minimo": 1,
+         "chico": 51.4,
+         "lote": 51.4,
+         "mejor": 51.4,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_648521-MLA116213314854_092026-F.jpg",
+         "id": "626353539208",
+         "titulo": "全包高弹力加厚沙发套四季通用布艺格绒沙发罩全盖防尘扶手沙发垫",
+         "proveedor": "绍兴轩圆阁纺织有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 11,
+         "vendidos": 54013,
+         "peso_kg": 1.624
+        },
+        {
+         "minimo": 2,
+         "chico": 36.0,
+         "lote": 36.0,
+         "mejor": 36.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_648521-MLA116213314854_092026-F.jpg",
+         "id": "594536703980",
+         "titulo": "纯色四季通用沙发罩北欧时尚针织弹力全包沙发套防尘沙发垫",
+         "proveedor": "绍兴六航纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 11,
+         "vendidos": 198096,
+         "peso_kg": 1.295
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        5.38,
+        6.96,
+        7.69
+       ],
+       "ejemplo": {
+        "minimo": 2,
+        "chico": 36.0,
+        "lote": 36.0,
+        "mejor": 36.0,
+        "escalon": 2,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_648521-MLA116213314854_092026-F.jpg",
+        "id": "594536703980",
+        "titulo": "纯色四季通用沙发罩北欧时尚针织弹力全包沙发套防尘沙发垫",
+        "proveedor": "绍兴六航纺织品有限公司",
+        "tipo": "生产加工",
+        "antiguedad": 11,
+        "vendidos": 198096,
+        "peso_kg": 1.295
+       }
+      },
+      "margen": {
+       "precio_ars": 55594,
+       "lote": 1000,
+       "envio_ars": 7000,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 22485,
+         "costo_puesto_ars": 22061,
+         "margen_neto_pct": 0.8
+        },
+        "base": {
+         "ingreso_neto_ars": 18788,
+         "costo_puesto_ars": 25288,
+         "margen_neto_pct": -11.7
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 11528,
+         "costo_puesto_ars": 29360,
+         "margen_neto_pct": -32.1
+        }
+       },
+       "fob_maximo_usd": 2.36
+      },
+      "oportunidad": {
+       "lote": 1000,
+       "fob_ars": 11519,
+       "costo_puesto_ars": 25288,
+       "precio_ars": 55594,
+       "ganancia_por_unidad_ars": {
+        "optimista": 424,
+        "base": -6500,
+        "pesimista": -17832
+       },
+       "ganancia_esperada_del_lote_ars": -7234667,
+       "inversion_ars": 25288000,
+       "retorno_esperado_pct": -28.6,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": -3187,
+       "riesgos": [
+        "reseñas de los líderes sin medir"
+       ]
       }
      }
     }
@@ -51,9 +239,9 @@
      "id": "R002.P1",
      "producto": "Almohada cervical viscoelástica ergonómica de doble altura (diseño mariposa, con apoyo de brazos y canal para el cuello) con funda de tela tipo ice-silk desmontable + una funda de repuesto incluida en el pack",
      "busqueda_ml": "almohada cervical viscoelastica",
-     "estado": "falta dato",
-     "en": "4 proveedor",
-     "motivo": "falta buscarlo por imagen en 1688",
+     "estado": "descartado",
+     "en": "6 rentabilidad",
+     "motivo": "margen neto base -37.2% a $32,239 (referencia del sector: 5.2%); costo puesto $24,378",
      "evidencia": {
       "restriccion": {
        "regimen": "libre",
@@ -70,6 +258,211 @@
        "lideres_de_marca": [
         "Gadnic",
         "Suavecol"
+       ],
+       "precio_de_las_halladas": 32239,
+       "publicaciones_halladas": [
+        "Almohada Inteligente Espuma Viscoelastica Comodidad 60x40cm",
+        "Almohada Cervical Ortopédica Ergonómica Espuma Viscoelástica Inteligente Memory Foam Antiestrés para Dolor de Cuello y Espalda Blanco"
+       ]
+      },
+      "proveedor_1688": {
+       "fotos_juzgadas": 2,
+       "ofertas_vistas": 20,
+       "mismo_producto": 8,
+       "ofertas": [
+        {
+         "minimo": 1,
+         "chico": 38.0,
+         "lote": 38.0,
+         "mejor": 38.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_932936-MLA115778121185_082026-F.jpg",
+         "id": "1050181246723",
+         "titulo": "跨境酒店批发慢回弹记忆棉枕头学生枕专用护颈椎睡眠成人家用枕芯",
+         "proveedor": "永康市积眠家纺有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 133,
+         "peso_kg": 0.5
+        },
+        {
+         "minimo": 1,
+         "chico": 31.0,
+         "lote": 31.0,
+         "mejor": 31.0,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_932936-MLA115778121185_082026-F.jpg",
+         "id": "1090139718953",
+         "titulo": "护颈记忆棉枕太空枕颈椎枕头睡眠学生宿舍记忆枕太空分区护颈枕",
+         "proveedor": "浦江卓颜秀色家纺有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 3370,
+         "peso_kg": 1.282
+        },
+        {
+         "minimo": 2,
+         "chico": 25.0,
+         "lote": 25.0,
+         "mejor": 25.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_932936-MLA115778121185_082026-F.jpg",
+         "id": "633221026524",
+         "titulo": "厂家直销批发记忆棉慢回弹床上枕头颈椎枕跨境热销太空护颈",
+         "proveedor": "南通百杭纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 14,
+         "vendidos": 1659,
+         "peso_kg": 0.6
+        },
+        {
+         "minimo": 1,
+         "chico": 25.5,
+         "lote": 23.5,
+         "mejor": 23.5,
+         "escalon": 500,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "993328082890",
+         "titulo": "枕头颈椎枕护颈椎助睡眠慢回弹蝶型深睡记忆棉枕芯成人枕跨境批发",
+         "proveedor": "海门区暖棉居纺织品厂",
+         "tipo": "生产加工",
+         "antiguedad": 5,
+         "vendidos": 43010,
+         "peso_kg": 0.3
+        },
+        {
+         "minimo": 2,
+         "chico": 24.5,
+         "lote": 24.5,
+         "mejor": 24.5,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "1027332092425",
+         "titulo": "蝶形记忆棉枕头透气助睡眠单人学生宿舍专用护颈枕慢回弹跨境外贸",
+         "proveedor": "南通枕安轩纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 1,
+         "vendidos": 11231,
+         "peso_kg": 1.05
+        },
+        {
+         "minimo": 2,
+         "chico": 27.0,
+         "lote": 27.0,
+         "mejor": 27.0,
+         "escalon": 2,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "1047157191884",
+         "titulo": "爆款跨境亚马逊牛角蝶形枕护颈枕记忆棉慢回弹记忆枕颈椎枕头枕芯",
+         "proveedor": "南通梦麒安芯纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 3,
+         "vendidos": 28987,
+         "peso_kg": 1.1
+        },
+        {
+         "minimo": 1,
+         "chico": 39.99,
+         "lote": 39.99,
+         "mejor": 39.99,
+         "escalon": 1,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "1048562258621",
+         "titulo": "跨境亚马逊蝶形飞机记忆枕慢回弹记忆棉枕头不塌护颈枕成人颈椎枕",
+         "proveedor": "南通聚之鑫纺织品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 2,
+         "vendidos": 999,
+         "peso_kg": 1.1
+        },
+        {
+         "minimo": 50,
+         "chico": 34.65,
+         "lote": 34.65,
+         "mejor": 34.65,
+         "escalon": 50,
+         "unidades_por_venta": 1.0,
+         "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+         "id": "890666805725",
+         "titulo": "新品跨境亚马逊牛角蝶形枕护颈枕记忆棉慢回弹记忆枕颈椎枕头枕芯",
+         "proveedor": "南通悦莱思家居用品有限公司",
+         "tipo": "生产加工",
+         "antiguedad": 11,
+         "vendidos": 260807,
+         "peso_kg": 1.31
+        }
+       ],
+       "minimo_mas_bajo": 1,
+       "fob_usd": [
+        3.52,
+        4.34,
+        5.98
+       ],
+       "ejemplo": {
+        "minimo": 1,
+        "chico": 25.5,
+        "lote": 23.5,
+        "mejor": 23.5,
+        "escalon": 500,
+        "unidades_por_venta": 1.0,
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_999594-MLA118183768631_092026-F.jpg",
+        "id": "993328082890",
+        "titulo": "枕头颈椎枕护颈椎助睡眠慢回弹蝶型深睡记忆棉枕芯成人枕跨境批发",
+        "proveedor": "海门区暖棉居纺织品厂",
+        "tipo": "生产加工",
+        "antiguedad": 5,
+        "vendidos": 43010,
+        "peso_kg": 0.3
+       }
+      },
+      "margen": {
+       "precio_ars": 32239,
+       "lote": 1000,
+       "envio_ars": 2500,
+       "escenarios": {
+        "optimista": {
+         "ingreso_neto_ars": 14521,
+         "costo_puesto_ars": 22707,
+         "margen_neto_pct": -25.4
+        },
+        "base": {
+         "ingreso_neto_ars": 12377,
+         "costo_puesto_ars": 24378,
+         "margen_neto_pct": -37.2
+        },
+        "pesimista": {
+         "ingreso_neto_ars": 7933,
+         "costo_puesto_ars": 30154,
+         "margen_neto_pct": -68.9
+        }
+       },
+       "fob_maximo_usd": -2.38
+      },
+      "oportunidad": {
+       "lote": 1000,
+       "fob_ars": 7183,
+       "costo_puesto_ars": 24378,
+       "precio_ars": 32239,
+       "ganancia_por_unidad_ars": {
+        "optimista": -8186,
+        "base": -12001,
+        "pesimista": -22221
+       },
+       "ganancia_esperada_del_lote_ars": -13068500,
+       "inversion_ars": 24378000,
+       "retorno_esperado_pct": -53.6,
+       "probabilidad_de_superar_el_piso": 0.0,
+       "puntaje": 0,
+       "riesgos": [
+        "compite con marcas reconocidas (Gadnic, Suavecol)",
+        "reseñas de los líderes sin medir"
        ]
       }
      }
