@@ -51,6 +51,9 @@ MAX_FOTOS_1688 = 240            # fotos mandadas a Apify por corrida: ~USD 0,013
                                 # de test del Workflow), unos USD 3; el Workflow buscó entre 158 y 232 por corrida
 VUELTAS_PARA_ENTREGAR = 2       # vueltas que tiene, una vez avisado del tope, para llamar a `entregar`
 MAX_TOKENS_POR_VUELTA = 32000   # razonar y pedir una herramienta; la entrega final es lo más largo
+MAX_TOKENS_DE_CONTEXTO = 450_000  # el historial crece con cada observación y se reenvía entero: leer las voces de los 133
+                                  # productos de dev son ~570 mil tokens. El One-Shot mandó 535 mil en un prompt y anduvo;
+                                  # se avisa antes, con margen para las vueltas de la entrega
 PUBLICACIONES_QUE_VE = 30       # de cada búsqueda, como ven el mercado el Workflow y el One-Shot
 OFERTAS_QUE_VE = 10             # de 1688, por búsqueda: las primeras, que 1688 ordena por parecido con la foto
 
@@ -230,10 +233,11 @@ class Herramientas:
         return "entregado"
 
 
-def correr(cliente, h: Herramientas, traza: list) -> dict:
-    """El bucle: razonar, pedir herramientas, observar, hasta que entrega o se termina un tope."""
+def correr(cliente, h: Herramientas, traza: list, trayectoria: list) -> dict:
+    """El bucle: razonar, pedir herramientas, observar, hasta que entrega o se termina un tope. `traza` y
+    `trayectoria` se llenan a medida que avanza, así una corrida que se cae deja lo que hizo."""
     mensajes = [{"role": "system", "content": instrucciones()}, {"role": "user", "content": "Empezá."}]
-    trayectoria, aviso_en = [], None
+    aviso_en = None
     for vuelta in range(1, MAX_VUELTAS + VUELTAS_PARA_ENTREGAR + 1):
         inicio = time.time()
         r = cliente.messages.create(model=cliente.modelo, max_tokens=MAX_TOKENS_POR_VUELTA, messages=mensajes, pensar=True, herramientas=ESQUEMAS)
@@ -250,7 +254,8 @@ def correr(cliente, h: Herramientas, traza: list) -> dict:
             return {"termino": "entregó", "vueltas": vuelta, "trayectoria": trayectoria}
         if aviso_en is not None and vuelta - aviso_en >= VUELTAS_PARA_ENTREGAR:
             return {"termino": "tope sin entregar", "vueltas": vuelta, "trayectoria": trayectoria}
-        if aviso_en is None and (vuelta >= MAX_VUELTAS or costo(traza, cliente.modelo)["usd"] >= MAX_USD_LLM):
+        if aviso_en is None and (vuelta >= MAX_VUELTAS or costo(traza, cliente.modelo)["usd"] >= MAX_USD_LLM
+                                 or r.usage.input_tokens >= MAX_TOKENS_DE_CONTEXTO):
             aviso_en = vuelta
             mensajes.append({"role": "user", "content": "Se terminó el presupuesto de la corrida. Llamá ahora a `entregar` con lo que tengas."})
         elif not r.llamadas:
@@ -259,8 +264,14 @@ def correr(cliente, h: Herramientas, traza: list) -> dict:
 
 
 def react(cliente, particion: str, h: Herramientas) -> dict:
-    traza = []
-    fin = correr(cliente, h, traza)
+    """La corrida entera. Si se cae a mitad (la API falla, se corta una respuesta), se guarda igual lo que hizo y lo
+    que gastó, con `termino` = el error: el gasto ya ocurrió y la trayectoria dice dónde falló. Cuenta como 0 hipótesis."""
+    traza, trayectoria = [], []
+    try:
+        fin = correr(cliente, h, traza, trayectoria)
+    except Exception as e:                              # noqa: BLE001 — cualquier falla deja su registro
+        fin = {"termino": f"error: {type(e).__name__}: {str(e)[:500]}", "vueltas": len(traza), "trayectoria": trayectoria}
+        h.entregado = None
     hipotesis = h.entregado or []
     from harness import proveedores as P
     return {"version": "react_1", "particion": f"{particion}_react{S.sufijo()}", "corrida": S.corrida(), "semilla": S.semilla("react", S.corrida()),

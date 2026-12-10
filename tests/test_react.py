@@ -156,3 +156,21 @@ def test_el_cliente_de_deepseek_manda_las_herramientas_sin_forzar_json_y_lee_las
     assert r.mensaje["reasoning_content"] == "pienso" and r.usage.cache_tokens == 60     # el razonamiento vuelve entero al historial
     M.DeepSeek("clave").create(model=M.MODELO, max_tokens=10, messages=[])
     assert enviados[1]["response_format"] == {"type": "json_object"} and "tools" not in enviados[1]   # sin herramientas, como siempre
+
+
+def test_el_contexto_lleno_tambien_pide_entregar(h, monkeypatch):
+    monkeypatch.setattr(R, "MAX_TOKENS_DE_CONTEXTO", 5000)
+    salida = R.react(Falso([[("tipo_de_cambio", {})]] * 20, tokens=6000), "escala_dev", h)    # 6.000 tokens de entrada ya en la primera vuelta
+    assert salida["vueltas"] == 1 + R.VUELTAS_PARA_ENTREGAR and salida["termino"] == "tope sin entregar"
+
+
+def test_si_la_api_se_cae_a_mitad_queda_lo_que_hizo_y_lo_que_gasto(h):
+    class SeCae(Falso):
+        def create(self, *a, **k):
+            if len(self.vistos) == 1:                 # la segunda llamada falla
+                raise ConnectionError("la API no responde")
+            return super().create(*a, **k)
+    salida = R.react(SeCae([[("listar_busquedas", {})], [("entregar", {"hipotesis": [BUENA]})]]), "escala_dev", h)
+    assert salida["termino"].startswith("error: ConnectionError") and salida["hipotesis_entregadas"] == 0
+    assert salida["vueltas"] == 1 and salida["costo"]["tokens_entrada"] == 1000     # la vuelta cobrada queda contada
+    assert [t["herramienta"] for t in salida["trayectoria"]] == ["listar_busquedas"]

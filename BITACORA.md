@@ -774,4 +774,11 @@ lo caro del Workflow fue el juez de fotos, Claude Sonnet). Lo que el agente busc
 su trayectoria, no en `data/capturas/`, para no cambiar lo que leen las corridas ya hechas. El
 costo del modelo se cuenta sin el descuento de caché de DeepSeek (cota superior) hasta tener su
 precio con fuente. Se corre desde GitHub Actions (workflow `llm`, tarea `react`), como los otros
-brazos. Falta: pilotos en dev y el prerregistro de test (`data/evaluacion/test3/`).
+brazos. Antes del piloto cargamos el agente con los datos de dev sin llamar al modelo: leer las voces
+de los 133 productos son ~570 mil tokens, y como cada vuelta reenvía el historial entero, una
+corrida que lo leyera todo pasaría el contexto que el One-Shot probó (535 mil) y se caería sin
+guardar nada. Se agregó un tope de contexto (450 mil tokens: al pasarlo se le pide entregar) y, si
+la API falla a mitad, la corrida guarda su trayectoria y su gasto con el error. De dev solo 7
+publicaciones tienen reseñas capturadas (se capturaron las de los líderes que llegaban al final),
+así que el agente casi siempre las verá vacías. Falta: pilotos en dev y el prerregistro de test
+(`data/evaluacion/test3/`).
